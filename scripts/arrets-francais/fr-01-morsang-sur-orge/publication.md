@@ -56,7 +56,7 @@ droit français, droit administratif, Conseil d'État, Morsang-sur-Orge, dignit�
 
 ## Réglages dans YouTube Studio
 
-- Fichier vidéo : FR-01_Morsang-sur-Orge_v1.mp4 (1080p, 9 min 42 s).
+- Fichier vidéo : FR-01_Morsang-sur-Orge_v2.mp4 (1080p, 9 min 42 s).
 - Miniature : miniature-fr-01-morsang-sur-orge.png (une porte de discothèque barrée, « Interdit pour sa dignité ? », « même s'il est d'accord »).
 - Sous-titres : FR-01_Morsang-sur-Orge_sous-titres.srt (français, « avec minutage »).
 - Langue de la vidéo : français. Catégorie : Éducation. « Non, elle n'est pas conçue pour les enfants. »

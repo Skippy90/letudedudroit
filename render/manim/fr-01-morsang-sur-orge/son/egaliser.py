@@ -13,6 +13,7 @@ def spectre(a, b):
         X = np.abs(np.fft.rfft(w * np.hanning(n))) ** 2
         acc += [X[(f >= c / 2 ** (1 / 6)) & (f < c * 2 ** (1 / 6))].mean() for c in centres]; k += 1
     return 10 * np.log10(acc / max(k, 1) + 1e-20)
+# FR-01 : correction du timbre à moitié (FR01_EQ), choix de l'autrice à l'écoute de l'extrait B le 1er décembre 2026.
 # Timbre : on rapproche la voix de celle de la vidéo 25 (voix traitée, référence validée à l'écoute), ±8 dB au plus.
 def spectre_de(x):
     acc = np.zeros(len(centres)); k = 0; seuil = 10 ** (-40 / 20) * max(1e-9, float(np.sqrt((x ** 2).mean())) / 0.05)
@@ -23,12 +24,13 @@ def spectre_de(x):
         X = np.abs(np.fft.rfft(w * np.hanning(n))) ** 2
         acc += [X[m_].mean() for m_ in masques]; k += 1
     return 10 * np.log10(acc / max(k, 1) + 1e-20)
+import os
 REF = "/home/claude/fr01/son/ref25.npy"
 import os
 if not os.path.exists(REF):
     r_, sr_ = sf.read("/home/claude/a25/son/voix_pre.wav"); assert sr_ == sr; np.save(REF, spectre_de(r_ if r_.ndim == 1 else r_[:, 0]))
 ref = np.load(REF); ref = ref - ref.mean(); s_ = spectre_de(v); s_ = s_ - s_.mean()
-g_ = np.clip(ref - s_, -8, 8); g_ = np.convolve(np.pad(g_, 1, mode="edge"), [0.25, 0.5, 0.25], mode="valid")
+FORCE = float(os.environ.get("FR01_EQ", "0.5")); g_ = FORCE * np.clip(ref - s_, -8, 8); g_ = np.convolve(np.pad(g_, 1, mode="edge"), [0.25, 0.5, 0.25], mode="valid")
 fr_ = np.concatenate([[0, 60], centres, [12000, sr / 2]]); gd = np.concatenate([[0, 0], g_, [g_[-1] / 2, 0]])
 v = fftconvolve(v, firwin2(1025, fr_ / (sr / 2), 10 ** (gd / 20)), mode="same")
 s2 = spectre_de(v); s2 = s2 - s2.mean()
@@ -44,9 +46,11 @@ for l in range(1, DERNIERE + 1):
 k = np.ones(r) / r; gain = np.convolve(np.pad(gain, r // 2, mode="edge"), k, mode="valid")[:len(v)]
 v *= gain; pic = np.abs(v).max()
 # crêtes : limiteur doux (gain réduit autour des seules crêtes qui dépassent, lissé sur 10 ms)
-p = int(0.005 * sr); k_ = len(v) // p; env = np.abs(v[:k_ * p]).reshape(k_, p).max(1); env = np.maximum(env, np.roll(env, 1)); env = np.maximum(env, np.roll(env, -1))
-gl = np.repeat(np.minimum(1.0, 0.93 / np.maximum(env, 1e-9)), p); gl = np.concatenate([gl, np.ones(len(v) - len(gl))])
-w_ = int(0.01 * sr); gl = np.minimum(gl, np.convolve(np.pad(gl, w_ // 2, mode="edge"), np.ones(w_) / w_, mode="valid")[:len(v)])
+from scipy.ndimage import maximum_filter1d, minimum_filter1d, uniform_filter1d
+# Limiteur à anticipation : le gain descend avant la crête et remonte après, sans palier (l'ancien, par blocs de 5 ms, aplatissait les crêtes
+# dès que le gain demandé était fort : grésillement signalé le 1er décembre 2026 sur FR-01).
+w_ = int(0.03 * sr) | 1; env = maximum_filter1d(np.abs(v), int(0.002 * sr) | 1)
+gl = np.minimum(1.0, 0.89 / np.maximum(env, 1e-9)); gl = uniform_filter1d(uniform_filter1d(minimum_filter1d(gl, w_), w_), w_ // 2)
 v *= gl
 sf.write("voix.wav", v, sr)
 print("niveau cible", round(cible, 1), "dB ; avant :", " ".join(f"{niv[l]:.0f}" for l in range(1, DERNIERE + 1)), "; pic avant limiteur", round(pic, 2), "après", round(float(np.abs(v).max()), 2), "; échantillons touchés", round(100 * float((gl < 0.999).mean()), 2), "%")
