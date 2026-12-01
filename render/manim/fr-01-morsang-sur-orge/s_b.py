@@ -34,12 +34,27 @@ class B(Sec25):
         self.vider(S(4, 2) - 0.35, rt=0.35)
         di = discotheque(1.35).move_to([-2.4, 1.15, 0])
         self.at(S(4, 2), FadeIn(di, shift=0.3 * UP), rt=0.45); self.son("joie", 0.6)
-        af = affiche(1.0).move_to([1.7, 1.25, 0]); la = bandeau("Une attraction", 22).next_to(af, DOWN, buff=0.15)
+        af = affiche(1.0).move_to([4.9, 1.45, 0]); la = bandeau("Une attraction", 22).next_to(af, DOWN, buff=0.15)
         self.at(W(4, 2, "attraction") - 0.3, FadeIn(af, shift=0.2 * DOWN), FadeIn(la), rt=0.4); self.son("plop")
-        pa = participant(1.45, "neutre").move_to([-2.4, -1.5, 0]); lpa = bandeau("Une personne de petite taille", 20).next_to(pa, DOWN, buff=0.15)
+        pa = participant(1.45, "neutre").move_to([-0.9, -1.5, 0]); lpa = bandeau("Une personne de petite taille", 20).next_to(pa, DOWN, buff=0.15)
         self.at(W(4, 2, "personne") - 0.3, FadeIn(pa, shift=0.2 * UP), FadeIn(lpa), rt=0.4)
-        sp = spectateurs(5, 1.5).move_to([3.6, -1.35, 0]); lsp = bandeau("Des spectateurs", 20).next_to(sp, DOWN, buff=0.15)
-        self.at(W(4, 2, "spectateurs") - 0.4, LaggedStart(*[FadeIn(b, shift=0.3 * LEFT) for b in sp], lag_ratio=0.12), FadeIn(lsp), rt=0.6); self.son("hop", 0.5)
+        # le lancer lui-même (demande de l'autrice, 1er décembre 2026) : des spectateurs projettent le participant, casqué, vers un tapis
+        sp = spectateurs(4, 1.5).move_to([-4.3, -1.35, 0]); lsp = bandeau("Des spectateurs", 20).next_to(sp, DOWN, buff=0.15)
+        tp = tapis(2.6).move_to([4.2, -2.2, 0])
+        self.at(W(4, 2, "doit") - 0.3, LaggedStart(*[FadeIn(b, shift=0.3 * RIGHT) for b in sp], lag_ratio=0.1), FadeIn(tp, shift=0.2 * UP), rt=0.5); self.son("hop", 0.5)
+        pa.clear_updaters(); humeur(pa, "content")
+        bras = VGroup(*[Line(b[1].get_center() + [0.2, -0.45, 0], b[1].get_center() + [0.65, 0.05, 0], color=ENCRE, stroke_width=8).set_cap_style(CapStyleType.ROUND) for b in sp[3:]])
+        self.at(W(4, 2, "projetée") - 0.2, pa.animate.shift(0.9 * LEFT + 0.25 * UP), FadeOut(lpa), rt=0.25)
+        cq = casque(0.52).move_to(pa[1].get_top() + 0.03 * UP); self.add(cq)
+        vol = VGroup(pa, cq); A_ = vol.get_center(); Bz = np.array([4.0, -1.22, 0]); C_ = np.array([1.2, 0.95, 0]); vol.ang = 0.0
+        tr = DashedVMobject(VMobject(stroke_color=CREME, stroke_width=5).set_points_smoothly([(1 - t) ** 2 * A_ + 2 * t * (1 - t) * C_ + t ** 2 * Bz for t in np.linspace(0.06, 0.9, 24)]), num_dashes=18, dashed_ratio=0.55).set_opacity(0.8)
+
+        def voler(m, a):
+            p = (1 - a) ** 2 * A_ + 2 * a * (1 - a) * C_ + a ** 2 * Bz; g = -1.0 * np.sin(PI * a)
+            m.rotate(g - m.ang); m.ang = g; m.move_to(p)
+        self.add(bras); self.son("hop", 0.7)
+        self.play(UpdateFromAlphaFunc(vol, voler, rate_func=linear), Create(tr, rate_func=linear), run_time=0.85); self.son("thud", 0.35)
+        self.play(FadeOut(bras), FadeIn(lsp), run_time=0.25)
         # 5.1 — la personne concernée : nommée une seule fois
         self.vider(S(5, 1) - 0.35, rt=0.35)
         pa = participant(1.75, "neutre").move_to([-2.6, -0.85, 0])

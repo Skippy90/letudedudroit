@@ -14,7 +14,7 @@ class Ff(Sec25):
         self.at(W(39, 1, "maire") - 0.3, FadeIn(pa, shift=0.2 * UP), FadeIn(cq), rt=0.4)
         self.at(W(39, 1, "risquaient") - 0.4, FadeIn(bu, scale=0.5), rt=0.4); self.son("plop")
         # 39.2 — or le fondement décisif est différent
-        x_ = coche(False, 0.55).move_to(bu.get_corner(UR) + 0.1 * UR)
+        x_ = coche(False, 0.55).next_to(bu, RIGHT, buff=0.15)
         self.at(W(39, 2, "fondement") - 0.3, FadeIn(x_, scale=2), bu.animate.set_opacity(0.45), rt=0.35); self.son("thud", 0.6)
         df = bandeau("Le fondement décisif est différent", 24).move_to([2.2, -0.6, 0])
         self.at(W(39, 2, "différent") - 0.4, FadeIn(df, shift=0.1 * UP), rt=0.35)

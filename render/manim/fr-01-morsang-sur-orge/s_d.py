@@ -134,7 +134,7 @@ class D2(Sec25):
         q = bas("Ces libertés ne devraient-elles pas prévaloir ?", 28)
         self.at(W(23, 3, "prévaloir") - 0.5, FadeIn(q, shift=0.1 * UP), pencher(bal, 0.12), rt=0.6)
         # 24 — réponse : pas d'obstacle si c'est la seule mesure de nature à prévenir ou faire cesser le trouble
-        ce = conseil_etat(0.7).move_to([-5.2, 2.3, 0])
+        ce = conseil_etat(0.7).move_to([-5.2, 2.05, 0])
         self.at(S(24, 1) - 0.05, FadeOut(q), FadeIn(ce, shift=0.2 * DOWN), rt=0.35)
         self.at(W(24, 1, "obstacle") - 0.3, pencher(bal, -0.26), rt=0.7); self.son("thud", 0.6)
         cs = puce("Si c'est la seule mesure de nature à prévenir le trouble", 24).move_to([0, -2.6, 0])
@@ -166,7 +166,7 @@ class D2(Sec25):
         td = tuile_dignite(0.85).move_to([5.0, -1.6, 0])
         self.at(W(26, 2, "sécurité") - 0.35, FadeIn(cq, shift=0.2 * UP), rt=0.35)
         self.at(W(26, 2, "dignité") - 0.5, FadeIn(td, shift=0.2 * LEFT), rt=0.35)
-        ns = coche(False, 0.42).move_to(cq.get_corner(UR) + 0.2 * UR); lns = bandeau("Ne suffit pas", 20).next_to(cq, LEFT, buff=0.25)
+        lns = bandeau("Ne suffit pas", 20).next_to(cq, LEFT, buff=0.25); ns = coche(False, 0.36).next_to(lns, UP, buff=0.12)
         self.play(FadeIn(ns, scale=2), FadeIn(lns), run_time=0.3); self.son("thud", 0.5)
         # 27 — le tribunal administratif avait commis une erreur de droit en exigeant des circonstances locales
         self.vider(S(27, 1) - 0.4, rt=0.35)

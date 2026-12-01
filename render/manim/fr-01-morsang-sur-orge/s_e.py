@@ -31,7 +31,7 @@ class E1(Sec25):
         mairies = VGroup(*[Dot(projette(lon, lat, 0.6) + dec, radius=0.09, color=BLEU_FR) for lon, lat in
                            ((2.35, 48.66), (4.83, 45.76), (5.37, 43.30), (-1.55, 47.22), (1.44, 43.60), (7.75, 48.58), (3.06, 50.63), (-0.58, 44.84), (-1.68, 48.11), (3.88, 43.61), (0.69, 47.39), (5.04, 47.32))])
         self.at(W(30, 1, "dépasse") - 0.3, LaggedStart(*[FadeIn(m, scale=3) for m in mairies], lag_ratio=0.08), rt=0.9); self.son("joie", 0.5)
-        lm = bandeau("Bien au-delà de Morsang-sur-Orge", 22).next_to(ca, RIGHT, buff=0.3)
+        lm = bandeau("Bien au-delà de Morsang-sur-Orge", 22).move_to([4.0, -1.35, 0])
         self.play(FadeIn(lm), run_time=0.3)
         # 30.2 — l'ordre public comprend aussi une dimension liée au respect de la personne
         self.vider(S(30, 2) - 0.35, rt=0.35)
