@@ -17,17 +17,17 @@ Chapitres
 1:20 L'arrêté du maire
 1:44 Les pouvoirs de police municipale
 2:24 Le tribunal administratif de Versailles
-3:09 Devant le Conseil d'État
+3:10 Devant le Conseil d'État
 3:34 La dignité entre dans l'ordre public
-4:09 L'application au spectacle
-4:26 Et le consentement ?
-4:51 Liberté du travail, liberté du commerce
-5:41 La décision
+4:10 L'application au spectacle
+4:27 Et le consentement ?
+4:52 Liberté du travail, liberté du commerce
+5:42 La décision
 6:12 La portée de l'arrêt
-7:04 Protéger contre son propre choix ?
-8:06 Le piège
-8:30 À retenir
-8:54 La question pour vous
+7:05 Protéger contre son propre choix ?
+8:07 Le piège
+8:31 À retenir
+8:55 La question pour vous
 
 Décisions et article cités :
 • Conseil d'État, Assemblée, 27 octobre 1995, Commune de Morsang-sur-Orge, n° 136727 (Lebon p. 372), texte intégral sur ArianeWeb, la base du Conseil d'État
@@ -56,11 +56,11 @@ droit français, droit administratif, Conseil d'État, Morsang-sur-Orge, dignit�
 
 ## Réglages dans YouTube Studio
 
-- Fichier vidéo : FR-01_Morsang-sur-Orge_v5.mp4 (1080p, 9 min 42 s).
+- Fichier vidéo : FR-01_Morsang-sur-Orge_v6.mp4 (1080p, 9 min 43 s).
 - Miniature : miniature-fr-01-morsang-sur-orge.png (le lancer, « Peut-on interdire le « lancer de nain » ? », « Morsang-sur-Orge »).
 - Sous-titres : FR-01_Morsang-sur-Orge_sous-titres.srt (français, « avec minutage »).
 - Langue de la vidéo : français. Catégorie : Éducation. « Non, elle n'est pas conçue pour les enfants. »
-- Écran de fin : à partir de 9:27, sur les 15 dernières secondes, qui sont muettes.
+- Écran de fin : à partir de 9:28, sur les 15 dernières secondes, qui sont muettes.
 - Playlist : « Les grands arrêts français » (à créer : c'est le premier de la série).
 - Après la mise en ligne : épingler le commentaire, mettre la fiche PDF sur letudedudroit.ch.
 
@@ -68,10 +68,10 @@ droit français, droit administratif, Conseil d'État, Morsang-sur-Orge, dignit�
 
 1. Écouter les passages où la reconnaissance vocale hésite (minutages de la vidéo) :
    - vers 0:07, « Pourtant, le maire interdit le spectacle » : sur un extrait court, la machine n'entend pas le « le ». Probablement une diction rapide.
-   - vers 0:58, le nom « Manuel Wackenheim » : la machine ne sait pas l'écrire, à confirmer à l'oreille ; puis « contre rémunération » (1:01).
+   - vers 0:59, le nom « Manuel Wackenheim » : la machine ne sait pas l'écrire, à confirmer à l'oreille ; puis « contre rémunération » (1:01).
    - vers 3:16, « l'une de ses formations » : la machine entend « l'une des formations ».
-   - vers 3:35, « commence par rappeler » : la machine entend « appeler ». Une autre prise existe, mais elle dit « une fonction fondamentale. » sans la suite ; j'ai gardé la prise complète.
-   - vers 6:05, « le participant et Fun Production » ; vers 6:39, « indigne ».
+   - vers 3:36, « commence par rappeler » : la machine entend « appeler ». Une autre prise existe, mais elle dit « une fonction fondamentale. » sans la suite ; j'ai gardé la prise complète.
+   - vers 6:06, « le participant et Fun Production » ; vers 6:40, « indigne ».
 2. Relire sur Légifrance l'article L. 131-2 du Code des communes (version au 25 octobre 1991) et l'article L. 2212-2 du CGCT, puis remplacer dans la description le lien général par le lien exact. Je n'ai pas pu ouvrir Légifrance (vérification de sécurité du site, que je ne contourne pas) : le texte de l'article est vérifié par la citation qu'en fait l'arrêt.
 3. Cocher l'audit (FR-01_Morsang-sur-Orge_audit_juridique.md).
 4. Le lien GitHub de la description pointe vers la branche de travail : il changera à la fusion.

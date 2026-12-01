@@ -46,7 +46,8 @@ CHAPITRES = (4, 8, 17, 29, 39)
 BLOCS = {1, 3, 4, 7, 8, 9, 12, 14, 15, 17, 18, 20, 21, 23, 26, 27, 29, 30, 32, 34, 36, 37, 39, 41, 42, 43, 45}
 VIRAGES = {8, 11, 20, 23, 30}            # « Seulement », « Or », « Encore faut-il », « Mais »
 P_PHRASE, P_SEQ, P_VIRAGE, P_BLOC, P_CHAPITRE = 0.38, 0.6, 0.9, 1.0, 1.0
-PAUSES = {((1, 3), (1, 4)): 0.8,          # 1 : « silence avant la question »
+PAUSES = {((4, 2), (5, 1)): 1.4,          # 4 : le temps de voir le lancer (demande de l'autrice, 1er décembre 2026)
+          ((1, 3), (1, 4)): 0.8,          # 1 : « silence avant la question »
           ((1, 4), (2, 1)): 1.0,          # question d'accroche
           ((8, 2), (8, 3)): 0.6,          # 8 : « légère pause » avant la question
           ((13, 1), (13, 2)): 0.5,
