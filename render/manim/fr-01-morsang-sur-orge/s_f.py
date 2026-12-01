@@ -53,7 +53,7 @@ class Ff(Sec25):
         # 43 — la question finale
         self.vider(S(43, 1) - 0.4, rt=0.35)
         q1 = bandeau("Le consentement doit-il toujours empêcher l'État d'interdire ?", 24).move_to([0, 2.45, 0])
-        pa = participant(1.5, "perplexe").move_to([-3.2, -0.9, 0]); ct = contrat(0.9).move_to(main_de(pa, 1) + [0.55, 0.3, 0])
+        pa = participant(1.5, "perplexe").move_to([-3.2, -0.9, 0]); ct = contrat(0.9).move_to(main_de(pa, 1) + [0.95, 0.35, 0])
         mr = maire(1.7, "perplexe").move_to([3.4, -0.85, 0]); pp = parapluie(0.95, AMBRE, "?").move_to([0.2, 0.6, 0])
         self.at(S(43, 1), FadeIn(q1, shift=0.1 * DOWN), FadeIn(pa, shift=0.2 * UP), FadeIn(ct), rt=0.45); self.son("ding", 0.5)
         self.at(W(43, 1, "interdire") - 0.3, FadeIn(mr, shift=0.2 * LEFT), FadeIn(pp, shift=0.2 * DOWN), rt=0.4)
@@ -77,7 +77,7 @@ class Ff(Sec25):
         ref = puce("Commune de Morsang-sur-Orge", 40).move_to([0, 1.4, 0]); dt = bandeau("Conseil d'État · 27 octobre 1995", 24).next_to(ref, DOWN, buff=0.25)
         self.at(S(45, 1), FadeIn(ref, scale=1.2), rt=0.45); self.son("ding", 0.5)
         cal = date_fr("27 octobre", "1995").scale(0.8).move_to([-5.7, -1.25, 0]); ce45 = conseil_etat(0.62, nom=False).move_to([5.5, -1.1, 0])
-        self.at(W(45, 1, "Morsang") - 0.2, FadeIn(ce45, shift=0.2 * LEFT), rt=0.4)
+        self.at(W(45, 1, "mor") - 0.2, FadeIn(ce45, shift=0.2 * LEFT), rt=0.4)
         self.at(W(45, 1, "vingt") - 0.3, FadeIn(dt, shift=0.1 * UP), FadeIn(cal, shift=0.2 * DOWN), rt=0.4)
         logo = T("L'étude du droit", 64).move_to([0, -1.3, 0])
         self.at(S(45, 2) - 0.05, FadeIn(logo, scale=0.8), rt=0.45); self.son("joie")

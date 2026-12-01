@@ -13,8 +13,8 @@ class D1(Sec25):
     def construct(self):
         self.debut(2); self.chapitre(2, "Le raisonnement", 3)
         # 17.1 — la police municipale doit prévenir les atteintes à l'ordre public
-        ce = conseil_etat(0.8).move_to([-4.6, 1.6, 0])
-        jg = juge(1.7, "decide").move_to([-5.4, -1.0, 0])
+        ce = conseil_etat(0.7).move_to([-4.9, 2.0, 0])
+        jg = juge(1.6, "decide").move_to([-5.4, -1.25, 0])
         self.at(S(17, 1), FadeIn(ce, shift=0.2 * UP), FadeIn(jg, shift=0.2 * RIGHT), rt=0.45)
         op = ordre_public(1.05).move_to([2.0, -0.2, 0])
         self.at(W(17, 1, "fonction") - 0.3, FadeIn(op, shift=0.2 * UP), rt=0.45); self.son("plop")
@@ -22,19 +22,19 @@ class D1(Sec25):
         self.at(W(17, 1, "prévenir") - 0.35, FadeIn(mr, shift=0.2 * UP), FadeIn(pr), rt=0.4)
         bt = bras_tendu(mr, 1); self.play(Create(bt), run_time=0.3)
         # 17.2 — puis il en précise le contenu
-        lp_ = loupe(1.2).move_to(op.get_left() + 0.6 * LEFT + 0.3 * UP)
-        self.at(S(17, 2) - 0.05, FadeIn(lp_, shift=0.3 * RIGHT), rt=0.35)
-        self.play(lp_.animate.move_to(op.tuiles.get_center() + 0.2 * DOWN), run_time=0.8)
+        lp_ = loupe(1.2).move_to(op.get_right() + 0.9 * RIGHT + 0.3 * UP)
+        self.at(S(17, 2) - 0.05, FadeIn(lp_, shift=0.3 * LEFT), rt=0.35)
+        self.play(lp_.animate.move_to(op.cadre.get_corner(DR) + 0.1 * DR), run_time=0.8)
         # 18.1 — c'est ici que tout bascule
         self.jusqua(S(18, 1) - 0.2)
         self.play(FadeOut(lp_), FadeOut(bt), FadeOut(pr), FadeOut(mr), FadeOut(ce), jg.animate.move_to([-4.6, -0.95, 0]), op.animate.move_to([1.8, 0.45, 0]), run_time=0.45)
         self.play(Wiggle(op, scale_value=1.04, rotation_angle=0.03 * TAU), run_time=0.6); self.son("souffle", 0.6)
         # 18.2 — le respect de la dignité de la personne humaine fait partie de l'ordre public
-        td = tuile_dignite(1.15).move_to(main_de(jg, 1) + 0.6 * UP)
+        td = tuile_dignite(1.15).move_to(main_de(jg, 1) + [1.9, 0.2, 0])
         self.at(W(18, 2, "affirme") - 0.3, FadeIn(td, scale=0.4), rt=0.3)
         cible = op.cadre.get_bottom() + 0.75 * DOWN
         self.at(W(18, 2, "dignité") - 0.4, donner(td, cible, 0.5, 0.7), rt=0.7)
-        grand = RoundedRectangle(corner_radius=0.22, width=op.cadre.width, height=op.cadre.height + 1.2, fill_color=BLEU_3, fill_opacity=1, stroke_color=CREME, stroke_width=3).align_to(op.cadre, UP)
+        grand = RoundedRectangle(corner_radius=0.22, width=op.cadre.width, height=op.cadre.height + 1.2, fill_color=BLEU_3, fill_opacity=1, stroke_color=CREME, stroke_width=3).move_to(op.cadre).align_to(op.cadre, UP)
         self.at(W(18, 2, "partie") - 0.4, Transform(op.cadre, grand), td.animate.move_to(grand.get_bottom() + 0.68 * UP), rt=0.5); self.son("ding", 0.8)
         self.play(Indicate(td, color=AMBRE, scale_factor=1.08), run_time=0.6)
         # 19.1 — une attraction qui porte atteinte à la dignité peut être interdite, même sans circonstances locales
@@ -58,7 +58,7 @@ class D1(Sec25):
         self.at(S(20, 1), FadeIn(td, shift=0.2 * RIGHT), FadeIn(af, shift=0.2 * LEFT), rt=0.4)
         self.at(W(20, 1, "appliquer") - 0.3, GrowArrow(fl), FadeIn(lap), rt=0.45); self.son("plop")
         # 20.2 — la formule de l'arrêt, citée (on ne montre pas l'attraction)
-        cit = page("Conseil d'État, 27 octobre 1995", ["« …utiliser comme un projectile une personne", "affectée d'un handicap physique", "et présentée comme telle »"], l=7.4, taille=22).move_to([0, -1.25, 0])
+        cit = page("Conseil d'État, 27 octobre 1995", ["« …utiliser comme un projectile une personne", "affectée d'un handicap physique", "et présentée comme telle »"], l=7.4, taille=22).move_to([-1.2, -1.5, 0])
         self.at(S(20, 2) - 0.05, FadeIn(cit, shift=0.2 * UP), rt=0.45); self.son("ding", 0.5)
         c1 = cadre_autour(cit.corps[0], 0.06)
         self.at(W(20, 2, "projectile") - 0.3, Create(c1), rt=0.4)
@@ -103,7 +103,7 @@ class D1(Sec25):
         ct = contrat(1.0).move_to(main_de(pa, 1) + [0.55, 0.45, 0])
         self.at(W(22, 2, "consentement") - 0.4, FadeIn(ba, scale=0.6), FadeIn(ct, scale=0.5), rt=0.4)
         self.play(ct.animate.move_to(ba.get_center()), run_time=0.5); self.son("thud", 0.5)
-        self.play(ct.animate.move_to(ba.get_center() + 1.2 * DOWN + 1.6 * LEFT).rotate(0.4), Wiggle(ba, scale_value=1.06), run_time=0.5)
+        self.play(ct.animate.move_to([-0.9, -1.35, 0]).rotate(0.4), Wiggle(ba, scale_value=1.06), run_time=0.5)
         np_ = bandeau("Le consentement ne l'efface pas", 22).next_to(ba, DOWN, buff=0.3)
         self.at(W(22, 2, "disparaître") - 0.4, FadeIn(np_, shift=0.1 * UP), rt=0.35)
         self.fin()
@@ -129,7 +129,7 @@ class D2(Sec25):
         lt = tuile("Liberté\ndu travail", MENTHE, 2.0, 1.0, 19); lc = tuile("Liberté du commerce\net de l'industrie", MENTHE, 2.9, 1.0, 19)
         gauche = VGroup(lt, lc).arrange(DOWN, buff=0.12).scale(0.8)
         droite = ordre_public(0.42)
-        bal = balance(1.25, gauche, droite).move_to([0, -0.35, 0])
+        bal = balance(1.3, gauche, droite).move_to([0, -0.3, 0])
         self.at(S(23, 3), FadeIn(bal, shift=0.2 * UP), rt=0.5); self.son("plop")
         q = bas("Ces libertés ne devraient-elles pas prévaloir ?", 28)
         self.at(W(23, 3, "prévaloir") - 0.5, FadeIn(q, shift=0.1 * UP), pencher(bal, 0.12), rt=0.6)
@@ -149,7 +149,7 @@ class D2(Sec25):
         self.at(W(25, 1, "licite") - 0.35, FadeIn(iA[1], scale=0.5), rt=0.3); self.son("plop", 0.5)
         # 25.2 — la question est : son exercice heurte-t-il une exigence d'ordre public ?
         vB = vignette(3.4, True, "Heurte-t-elle", "l'ordre public ?")
-        opB = ordre_public(0.62).move_to(vB.f.get_center() + 0.45 * DOWN); ec = eclair(0.9).move_to(opB.get_corner(UL) + 0.15 * UL)
+        opB = ordre_public(0.62).move_to(vB.f.get_center() + 0.45 * DOWN); ec = eclair(0.9).move_to(opB.get_left() + 0.5 * LEFT)
         self.at(S(25, 2) - 0.05, FadeIn(vB), FadeIn(opB, shift=0.2 * UP), rt=0.4)
         self.at(W(25, 2, "heurte") - 0.3, FadeIn(ec, shift=0.3 * DOWN), Wiggle(opB, scale_value=1.04), rt=0.5); self.son("thud", 0.6)
         # 26.1 — la nature de l'attraction justifie l'interdiction
@@ -173,8 +173,8 @@ class D2(Sec25):
         jt = page("Jugement · Tribunal administratif", ["Pas d'interdiction sans", "circonstances locales", "particulières."], l=6.0, taille=22).move_to([1.6, 0.6, 0])
         jg = juge(1.75, "decide").move_to([-4.8, -0.85, 0]); lj = bandeau("Conseil d'État", 20).next_to(jg, DOWN, buff=0.15)
         self.at(S(27, 1), FadeIn(jt, shift=0.2 * UP), FadeIn(jg, shift=0.2 * RIGHT), FadeIn(lj), rt=0.45)
-        ed = tampon("ERREUR DE DROIT", 30).rotate(-0.1)
-        self.at(W(27, 1, "erreur") - 0.3, *tamponner(self, ed, jt.get_center() + 0.2 * DOWN, jg), rt=0.35); self.son("thud", 0.8)
+        ed = tampon("ERREUR DE DROIT", 26).rotate(-0.1)
+        self.at(W(27, 1, "erreur") - 0.3, *tamponner(self, ed, jt.get_corner(DR) + [-1.6, -0.45, 0], jg), rt=0.35); self.son("thud", 0.8)
         cl = cadre_autour(VGroup(jt.corps[0], jt.corps[1]), 0.06)
         self.at(W(27, 1, "circonstances") - 0.3, Create(cl), rt=0.4)
         # 28.1 — le Conseil d'État annule le jugement de Versailles

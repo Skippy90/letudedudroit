@@ -27,6 +27,12 @@ def W(l, p, mot, n=1):
         if any(_n(c).startswith(_n(mot)) for c in (x, x.split("'")[-1], x.split("’")[-1])):
             k += 1
             if k == n: return m["debut"]
+    import difflib   # la machine écrit parfois le mot autrement (accord, nom propre) : on prend alors le mot le plus proche
+    k = 0; c_ = _n(mot)
+    for m in PH[(l, p)].get("mots", []):
+        if difflib.SequenceMatcher(None, c_, _n(m["mot"])[:len(c_) + 1]).ratio() >= 0.72:
+            k += 1
+            if k == n: return m["debut"]
     print("MOT INTROUVABLE", l, p, mot); return S(l, p) + 0.3 * (E(l, p) - S(l, p))
 
 
@@ -59,6 +65,33 @@ for _a, _b in zip(_c, _c[1:]):
         _cible = P_CHAPITRE if _b[0] in CHAPITRES else P_BLOC if _b[0] in BLOCS else P_VIRAGE if _b[0] in VIRAGES else P_SEQ
     else: _cible = P_PHRASE; _force = False
     if (_force or _g > _cible) and abs(_cible - _g) > 0.01: AJOUTS.append((_m, _cible - _g))
+
+
+def _silences_internes():
+    """Silences de plus d'une demi-seconde à l'intérieur d'une phrase (souffle, jonction de prises) : ramenés à 0,35 s."""
+    import numpy as np, soundfile as sf
+    f = _F.with_name("narration.wav"); cache = Path("/tmp/fr01v/silences.json")
+    if cache.exists():
+        c = json.loads(cache.read_text())
+        if c.get("cle") == [str(f), f.stat().st_mtime]: return c["s"]
+    x, fr = sf.read(str(f)); x = x[:, 0] if x.ndim > 1 else x
+    h = int(0.01 * fr); nb = len(x) // h; env = np.sqrt((x[:nb * h].reshape(nb, h) ** 2).mean(1) + 1e-12); seuil = float(np.percentile(env, 10)) * 6
+    out = []
+    for p in PH.values():
+        a, b = int((p["debut"] + 0.15) / 0.01), int((p["fin"] - 0.15) / 0.01); k = a
+        while k < b:
+            if env[k] < seuil:
+                j = k
+                while j < b and env[j] < seuil: j += 1
+                if (j - k) * 0.01 >= 0.5: out.append([(k + j) * 0.005, 0.35 - (j - k) * 0.01])
+                k = j
+            else: k += 1
+    cache.parent.mkdir(parents=True, exist_ok=True); cache.write_text(json.dumps({"cle": [str(f), f.stat().st_mtime], "s": out}))
+    return out
+
+
+INTERNES = [] if ESTIMATION else _silences_internes()
+AJOUTS += [tuple(x) for x in INTERNES]
 FIN = E(DERNIERE) + 1.0
 K = 1.0 if ESTIMATION else 1.05   # la voix réelle est légèrement accélérée (hauteur conservée)
 

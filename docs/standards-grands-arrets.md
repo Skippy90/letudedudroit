@@ -143,8 +143,9 @@ Dossier ambre, cadenas doré, loupe à verre bleu, urne à bandeau menthe, fenê
 | Calage son-image | écart constant d'un bout à l'autre (0,13 à 0,16 s) |
 | Niveau | −15 à −16 LUFS |
 | Timbre | écart moyen à la référence inférieur à 1,5 dB |
-| Scènes | aucun « DEPASSEMENT », aucun « MOT INTROUVABLE » dans les journaux de rendu |
+| Scènes | aucun « DEPASSEMENT », aucun « MOT INTROUVABLE » dans les journaux de rendu. La machine écrit parfois un mot autrement (accord, nom propre) : `W()` prend alors le mot le plus proche ; un nom propre se repère par son début (« mor » pour Morsang) |
 | Planches | planche-contact de chaque section, images de la vidéo finale aux endroits modifiés |
+| Chevauchements | **avant toute livraison, version muette comprise** : la vidéo entière est relue sur planches-contact (une image toutes les trois secondes), puis les images douteuses sont agrandies. Aucun objet, tampon, étiquette ou loupe sur un personnage, un texte ou une autre étiquette ; rien de coupé par le bord. À refaire après le recalage sur la voix, qui déplace les apparitions (demande du 1er décembre 2026) |
 | Chapitres | recalculés à chaque changement de durée, dix secondes au moins entre deux |
 
 ## 7. Miniature, kit de publication, fiche

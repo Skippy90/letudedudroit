@@ -1340,7 +1340,9 @@ def code_fr(l1="Code", l2="des communes", e=1.0):
     f = RoundedRectangle(corner_radius=0.06 * e, width=1.9 * e, height=2.5 * e, fill_color="#8FA8F0", fill_opacity=1, stroke_width=0)
     dos = Rectangle(width=0.2 * e, height=2.5 * e, fill_color=BLEU_4, fill_opacity=1, stroke_width=0).align_to(f, LEFT)
     tri = VGroup(*[Rectangle(width=0.16 * e, height=0.3 * e, fill_color=c, fill_opacity=1, stroke_width=0) for c in (BLEU_FR, BLANC_FR, ROUGE_FR)]).arrange(RIGHT, buff=0).move_to(f.get_bottom() + 0.4 * e * UP)
-    t = VGroup(T(l1, int(22 * e), ENCRE), T(l2, int(17 * e), ENCRE, False)).arrange(DOWN, buff=0.08 * e).move_to(f.get_center() + 0.35 * e * UP)
+    t = VGroup(T(l1, int(22 * e), ENCRE), T(l2, int(17 * e), ENCRE, False)).arrange(DOWN, buff=0.08 * e)
+    if t.width > 1.45 * e: t.scale_to_fit_width(1.45 * e)   # le titre tient dans la couverture
+    t.move_to(f.get_center() + 0.35 * e * UP + 0.1 * e * RIGHT)
     return VGroup(f, dos, tri, t)
 
 
@@ -1366,16 +1368,20 @@ def tuile_dignite(e=1.0):
 
 def balance(e=1.0, g_=None, d_=None, angle=0.0):
     """Une balance : deux plateaux ; contenu facultatif posé sur chaque plateau."""
-    pied = VGroup(Line([0, -1.1 * e, 0], [0, 0.9 * e, 0], color=CREME, stroke_width=7 * e), RoundedRectangle(corner_radius=0.06, width=1.2 * e, height=0.16 * e, fill_color=CREME, fill_opacity=1, stroke_width=0).move_to([0, -1.15 * e, 0]))
+    pied = VGroup(Line([0, -1.7 * e, 0], [0, 0.9 * e, 0], color=CREME, stroke_width=7 * e), RoundedRectangle(corner_radius=0.06, width=1.2 * e, height=0.16 * e, fill_color=CREME, fill_opacity=1, stroke_width=0).move_to([0, -1.75 * e, 0]))
     fleau = Line([-1.8 * e, 0.9 * e, 0], [1.8 * e, 0.9 * e, 0], color=CREME, stroke_width=7 * e)
     def plateau(x):
-        fils = VGroup(Line([x * e, 0.9 * e, 0], [x * e - 0.55 * e, 0.1 * e, 0], color=CREME, stroke_width=2.5 * e), Line([x * e, 0.9 * e, 0], [x * e + 0.55 * e, 0.1 * e, 0], color=CREME, stroke_width=2.5 * e))
-        pl = ArcBetweenPoints([x * e - 0.65 * e, 0.1 * e, 0], [x * e + 0.65 * e, 0.1 * e, 0], angle=PI / 2, color=CREME, stroke_width=6 * e)
+        # fils longs : ce qui est posé sur le plateau ne touche jamais le fléau
+        fils = VGroup(Line([x * e, 0.9 * e, 0], [x * e - 0.95 * e, -0.75 * e, 0], color=CREME, stroke_width=2.5 * e), Line([x * e, 0.9 * e, 0], [x * e + 0.95 * e, -0.75 * e, 0], color=CREME, stroke_width=2.5 * e))
+        pl = ArcBetweenPoints([x * e - 1.05 * e, -0.75 * e, 0], [x * e + 1.05 * e, -0.75 * e, 0], angle=PI / 3, color=CREME, stroke_width=6 * e)
         return VGroup(fils, pl)
     pg, pd = plateau(-1.8), plateau(1.8)
     g = VGroup(pied, fleau, pg, pd); g.pg, g.pd, g.fleau = pg, pd, fleau
-    if g_ is not None: g_.move_to(pg[1].get_center() + 0.35 * e * UP); pg.add(g_)
-    if d_ is not None: d_.move_to(pd[1].get_center() + 0.35 * e * UP); pd.add(d_)
+    for c_, p_ in ((g_, pg), (d_, pd)):
+        if c_ is not None:
+            if c_.width > 1.55 * e: c_.scale_to_fit_width(1.55 * e)
+            if c_.height > 1.0 * e: c_.scale_to_fit_height(1.0 * e)
+            c_.next_to([p_[1].get_x(), -0.75 * e, 0], UP, buff=0.04 * e); p_.add(c_)
     return g
 
 

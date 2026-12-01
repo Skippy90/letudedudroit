@@ -15,11 +15,14 @@ class E1(Sec25):
         self.at(W(29, 1, "légal") - 0.4, FadeIn(lg, scale=1.6), rt=0.35); self.son("thud", 0.7)
         visage(mr, 1.75, "content"); self.saut(mr, h=0.15)
         # 29.2 — la victoire obtenue devant le tribunal administratif est renversée
-        st = station(["Tribunal", "administratif"], "25 février 1992", l=3.0, icone=palais(0.42)).move_to([4.7, -0.55, 0])
-        vi = verdict("Victoire", True).move_to(st.f.get_bottom() + 0.95 * UP)
+        cf_ = RoundedRectangle(corner_radius=0.2, width=3.4, height=3.9, fill_color=BLEU_3, fill_opacity=1, stroke_width=0)
+        cont = VGroup(palais(0.5), T("Tribunal administratif", 20), T("25 février 1992", 18, CREME, False), verdict("Victoire", True)).arrange(DOWN, buff=0.18).scale_to_fit_height(3.4)
+        st = VGroup(cf_, cont[0], cont[1], cont[2]); vi = cont[3]; VGroup(st, vi).move_to([4.7, -0.45, 0])
         og = organisateur(1.4, "content").move_to([0.2, -1.35, 0]); pa = participant(1.05, "content").move_to([1.5, -1.5, 0])
         self.at(S(29, 2), FadeIn(st, shift=0.2 * UP), FadeIn(vi), FadeIn(og), FadeIn(pa), rt=0.45)
-        self.at(W(29, 2, "renversée") - 0.4, Rotate(VGroup(st, vi), PI, about_point=st.get_center()), rt=0.6); self.son("souffle", 0.7)
+        rv = tampon("RENVERSÉE", 26).rotate(-0.1)
+        self.at(W(29, 2, "renversée") - 0.4, VGroup(st, vi).animate.rotate(-0.25).shift(0.25 * DOWN).set_opacity(0.45), rt=0.5); self.son("souffle", 0.7)
+        self.play(FadeIn(rv.move_to(cf_.get_center()), scale=1.8), run_time=0.3); self.son("thud", 0.6)
         humeur(VGroup(og, pa), "triste")
         # 30.1 — l'intérêt de l'arrêt dépasse largement ce litige
         self.vider(S(30, 1) - 0.4, rt=0.35)
@@ -90,14 +93,14 @@ class E2(Sec25):
         pa = participant(1.6, "neutre").move_to([-1.0, -0.95, 0]); pp = parapluie(1.15, AMBRE, "?").move_to(pa.get_center() + 2.05 * UP)
         af = affiche(0.9).move_to([3.2, 1.2, 0]); tq = tampon("INTERDIT", 26).rotate(-0.1).move_to(af.get_center() + 0.1 * DOWN)
         rp = bandeau("La question du début", 22).move_to([-5.0, 2.4, 0])
-        ml = mallette(1.0).move_to(main_de(pa, 1) + [0.45, -0.1, 0])
+        ml = mallette(0.75).move_to(main_de(pa, 1) + [0.8, -0.2, 0])
         self.at(S(34, 1), FadeIn(rp), FadeIn(pa, shift=0.2 * UP), FadeIn(ml, shift=0.2 * UP), FadeIn(af), FadeIn(tq), rt=0.45)
         self.at(W(34, 1, "question") - 0.3, FadeIn(pp, shift=0.3 * DOWN), rt=0.4); self.son("ding", 0.5)
         # 34.2 — protéger quelqu'un en lui retirant un travail qu'il revendique ?
         bu = bulle(["Mon travail"], 22).next_to(pa, LEFT, buff=0.2).shift(0.9 * UP)
         mr = maire(1.75, "decide").move_to([4.8, -0.85, 0])
         self.at(W(34, 2, "protéger") - 0.3, FadeIn(mr, shift=0.2 * LEFT), rt=0.35)
-        self.at(W(34, 2, "retire") - 0.3, donner(ml, main_de(mr, -1) + [-0.3, -0.1, 0], -0.4, 0.6), rt=0.6); self.son("hop", 0.5)
+        self.at(W(34, 2, "retire") - 0.3, donner(ml, main_de(mr, -1) + [-0.85, -0.2, 0], -0.4, 0.6), rt=0.6); self.son("hop", 0.5)
         self.at(W(34, 2, "revendique") - 0.4, FadeIn(bu, scale=0.5), rt=0.35)
         humeur(pa, "triste")
         # 35 — deux lectures, sans trancher : une valeur commune / l'autonomie et la parole de la personne
@@ -116,7 +119,7 @@ class E2(Sec25):
         self.at(W(35, 2, "parole") - 0.3, FadeIn(bB, scale=0.5), rt=0.35); self.son("plop")
         # 36.1 — la vidéo ne tranche pas la controverse à la place du spectateur
         self.vider(S(36, 1) - 0.4, rt=0.35)
-        bal = balance(1.2, VGroup(tuile_dignite(0.55)), VGroup(participant(0.8, "decide"), bulle(["Mon choix"], 16)).arrange(RIGHT, buff=0.05)).move_to([-2.2, -0.3, 0])
+        bal = balance(1.2, VGroup(tuile_dignite(0.55)), VGroup(participant(0.9, "decide"))).move_to([-2.2, -0.3, 0])
         ec = ecran(1.3).move_to([4.0, 0.3, 0]); lv = bandeau("À vous de juger", 22).next_to(ec, DOWN, buff=0.25)
         self.at(S(36, 1), FadeIn(bal, shift=0.2 * UP), rt=0.45)
         self.at(W(36, 1, "trancher") - 0.3, Wiggle(bal, scale_value=1.02, rotation_angle=0.02 * TAU), rt=0.6)
@@ -128,7 +131,7 @@ class E2(Sec25):
         lp_ = loupe(1.0).move_to(ad.get_left() + 0.4 * LEFT)
         self.at(S(36, 2), FadeIn(ce, shift=0.2 * UP), FadeIn(cal), rt=0.4)
         self.at(W(36, 2, "choix") - 0.35, FadeIn(ad, shift=0.2 * LEFT), rt=0.4); self.son("ding", 0.5)
-        self.play(FadeIn(lp_), run_time=0.25); self.play(lp_.animate.move_to(ad.corps.get_center()), run_time=0.6)
+        self.play(FadeIn(lp_), run_time=0.25); self.play(lp_.animate.move_to(ad.get_right() + 0.75 * LEFT + 0.2 * DOWN), run_time=0.6)
         # 37 — trois éléments
         self.vider(S(37, 1) - 0.4, rt=0.35)
         tt = puce("Ce choix repose sur 3 éléments", 30).move_to([0, 2.5, 0])
