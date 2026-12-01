@@ -1,8 +1,8 @@
 # Standards des vidéos « grands arrêts de droit constitutionnel »
 
-Ce document consigne ce qui a été demandé, corrigé et validé sur les quatre premières vidéos de la série (Emmen, ATF 129 I 217 ; Aînées pour le climat, ATF 146 I 145 ; Zurich, ATF 129 I 232 ; Minimum vital, ATF 121 I 367). Il s'applique d'office à chaque nouvelle vidéo de la série : rien de ce qui suit ne doit avoir à être redemandé. Il complète le brief (`CLAUDE.md`) et la charte visuelle (`docs/charte-visuelle.md`) ; en cas de désaccord sur le style, c'est ce document qui vaut pour la série.
+Ce document consigne ce qui a été demandé, corrigé et validé sur les quatre premières vidéos de la série (Emmen, ATF 129 I 217 ; Aînées pour le climat, ATF 146 I 145 ; Zurich, ATF 129 I 232 ; Minimum vital, ATF 121 I 367). Il s'applique d'office à chaque nouvelle vidéo de la série : rien de ce qui suit ne doit avoir à être redemandé. Section 8 : la série « Les grands arrêts français ». Il complète le brief (`CLAUDE.md`) et la charte visuelle (`docs/charte-visuelle.md`) ; en cas de désaccord sur le style, c'est ce document qui vaut pour la série.
 
-Dernière mise à jour : 26 novembre 2026.
+Dernière mise à jour : 26 novembre 2026 (série française ajoutée).
 
 ## 1. Déroulement d'une vidéo
 
@@ -49,6 +49,8 @@ Le dossier porte la référence de l'arrêt tant que le numéro dans la série n
 - **Timbre de référence : la voix traitée de la vidéo 25** (`render/manim/atf-129-i-232/son/ref25.npy`, spectre par tiers d'octave). Chaque nouvelle voix est égalisée vers cette référence (±8 dB au plus) ; l'écart moyen visé est inférieur à 1,5 dB. À l'intérieur d'une vidéo, les parties enregistrées à des moments différents sont d'abord ramenées au même timbre.
 - **Niveau** : chaque séquence au même niveau, vidéo finale entre −15 et −16 LUFS.
 - **Pas de limiteur qui pompe** : monter la narration assez bas pour que le limiteur du montage ne touche presque rien (`reglages.json`, `{"niveau": -22}` pour un enregistrement faible), donner le niveau au mixage, limiteur doux sur les seules crêtes (1 % d'échantillons retouchés au plus).
+- **Enregistrement plus sourd ou plus réverbéré que d'habitude** (1er décembre 2026, FR-01, « un écho et un petit grésillement ») : ne pas forcer le timbre jusqu'à la référence. Si la correction demandée dépasse 5 dB sur une bande, envoyer à l'autrice le même extrait de 30 secondes en trois réglages (correction entière, à moitié, aucune) et garder celui qu'elle choisit (`FR01_EQ`, ici 0,5). Le limiteur est **à anticipation, sans palier** (`son/egaliser.py` de FR-01) : l'ancien, par blocs de 5 ms, aplatissait les crêtes dès que le gain demandé était fort, d'où le grésillement.
+- **Filtre du timbre à phase minimale** (1er décembre 2026, FR-01, écho levé à l'écoute par l'autrice) : un filtre symétrique sonne avant chaque attaque de mot dès que la correction est forte, ce qui s'entend comme un écho. Avant d'accuser la pièce, mesurer la décroissance de l'enregistrement brut et la comparer aux précédents ; puis faire écouter le même extrait avec et sans chaque étage du traitement (filtre, accélération).
 - **Rythme** (« sinon c'est soporifique ») : voix accélérée de 5 % sans changer la hauteur ; silences resserrés, mais **réglés sur le sens du texte**, pas uniformes (demande du 25 novembre 2026, « comprendre la structure du texte et le flow des idées ») :
   - les séquences sont groupées en **blocs d'idées** (`BLOCS` dans `temps.py`) : 0,6 s entre deux séquences d'un même bloc, 1 s avant une séquence qui ouvre un bloc, 1 s avant un carton de partie ; 0,38 s entre deux phrases d'une séquence ;
   - 0,9 s avant une séquence qui change de direction (« Pourtant », « Or », « Mais », « Surtout », « Autrement dit ») ;
@@ -143,8 +145,9 @@ Dossier ambre, cadenas doré, loupe à verre bleu, urne à bandeau menthe, fenê
 | Calage son-image | écart constant d'un bout à l'autre (0,13 à 0,16 s) |
 | Niveau | −15 à −16 LUFS |
 | Timbre | écart moyen à la référence inférieur à 1,5 dB |
-| Scènes | aucun « DEPASSEMENT », aucun « MOT INTROUVABLE » dans les journaux de rendu |
+| Scènes | aucun « DEPASSEMENT », aucun « MOT INTROUVABLE » dans les journaux de rendu. La machine écrit parfois un mot autrement (accord, nom propre) : `W()` prend alors le mot le plus proche ; un nom propre se repère par son début (« mor » pour Morsang) |
 | Planches | planche-contact de chaque section, images de la vidéo finale aux endroits modifiés |
+| Chevauchements | **avant toute livraison, version muette comprise** : la vidéo entière est relue sur planches-contact (une image toutes les trois secondes), puis les images douteuses sont agrandies. Aucun objet, tampon, étiquette ou loupe sur un personnage, un texte ou une autre étiquette ; rien de coupé par le bord. À refaire après le recalage sur la voix, qui déplace les apparitions (demande du 1er décembre 2026) |
 | Chapitres | recalculés à chaque changement de durée, dix secondes au moins entre deux |
 
 ## 7. Miniature, kit de publication, fiche
@@ -154,7 +157,34 @@ Dossier ambre, cadenas doré, loupe à verre bleu, urne à bandeau menthe, fenê
 - **Fiche de cours** : deux pages au plus, tirée du texte du script.
 - Fichiers livrés avec un numéro de version dans le nom ; une version « légère » pour regarder, la version 1080p pour YouTube.
 
-## 8. Ce qui est automatisé, et où
+## 8. Série « Les grands arrêts français » (droit étranger)
+
+Ouverte le 26 novembre 2026 avec FR-01, Morsang-sur-Orge. Tout ce qui précède s'applique, avec ces différences :
+
+- **Numérotation et dossiers** : FR-01, FR-02… ; `scripts/arrets-francais/fr-NN-<slug>/`. Le script de l'autrice est découpé en **actes** (I · Le paradoxe, II · La bataille…) : ils figurent en marge du PDF et du Word (`ACTES` dans `sequences.py`) et servent de repères de montage, jamais de sous-titres à l'écran.
+- **Sources** : l'arrêt sur ArianeWeb, la base du Conseil d'État (conseil-etat.fr, lisible avec le navigateur intégré), au lieu de bger.ch ; les codes sur **Légifrance**, au lieu de Fedlex. Légifrance oppose une vérification de sécurité au navigateur de l'agent : elle n'est jamais contournée ; le texte est vérifié par la citation qu'en fait l'arrêt, et la relecture sur Légifrance est laissée à l'autrice dans l'audit. Pour un article abrogé (Code des communes), citer aussi l'article qui le reprend aujourd'hui (Code général des collectivités territoriales), sans dire que l'arrêt l'applique.
+- **Droit étranger signalé** : la vidéo dit dès l'accueil que l'arrêt est français et situe l'institution (« le Conseil d'État, la plus haute juridiction administrative française ») ; elle ne transpose jamais la règle au droit suisse.
+- **Personnes nommées dans l'arrêt publié** (demande du 26 novembre 2026) : nommées une seule fois, ensuite par leur rôle (« le participant »). Les sociétés restent nommées.
+- **Style visuel** (demande du 26 novembre 2026, « on passe au bleu drapeau français ») : fond **bleu du drapeau français**, `#000091`, la nuance foncée remise sur le drapeau de l'Élysée depuis juillet 2020 (à confirmer sur la charte de l'État avant le premier rendu). Mêmes formes crème et encre, mêmes icônes en couleur, mêmes personnages ; le rouge reste réservé aux croix « non » et aux liaisons du script.
+- **Nombres dans le texte de voix** : à la manière romande de l'autrice (« nonante »), puisque c'est elle qui lit ; le texte de voix ne sert qu'à l'alignement.
+- **Production muette d'abord** (demande du 26 novembre 2026, « commence la production muette ») : dès que le script est validé, les images sont produites sur des instants estimés (2,8 mots par seconde, débit mesuré de l'autrice ; `FR01_TIMINGS`), avec le texte du bas et une piste silencieuse (`muet.sh`). Après l'enregistrement, on recale sur les vrais instants sans redessiner.
+- **Briques de la série** (`render/manim/fr-01-morsang-sur-orge/base.py`, section « FRANCE ») :
+
+| Élément | Dessin | Brique |
+| --- | --- | --- |
+| Drapeau français | bandes verticales bleu, blanc, rouge, bleu côté hampe, liseré crème (sinon le bleu se perd sur le fond) | `drapeau_fr` |
+| Maire | silhouette claire, écharpe tricolore de l'épaule droite au côté gauche, bleu près du col, glands dorés (CGCT, art. D. 2122-4) | `maire`, `echarpe_fr` |
+| Mairie | façade crème, horloge au fronton, enseigne « MAIRIE », drapeau tricolore | `mairie` |
+| Juridiction administrative | façade à colonnes, drapeau tricolore, nom en pastille | `palais` |
+| Conseil d'État | longue façade à arcades sur deux niveaux (Palais-Royal), fronton, drapeau | `conseil_etat` |
+| Code français | livre bleu clair, ruban tricolore ; pas de couverture d'éditeur | `code_fr` |
+| Ordre public | cadre titré « ORDRE PUBLIC », une tuile crème par composante ; la dignité est une tuile ambre qui vient s'y ajouter | `ordre_public`, `tuile_dignite`, `tuile` |
+| Pesée de deux intérêts | balance ; le plateau le plus lourd descend | `balance`, `pencher` |
+| Argent | pièce « F » (francs français avant 2002), billets avec leur montant | `piece_fr`, `billets` |
+| Carte | France métropolitaine (Natural Earth), la Suisse en repère ; loupe pour situer une commune près de Paris | `carte_france`, `projette` |
+| Distinction juridique | deux vignettes ; neutres (pastille ambre) quand la vidéo ne tranche pas | `vignette` |
+
+## 9. Ce qui est automatisé, et où
 
 - Briques graphiques : `render/manim/atf-129-i-232/base.py`, section « STANDARDS GRANDS ARRÊTS », et `render/manim/atf-121-i-367/base.py` (Berne, membre du gouvernement, guichet, demande, réfugié, toit, parapluie, étagère des prestations, geste de désigner, objets donnés de main en main). À extraire dans `render/manim/commun/` à la prochaine vidéo, sans changer les noms.
 - Texte du bas et sous-titres : `srt.py`, `ass.py`.
