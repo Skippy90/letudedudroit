@@ -32,7 +32,12 @@ if not os.path.exists(REF):
 ref = np.load(REF); ref = ref - ref.mean(); s_ = spectre_de(v); s_ = s_ - s_.mean()
 FORCE = float(os.environ.get("FR01_EQ", "0.5")); g_ = FORCE * np.clip(ref - s_, -8, 8); g_ = np.convolve(np.pad(g_, 1, mode="edge"), [0.25, 0.5, 0.25], mode="valid")
 fr_ = np.concatenate([[0, 60], centres, [12000, sr / 2]]); gd = np.concatenate([[0, 0], g_, [g_[-1] / 2, 0]])
-v = fftconvolve(v, firwin2(1025, fr_ / (sr / 2), 10 ** (gd / 20)), mode="same")
+if os.environ.get("FR01_PHASE", "min") == "min":
+    # Filtre à phase minimale : un filtre symétrique « sonne » aussi avant chaque attaque (pré-écho) dès que la correction est forte.
+    from scipy.signal import minimum_phase
+    h_ = minimum_phase(firwin2(2049, fr_ / (sr / 2), 10 ** (2 * gd / 20)), method="homomorphic"); v = fftconvolve(v, h_, mode="full")[:len(v)]
+else:
+    v = fftconvolve(v, firwin2(1025, fr_ / (sr / 2), 10 ** (gd / 20)), mode="same")
 s2 = spectre_de(v); s2 = s2 - s2.mean()
 print("égalisation vers la vidéo 25 :", " ".join(f"{x:+.1f}" for x in g_), "; écart moyen avant", round(float(np.abs(ref - s_).mean()), 1), "dB, après", round(float(np.abs(ref - s2).mean()), 1), "dB")
 def borne(l): return 0.0 if l == 1 else (B(l) if l <= DERNIERE else len(v) / sr)
