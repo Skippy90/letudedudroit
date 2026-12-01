@@ -18,7 +18,7 @@ class A(Sec25):
         pc = piece_fr(0.7).move_to(main_de(og, -1)); self.add(pc)
         self.play(donner(pc, main_de(pa, 1) + [0.95, -0.85, 0], 0.4, 0.45)); self.son("ding", 0.4)
         # 1.2 — des protections prévues
-        cq = casque(1.0).move_to(pa[1].get_top() + 0.3 * UP); tp = tapis(2.8).move_to([-1.6, -2.0, 0])
+        cq = casque(1.0).move_to(pa[1].get_top() + 0.3 * UP); tp = tapis(2.2).move_to([-1.95, -2.0, 0])
         lp = bandeau("Des protections", 24).move_to([-1.6, -2.62, 0])
         self.at(S(1, 2) - 0.05, FadeIn(cq, shift=0.4 * DOWN), FadeIn(tp, shift=0.2 * UP), FadeIn(lp), rt=0.45); self.son("plop")
         # 1.3 — pourtant, le maire interdit le spectacle

@@ -56,7 +56,7 @@ droit français, droit administratif, Conseil d'État, Morsang-sur-Orge, dignit�
 
 ## Réglages dans YouTube Studio
 
-- Fichier vidéo : FR-01_Morsang-sur-Orge_v3.mp4 (1080p, 9 min 42 s).
+- Fichier vidéo : FR-01_Morsang-sur-Orge_v4.mp4 (1080p, 9 min 42 s).
 - Miniature : miniature-fr-01-morsang-sur-orge.png (le lancer, « Peut-on interdire le « lancer de nain » ? », « Morsang-sur-Orge »).
 - Sous-titres : FR-01_Morsang-sur-Orge_sous-titres.srt (français, « avec minutage »).
 - Langue de la vidéo : français. Catégorie : Éducation. « Non, elle n'est pas conçue pour les enfants. »
