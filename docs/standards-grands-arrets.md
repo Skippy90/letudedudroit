@@ -1,14 +1,17 @@
 # Standards des vidéos « grands arrêts de droit constitutionnel »
 
-Ce document consigne ce qui a été demandé, corrigé et validé sur les trois premières vidéos de la série (Emmen, ATF 129 I 217 ; Aînées pour le climat, ATF 146 I 145 ; Zurich, ATF 129 I 232). Il s'applique d'office à chaque nouvelle vidéo de la série : rien de ce qui suit ne doit avoir à être redemandé. Il complète le brief (`CLAUDE.md`) et la charte visuelle (`docs/charte-visuelle.md`) ; en cas de désaccord sur le style, c'est ce document qui vaut pour la série.
+Ce document consigne ce qui a été demandé, corrigé et validé sur les quatre premières vidéos de la série (Emmen, ATF 129 I 217 ; Aînées pour le climat, ATF 146 I 145 ; Zurich, ATF 129 I 232 ; Minimum vital, ATF 121 I 367). Il s'applique d'office à chaque nouvelle vidéo de la série : rien de ce qui suit ne doit avoir à être redemandé. Il complète le brief (`CLAUDE.md`) et la charte visuelle (`docs/charte-visuelle.md`) ; en cas de désaccord sur le style, c'est ce document qui vaut pour la série.
 
-Dernière mise à jour : 25 novembre 2026.
+Dernière mise à jour : 26 novembre 2026.
 
 ## 1. Déroulement d'une vidéo
 
 1. **L'autrice envoie son script** (PDF, deux colonnes : direction de voix, texte à enregistrer).
 2. **Audit** contre l'arrêt et contre Fedlex, puis réponse courte : ce qui est faux, ce qui est à resserrer, ce qui est conforme. Chaque correction est proposée avec sa formulation de remplacement.
 3. **Script revu en PDF**, dans la mise en page de l'autrice, dès qu'elle a validé les corrections. C'est ce document qu'elle lit pour enregistrer : ne pas se contenter de la pull request.
+   - Livré en **PDF annoté et en Word modifiable**, avec les **liaisons à faire mises en évidence** (signe ‿ et lettres soulignées en rouge) : seulement les liaisons obligatoires ou attendues en lecture soignée, jamais les facultatives ni les simples enchaînements.
+   - Séquences corrigées repérées (trait ambre), consignes de voix ajustées repérées (brun). Après toute correction, relire chaque consigne de voix : elle doit viser des mots réellement présents dans sa séquence.
+   - Outil : `python tools/script_arret_annote.py arrets/<slug>` produit `script.md`, `tts.txt`, le PDF et le Word à partir de `sequences.py` (modèle : ATF 121 I 367).
 4. **Pull request « script »** : `script.md`, `audit.md`, `tts.txt`, générés d'une seule source pour rester identiques.
 5. **L'autrice enregistre** (voix humaine, téléphone, prises ratées comprises).
 6. **Montage, images, son, contrôles** (sections 2 à 6), puis livraison : vidéo 1080p, version légère, sous-titres, miniature, kit de publication, fiche PDF.
@@ -21,6 +24,9 @@ Le dossier porte la référence de l'arrêt tant que le numéro dans la série n
 - Lois : ouvrir Fedlex avec le navigateur intégré (le shell et la recherche web ne l'atteignent pas), noter l'état et la date de consultation, citer le texte exact dans l'audit.
 - Arrêt : lire le texte original. Si seul un miroir est accessible (servat.unibe.ch), le dire dans l'audit et laisser la relecture sur bger.ch à l'autrice.
 - Tout ce qui s'affiche à l'écran reprend le script ou un article vérifié. Aucun chiffre inventé pour « faire vrai » (pas de pourcentage de vote fictif).
+- Ne jamais prêter à une partie un motif que l'arrêt ne rapporte pas : distinguer ce que disent les faits, ce que soutient l'autorité et ce qu'apprécie le Tribunal.
+- L'audit donne pour chaque correction son fondement (considérant, page, courte citation) et traite à part les points que l'autrice demande de vérifier.
+- Institutions cantonales : nom officiel français à la première occurrence (« Conseil-exécutif bernois »), forme courante ensuite.
 - Une phrase de l'autrice sans source est signalée, avec l'état réel de la pratique ; elle décide de la garder ou de la couper.
 - « Cour EDH » pour la Cour, « CEDH » pour la Convention. Strasbourg n'est pas l'Union européenne : jamais d'étoiles.
 - Partis et personnes : le parti auteur est nommé, jamais son logo ; les particuliers ne sont pas nommés. La chaîne ne prend pas position.
@@ -33,7 +39,9 @@ Le dossier porte la référence de l'arrêt tant que le numéro dans la série n
   1. aucune coupe ne mord sur un passage de voix voisin (fin d'une prise écartée, début de la phrase suivante) ;
   2. aucun son à niveau de voix dans les silences entre deux phrases ;
   3. la narration montée, retranscrite, redonne le texte, séquence par séquence ; les passages douteux sont retranscrits à part, sur un extrait plus long ;
-  4. les passages que la machine ne peut pas trancher sont donnés à l'autrice avec leur minutage, dans la vidéo.
+  4. les passages que la machine ne peut pas trancher sont donnés à l'autrice avec leur minutage, dans la vidéo ;
+  5. **reprises cachées** : chaque phrase dont une prise a été écartée, ou que l'autrice a relue, est aussi retranscrite **par morceaux de deux secondes environ, coupés aux silences** de l'enregistrement brut. Sur un long extrait, la transcription lisse les accrocs : à 8:09 de la vidéo sur l'ATF 121 I 367, « ni un revue de lit… un revenu déterminé » n'apparaissait qu'en morceaux courts.
+- **Relecture partielle** (demande du 25 novembre 2026, « 8:09 y a une reprise ») : quand l'autrice bute dans une phrase puis relit seulement une partie, l'alignement garde la première prise, complète mais ratée. Couper le texte de voix à la ponctuation (table `VOIX` de `sequences.py`, sans toucher au script) pour que le montage garde la relecture, puis décaler les numéros de phrase dans les scènes et dans `temps.py`. Exemples dans l'ATF 121 I 367 : 13 (« gouvernement, »), 17 (« alors : »), 38 (« bernois : »), 39 (« précis : »).
 - Une prise ratée sans rechange : proposer de réenregistrer **la phrase d'avant, la phrase, la phrase d'après** (on ne garde que celle du milieu), ou une coupe si le sens reste complet. Pour montrer un passage, envoyer un extrait audio de l'enregistrement brut, avec des minutages en minutes et secondes, en précisant s'il s'agit de l'enregistrement ou de la vidéo.
 - On ne synthétise jamais la voix de l'autrice.
 
@@ -41,7 +49,14 @@ Le dossier porte la référence de l'arrêt tant que le numéro dans la série n
 - **Timbre de référence : la voix traitée de la vidéo 25** (`render/manim/atf-129-i-232/son/ref25.npy`, spectre par tiers d'octave). Chaque nouvelle voix est égalisée vers cette référence (±8 dB au plus) ; l'écart moyen visé est inférieur à 1,5 dB. À l'intérieur d'une vidéo, les parties enregistrées à des moments différents sont d'abord ramenées au même timbre.
 - **Niveau** : chaque séquence au même niveau, vidéo finale entre −15 et −16 LUFS.
 - **Pas de limiteur qui pompe** : monter la narration assez bas pour que le limiteur du montage ne touche presque rien (`reglages.json`, `{"niveau": -22}` pour un enregistrement faible), donner le niveau au mixage, limiteur doux sur les seules crêtes (1 % d'échantillons retouchés au plus).
-- **Rythme** (« sinon c'est soporifique ») : silences resserrés (0,38 s dans une séquence, 0,7 s entre deux séquences, 0,95 s avant un carton de partie), voix accélérée de 5 % sans changer la hauteur, une pause de réflexion après la question finale.
+- **Rythme** (« sinon c'est soporifique ») : voix accélérée de 5 % sans changer la hauteur ; silences resserrés, mais **réglés sur le sens du texte**, pas uniformes (demande du 25 novembre 2026, « comprendre la structure du texte et le flow des idées ») :
+  - les séquences sont groupées en **blocs d'idées** (`BLOCS` dans `temps.py`) : 0,6 s entre deux séquences d'un même bloc, 1 s avant une séquence qui ouvre un bloc, 1 s avant un carton de partie ; 0,38 s entre deux phrases d'une séquence ;
+  - 0,9 s avant une séquence qui change de direction (« Pourtant », « Or », « Mais », « Surtout », « Autrement dit ») ;
+  - **les indications de marge de l'autrice sont appliquées** (« pause avant la question », « silence après… », « détacher les 2 idées ») : entre deux phrases, à la durée voulue ; dans une phrase, seulement là où la voix s'arrête déjà, pour ne jamais couper un mot ;
+  - environ 1 s après une question qui ouvre une partie ; les énumérations restent enchaînées ; une pause de réflexion (2,2 s) après la question finale ;
+  - **une question qui clôt les faits ou une partie se détache** (demande du 25 novembre 2026, « une petite pause avant “Est-ce juridiquement possible ?” ») : environ 1,1 s avant, 1,2 s après ;
+  - **tout silence de plus d'une demi-seconde à l'intérieur d'une phrase** (souffle, jonction entre deux morceaux de prise, reprise abandonnée) est ramené à 0,35 s ;
+  - pendant une pause voulue, l'image se pose : rien de nouveau n'apparaît.
 - **Bruitages** discrets (mixés à 0,22) ; jamais de son strident (le « zip » est banni, remplacé par un souffle).
 - Dire ce que la mesure montre, et rappeler que le résultat ne peut pas être écouté par l'agent : c'est l'oreille de l'autrice qui tranche.
 
@@ -53,6 +68,9 @@ Le dossier porte la référence de l'arrêt tant que le numéro dans la série n
 - **La narration est en images jusqu'à la fin.** Les séquences de portée, de droit actuel, de synthèse et la question finale sont des petites scènes avec personnages, pas des listes de texte.
 - Jamais plus de douze mots affichés à la fois, hors texte d'article.
 - Rien ne sort du cadre, rien ne se chevauche : contrôler chaque section sur une planche-contact avant le rendu final, puis des images de la vidéo finale.
+- **Une image se comprend sans la voix** (demandes du 25 novembre 2026, « c'est quoi les prestations sociales imagées ? », « c'est quoi le truc bleu clair ? », « c'est quoi ce câble ? ») : pas de métaphore abstraite (barres pour des prestations, bouclier pour un droit, trait fin pour désigner). Des objets concrets et des personnages en action. Quand l'autrice demande « c'est quoi ? », l'image est à refaire, et son remplaçant devient un standard (tableau des institutions ci-dessous).
+- **Une distinction juridique se montre en deux vignettes côte à côte** (« image et illustration pauvres ») : ce qui suffit et ce qui ne suffit pas, chacun dans son cadre avec ses personnages ou ses objets en action, coche verte d'un côté, croix rouge de l'autre. Jamais une liste à cocher seule.
+- **Une rangée d'icônes reçoit le même traitement** (« pourquoi il n'y a que la liberté de réunion en couleur ? ») : toutes en couleur. Une seule icône en couleur parmi des icônes crème se lit comme une mise en évidence.
 
 ### Personnages : toujours un visage, toujours une réaction
 | Personnage | Dessin | Brique |
@@ -61,18 +79,23 @@ Le dossier porte la référence de l'arrêt tant que le numéro dans la série n
 | Personne naturalisée | une croix suisse apparaît sur son maillot ; la personne refusée n'a rien et son visage est triste | `maillot_ch` |
 | Corps électoral | maillot aux couleurs du canton (Zurich : bleu et blanc), drapeau du canton et drapeau suisse à côté du groupe | `electeurs(..., drapeaux=True)`, `colorer_foule` |
 | Juge | robe noire, rabat blanc, toque | `juge` |
-| Agent de l'administration | silhouette claire, col sombre | `agent` |
+| Agent de l'administration | silhouette claire, col sombre ; à un guichet, enseigne au nom de l'autorité (« Commune ») et drapeau du canton nommé à côté | `agent`, `guichet` |
+| Membre d'un gouvernement cantonal | silhouette claire, **écharpe aux couleurs héraldiques du canton** (Berne : noir et rouge), drapeau du canton et drapeau suisse à côté | `membre_be` (modèle pour les autres cantons) |
 | Parti politique | trois militants à écharpe derrière une banderole à son nom, jamais le logo | `parti`, `militant` |
 | La Terre (climat) | varie selon le récit : contente, inquiète, malade (poche de glace et thermomètre médical sur le front), chaude | `terre` |
 
 - **Émotions cohérentes avec le récit** : à chaque décision, les personnages concernés réagissent (content et petit saut quand on gagne, triste quand on perd, surpris devant un coup de théâtre, perplexe devant une question ouverte, muet pour un vote secret). Un personnage suit son affaire d'une instance à l'autre et change de visage à chaque étape.
 - **Les personnages interagissent avec le texte** : le juge montre du doigt le passage de l'article, la requérante parle, l'agent examine le dossier à la loupe, les électeurs reçoivent l'information.
-- **Tout personnage à l'écran a un rôle lisible** : une étiquette sous lui (« Une autorité », « Tribunal fédéral ») ou une action claire. Jamais de silhouette posée là sans raison, jamais d'étiquette ou de tampon par-dessus un personnage. Quand une instance « répond », c'est son personnage qui apparaît (un juge pour le Tribunal fédéral), pas une étiquette seule.
+- **Montrer du doigt, jamais de « câble »** (demande du 25 novembre 2026) : quand un personnage désigne quelque chose, il tend le bras et une flèche ambre courte et épaisse se pose juste devant la cible. Plus de trait fin tiré du personnage jusqu'à la cible : il se lit comme un câble. Brique : `baguette` (le nom est resté, le dessin a changé).
+- **Les objets passent de main en main** (demande du 25 novembre 2026, « plus d'images pour illustrer et plus d'interactions illustratives ») : l'autorité *remet* sa décision (elle part de la main de l'agent et arrive devant les intéressés), le tampon *s'abat* sur la feuille, les documents de voyage sont *tendus*, la barrière *se lève* pour laisser passer, l'aide (colis, assiette, pièce) est *donnée* par l'État à la personne, les votants *glissent* leur bulletin dans l'urne, le juge *épingle* les cartes et *suit* les critères à la loupe. Une scène où un objet apparaît seul est à revoir : qui le donne, qui le reçoit ? Briques : `main_de`, `bras_tendu`, `donner`, `tamponner`, `ouvrir_barriere`, `valise` (`render/manim/atf-121-i-367/base.py`).
+- **Chaque séquence a au moins une interaction** entre deux personnages, ou entre un personnage et un objet ; les personnages concernés réagissent ensuite (soulagés, tristes, ils reculent, ils se serrent autour d'un cœur).
+- **Tout personnage à l'écran a un rôle lisible** : une étiquette sous lui (« Une autorité », « Tribunal fédéral ») ou une action claire. Jamais de silhouette posée là sans raison (« pourquoi il y a un bonhomme tout seul en haut à droite ? » : un personnage debout sur un socle, sans action, a été retiré), jamais d'étiquette ou de tampon par-dessus un personnage. Quand une instance « répond », c'est son personnage qui apparaît (un juge pour le Tribunal fédéral), pas une étiquette seule.
 
 ### Cantons et drapeaux
 - Les couleurs d'un canton sont réservées à son identité (maillots des électeurs, drapeau). **Les objets génériques restent neutres** : le bandeau de l'urne est menthe, pas bleu, pour ne pas être lu comme zurichois ou lucernois.
 - Deux cantons peuvent avoir les mêmes couleurs (Zurich et Lucerne : bleu et blanc). Dès que deux cantons sont comparés, chaque drapeau porte le nom du canton à côté (`drapeau_nomme`).
-- Chaque drapeau est vérifié sur une source avant d'être dessiné. Zurich : tranché, bleu côté hampe en bas, blanc en haut au vent (`drapeau_zh`). Lucerne : coupé, blanc en haut, bleu en bas (`drapeau_lu`). Une commune (Emmen) est située par le drapeau de son canton, nommé.
+- Chaque drapeau est vérifié sur une source avant d'être dessiné. Zurich : tranché, bleu côté hampe en bas, blanc en haut au vent (`drapeau_zh`). Lucerne : coupé, blanc en haut, bleu en bas (`drapeau_lu`). Berne : champ rouge, bande d'or de l'angle haut côté hampe vers l'angle bas, ours noir qui monte vers la hampe, langue et griffes rouges ; drapeau carré ; couleurs héraldiques rouge et noir (`drapeau_be`, `drapeaux_be_ch` ; source : Flags of the World). Une commune (Emmen) est située par le drapeau de son canton, nommé.
+- **Le spectateur sait toujours dans quel canton l'affaire a commencé** (demande du 25 novembre 2026, « faut que les gens savent que c'est un arrêt qui a débuté à Berne ») : drapeau du canton, nommé, à côté de chaque autorité cantonale ou communale (guichet de la commune, gouvernement, constitution et loi cantonales, carte), et écharpe aux couleurs du canton pour le membre du gouvernement.
 
 ### Institutions, textes et décisions
 | Élément | Dessin | Brique |
@@ -91,6 +114,11 @@ Le dossier porte la référence de l'arrêt tant que le numéro dans la série n
 | Droit fondamental | carte avec une image qui porte l'émotion : arbre pour la vie, foyer pour la vie privée et familiale, fiche sous cadenas pour les données | `carte_droit`, `icone_vie`, `icone_foyer`, `donnees` |
 | **Décision** | feuille à en-tête (« DÉCISION », « ARRÊT DU TRIBUNAL FÉDÉRAL »), dispositif en tampon vert ou rouge, sceau à ruban | `decision`, `arret_tf`, `verdict` |
 | Initiative, acte invalidé | page, tampon « INVALIDE » | `initiative`, `tampon` |
+| **Demande** (d'une personne à une autorité) | formulaire crème à en-tête ambre « DEMANDE », objet en dessous (« de réintégration »), cases, ligne de signature, stylo | `demande` |
+| **Statut de réfugié** | une personne et sa valise, à l'abri sous le toit de l'État d'accueil (drapeau au faîte) ; étiquette « Réfugiés reconnus en Suisse » | `icone_refugie`, `toit` |
+| **Protection d'un État** | un toit, le drapeau de l'État au faîte ; ambre pour la Suisse, gris pour l'État quitté | `toit` |
+| **Protection d'un droit** (minimum vital, garantie) | parapluie ambre ouvert au-dessus des personnes protégées ; pastille « ? » quand la question est ouverte. Remplace le bouclier, mal compris | `parapluie` |
+| Prestations sociales | étagère : en haut l'argent, l'aide en nature, le dossier ; en bas manger, se vêtir, un abri ; trait du seuil indispensable | `besoins`, `piece`, `colis`, `assiette`, `habit`, `abri` |
 | Dossier d'une personne | chemise ambre à onglet, feuille à en-tête, portrait agrafé ; les rubriques apparaissent une à une | `fiche` (dossier du candidat), `dossier` (petite icône) |
 
 ### Palette des icônes
@@ -99,7 +127,7 @@ Dossier ambre, cadenas doré, loupe à verre bleu, urne à bandeau menthe, fenê
 ## 5. Le texte du bas et les sous-titres
 
 - Une ligne à la fois, **42 caractères au plus**, coupée de préférence après une ponctuation, **jamais sur un petit mot** (« à la », « de », « qui »), jamais avec une ponctuation en tête de ligne.
-- Le surlignage suit les mots tels qu'ils sont dits (instants des mots, pas un calcul au prorata sur la phrase).
+- **Pas d'effet karaoké** (demande du 25 novembre 2026) : chaque ligne s'affiche entière, en même temps que la voix, sans surlignage mot à mot. Les instants des mots servent seulement à faire commencer et finir chaque ligne au bon moment (`ass.py`).
 - Chiffres arabes pour les dates, les articles et les nombres ; orthographe et tournures du texte de l'autrice.
 - Le fichier `.srt` livré est le même découpage.
 
@@ -107,14 +135,16 @@ Dossier ambre, cadenas doré, loupe à verre bleu, urne à bandeau menthe, fenê
 
 | Contrôle | Seuil |
 | --- | --- |
-| Coupes de montage | aucune ne mord sur un passage voisin |
+| Coupes de montage | aucune ne mord sur un passage voisin ; chaque coupe tombe dans un silence de l'enregistrement brut (`controle_voix.py`, point 1 bis), sinon une syllabe est tranchée |
 | Silences | aucun son à niveau de voix entre deux phrases |
 | Texte | retranscription conforme, passages douteux listés avec leur minutage |
+| Reprises | phrases à prises multiples retranscrites par morceaux courts : aucun mot ni groupe de mots répété |
+| Images | aucune métaphore abstraite, aucune icône seule en couleur dans une rangée, aucun personnage sans rôle |
 | Calage son-image | écart constant d'un bout à l'autre (0,13 à 0,16 s) |
 | Niveau | −15 à −16 LUFS |
 | Timbre | écart moyen à la référence inférieur à 1,5 dB |
 | Scènes | aucun « DEPASSEMENT », aucun « MOT INTROUVABLE » dans les journaux de rendu |
-| Images | planche-contact de chaque section, images de la vidéo finale aux endroits modifiés |
+| Planches | planche-contact de chaque section, images de la vidéo finale aux endroits modifiés |
 | Chapitres | recalculés à chaque changement de durée, dix secondes au moins entre deux |
 
 ## 7. Miniature, kit de publication, fiche
@@ -126,11 +156,12 @@ Dossier ambre, cadenas doré, loupe à verre bleu, urne à bandeau menthe, fenê
 
 ## 8. Ce qui est automatisé, et où
 
-- Briques graphiques : `render/manim/atf-129-i-232/base.py`, section « STANDARDS GRANDS ARRÊTS » (à extraire dans `render/manim/commun/` à la prochaine vidéo, sans changer les noms).
+- Briques graphiques : `render/manim/atf-129-i-232/base.py`, section « STANDARDS GRANDS ARRÊTS », et `render/manim/atf-121-i-367/base.py` (Berne, membre du gouvernement, guichet, demande, réfugié, toit, parapluie, étagère des prestations, geste de désigner, objets donnés de main en main). À extraire dans `render/manim/commun/` à la prochaine vidéo, sans changer les noms.
 - Texte du bas et sous-titres : `srt.py`, `ass.py`.
 - Son : `son/egaliser.py` (timbre de référence, niveau, limiteur doux), `son/mix.py` (rythme, bruitages).
 - Contrôles de la voix : `tools/controle_voix.py`.
-- Chaîne complète : `tout.sh <version>` ; `tout.sh <version> son` pour ne refaire que le son et l'encodage.
+- Chaîne complète : `tout.sh <version>` ; `tout.sh <version> son` pour ne refaire que le son et l'encodage. Ne jamais lancer deux `tout.sh` en même temps : ils écrivent dans les mêmes fichiers.
+- Kit de publication : `kit_maj.py <publication.md> <version> <durée>` recalcule chapitres, durée, écran de fin et points d'écoute (`render/manim/atf-121-i-367/`).
 
 Toute nouvelle demande récurrente de l'autrice est ajoutée ici le jour même, avec la brique ou le contrôle qui l'applique.
 - Reprise par une autre session ou un autre modèle : `docs/passation-grands-arrets.md` (état des pull requests, chaîne de production, chemins à adapter, erreurs à surveiller) ; outils `tools/transcrire_secours.py` et `tools/extrait_audio.py`.

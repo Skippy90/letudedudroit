@@ -1,0 +1,9085 @@
+{
+ "voix": "Enregistrement humain",
+ "source": "humaine",
+ "duree": 634.315,
+ "lignes": [
+  {
+   "ligne": 1,
+   "debut": 0.12,
+   "fin": 9.64,
+   "phrases": [
+    {
+     "texte": "En Suisse, trois frères ne peuvent ni travailler légalement, ni être renvoyés à l'étranger.",
+     "debut": 0.12,
+     "fin": 4.526,
+     "mots": [
+      {
+       "mot": "en",
+       "debut": 0.12,
+       "fin": 0.277
+      },
+      {
+       "mot": "suisse",
+       "debut": 0.27,
+       "fin": 0.667
+      },
+      {
+       "mot": "trois",
+       "debut": 0.66,
+       "fin": 0.96
+      },
+      {
+       "mot": "frères",
+       "debut": 0.96,
+       "fin": 1.302
+      },
+      {
+       "mot": "ne",
+       "debut": 1.3,
+       "fin": 1.449
+      },
+      {
+       "mot": "peuvent",
+       "debut": 1.44,
+       "fin": 1.84
+      },
+      {
+       "mot": "ni",
+       "debut": 1.84,
+       "fin": 1.986
+      },
+      {
+       "mot": "travailler",
+       "debut": 1.98,
+       "fin": 2.523
+      },
+      {
+       "mot": "légalement",
+       "debut": 2.52,
+       "fin": 3.061
+      },
+      {
+       "mot": "ni",
+       "debut": 3.06,
+       "fin": 3.207
+      },
+      {
+       "mot": "être",
+       "debut": 3.2,
+       "fin": 3.451
+      },
+      {
+       "mot": "envoyés",
+       "debut": 3.45,
+       "fin": 3.842
+      },
+      {
+       "mot": "à",
+       "debut": 3.84,
+       "fin": 3.94
+      },
+      {
+       "mot": "l",
+       "debut": 3.94,
+       "fin": 4.526
+      },
+      {
+       "mot": "étranger",
+       "debut": 3.94,
+       "fin": 4.526
+      }
+     ]
+    },
+    {
+     "texte": "Lorsqu'ils demandent de l'aide pour vivre, leur commune refuse.",
+     "debut": 5.15,
+     "fin": 7.918,
+     "mots": [
+      {
+       "mot": "lorsqu",
+       "debut": 5.15,
+       "fin": 5.707
+      },
+      {
+       "mot": "ils",
+       "debut": 5.15,
+       "fin": 5.707
+      },
+      {
+       "mot": "demandent",
+       "debut": 5.7,
+       "fin": 6.209
+      },
+      {
+       "mot": "de",
+       "debut": 6.2,
+       "fin": 6.36
+      },
+      {
+       "mot": "l",
+       "debut": 6.36,
+       "fin": 6.712
+      },
+      {
+       "mot": "aide",
+       "debut": 6.36,
+       "fin": 6.712
+      },
+      {
+       "mot": "pour",
+       "debut": 6.71,
+       "fin": 6.963
+      },
+      {
+       "mot": "vivre",
+       "debut": 6.96,
+       "fin": 7.315
+      },
+      {
+       "mot": "leur",
+       "debut": 7.31,
+       "fin": 7.566
+      },
+      {
+       "mot": "commun",
+       "debut": 7.56,
+       "fin": 7.918
+      }
+     ]
+    },
+    {
+     "texte": "Jusqu'où l'État peut-il aller ?",
+     "debut": 8.45,
+     "fin": 9.64,
+     "mots": [
+      {
+       "mot": "jusqu",
+       "debut": 8.45,
+       "fin": 8.779
+      },
+      {
+       "mot": "où",
+       "debut": 8.45,
+       "fin": 8.779
+      },
+      {
+       "mot": "l",
+       "debut": 8.77,
+       "fin": 9.035
+      },
+      {
+       "mot": "état",
+       "debut": 8.77,
+       "fin": 9.035
+      },
+      {
+       "mot": "peut",
+       "debut": 9.03,
+       "fin": 9.328
+      },
+      {
+       "mot": "il",
+       "debut": 9.03,
+       "fin": 9.328
+      },
+      {
+       "mot": "aller",
+       "debut": 9.32,
+       "fin": 9.64
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 2,
+   "debut": 10.58,
+   "fin": 21.608,
+   "phrases": [
+    {
+     "texte": "Peut-il laisser des personnes sans aucune ressource, au motif qu'elles auraient contribué à leur propre impasse ?",
+     "debut": 10.58,
+     "fin": 15.944,
+     "mots": [
+      {
+       "mot": "peut",
+       "debut": 10.58,
+       "fin": 10.95
+      },
+      {
+       "mot": "il",
+       "debut": 10.58,
+       "fin": 10.95
+      },
+      {
+       "mot": "laisser",
+       "debut": 10.95,
+       "fin": 11.312
+      },
+      {
+       "mot": "des",
+       "debut": 11.31,
+       "fin": 11.493
+      },
+      {
+       "mot": "personnes",
+       "debut": 11.49,
+       "fin": 11.946
+      },
+      {
+       "mot": "sans",
+       "debut": 11.94,
+       "fin": 12.172
+      },
+      {
+       "mot": "aucune",
+       "debut": 12.17,
+       "fin": 12.489
+      },
+      {
+       "mot": "ressource",
+       "debut": 12.48,
+       "fin": 12.96
+      },
+      {
+       "mot": "aux",
+       "debut": 13.14,
+       "fin": 13.328
+      },
+      {
+       "mot": "motifs",
+       "debut": 13.32,
+       "fin": 13.644
+      },
+      {
+       "mot": "qu",
+       "debut": 13.64,
+       "fin": 14.05
+      },
+      {
+       "mot": "elles",
+       "debut": 13.64,
+       "fin": 14.05
+      },
+      {
+       "mot": "auraient",
+       "debut": 14.05,
+       "fin": 14.456
+      },
+      {
+       "mot": "contribué",
+       "debut": 14.45,
+       "fin": 14.907
+      },
+      {
+       "mot": "à",
+       "debut": 14.9,
+       "fin": 14.997
+      },
+      {
+       "mot": "leur",
+       "debut": 14.99,
+       "fin": 15.222
+      },
+      {
+       "mot": "propre",
+       "debut": 15.22,
+       "fin": 15.538
+      },
+      {
+       "mot": "impasse",
+       "debut": 15.53,
+       "fin": 15.944
+      }
+     ]
+    },
+    {
+     "texte": "En mille neuf cent nonante-cinq, le Tribunal fédéral va répondre à cette question par un arrêt fondateur.",
+     "debut": 16.6,
+     "fin": 21.608,
+     "mots": [
+      {
+       "mot": "en",
+       "debut": 16.6,
+       "fin": 16.787
+      },
+      {
+       "mot": "mille",
+       "debut": 16.78,
+       "fin": 17.153
+      },
+      {
+       "mot": "neuf",
+       "debut": 16.78,
+       "fin": 17.153
+      },
+      {
+       "mot": "cent",
+       "debut": 16.78,
+       "fin": 17.153
+      },
+      {
+       "mot": "nonante",
+       "debut": 16.78,
+       "fin": 17.153
+      },
+      {
+       "mot": "cinq",
+       "debut": 16.78,
+       "fin": 17.153
+      },
+      {
+       "mot": "le",
+       "debut": 17.15,
+       "fin": 17.336
+      },
+      {
+       "mot": "tribunal",
+       "debut": 17.33,
+       "fin": 17.886
+      },
+      {
+       "mot": "fédéral",
+       "debut": 17.88,
+       "fin": 18.374
+      },
+      {
+       "mot": "va",
+       "debut": 18.37,
+       "fin": 18.557
+      },
+      {
+       "mot": "répondre",
+       "debut": 18.55,
+       "fin": 19.106
+      },
+      {
+       "mot": "à",
+       "debut": 19.1,
+       "fin": 19.228
+      },
+      {
+       "mot": "cette",
+       "debut": 19.22,
+       "fin": 19.594
+      },
+      {
+       "mot": "question",
+       "debut": 19.59,
+       "fin": 20.143
+      },
+      {
+       "mot": "par",
+       "debut": 20.14,
+       "fin": 20.388
+      },
+      {
+       "mot": "un",
+       "debut": 20.38,
+       "fin": 20.571
+      },
+      {
+       "mot": "arrêt",
+       "debut": 20.57,
+       "fin": 20.937
+      },
+      {
+       "mot": "fondateur",
+       "debut": 20.93,
+       "fin": 21.608
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 3,
+   "debut": 22.69,
+   "fin": 35.812,
+   "phrases": [
+    {
+     "texte": "Bienvenue sur L'étude du droit.",
+     "debut": 22.69,
+     "fin": 24.372,
+     "mots": [
+      {
+       "mot": "bienvenue",
+       "debut": 22.69,
+       "fin": 23.22
+      },
+      {
+       "mot": "sur",
+       "debut": 23.22,
+       "fin": 23.429
+      },
+      {
+       "mot": "l",
+       "debut": 23.42,
+       "fin": 23.848
+      },
+      {
+       "mot": "étude",
+       "debut": 23.42,
+       "fin": 23.848
+      },
+      {
+       "mot": "du",
+       "debut": 23.84,
+       "fin": 24.005
+      },
+      {
+       "mot": "droit",
+       "debut": 24.0,
+       "fin": 24.372
+      }
+     ]
+    },
+    {
+     "texte": "Aujourd'hui, nous découvrons comment le Tribunal fédéral a reconnu un droit fondamental qui n'était même pas écrit dans la Constitution fédérale : le droit à des conditions minimales d'existence.",
+     "debut": 25.08,
+     "fin": 35.812,
+     "mots": [
+      {
+       "mot": "aujourd",
+       "debut": 25.08,
+       "fin": 25.728
+      },
+      {
+       "mot": "hui",
+       "debut": 25.08,
+       "fin": 25.728
+      },
+      {
+       "mot": "nous",
+       "debut": 25.72,
+       "fin": 25.977
+      },
+      {
+       "mot": "découvrons",
+       "debut": 25.97,
+       "fin": 26.525
+      },
+      {
+       "mot": "comment",
+       "debut": 26.52,
+       "fin": 26.924
+      },
+      {
+       "mot": "le",
+       "debut": 26.92,
+       "fin": 27.073
+      },
+      {
+       "mot": "tribunal",
+       "debut": 27.07,
+       "fin": 27.522
+      },
+      {
+       "mot": "fédéral",
+       "debut": 27.52,
+       "fin": 27.921
+      },
+      {
+       "mot": "a",
+       "debut": 27.92,
+       "fin": 28.02
+      },
+      {
+       "mot": "reconnu",
+       "debut": 28.02,
+       "fin": 28.419
+      },
+      {
+       "mot": "un",
+       "debut": 28.41,
+       "fin": 28.568
+      },
+      {
+       "mot": "droit",
+       "debut": 28.56,
+       "fin": 28.868
+      },
+      {
+       "mot": "fondamental",
+       "debut": 28.86,
+       "fin": 29.466
+      },
+      {
+       "mot": "qui",
+       "debut": 29.46,
+       "fin": 29.665
+      },
+      {
+       "mot": "n",
+       "debut": 29.66,
+       "fin": 30.064
+      },
+      {
+       "mot": "était",
+       "debut": 29.66,
+       "fin": 30.064
+      },
+      {
+       "mot": "même",
+       "debut": 30.06,
+       "fin": 30.313
+      },
+      {
+       "mot": "pas",
+       "debut": 30.31,
+       "fin": 30.512
+      },
+      {
+       "mot": "écrit",
+       "debut": 30.51,
+       "fin": 30.811
+      },
+      {
+       "mot": "dans",
+       "debut": 30.81,
+       "fin": 31.06
+      },
+      {
+       "mot": "la",
+       "debut": 31.06,
+       "fin": 31.21
+      },
+      {
+       "mot": "constitution",
+       "debut": 31.21,
+       "fin": 31.858
+      },
+      {
+       "mot": "fédérale",
+       "debut": 31.85,
+       "fin": 32.356
+      },
+      {
+       "mot": "le",
+       "debut": 32.92,
+       "fin": 33.097
+      },
+      {
+       "mot": "droit",
+       "debut": 33.09,
+       "fin": 33.451
+      },
+      {
+       "mot": "a",
+       "debut": 33.45,
+       "fin": 33.569
+      },
+      {
+       "mot": "des",
+       "debut": 33.56,
+       "fin": 33.805
+      },
+      {
+       "mot": "conditions",
+       "debut": 33.8,
+       "fin": 34.455
+      },
+      {
+       "mot": "minimales",
+       "debut": 34.45,
+       "fin": 35.045
+      },
+      {
+       "mot": "d",
+       "debut": 35.04,
+       "fin": 35.812
+      },
+      {
+       "mot": "existence",
+       "debut": 35.04,
+       "fin": 35.812
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 4,
+   "debut": 37.06,
+   "fin": 46.456,
+   "phrases": [
+    {
+     "texte": "L'histoire commence en mille neuf cent huitante.",
+     "debut": 37.06,
+     "fin": 39.0,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 37.06,
+       "fin": 37.801
+      },
+      {
+       "mot": "histoire",
+       "debut": 37.06,
+       "fin": 37.801
+      },
+      {
+       "mot": "commence",
+       "debut": 37.8,
+       "fin": 38.4
+      },
+      {
+       "mot": "en",
+       "debut": 38.4,
+       "fin": 38.6
+      },
+      {
+       "mot": "mille",
+       "debut": 38.6,
+       "fin": 39.0
+      },
+      {
+       "mot": "neuf",
+       "debut": 38.6,
+       "fin": 39.0
+      },
+      {
+       "mot": "cent",
+       "debut": 38.6,
+       "fin": 39.0
+      },
+      {
+       "mot": "quatre",
+       "debut": 38.6,
+       "fin": 39.0
+      },
+      {
+       "mot": "vingts",
+       "debut": 38.6,
+       "fin": 39.0
+      }
+     ]
+    },
+    {
+     "texte": "Les trois frères V arrivent de Tchécoslovaquie en Suisse, avec leur mère.",
+     "debut": 39.4,
+     "fin": 43.32,
+     "mots": [
+      {
+       "mot": "les",
+       "debut": 39.4,
+       "fin": 39.619
+      },
+      {
+       "mot": "trois",
+       "debut": 39.61,
+       "fin": 39.94
+      },
+      {
+       "mot": "frères",
+       "debut": 39.94,
+       "fin": 40.316
+      },
+      {
+       "mot": "v",
+       "debut": 40.31,
+       "fin": 40.423
+      },
+      {
+       "mot": "arrivent",
+       "debut": 40.42,
+       "fin": 40.906
+      },
+      {
+       "mot": "de",
+       "debut": 40.9,
+       "fin": 41.067
+      },
+      {
+       "mot": "tchécoslovaquie",
+       "debut": 41.06,
+       "fin": 41.925
+      },
+      {
+       "mot": "en",
+       "debut": 41.92,
+       "fin": 42.086
+      },
+      {
+       "mot": "suisse",
+       "debut": 42.08,
+       "fin": 42.462
+      },
+      {
+       "mot": "avec",
+       "debut": 42.46,
+       "fin": 42.73
+      },
+      {
+       "mot": "leur",
+       "debut": 42.73,
+       "fin": 42.998
+      },
+      {
+       "mot": "mère",
+       "debut": 42.99,
+       "fin": 43.32
+      }
+     ]
+    },
+    {
+     "texte": "Ils sont reconnus comme réfugiés et s'y installent.",
+     "debut": 43.91,
+     "fin": 46.456,
+     "mots": [
+      {
+       "mot": "ils",
+       "debut": 43.91,
+       "fin": 44.115
+      },
+      {
+       "mot": "sont",
+       "debut": 44.11,
+       "fin": 44.364
+      },
+      {
+       "mot": "reconnus",
+       "debut": 44.36,
+       "fin": 44.812
+      },
+      {
+       "mot": "comme",
+       "debut": 44.81,
+       "fin": 45.111
+      },
+      {
+       "mot": "réfugiés",
+       "debut": 45.11,
+       "fin": 45.56
+      },
+      {
+       "mot": "et",
+       "debut": 45.56,
+       "fin": 45.709
+      },
+      {
+       "mot": "s",
+       "debut": 45.7,
+       "fin": 45.908
+      },
+      {
+       "mot": "y",
+       "debut": 45.7,
+       "fin": 45.908
+      },
+      {
+       "mot": "installent",
+       "debut": 45.9,
+       "fin": 46.456
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 5,
+   "debut": 47.52,
+   "fin": 59.604,
+   "phrases": [
+    {
+     "texte": "En mille neuf cent huitante-sept, les frères sont condamnés à des peines privatives de liberté avec sursis.",
+     "debut": 47.52,
+     "fin": 52.532,
+     "mots": [
+      {
+       "mot": "en",
+       "debut": 47.52,
+       "fin": 47.709
+      },
+      {
+       "mot": "mille",
+       "debut": 47.7,
+       "fin": 48.071
+      },
+      {
+       "mot": "neuf",
+       "debut": 47.7,
+       "fin": 48.071
+      },
+      {
+       "mot": "cent",
+       "debut": 47.7,
+       "fin": 48.071
+      },
+      {
+       "mot": "quatre",
+       "debut": 47.7,
+       "fin": 48.071
+      },
+      {
+       "mot": "vingt",
+       "debut": 47.7,
+       "fin": 48.071
+      },
+      {
+       "mot": "sept",
+       "debut": 47.7,
+       "fin": 48.071
+      },
+      {
+       "mot": "les",
+       "debut": 48.07,
+       "fin": 48.312
+      },
+      {
+       "mot": "frères",
+       "debut": 48.31,
+       "fin": 48.734
+      },
+      {
+       "mot": "sont",
+       "debut": 48.73,
+       "fin": 49.035
+      },
+      {
+       "mot": "condamnés",
+       "debut": 49.03,
+       "fin": 49.638
+      },
+      {
+       "mot": "à",
+       "debut": 49.63,
+       "fin": 49.759
+      },
+      {
+       "mot": "des",
+       "debut": 49.75,
+       "fin": 50.0
+      },
+      {
+       "mot": "peines",
+       "debut": 50.0,
+       "fin": 50.422
+      },
+      {
+       "mot": "privatives",
+       "debut": 50.42,
+       "fin": 51.085
+      },
+      {
+       "mot": "de",
+       "debut": 51.08,
+       "fin": 51.266
+      },
+      {
+       "mot": "liberté",
+       "debut": 51.26,
+       "fin": 51.748
+      },
+      {
+       "mot": "avec",
+       "debut": 51.74,
+       "fin": 52.05
+      },
+      {
+       "mot": "sursis",
+       "debut": 52.05,
+       "fin": 52.532
+      }
+     ]
+    },
+    {
+     "texte": "La justice prononce également leur expulsion du territoire suisse pour trois ans.",
+     "debut": 53.06,
+     "fin": 56.596,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 53.06,
+       "fin": 53.193
+      },
+      {
+       "mot": "justice",
+       "debut": 53.19,
+       "fin": 53.538
+      },
+      {
+       "mot": "prononce",
+       "debut": 53.53,
+       "fin": 53.925
+      },
+      {
+       "mot": "également",
+       "debut": 53.92,
+       "fin": 54.356
+      },
+      {
+       "mot": "leur",
+       "debut": 54.35,
+       "fin": 54.572
+      },
+      {
+       "mot": "expulsion",
+       "debut": 54.57,
+       "fin": 55.002
+      },
+      {
+       "mot": "du",
+       "debut": 55.0,
+       "fin": 55.132
+      },
+      {
+       "mot": "territoire",
+       "debut": 55.13,
+       "fin": 55.605
+      },
+      {
+       "mot": "suisse",
+       "debut": 55.6,
+       "fin": 55.907
+      },
+      {
+       "mot": "pour",
+       "debut": 55.9,
+       "fin": 56.122
+      },
+      {
+       "mot": "trois",
+       "debut": 56.12,
+       "fin": 56.381
+      },
+      {
+       "mot": "ans",
+       "debut": 56.38,
+       "fin": 56.596
+      }
+     ]
+    },
+    {
+     "texte": "Mais son exécution se révèle d'abord impossible.",
+     "debut": 57.19,
+     "fin": 59.604,
+     "mots": [
+      {
+       "mot": "mais",
+       "debut": 57.19,
+       "fin": 57.438
+      },
+      {
+       "mot": "son",
+       "debut": 57.43,
+       "fin": 57.635
+      },
+      {
+       "mot": "exécution",
+       "debut": 57.63,
+       "fin": 58.127
+      },
+      {
+       "mot": "se",
+       "debut": 58.12,
+       "fin": 58.275
+      },
+      {
+       "mot": "révèle",
+       "debut": 58.27,
+       "fin": 58.62
+      },
+      {
+       "mot": "d",
+       "debut": 58.62,
+       "fin": 59.013
+      },
+      {
+       "mot": "abord",
+       "debut": 58.62,
+       "fin": 59.013
+      },
+      {
+       "mot": "impossible",
+       "debut": 59.01,
+       "fin": 59.604
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 6,
+   "debut": 60.56,
+   "fin": 72.43,
+   "phrases": [
+    {
+     "texte": "La situation évolue en mille neuf cent nonante.",
+     "debut": 60.56,
+     "fin": 62.724,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 60.56,
+       "fin": 60.791
+      },
+      {
+       "mot": "situation",
+       "debut": 60.79,
+       "fin": 61.534
+      },
+      {
+       "mot": "évolue",
+       "debut": 61.53,
+       "fin": 62.055
+      },
+      {
+       "mot": "en",
+       "debut": 62.05,
+       "fin": 62.278
+      },
+      {
+       "mot": "mille",
+       "debut": 62.27,
+       "fin": 62.724
+      },
+      {
+       "mot": "neuf",
+       "debut": 62.27,
+       "fin": 62.724
+      },
+      {
+       "mot": "cent",
+       "debut": 62.27,
+       "fin": 62.724
+      },
+      {
+       "mot": "nonante",
+       "debut": 62.27,
+       "fin": 62.724
+      }
+     ]
+    },
+    {
+     "texte": "Les autorités tchécoslovaques délivrent des documents de voyage, et les trois hommes sont expulsés vers la Tchécoslovaquie.",
+     "debut": 63.35,
+     "fin": 69.156,
+     "mots": [
+      {
+       "mot": "les",
+       "debut": 63.35,
+       "fin": 63.539
+      },
+      {
+       "mot": "autorités",
+       "debut": 63.53,
+       "fin": 64.006
+      },
+      {
+       "mot": "tchècoslovaques",
+       "debut": 64.0,
+       "fin": 64.753
+      },
+      {
+       "mot": "délivrent",
+       "debut": 64.75,
+       "fin": 65.219
+      },
+      {
+       "mot": "des",
+       "debut": 65.21,
+       "fin": 65.406
+      },
+      {
+       "mot": "documents",
+       "debut": 65.4,
+       "fin": 65.873
+      },
+      {
+       "mot": "de",
+       "debut": 65.87,
+       "fin": 66.013
+      },
+      {
+       "mot": "voyage",
+       "debut": 66.01,
+       "fin": 66.34
+      },
+      {
+       "mot": "et",
+       "debut": 66.52,
+       "fin": 66.669
+      },
+      {
+       "mot": "les",
+       "debut": 66.66,
+       "fin": 66.868
+      },
+      {
+       "mot": "trois",
+       "debut": 66.86,
+       "fin": 67.167
+      },
+      {
+       "mot": "hommes",
+       "debut": 67.16,
+       "fin": 67.515
+      },
+      {
+       "mot": "sont",
+       "debut": 67.51,
+       "fin": 67.763
+      },
+      {
+       "mot": "expulsés",
+       "debut": 67.76,
+       "fin": 68.211
+      },
+      {
+       "mot": "vers",
+       "debut": 68.21,
+       "fin": 68.46
+      },
+      {
+       "mot": "la",
+       "debut": 68.46,
+       "fin": 68.609
+      },
+      {
+       "mot": "tchikoslov",
+       "debut": 68.6,
+       "fin": 69.156
+      }
+     ]
+    },
+    {
+     "texte": "Leur asile en Suisse prend alors fin.",
+     "debut": 70.21,
+     "fin": 72.43,
+     "mots": [
+      {
+       "mot": "leur",
+       "debut": 70.21,
+       "fin": 70.502
+      },
+      {
+       "mot": "asile",
+       "debut": 70.5,
+       "fin": 70.853
+      },
+      {
+       "mot": "en",
+       "debut": 70.85,
+       "fin": 71.028
+      },
+      {
+       "mot": "suisse",
+       "debut": 71.02,
+       "fin": 71.437
+      },
+      {
+       "mot": "prend",
+       "debut": 71.43,
+       "fin": 71.787
+      },
+      {
+       "mot": "alors",
+       "debut": 71.78,
+       "fin": 72.138
+      },
+      {
+       "mot": "fin",
+       "debut": 72.13,
+       "fin": 72.43
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 7,
+   "debut": 73.35,
+   "fin": 85.0,
+   "phrases": [
+    {
+     "texte": "Pourtant, en septembre mille neuf cent nonante et un, les trois frères reviennent en Suisse sans autorisation.",
+     "debut": 73.35,
+     "fin": 78.35,
+     "mots": [
+      {
+       "mot": "pourtant",
+       "debut": 73.35,
+       "fin": 74.034
+      },
+      {
+       "mot": "en",
+       "debut": 74.31,
+       "fin": 74.579
+      },
+      {
+       "mot": "septembre",
+       "debut": 74.57,
+       "fin": 75.474
+      },
+      {
+       "mot": "mille",
+       "debut": 75.47,
+       "fin": 75.922
+      },
+      {
+       "mot": "neuf",
+       "debut": 75.47,
+       "fin": 75.922
+      },
+      {
+       "mot": "cent",
+       "debut": 75.47,
+       "fin": 75.922
+      },
+      {
+       "mot": "nonante",
+       "debut": 75.47,
+       "fin": 75.922
+      },
+      {
+       "mot": "et",
+       "debut": 75.47,
+       "fin": 75.922
+      },
+      {
+       "mot": "un",
+       "debut": 75.47,
+       "fin": 75.922
+      },
+      {
+       "mot": "les",
+       "debut": 76.1,
+       "fin": 76.26
+      },
+      {
+       "mot": "trois",
+       "debut": 76.26,
+       "fin": 76.497
+      },
+      {
+       "mot": "frères",
+       "debut": 76.49,
+       "fin": 76.774
+      },
+      {
+       "mot": "reviennent",
+       "debut": 76.77,
+       "fin": 77.208
+      },
+      {
+       "mot": "en",
+       "debut": 77.2,
+       "fin": 77.327
+      },
+      {
+       "mot": "suisse",
+       "debut": 77.32,
+       "fin": 77.603
+      },
+      {
+       "mot": "sans",
+       "debut": 77.6,
+       "fin": 77.801
+      },
+      {
+       "mot": "autorisation",
+       "debut": 77.8,
+       "fin": 78.354
+      }
+     ]
+    },
+    {
+     "texte": "Ils s'installent chez leur mère, dans une commune du canton de Berne.",
+     "debut": 78.82,
+     "fin": 81.682,
+     "mots": [
+      {
+       "mot": "ils",
+       "debut": 78.82,
+       "fin": 78.995
+      },
+      {
+       "mot": "s",
+       "debut": 78.99,
+       "fin": 79.515
+      },
+      {
+       "mot": "installer",
+       "debut": 78.99,
+       "fin": 79.515
+      },
+      {
+       "mot": "chez",
+       "debut": 79.51,
+       "fin": 79.732
+      },
+      {
+       "mot": "leur",
+       "debut": 79.73,
+       "fin": 79.949
+      },
+      {
+       "mot": "mère",
+       "debut": 79.94,
+       "fin": 80.165
+      },
+      {
+       "mot": "dans",
+       "debut": 80.16,
+       "fin": 80.382
+      },
+      {
+       "mot": "une",
+       "debut": 80.38,
+       "fin": 80.555
+      },
+      {
+       "mot": "commune",
+       "debut": 80.55,
+       "fin": 80.902
+      },
+      {
+       "mot": "du",
+       "debut": 80.9,
+       "fin": 81.032
+      },
+      {
+       "mot": "canton",
+       "debut": 81.03,
+       "fin": 81.335
+      },
+      {
+       "mot": "de",
+       "debut": 81.33,
+       "fin": 81.465
+      },
+      {
+       "mot": "bern",
+       "debut": 81.46,
+       "fin": 81.682
+      }
+     ]
+    },
+    {
+     "texte": "Celle-ci est devenue suisse par mariage.",
+     "debut": 82.55,
+     "fin": 85.0,
+     "mots": [
+      {
+       "mot": "celle",
+       "debut": 82.55,
+       "fin": 83.092
+      },
+      {
+       "mot": "ci",
+       "debut": 82.55,
+       "fin": 83.092
+      },
+      {
+       "mot": "est",
+       "debut": 83.09,
+       "fin": 83.331
+      },
+      {
+       "mot": "devenue",
+       "debut": 83.33,
+       "fin": 83.808
+      },
+      {
+       "mot": "suisse",
+       "debut": 83.8,
+       "fin": 84.225
+      },
+      {
+       "mot": "par",
+       "debut": 84.22,
+       "fin": 84.464
+      },
+      {
+       "mot": "mariage",
+       "debut": 84.46,
+       "fin": 85.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 8,
+   "debut": 86.22,
+   "fin": 101.298,
+   "phrases": [
+    {
+     "texte": "Un nouveau renvoi semble envisageable.",
+     "debut": 86.22,
+     "fin": 88.166,
+     "mots": [
+      {
+       "mot": "un",
+       "debut": 86.22,
+       "fin": 86.383
+      },
+      {
+       "mot": "nouveau",
+       "debut": 86.38,
+       "fin": 86.779
+      },
+      {
+       "mot": "renvoi",
+       "debut": 86.77,
+       "fin": 87.126
+      },
+      {
+       "mot": "semble",
+       "debut": 87.12,
+       "fin": 87.472
+      },
+      {
+       "mot": "envisageable",
+       "debut": 87.47,
+       "fin": 88.166
+      }
+     ]
+    },
+    {
+     "texte": "Seulement voilà : les autorités tchèques indiquent que les frères se sont vu retirer leur nationalité en mille neuf cent huitante-neuf.",
+     "debut": 89.1,
+     "fin": 95.968,
+     "mots": [
+      {
+       "mot": "seulement",
+       "debut": 89.1,
+       "fin": 89.68
+      },
+      {
+       "mot": "voilà",
+       "debut": 89.67,
+       "fin": 90.08
+      },
+      {
+       "mot": "les",
+       "debut": 90.41,
+       "fin": 90.656
+      },
+      {
+       "mot": "autorités",
+       "debut": 90.65,
+       "fin": 91.246
+      },
+      {
+       "mot": "tchèques",
+       "debut": 91.24,
+       "fin": 91.777
+      },
+      {
+       "mot": "indiquent",
+       "debut": 91.77,
+       "fin": 92.368
+      },
+      {
+       "mot": "que",
+       "debut": 92.36,
+       "fin": 92.604
+      },
+      {
+       "mot": "les",
+       "debut": 92.6,
+       "fin": 92.84
+      },
+      {
+       "mot": "frères",
+       "debut": 92.84,
+       "fin": 93.253
+      },
+      {
+       "mot": "se",
+       "debut": 93.25,
+       "fin": 93.43
+      },
+      {
+       "mot": "sont",
+       "debut": 93.42,
+       "fin": 93.725
+      },
+      {
+       "mot": "vus",
+       "debut": 93.72,
+       "fin": 93.961
+      },
+      {
+       "mot": "retirer",
+       "debut": 93.96,
+       "fin": 94.433
+      },
+      {
+       "mot": "leur",
+       "debut": 94.43,
+       "fin": 94.729
+      },
+      {
+       "mot": "nationalité",
+       "debut": 94.72,
+       "fin": 95.437
+      },
+      {
+       "mot": "en",
+       "debut": 95.43,
+       "fin": 95.614
+      },
+      {
+       "mot": "mille",
+       "debut": 95.61,
+       "fin": 95.968
+      },
+      {
+       "mot": "neuf",
+       "debut": 95.61,
+       "fin": 95.968
+      },
+      {
+       "mot": "cent",
+       "debut": 95.61,
+       "fin": 95.968
+      },
+      {
+       "mot": "quatre",
+       "debut": 95.61,
+       "fin": 95.968
+      },
+      {
+       "mot": "vingt",
+       "debut": 95.61,
+       "fin": 95.968
+      },
+      {
+       "mot": "neuf",
+       "debut": 95.61,
+       "fin": 95.968
+      }
+     ]
+    },
+    {
+     "texte": "Pour la recouvrer, ils devraient entreprendre des démarches qu'ils refusent d'effectuer.",
+     "debut": 97.06,
+     "fin": 101.298,
+     "mots": [
+      {
+       "mot": "pour",
+       "debut": 97.06,
+       "fin": 97.368
+      },
+      {
+       "mot": "la",
+       "debut": 97.36,
+       "fin": 97.552
+      },
+      {
+       "mot": "recouvrer",
+       "debut": 97.55,
+       "fin": 98.226
+      },
+      {
+       "mot": "il",
+       "debut": 98.34,
+       "fin": 98.483
+      },
+      {
+       "mot": "devrait",
+       "debut": 98.48,
+       "fin": 98.858
+      },
+      {
+       "mot": "entreprendre",
+       "debut": 98.85,
+       "fin": 99.468
+      },
+      {
+       "mot": "des",
+       "debut": 99.46,
+       "fin": 99.656
+      },
+      {
+       "mot": "démarches",
+       "debut": 99.65,
+       "fin": 100.125
+      },
+      {
+       "mot": "qu",
+       "debut": 100.12,
+       "fin": 100.407
+      },
+      {
+       "mot": "il",
+       "debut": 100.12,
+       "fin": 100.407
+      },
+      {
+       "mot": "refuse",
+       "debut": 100.4,
+       "fin": 100.735
+      },
+      {
+       "mot": "d",
+       "debut": 100.73,
+       "fin": 101.298
+      },
+      {
+       "mot": "effectuer",
+       "debut": 100.73,
+       "fin": 101.298
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 9,
+   "debut": 103.09,
+   "fin": 113.242,
+   "phrases": [
+    {
+     "texte": "Les autorités suisses estiment qu'une demande de réintégration dans la nationalité tchèque pourrait permettre leur retour.",
+     "debut": 103.09,
+     "fin": 109.126,
+     "mots": [
+      {
+       "mot": "les",
+       "debut": 103.09,
+       "fin": 103.297
+      },
+      {
+       "mot": "autorités",
+       "debut": 103.29,
+       "fin": 103.795
+      },
+      {
+       "mot": "suisses",
+       "debut": 103.79,
+       "fin": 104.194
+      },
+      {
+       "mot": "estiment",
+       "debut": 104.19,
+       "fin": 104.642
+      },
+      {
+       "mot": "qu",
+       "debut": 104.64,
+       "fin": 104.991
+      },
+      {
+       "mot": "une",
+       "debut": 104.64,
+       "fin": 104.991
+      },
+      {
+       "mot": "demande",
+       "debut": 104.99,
+       "fin": 105.39
+      },
+      {
+       "mot": "de",
+       "debut": 105.39,
+       "fin": 105.539
+      },
+      {
+       "mot": "réintégration",
+       "debut": 105.53,
+       "fin": 106.237
+      },
+      {
+       "mot": "dans",
+       "debut": 106.23,
+       "fin": 106.486
+      },
+      {
+       "mot": "la",
+       "debut": 106.48,
+       "fin": 106.635
+      },
+      {
+       "mot": "nationalité",
+       "debut": 106.63,
+       "fin": 107.233
+      },
+      {
+       "mot": "tchèque",
+       "debut": 107.23,
+       "fin": 107.631
+      },
+      {
+       "mot": "pourrait",
+       "debut": 107.63,
+       "fin": 108.08
+      },
+      {
+       "mot": "permettre",
+       "debut": 108.08,
+       "fin": 108.578
+      },
+      {
+       "mot": "le",
+       "debut": 108.57,
+       "fin": 108.727
+      },
+      {
+       "mot": "retour",
+       "debut": 108.72,
+       "fin": 109.126
+      }
+     ]
+    },
+    {
+     "texte": "Les intéressés, eux, ne déposent pas cette demande.",
+     "debut": 109.96,
+     "fin": 113.242,
+     "mots": [
+      {
+       "mot": "les",
+       "debut": 109.96,
+       "fin": 110.209
+      },
+      {
+       "mot": "intéressés",
+       "debut": 110.2,
+       "fin": 110.937
+      },
+      {
+       "mot": "eux",
+       "debut": 110.93,
+       "fin": 111.24
+      },
+      {
+       "mot": "ne",
+       "debut": 111.24,
+       "fin": 111.422
+      },
+      {
+       "mot": "dépoussent",
+       "debut": 111.42,
+       "fin": 112.089
+      },
+      {
+       "mot": "pas",
+       "debut": 112.08,
+       "fin": 112.332
+      },
+      {
+       "mot": "cette",
+       "debut": 112.33,
+       "fin": 112.696
+      },
+      {
+       "mot": "demande",
+       "debut": 112.69,
+       "fin": 113.242
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 10,
+   "debut": 114.81,
+   "fin": 128.218,
+   "phrases": [
+    {
+     "texte": "Pendant ce temps, leur séjour demeure irrégulier.",
+     "debut": 114.81,
+     "fin": 117.484,
+     "mots": [
+      {
+       "mot": "pendant",
+       "debut": 114.81,
+       "fin": 115.243
+      },
+      {
+       "mot": "ce",
+       "debut": 115.24,
+       "fin": 115.403
+      },
+      {
+       "mot": "temps",
+       "debut": 115.4,
+       "fin": 115.776
+      },
+      {
+       "mot": "leur",
+       "debut": 115.77,
+       "fin": 116.043
+      },
+      {
+       "mot": "séjour",
+       "debut": 116.04,
+       "fin": 116.417
+      },
+      {
+       "mot": "demeure",
+       "debut": 116.41,
+       "fin": 116.844
+      },
+      {
+       "mot": "irrégulier",
+       "debut": 116.84,
+       "fin": 117.484
+      }
+     ]
+    },
+    {
+     "texte": "Ils ne disposent pas de l'autorisation nécessaire pour travailler en Suisse.",
+     "debut": 118.38,
+     "fin": 121.916,
+     "mots": [
+      {
+       "mot": "ils",
+       "debut": 118.38,
+       "fin": 118.567
+      },
+      {
+       "mot": "ne",
+       "debut": 118.56,
+       "fin": 118.705
+      },
+      {
+       "mot": "disposent",
+       "debut": 118.7,
+       "fin": 119.164
+      },
+      {
+       "mot": "pas",
+       "debut": 119.16,
+       "fin": 119.347
+      },
+      {
+       "mot": "de",
+       "debut": 119.34,
+       "fin": 119.485
+      },
+      {
+       "mot": "l",
+       "debut": 119.48,
+       "fin": 120.173
+      },
+      {
+       "mot": "autorisation",
+       "debut": 119.48,
+       "fin": 120.173
+      },
+      {
+       "mot": "nécessaire",
+       "debut": 120.17,
+       "fin": 120.678
+      },
+      {
+       "mot": "pour",
+       "debut": 120.67,
+       "fin": 120.907
+      },
+      {
+       "mot": "travailler",
+       "debut": 120.9,
+       "fin": 121.411
+      },
+      {
+       "mot": "en",
+       "debut": 121.41,
+       "fin": 121.549
+      },
+      {
+       "mot": "suisse",
+       "debut": 121.54,
+       "fin": 121.916
+      }
+     ]
+    },
+    {
+     "texte": "Et, tant qu'aucune solution de renvoi ne se concrétise, ils restent sur place.",
+     "debut": 122.79,
+     "fin": 128.218,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 122.79,
+       "fin": 123.354
+      },
+      {
+       "mot": "tant",
+       "debut": 123.66,
+       "fin": 123.936
+      },
+      {
+       "mot": "qu",
+       "debut": 123.93,
+       "fin": 124.484
+      },
+      {
+       "mot": "aucune",
+       "debut": 123.93,
+       "fin": 124.484
+      },
+      {
+       "mot": "solution",
+       "debut": 124.48,
+       "fin": 124.978
+      },
+      {
+       "mot": "de",
+       "debut": 124.97,
+       "fin": 125.142
+      },
+      {
+       "mot": "renvoi",
+       "debut": 125.14,
+       "fin": 125.526
+      },
+      {
+       "mot": "ne",
+       "debut": 125.52,
+       "fin": 125.69
+      },
+      {
+       "mot": "se",
+       "debut": 125.69,
+       "fin": 125.855
+      },
+      {
+       "mot": "concrétise",
+       "debut": 125.85,
+       "fin": 126.458
+      },
+      {
+       "mot": "il",
+       "debut": 126.73,
+       "fin": 126.957
+      },
+      {
+       "mot": "reste",
+       "debut": 126.95,
+       "fin": 127.402
+      },
+      {
+       "mot": "sur",
+       "debut": 127.4,
+       "fin": 127.699
+      },
+      {
+       "mot": "place",
+       "debut": 127.69,
+       "fin": 128.218
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 11,
+   "debut": 129.77,
+   "fin": 139.466,
+   "phrases": [
+    {
+     "texte": "Faute de pouvoir subvenir à leurs besoins, ils demandent une aide à leur commune.",
+     "debut": 129.77,
+     "fin": 133.996,
+     "mots": [
+      {
+       "mot": "faute",
+       "debut": 129.77,
+       "fin": 130.166
+      },
+      {
+       "mot": "de",
+       "debut": 130.16,
+       "fin": 130.322
+      },
+      {
+       "mot": "pouvoir",
+       "debut": 130.32,
+       "fin": 130.736
+      },
+      {
+       "mot": "subvenir",
+       "debut": 130.73,
+       "fin": 131.201
+      },
+      {
+       "mot": "à",
+       "debut": 131.2,
+       "fin": 131.305
+      },
+      {
+       "mot": "leurs",
+       "debut": 131.3,
+       "fin": 131.615
+      },
+      {
+       "mot": "besoins",
+       "debut": 131.61,
+       "fin": 132.081
+      },
+      {
+       "mot": "ils",
+       "debut": 132.08,
+       "fin": 132.288
+      },
+      {
+       "mot": "demandent",
+       "debut": 132.28,
+       "fin": 132.806
+      },
+      {
+       "mot": "une",
+       "debut": 132.8,
+       "fin": 133.013
+      },
+      {
+       "mot": "aide",
+       "debut": 133.01,
+       "fin": 133.271
+      },
+      {
+       "mot": "à",
+       "debut": 133.27,
+       "fin": 133.375
+      },
+      {
+       "mot": "la",
+       "debut": 133.37,
+       "fin": 133.53
+      },
+      {
+       "mot": "commune",
+       "debut": 133.53,
+       "fin": 133.996
+      }
+     ]
+    },
+    {
+     "texte": "Celle-ci la leur refuse, en invoquant l'absence de statut de séjour régulier.",
+     "debut": 134.84,
+     "fin": 139.466,
+     "mots": [
+      {
+       "mot": "celle",
+       "debut": 134.84,
+       "fin": 135.38
+      },
+      {
+       "mot": "ci",
+       "debut": 134.84,
+       "fin": 135.38
+      },
+      {
+       "mot": "la",
+       "debut": 135.38,
+       "fin": 135.558
+      },
+      {
+       "mot": "leur",
+       "debut": 135.55,
+       "fin": 135.855
+      },
+      {
+       "mot": "refuse",
+       "debut": 135.85,
+       "fin": 136.33
+      },
+      {
+       "mot": "en",
+       "debut": 136.51,
+       "fin": 136.677
+      },
+      {
+       "mot": "invoquant",
+       "debut": 136.67,
+       "fin": 137.235
+      },
+      {
+       "mot": "l",
+       "debut": 137.23,
+       "fin": 137.793
+      },
+      {
+       "mot": "absence",
+       "debut": 137.23,
+       "fin": 137.793
+      },
+      {
+       "mot": "de",
+       "debut": 137.79,
+       "fin": 137.96
+      },
+      {
+       "mot": "statut",
+       "debut": 137.96,
+       "fin": 138.351
+      },
+      {
+       "mot": "de",
+       "debut": 138.35,
+       "fin": 138.518
+      },
+      {
+       "mot": "séjour",
+       "debut": 138.51,
+       "fin": 138.908
+      },
+      {
+       "mot": "régulier",
+       "debut": 138.9,
+       "fin": 139.466
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 12,
+   "debut": 140.43,
+   "fin": 157.438,
+   "phrases": [
+    {
+     "texte": "Après plusieurs étapes de procédure, le Conseil-exécutif bernois, le gouvernement du canton, confirme le refus le vingt-six octobre mille neuf cent nonante-quatre.",
+     "debut": 140.43,
+     "fin": 149.31,
+     "mots": [
+      {
+       "mot": "après",
+       "debut": 140.43,
+       "fin": 140.763
+      },
+      {
+       "mot": "plusieurs",
+       "debut": 140.76,
+       "fin": 141.311
+      },
+      {
+       "mot": "étapes",
+       "debut": 141.31,
+       "fin": 141.695
+      },
+      {
+       "mot": "de",
+       "debut": 141.69,
+       "fin": 141.859
+      },
+      {
+       "mot": "procédure",
+       "debut": 141.85,
+       "fin": 142.462
+      },
+      {
+       "mot": "le",
+       "debut": 142.64,
+       "fin": 142.809
+      },
+      {
+       "mot": "conseil",
+       "debut": 142.8,
+       "fin": 143.254
+      },
+      {
+       "mot": "exécutif",
+       "debut": 143.25,
+       "fin": 143.755
+      },
+      {
+       "mot": "bernois",
+       "debut": 143.75,
+       "fin": 144.256
+      },
+      {
+       "mot": "le",
+       "debut": 144.25,
+       "fin": 144.423
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 144.42,
+       "fin": 145.146
+      },
+      {
+       "mot": "du",
+       "debut": 145.14,
+       "fin": 145.313
+      },
+      {
+       "mot": "canton",
+       "debut": 145.31,
+       "fin": 145.758
+      },
+      {
+       "mot": "on",
+       "debut": 146.09,
+       "fin": 146.352
+      },
+      {
+       "mot": "firme",
+       "debut": 146.35,
+       "fin": 146.859
+      },
+      {
+       "mot": "le",
+       "debut": 146.85,
+       "fin": 147.112
+      },
+      {
+       "mot": "refus",
+       "debut": 147.11,
+       "fin": 147.619
+      },
+      {
+       "mot": "le",
+       "debut": 147.61,
+       "fin": 147.873
+      },
+      {
+       "mot": "vingt",
+       "debut": 147.87,
+       "fin": 148.127
+      },
+      {
+       "mot": "six",
+       "debut": 147.87,
+       "fin": 148.127
+      },
+      {
+       "mot": "octobre",
+       "debut": 148.12,
+       "fin": 148.803
+      },
+      {
+       "mot": "mille",
+       "debut": 148.8,
+       "fin": 149.31
+      },
+      {
+       "mot": "neuf",
+       "debut": 148.8,
+       "fin": 149.31
+      },
+      {
+       "mot": "cent",
+       "debut": 148.8,
+       "fin": 149.31
+      },
+      {
+       "mot": "nonante",
+       "debut": 148.8,
+       "fin": 149.31
+      },
+      {
+       "mot": "quatre",
+       "debut": 148.8,
+       "fin": 149.31
+      }
+     ]
+    },
+    {
+     "texte": "Mais il retient une justification différente : selon lui, les frères entretiennent volontairement leur situation de détresse.",
+     "debut": 150.16,
+     "fin": 157.438,
+     "mots": [
+      {
+       "mot": "mais",
+       "debut": 150.16,
+       "fin": 150.455
+      },
+      {
+       "mot": "il",
+       "debut": 150.45,
+       "fin": 150.632
+      },
+      {
+       "mot": "détient",
+       "debut": 150.63,
+       "fin": 151.101
+      },
+      {
+       "mot": "une",
+       "debut": 151.1,
+       "fin": 151.336
+      },
+      {
+       "mot": "justification",
+       "debut": 151.33,
+       "fin": 152.158
+      },
+      {
+       "mot": "différente",
+       "debut": 152.15,
+       "fin": 152.862
+      },
+      {
+       "mot": "selon",
+       "debut": 153.26,
+       "fin": 153.726
+      },
+      {
+       "mot": "lui",
+       "debut": 153.72,
+       "fin": 154.11
+      },
+      {
+       "mot": "les",
+       "debut": 154.25,
+       "fin": 154.445
+      },
+      {
+       "mot": "frères",
+       "debut": 154.44,
+       "fin": 154.772
+      },
+      {
+       "mot": "entretiennent",
+       "debut": 154.77,
+       "fin": 155.427
+      },
+      {
+       "mot": "volontairement",
+       "debut": 155.42,
+       "fin": 156.129
+      },
+      {
+       "mot": "leur",
+       "debut": 156.12,
+       "fin": 156.362
+      },
+      {
+       "mot": "situation",
+       "debut": 156.36,
+       "fin": 156.83
+      },
+      {
+       "mot": "de",
+       "debut": 156.83,
+       "fin": 156.97
+      },
+      {
+       "mot": "détresse",
+       "debut": 156.97,
+       "fin": 157.438
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 13,
+   "debut": 158.38,
+   "fin": 172.768,
+   "phrases": [
+    {
+     "texte": "Puisqu'ils pourraient, d'après le gouvernement,",
+     "debut": 158.38,
+     "fin": 160.476,
+     "mots": [
+      {
+       "mot": "puisqu",
+       "debut": 158.38,
+       "fin": 158.849
+      },
+      {
+       "mot": "il",
+       "debut": 158.38,
+       "fin": 158.849
+      },
+      {
+       "mot": "pourrait",
+       "debut": 158.84,
+       "fin": 159.314
+      },
+      {
+       "mot": "d",
+       "debut": 159.31,
+       "fin": 159.686
+      },
+      {
+       "mot": "après",
+       "debut": 159.31,
+       "fin": 159.686
+      },
+      {
+       "mot": "le",
+       "debut": 159.68,
+       "fin": 159.825
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 159.82,
+       "fin": 160.476
+      }
+     ]
+    },
+    {
+     "texte": "demander à récupérer leur nationalité et rentrer en Tchéquie, leur refus constituerait un abus de droit.",
+     "debut": 161.1,
+     "fin": 167.322,
+     "mots": [
+      {
+       "mot": "demandaient",
+       "debut": 161.1,
+       "fin": 161.793
+      },
+      {
+       "mot": "à",
+       "debut": 161.79,
+       "fin": 161.908
+      },
+      {
+       "mot": "récupérer",
+       "debut": 161.9,
+       "fin": 162.484
+      },
+      {
+       "mot": "leur",
+       "debut": 162.48,
+       "fin": 162.772
+      },
+      {
+       "mot": "nationalité",
+       "debut": 162.77,
+       "fin": 163.463
+      },
+      {
+       "mot": "et",
+       "debut": 163.46,
+       "fin": 163.636
+      },
+      {
+       "mot": "rentrer",
+       "debut": 163.63,
+       "fin": 164.097
+      },
+      {
+       "mot": "en",
+       "debut": 164.09,
+       "fin": 164.27
+      },
+      {
+       "mot": "tchéquille",
+       "debut": 164.27,
+       "fin": 164.961
+      },
+      {
+       "mot": "le",
+       "debut": 164.96,
+       "fin": 165.133
+      },
+      {
+       "mot": "refus",
+       "debut": 165.13,
+       "fin": 165.479
+      },
+      {
+       "mot": "constituerait",
+       "debut": 165.47,
+       "fin": 166.285
+      },
+      {
+       "mot": "un",
+       "debut": 166.28,
+       "fin": 166.458
+      },
+      {
+       "mot": "abus",
+       "debut": 166.45,
+       "fin": 166.746
+      },
+      {
+       "mot": "de",
+       "debut": 166.74,
+       "fin": 166.919
+      },
+      {
+       "mot": "droit",
+       "debut": 166.91,
+       "fin": 167.322
+      }
+     ]
+    },
+    {
+     "texte": "L'aide sociale pourrait donc leur être entièrement retirée.",
+     "debut": 168.02,
+     "fin": 170.592,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 168.02,
+       "fin": 168.325
+      },
+      {
+       "mot": "aide",
+       "debut": 168.02,
+       "fin": 168.325
+      },
+      {
+       "mot": "sociale",
+       "debut": 168.32,
+       "fin": 168.674
+      },
+      {
+       "mot": "pourrait",
+       "debut": 168.67,
+       "fin": 169.066
+      },
+      {
+       "mot": "donc",
+       "debut": 169.06,
+       "fin": 169.284
+      },
+      {
+       "mot": "leur",
+       "debut": 169.28,
+       "fin": 169.502
+      },
+      {
+       "mot": "être",
+       "debut": 169.5,
+       "fin": 169.72
+      },
+      {
+       "mot": "entièrement",
+       "debut": 169.72,
+       "fin": 170.243
+      },
+      {
+       "mot": "retiré",
+       "debut": 170.24,
+       "fin": 170.592
+      }
+     ]
+    },
+    {
+     "texte": "Est-ce juridiquement possible ?",
+     "debut": 171.53,
+     "fin": 172.768,
+     "mots": [
+      {
+       "mot": "est",
+       "debut": 171.53,
+       "fin": 171.827
+      },
+      {
+       "mot": "ce",
+       "debut": 171.53,
+       "fin": 171.827
+      },
+      {
+       "mot": "juridiquement",
+       "debut": 171.82,
+       "fin": 172.4
+      },
+      {
+       "mot": "possible",
+       "debut": 172.39,
+       "fin": 172.768
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 14,
+   "debut": 174.32,
+   "fin": 183.724,
+   "phrases": [
+    {
+     "texte": "Le cinq décembre mille neuf cent nonante-quatre, les trois frères saisissent le Tribunal fédéral par un recours de droit public.",
+     "debut": 174.32,
+     "fin": 180.162,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 174.32,
+       "fin": 174.635
+      },
+      {
+       "mot": "cinq",
+       "debut": 174.63,
+       "fin": 174.841
+      },
+      {
+       "mot": "décembre",
+       "debut": 174.84,
+       "fin": 175.768
+      },
+      {
+       "mot": "mille",
+       "debut": 175.76,
+       "fin": 176.386
+      },
+      {
+       "mot": "neuf",
+       "debut": 175.76,
+       "fin": 176.386
+      },
+      {
+       "mot": "cent",
+       "debut": 175.76,
+       "fin": 176.386
+      },
+      {
+       "mot": "quatre",
+       "debut": 175.76,
+       "fin": 176.386
+      },
+      {
+       "mot": "vingt",
+       "debut": 175.76,
+       "fin": 176.386
+      },
+      {
+       "mot": "quatre",
+       "debut": 175.76,
+       "fin": 176.386
+      },
+      {
+       "mot": "les",
+       "debut": 176.53,
+       "fin": 176.715
+      },
+      {
+       "mot": "trois",
+       "debut": 176.71,
+       "fin": 176.988
+      },
+      {
+       "mot": "frères",
+       "debut": 176.98,
+       "fin": 177.305
+      },
+      {
+       "mot": "saisissent",
+       "debut": 177.3,
+       "fin": 177.804
+      },
+      {
+       "mot": "le",
+       "debut": 177.8,
+       "fin": 177.94
+      },
+      {
+       "mot": "tribunal",
+       "debut": 177.94,
+       "fin": 178.348
+      },
+      {
+       "mot": "fédéral",
+       "debut": 178.34,
+       "fin": 178.711
+      },
+      {
+       "mot": "par",
+       "debut": 178.71,
+       "fin": 178.892
+      },
+      {
+       "mot": "un",
+       "debut": 178.89,
+       "fin": 179.028
+      },
+      {
+       "mot": "recours",
+       "debut": 179.02,
+       "fin": 179.391
+      },
+      {
+       "mot": "de",
+       "debut": 179.39,
+       "fin": 179.527
+      },
+      {
+       "mot": "droit",
+       "debut": 179.52,
+       "fin": 179.799
+      },
+      {
+       "mot": "public",
+       "debut": 179.79,
+       "fin": 180.162
+      }
+     ]
+    },
+    {
+     "texte": "L'affaire est tranchée le vingt-sept octobre mille neuf cent nonante-cinq.",
+     "debut": 180.86,
+     "fin": 183.724,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 180.86,
+       "fin": 181.545
+      },
+      {
+       "mot": "affaire",
+       "debut": 180.86,
+       "fin": 181.545
+      },
+      {
+       "mot": "est",
+       "debut": 181.54,
+       "fin": 181.817
+      },
+      {
+       "mot": "ranchée",
+       "debut": 181.81,
+       "fin": 182.362
+      },
+      {
+       "mot": "le",
+       "debut": 182.36,
+       "fin": 182.566
+      },
+      {
+       "mot": "vingt",
+       "debut": 182.56,
+       "fin": 182.771
+      },
+      {
+       "mot": "sept",
+       "debut": 182.56,
+       "fin": 182.771
+      },
+      {
+       "mot": "octobre",
+       "debut": 182.77,
+       "fin": 183.315
+      },
+      {
+       "mot": "mille",
+       "debut": 183.31,
+       "fin": 183.724
+      },
+      {
+       "mot": "neuf",
+       "debut": 183.31,
+       "fin": 183.724
+      },
+      {
+       "mot": "cent",
+       "debut": 183.31,
+       "fin": 183.724
+      },
+      {
+       "mot": "nonante",
+       "debut": 183.31,
+       "fin": 183.724
+      },
+      {
+       "mot": "cinq",
+       "debut": 183.31,
+       "fin": 183.724
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 15,
+   "debut": 184.67,
+   "fin": 199.632,
+   "phrases": [
+    {
+     "texte": "Pour comprendre la réponse des juges, il faut remonter à la Constitution alors applicable : celle de mille huit cent septante-quatre.",
+     "debut": 184.67,
+     "fin": 191.818,
+     "mots": [
+      {
+       "mot": "pour",
+       "debut": 184.67,
+       "fin": 184.952
+      },
+      {
+       "mot": "comprendre",
+       "debut": 184.95,
+       "fin": 185.572
+      },
+      {
+       "mot": "la",
+       "debut": 185.57,
+       "fin": 185.742
+      },
+      {
+       "mot": "réponse",
+       "debut": 185.74,
+       "fin": 186.193
+      },
+      {
+       "mot": "des",
+       "debut": 186.19,
+       "fin": 186.418
+      },
+      {
+       "mot": "juges",
+       "debut": 186.41,
+       "fin": 186.813
+      },
+      {
+       "mot": "il",
+       "debut": 186.81,
+       "fin": 186.982
+      },
+      {
+       "mot": "faut",
+       "debut": 186.98,
+       "fin": 187.264
+      },
+      {
+       "mot": "remonter",
+       "debut": 187.26,
+       "fin": 187.772
+      },
+      {
+       "mot": "à",
+       "debut": 187.77,
+       "fin": 187.885
+      },
+      {
+       "mot": "la",
+       "debut": 187.88,
+       "fin": 188.054
+      },
+      {
+       "mot": "constitution",
+       "debut": 188.05,
+       "fin": 188.787
+      },
+      {
+       "mot": "alors",
+       "debut": 188.78,
+       "fin": 189.125
+      },
+      {
+       "mot": "applicable",
+       "debut": 189.12,
+       "fin": 189.802
+      },
+      {
+       "mot": "celle",
+       "debut": 190.14,
+       "fin": 190.812
+      },
+      {
+       "mot": "de",
+       "debut": 190.81,
+       "fin": 191.148
+      },
+      {
+       "mot": "mille",
+       "debut": 191.14,
+       "fin": 191.818
+      },
+      {
+       "mot": "huit",
+       "debut": 191.14,
+       "fin": 191.818
+      },
+      {
+       "mot": "cent",
+       "debut": 191.14,
+       "fin": 191.818
+      },
+      {
+       "mot": "septante",
+       "debut": 191.14,
+       "fin": 191.818
+      },
+      {
+       "mot": "quatre",
+       "debut": 191.14,
+       "fin": 191.818
+      }
+     ]
+    },
+    {
+     "texte": "Contrairement à notre Constitution actuelle, elle ne garantissait pas expressément le droit d'obtenir une aide en cas de détresse.",
+     "debut": 192.51,
+     "fin": 199.632,
+     "mots": [
+      {
+       "mot": "contrairement",
+       "debut": 192.51,
+       "fin": 193.366
+      },
+      {
+       "mot": "à",
+       "debut": 193.36,
+       "fin": 193.487
+      },
+      {
+       "mot": "notre",
+       "debut": 193.48,
+       "fin": 193.852
+      },
+      {
+       "mot": "constitution",
+       "debut": 193.85,
+       "fin": 194.641
+      },
+      {
+       "mot": "actuelle",
+       "debut": 194.64,
+       "fin": 195.248
+      },
+      {
+       "mot": "elle",
+       "debut": 195.33,
+       "fin": 195.582
+      },
+      {
+       "mot": "ne",
+       "debut": 195.58,
+       "fin": 195.732
+      },
+      {
+       "mot": "garantissait",
+       "debut": 195.73,
+       "fin": 196.382
+      },
+      {
+       "mot": "pas",
+       "debut": 196.38,
+       "fin": 196.582
+      },
+      {
+       "mot": "expressément",
+       "debut": 196.58,
+       "fin": 197.232
+      },
+      {
+       "mot": "le",
+       "debut": 197.23,
+       "fin": 197.382
+      },
+      {
+       "mot": "droit",
+       "debut": 197.38,
+       "fin": 197.682
+      },
+      {
+       "mot": "d",
+       "debut": 197.68,
+       "fin": 198.182
+      },
+      {
+       "mot": "obtenir",
+       "debut": 197.68,
+       "fin": 198.182
+      },
+      {
+       "mot": "une",
+       "debut": 198.18,
+       "fin": 198.382
+      },
+      {
+       "mot": "aide",
+       "debut": 198.38,
+       "fin": 198.632
+      },
+      {
+       "mot": "en",
+       "debut": 198.63,
+       "fin": 198.782
+      },
+      {
+       "mot": "cas",
+       "debut": 198.78,
+       "fin": 198.982
+      },
+      {
+       "mot": "de",
+       "debut": 198.98,
+       "fin": 199.132
+      },
+      {
+       "mot": "détresse",
+       "debut": 199.13,
+       "fin": 199.632
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 16,
+   "debut": 201.29,
+   "fin": 218.652,
+   "phrases": [
+    {
+     "texte": "Le canton de Berne avait bien adopté une nouvelle Constitution reconnaissant une telle protection.",
+     "debut": 201.29,
+     "fin": 206.52,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 201.29,
+       "fin": 201.45
+      },
+      {
+       "mot": "canton",
+       "debut": 201.45,
+       "fin": 201.82
+      },
+      {
+       "mot": "de",
+       "debut": 201.82,
+       "fin": 201.979
+      },
+      {
+       "mot": "berne",
+       "debut": 201.97,
+       "fin": 202.295
+      },
+      {
+       "mot": "avait",
+       "debut": 202.29,
+       "fin": 202.612
+      },
+      {
+       "mot": "bien",
+       "debut": 202.61,
+       "fin": 202.876
+      },
+      {
+       "mot": "adopté",
+       "debut": 202.87,
+       "fin": 203.246
+      },
+      {
+       "mot": "une",
+       "debut": 203.24,
+       "fin": 203.457
+      },
+      {
+       "mot": "nouvelle",
+       "debut": 203.45,
+       "fin": 203.932
+      },
+      {
+       "mot": "constitution",
+       "debut": 203.93,
+       "fin": 204.619
+      },
+      {
+       "mot": "reconnaissant",
+       "debut": 204.61,
+       "fin": 205.358
+      },
+      {
+       "mot": "une",
+       "debut": 205.35,
+       "fin": 205.569
+      },
+      {
+       "mot": "telle",
+       "debut": 205.56,
+       "fin": 205.886
+      },
+      {
+       "mot": "protection",
+       "debut": 205.88,
+       "fin": 206.52
+      }
+     ]
+    },
+    {
+     "texte": "Mais celle-ci n'était entrée en vigueur qu'en janvier mille neuf cent nonante-cinq, après la décision contestée.",
+     "debut": 207.47,
+     "fin": 212.764,
+     "mots": [
+      {
+       "mot": "mais",
+       "debut": 207.47,
+       "fin": 207.769
+      },
+      {
+       "mot": "celle",
+       "debut": 207.76,
+       "fin": 208.304
+      },
+      {
+       "mot": "ci",
+       "debut": 207.76,
+       "fin": 208.304
+      },
+      {
+       "mot": "n",
+       "debut": 208.3,
+       "fin": 208.779
+      },
+      {
+       "mot": "était",
+       "debut": 208.3,
+       "fin": 208.779
+      },
+      {
+       "mot": "entrée",
+       "debut": 208.77,
+       "fin": 209.195
+      },
+      {
+       "mot": "en",
+       "debut": 209.19,
+       "fin": 209.373
+      },
+      {
+       "mot": "vigueur",
+       "debut": 209.37,
+       "fin": 209.848
+      },
+      {
+       "mot": "qu",
+       "debut": 209.84,
+       "fin": 210.204
+      },
+      {
+       "mot": "en",
+       "debut": 209.84,
+       "fin": 210.204
+      },
+      {
+       "mot": "janvier",
+       "debut": 210.2,
+       "fin": 210.68
+      },
+      {
+       "mot": "mille",
+       "debut": 210.68,
+       "fin": 211.036
+      },
+      {
+       "mot": "neuf",
+       "debut": 210.68,
+       "fin": 211.036
+      },
+      {
+       "mot": "cent",
+       "debut": 210.68,
+       "fin": 211.036
+      },
+      {
+       "mot": "nonante",
+       "debut": 210.68,
+       "fin": 211.036
+      },
+      {
+       "mot": "cinq",
+       "debut": 210.68,
+       "fin": 211.04
+      },
+      {
+       "mot": "après",
+       "debut": 211.18,
+       "fin": 211.511
+      },
+      {
+       "mot": "la",
+       "debut": 211.51,
+       "fin": 211.674
+      },
+      {
+       "mot": "décision",
+       "debut": 211.67,
+       "fin": 212.165
+      },
+      {
+       "mot": "contestée",
+       "debut": 212.16,
+       "fin": 212.764
+      }
+     ]
+    },
+    {
+     "texte": "Le Tribunal fédéral ne pouvait donc pas s'en servir pour juger ce refus de mille neuf cent nonante-quatre.",
+     "debut": 213.48,
+     "fin": 218.652,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 213.48,
+       "fin": 213.679
+      },
+      {
+       "mot": "tribunal",
+       "debut": 213.67,
+       "fin": 214.253
+      },
+      {
+       "mot": "fédéral",
+       "debut": 214.25,
+       "fin": 214.763
+      },
+      {
+       "mot": "ne",
+       "debut": 214.76,
+       "fin": 214.954
+      },
+      {
+       "mot": "pouvait",
+       "debut": 214.95,
+       "fin": 215.464
+      },
+      {
+       "mot": "donc",
+       "debut": 215.46,
+       "fin": 215.783
+      },
+      {
+       "mot": "pas",
+       "debut": 215.78,
+       "fin": 216.038
+      },
+      {
+       "mot": "s",
+       "debut": 216.03,
+       "fin": 216.357
+      },
+      {
+       "mot": "en",
+       "debut": 216.03,
+       "fin": 216.357
+      },
+      {
+       "mot": "servir",
+       "debut": 216.35,
+       "fin": 216.803
+      },
+      {
+       "mot": "pour",
+       "debut": 216.8,
+       "fin": 217.122
+      },
+      {
+       "mot": "juger",
+       "debut": 217.12,
+       "fin": 217.504
+      },
+      {
+       "mot": "ce",
+       "debut": 217.5,
+       "fin": 217.696
+      },
+      {
+       "mot": "refus",
+       "debut": 217.69,
+       "fin": 218.078
+      },
+      {
+       "mot": "de",
+       "debut": 218.07,
+       "fin": 218.269
+      },
+      {
+       "mot": "mille",
+       "debut": 218.26,
+       "fin": 218.652
+      },
+      {
+       "mot": "neuf",
+       "debut": 218.26,
+       "fin": 218.652
+      },
+      {
+       "mot": "cent",
+       "debut": 218.26,
+       "fin": 218.652
+      },
+      {
+       "mot": "nonante",
+       "debut": 218.26,
+       "fin": 218.652
+      },
+      {
+       "mot": "quatre",
+       "debut": 218.26,
+       "fin": 218.652
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 17,
+   "debut": 219.61,
+   "fin": 230.522,
+   "phrases": [
+    {
+     "texte": "Un problème décisif apparaît alors :",
+     "debut": 219.61,
+     "fin": 221.476,
+     "mots": [
+      {
+       "mot": "un",
+       "debut": 219.61,
+       "fin": 219.822
+      },
+      {
+       "mot": "problème",
+       "debut": 219.82,
+       "fin": 220.273
+      },
+      {
+       "mot": "décisif",
+       "debut": 220.27,
+       "fin": 220.674
+      },
+      {
+       "mot": "apparaît",
+       "debut": 220.67,
+       "fin": 221.125
+      },
+      {
+       "mot": "alors",
+       "debut": 221.12,
+       "fin": 221.476
+      }
+     ]
+    },
+    {
+     "texte": "sans droit explicite dans la Constitution fédérale, les trois hommes disposent-ils tout de même d'une garantie fondamentale qu'ils peuvent invoquer en justice ?",
+     "debut": 222.35,
+     "fin": 230.522,
+     "mots": [
+      {
+       "mot": "sans",
+       "debut": 222.35,
+       "fin": 222.602
+      },
+      {
+       "mot": "droits",
+       "debut": 222.6,
+       "fin": 222.955
+      },
+      {
+       "mot": "explicites",
+       "debut": 222.95,
+       "fin": 223.51
+      },
+      {
+       "mot": "dans",
+       "debut": 223.51,
+       "fin": 223.762
+      },
+      {
+       "mot": "la",
+       "debut": 223.76,
+       "fin": 223.914
+      },
+      {
+       "mot": "constitution",
+       "debut": 223.91,
+       "fin": 224.57
+      },
+      {
+       "mot": "fédérale",
+       "debut": 224.57,
+       "fin": 225.074
+      },
+      {
+       "mot": "les",
+       "debut": 225.07,
+       "fin": 225.276
+      },
+      {
+       "mot": "trois",
+       "debut": 225.27,
+       "fin": 225.578
+      },
+      {
+       "mot": "hommes",
+       "debut": 225.57,
+       "fin": 225.932
+      },
+      {
+       "mot": "disposent",
+       "debut": 225.93,
+       "fin": 226.638
+      },
+      {
+       "mot": "ils",
+       "debut": 225.93,
+       "fin": 226.638
+      },
+      {
+       "mot": "tout",
+       "debut": 226.63,
+       "fin": 226.89
+      },
+      {
+       "mot": "de",
+       "debut": 226.89,
+       "fin": 227.041
+      },
+      {
+       "mot": "même",
+       "debut": 227.04,
+       "fin": 227.294
+      },
+      {
+       "mot": "d",
+       "debut": 227.29,
+       "fin": 227.596
+      },
+      {
+       "mot": "une",
+       "debut": 227.29,
+       "fin": 227.596
+      },
+      {
+       "mot": "garantie",
+       "debut": 227.59,
+       "fin": 228.05
+      },
+      {
+       "mot": "fondamentale",
+       "debut": 228.05,
+       "fin": 228.706
+      },
+      {
+       "mot": "qu",
+       "debut": 228.7,
+       "fin": 229.059
+      },
+      {
+       "mot": "ils",
+       "debut": 228.7,
+       "fin": 229.059
+      },
+      {
+       "mot": "peuvent",
+       "debut": 229.05,
+       "fin": 229.463
+      },
+      {
+       "mot": "invoquer",
+       "debut": 229.46,
+       "fin": 229.917
+      },
+      {
+       "mot": "en",
+       "debut": 229.91,
+       "fin": 230.068
+      },
+      {
+       "mot": "justice",
+       "debut": 230.06,
+       "fin": 230.522
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 18,
+   "debut": 232.07,
+   "fin": 243.286,
+   "phrases": [
+    {
+     "texte": "La réponse n'est pas évidente.",
+     "debut": 232.07,
+     "fin": 233.78,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 232.07,
+       "fin": 232.239
+      },
+      {
+       "mot": "réponse",
+       "debut": 232.23,
+       "fin": 232.68
+      },
+      {
+       "mot": "n",
+       "debut": 232.68,
+       "fin": 233.011
+      },
+      {
+       "mot": "est",
+       "debut": 232.68,
+       "fin": 233.011
+      },
+      {
+       "mot": "pas",
+       "debut": 233.01,
+       "fin": 233.231
+      },
+      {
+       "mot": "évidente",
+       "debut": 233.23,
+       "fin": 233.782
+      }
+     ]
+    },
+    {
+     "texte": "Mais le Tribunal fédéral avait déjà reconnu plusieurs droits constitutionnels non écrits, notamment la liberté personnelle, la liberté de la langue et la liberté de réunion.",
+     "debut": 234.25,
+     "fin": 243.286,
+     "mots": [
+      {
+       "mot": "mais",
+       "debut": 234.25,
+       "fin": 234.496
+      },
+      {
+       "mot": "le",
+       "debut": 234.49,
+       "fin": 234.644
+      },
+      {
+       "mot": "tribunal",
+       "debut": 234.64,
+       "fin": 235.086
+      },
+      {
+       "mot": "fédéral",
+       "debut": 235.08,
+       "fin": 235.48
+      },
+      {
+       "mot": "avait",
+       "debut": 235.48,
+       "fin": 235.775
+      },
+      {
+       "mot": "déjà",
+       "debut": 235.77,
+       "fin": 236.021
+      },
+      {
+       "mot": "reconnu",
+       "debut": 236.02,
+       "fin": 236.415
+      },
+      {
+       "mot": "plusieurs",
+       "debut": 236.41,
+       "fin": 236.907
+      },
+      {
+       "mot": "droits",
+       "debut": 236.9,
+       "fin": 237.251
+      },
+      {
+       "mot": "constitutionnels",
+       "debut": 237.25,
+       "fin": 238.088
+      },
+      {
+       "mot": "non",
+       "debut": 238.08,
+       "fin": 238.284
+      },
+      {
+       "mot": "écrits",
+       "debut": 238.28,
+       "fin": 238.678
+      },
+      {
+       "mot": "notamment",
+       "debut": 238.81,
+       "fin": 239.385
+      },
+      {
+       "mot": "la",
+       "debut": 239.38,
+       "fin": 239.543
+      },
+      {
+       "mot": "liberté",
+       "debut": 239.54,
+       "fin": 239.965
+      },
+      {
+       "mot": "personnelle",
+       "debut": 239.96,
+       "fin": 240.65
+      },
+      {
+       "mot": "la",
+       "debut": 240.65,
+       "fin": 240.808
+      },
+      {
+       "mot": "liberté",
+       "debut": 240.8,
+       "fin": 241.23
+      },
+      {
+       "mot": "de",
+       "debut": 241.23,
+       "fin": 241.388
+      },
+      {
+       "mot": "la",
+       "debut": 241.38,
+       "fin": 241.546
+      },
+      {
+       "mot": "langue",
+       "debut": 241.54,
+       "fin": 241.915
+      },
+      {
+       "mot": "et",
+       "debut": 241.91,
+       "fin": 242.074
+      },
+      {
+       "mot": "la",
+       "debut": 242.07,
+       "fin": 242.232
+      },
+      {
+       "mot": "liberté",
+       "debut": 242.23,
+       "fin": 242.653
+      },
+      {
+       "mot": "de",
+       "debut": 242.65,
+       "fin": 242.812
+      },
+      {
+       "mot": "réunion",
+       "debut": 242.81,
+       "fin": 243.286
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 19,
+   "debut": 244.23,
+   "fin": 258.296,
+   "phrases": [
+    {
+     "texte": "Pour reconnaître un tel droit, les juges examinent notamment s'il est indispensable à l'exercice des autres libertés ou au fonctionnement d'un État démocratique fondé sur le droit.",
+     "debut": 244.23,
+     "fin": 254.392,
+     "mots": [
+      {
+       "mot": "pour",
+       "debut": 244.23,
+       "fin": 244.515
+      },
+      {
+       "mot": "reconnaître",
+       "debut": 244.51,
+       "fin": 245.186
+      },
+      {
+       "mot": "un",
+       "debut": 245.18,
+       "fin": 245.353
+      },
+      {
+       "mot": "tel",
+       "debut": 245.35,
+       "fin": 245.577
+      },
+      {
+       "mot": "droit",
+       "debut": 245.57,
+       "fin": 245.99
+      },
+      {
+       "mot": "les",
+       "debut": 245.91,
+       "fin": 246.22
+      },
+      {
+       "mot": "juges",
+       "debut": 246.22,
+       "fin": 246.556
+      },
+      {
+       "mot": "examinent",
+       "debut": 246.55,
+       "fin": 247.115
+      },
+      {
+       "mot": "notamment",
+       "debut": 247.11,
+       "fin": 247.675
+      },
+      {
+       "mot": "s",
+       "debut": 247.67,
+       "fin": 247.955
+      },
+      {
+       "mot": "il",
+       "debut": 247.67,
+       "fin": 247.955
+      },
+      {
+       "mot": "est",
+       "debut": 247.95,
+       "fin": 248.179
+      },
+      {
+       "mot": "indispensable",
+       "debut": 248.17,
+       "fin": 248.963
+      },
+      {
+       "mot": "à",
+       "debut": 248.96,
+       "fin": 249.075
+      },
+      {
+       "mot": "l",
+       "debut": 249.07,
+       "fin": 249.69
+      },
+      {
+       "mot": "exercice",
+       "debut": 249.07,
+       "fin": 249.69
+      },
+      {
+       "mot": "des",
+       "debut": 249.69,
+       "fin": 249.914
+      },
+      {
+       "mot": "autres",
+       "debut": 249.91,
+       "fin": 250.306
+      },
+      {
+       "mot": "libertés",
+       "debut": 250.3,
+       "fin": 250.81
+      },
+      {
+       "mot": "ou",
+       "debut": 250.81,
+       "fin": 250.978
+      },
+      {
+       "mot": "au",
+       "debut": 250.97,
+       "fin": 251.146
+      },
+      {
+       "mot": "fonctionnement",
+       "debut": 251.14,
+       "fin": 251.985
+      },
+      {
+       "mot": "d",
+       "debut": 251.98,
+       "fin": 252.265
+      },
+      {
+       "mot": "un",
+       "debut": 251.98,
+       "fin": 252.265
+      },
+      {
+       "mot": "état",
+       "debut": 252.26,
+       "fin": 252.545
+      },
+      {
+       "mot": "démocratique",
+       "debut": 252.54,
+       "fin": 253.273
+      },
+      {
+       "mot": "fondé",
+       "debut": 253.27,
+       "fin": 253.608
+      },
+      {
+       "mot": "sur",
+       "debut": 253.6,
+       "fin": 253.832
+      },
+      {
+       "mot": "le",
+       "debut": 253.83,
+       "fin": 254.0
+      },
+      {
+       "mot": "droit",
+       "debut": 254.0,
+       "fin": 254.392
+      }
+     ]
+    },
+    {
+     "texte": "Ils recherchent également un consensus suffisamment solide.",
+     "debut": 255.11,
+     "fin": 258.296,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 255.11,
+       "fin": 255.283
+      },
+      {
+       "mot": "recherche",
+       "debut": 255.28,
+       "fin": 255.841
+      },
+      {
+       "mot": "également",
+       "debut": 255.84,
+       "fin": 256.399
+      },
+      {
+       "mot": "un",
+       "debut": 256.39,
+       "fin": 256.567
+      },
+      {
+       "mot": "consensus",
+       "debut": 256.56,
+       "fin": 257.124
+      },
+      {
+       "mot": "suffisamment",
+       "debut": 257.12,
+       "fin": 257.85
+      },
+      {
+       "mot": "solide",
+       "debut": 257.85,
+       "fin": 258.296
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 20,
+   "debut": 259.51,
+   "fin": 272.228,
+   "phrases": [
+    {
+     "texte": "Or, avant de débattre, de voter ou simplement de mener sa vie, encore faut-il pouvoir se nourrir, se vêtir et disposer d'un abri.",
+     "debut": 259.51,
+     "fin": 268.0,
+     "mots": [
+      {
+       "mot": "or",
+       "debut": 259.51,
+       "fin": 259.773
+      },
+      {
+       "mot": "avant",
+       "debut": 259.77,
+       "fin": 260.165
+      },
+      {
+       "mot": "de",
+       "debut": 260.16,
+       "fin": 260.361
+      },
+      {
+       "mot": "débattre",
+       "debut": 260.36,
+       "fin": 261.014
+      },
+      {
+       "mot": "de",
+       "debut": 261.01,
+       "fin": 261.21
+      },
+      {
+       "mot": "voter",
+       "debut": 261.21,
+       "fin": 261.602
+      },
+      {
+       "mot": "ou",
+       "debut": 261.6,
+       "fin": 261.798
+      },
+      {
+       "mot": "simplement",
+       "debut": 261.79,
+       "fin": 262.517
+      },
+      {
+       "mot": "de",
+       "debut": 262.51,
+       "fin": 262.713
+      },
+      {
+       "mot": "mener",
+       "debut": 262.71,
+       "fin": 263.105
+      },
+      {
+       "mot": "sa",
+       "debut": 263.1,
+       "fin": 263.301
+      },
+      {
+       "mot": "vie",
+       "debut": 263.3,
+       "fin": 263.627
+      },
+      {
+       "mot": "encore",
+       "debut": 263.62,
+       "fin": 264.085
+      },
+      {
+       "mot": "faut",
+       "debut": 264.08,
+       "fin": 264.607
+      },
+      {
+       "mot": "il",
+       "debut": 264.08,
+       "fin": 264.607
+      },
+      {
+       "mot": "pouvoir",
+       "debut": 264.6,
+       "fin": 265.13
+      },
+      {
+       "mot": "se",
+       "debut": 265.13,
+       "fin": 265.326
+      },
+      {
+       "mot": "nourrir",
+       "debut": 265.32,
+       "fin": 265.914
+      },
+      {
+       "mot": "se",
+       "debut": 265.91,
+       "fin": 266.11
+      },
+      {
+       "mot": "vêtir",
+       "debut": 266.11,
+       "fin": 266.502
+      },
+      {
+       "mot": "et",
+       "debut": 266.5,
+       "fin": 266.698
+      },
+      {
+       "mot": "disposer",
+       "debut": 266.69,
+       "fin": 267.285
+      },
+      {
+       "mot": "d",
+       "debut": 267.28,
+       "fin": 267.612
+      },
+      {
+       "mot": "un",
+       "debut": 267.28,
+       "fin": 267.612
+      },
+      {
+       "mot": "abri",
+       "debut": 267.61,
+       "fin": 268.004
+      }
+     ]
+    },
+    {
+     "texte": "Ces besoins élémentaires conditionnent l'existence humaine elle-même.",
+     "debut": 268.6,
+     "fin": 272.228,
+     "mots": [
+      {
+       "mot": "ces",
+       "debut": 268.6,
+       "fin": 268.807
+      },
+      {
+       "mot": "besoins",
+       "debut": 268.8,
+       "fin": 269.222
+      },
+      {
+       "mot": "élémentaires",
+       "debut": 269.22,
+       "fin": 269.896
+      },
+      {
+       "mot": "conditionnent",
+       "debut": 269.89,
+       "fin": 270.621
+      },
+      {
+       "mot": "l",
+       "debut": 270.62,
+       "fin": 271.243
+      },
+      {
+       "mot": "existence",
+       "debut": 270.62,
+       "fin": 271.243
+      },
+      {
+       "mot": "humaine",
+       "debut": 271.24,
+       "fin": 271.658
+      },
+      {
+       "mot": "elle",
+       "debut": 271.65,
+       "fin": 272.228
+      },
+      {
+       "mot": "même",
+       "debut": 271.65,
+       "fin": 272.228
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 21,
+   "debut": 273.18,
+   "fin": 284.238,
+   "phrases": [
+    {
+     "texte": "Le raisonnement est puissant : les libertés fondamentales perdraient une grande partie de leur portée si une personne pouvait être abandonnée à une détresse matérielle incompatible avec la dignité humaine.",
+     "debut": 273.18,
+     "fin": 284.238,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 273.18,
+       "fin": 273.323
+      },
+      {
+       "mot": "raisonnement",
+       "debut": 273.32,
+       "fin": 273.916
+      },
+      {
+       "mot": "est",
+       "debut": 273.91,
+       "fin": 274.099
+      },
+      {
+       "mot": "puissant",
+       "debut": 274.09,
+       "fin": 274.51
+      },
+      {
+       "mot": "les",
+       "debut": 275.1,
+       "fin": 275.315
+      },
+      {
+       "mot": "libertés",
+       "debut": 275.31,
+       "fin": 275.784
+      },
+      {
+       "mot": "fondamentales",
+       "debut": 275.78,
+       "fin": 276.515
+      },
+      {
+       "mot": "perdraient",
+       "debut": 276.51,
+       "fin": 277.089
+      },
+      {
+       "mot": "une",
+       "debut": 277.08,
+       "fin": 277.298
+      },
+      {
+       "mot": "grande",
+       "debut": 277.29,
+       "fin": 277.663
+      },
+      {
+       "mot": "partie",
+       "debut": 277.66,
+       "fin": 278.028
+      },
+      {
+       "mot": "de",
+       "debut": 278.02,
+       "fin": 278.185
+      },
+      {
+       "mot": "leur",
+       "debut": 278.18,
+       "fin": 278.446
+      },
+      {
+       "mot": "portée",
+       "debut": 278.44,
+       "fin": 278.811
+      },
+      {
+       "mot": "si",
+       "debut": 278.81,
+       "fin": 278.968
+      },
+      {
+       "mot": "une",
+       "debut": 278.96,
+       "fin": 279.176
+      },
+      {
+       "mot": "personne",
+       "debut": 279.17,
+       "fin": 279.646
+      },
+      {
+       "mot": "pouvait",
+       "debut": 279.64,
+       "fin": 280.063
+      },
+      {
+       "mot": "être",
+       "debut": 280.06,
+       "fin": 280.324
+      },
+      {
+       "mot": "abandonnée",
+       "debut": 280.32,
+       "fin": 280.898
+      },
+      {
+       "mot": "à",
+       "debut": 280.89,
+       "fin": 281.003
+      },
+      {
+       "mot": "une",
+       "debut": 281.0,
+       "fin": 281.211
+      },
+      {
+       "mot": "détresse",
+       "debut": 281.21,
+       "fin": 281.681
+      },
+      {
+       "mot": "matérielle",
+       "debut": 281.68,
+       "fin": 282.255
+      },
+      {
+       "mot": "incompatible",
+       "debut": 282.25,
+       "fin": 282.933
+      },
+      {
+       "mot": "avec",
+       "debut": 282.93,
+       "fin": 283.194
+      },
+      {
+       "mot": "la",
+       "debut": 283.19,
+       "fin": 283.351
+      },
+      {
+       "mot": "dignité",
+       "debut": 283.35,
+       "fin": 283.768
+      },
+      {
+       "mot": "humaine",
+       "debut": 283.76,
+       "fin": 284.238
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 22,
+   "debut": 285.2,
+   "fin": 300.842,
+   "phrases": [
+    {
+     "texte": "Les juges observent aussi que l'assistance aux personnes dans le besoin est depuis longtemps présente dans les législations cantonales.",
+     "debut": 285.2,
+     "fin": 292.896,
+     "mots": [
+      {
+       "mot": "les",
+       "debut": 285.2,
+       "fin": 285.43
+      },
+      {
+       "mot": "juges",
+       "debut": 285.43,
+       "fin": 285.77
+      },
+      {
+       "mot": "observent",
+       "debut": 285.77,
+       "fin": 286.335
+      },
+      {
+       "mot": "aussi",
+       "debut": 286.33,
+       "fin": 286.675
+      },
+      {
+       "mot": "que",
+       "debut": 286.67,
+       "fin": 286.901
+      },
+      {
+       "mot": "l",
+       "debut": 286.9,
+       "fin": 287.636
+      },
+      {
+       "mot": "assistance",
+       "debut": 286.9,
+       "fin": 287.636
+      },
+      {
+       "mot": "aux",
+       "debut": 287.63,
+       "fin": 287.862
+      },
+      {
+       "mot": "personnes",
+       "debut": 287.86,
+       "fin": 288.428
+      },
+      {
+       "mot": "dont",
+       "debut": 288.42,
+       "fin": 288.711
+      },
+      {
+       "mot": "le",
+       "debut": 288.71,
+       "fin": 288.88
+      },
+      {
+       "mot": "besoin",
+       "debut": 288.88,
+       "fin": 289.276
+      },
+      {
+       "mot": "est",
+       "debut": 289.27,
+       "fin": 289.502
+      },
+      {
+       "mot": "depuis",
+       "debut": 289.5,
+       "fin": 289.898
+      },
+      {
+       "mot": "longtemps",
+       "debut": 289.89,
+       "fin": 290.464
+      },
+      {
+       "mot": "présente",
+       "debut": 290.46,
+       "fin": 290.973
+      },
+      {
+       "mot": "dans",
+       "debut": 290.97,
+       "fin": 291.256
+      },
+      {
+       "mot": "les",
+       "debut": 291.25,
+       "fin": 291.482
+      },
+      {
+       "mot": "législations",
+       "debut": 291.48,
+       "fin": 292.217
+      },
+      {
+       "mot": "cantonales",
+       "debut": 292.21,
+       "fin": 292.896
+      }
+     ]
+    },
+    {
+     "texte": "En effet, plusieurs constitutions cantonales la protègent, et la doctrine juridique reconnaît largement son caractère fondamental.",
+     "debut": 293.59,
+     "fin": 300.842,
+     "mots": [
+      {
+       "mot": "en",
+       "debut": 293.59,
+       "fin": 293.776
+      },
+      {
+       "mot": "effet",
+       "debut": 293.77,
+       "fin": 294.191
+      },
+      {
+       "mot": "plusieurs",
+       "debut": 294.19,
+       "fin": 294.784
+      },
+      {
+       "mot": "constitutions",
+       "debut": 294.78,
+       "fin": 295.615
+      },
+      {
+       "mot": "cantonales",
+       "debut": 295.61,
+       "fin": 296.267
+      },
+      {
+       "mot": "la",
+       "debut": 296.26,
+       "fin": 296.445
+      },
+      {
+       "mot": "protègent",
+       "debut": 296.44,
+       "fin": 297.098
+      },
+      {
+       "mot": "et",
+       "debut": 297.27,
+       "fin": 297.427
+      },
+      {
+       "mot": "la",
+       "debut": 297.42,
+       "fin": 297.575
+      },
+      {
+       "mot": "doctrine",
+       "debut": 297.57,
+       "fin": 298.021
+      },
+      {
+       "mot": "juridique",
+       "debut": 298.02,
+       "fin": 298.516
+      },
+      {
+       "mot": "reconnaît",
+       "debut": 298.51,
+       "fin": 299.011
+      },
+      {
+       "mot": "largement",
+       "debut": 299.01,
+       "fin": 299.506
+      },
+      {
+       "mot": "son",
+       "debut": 299.5,
+       "fin": 299.704
+      },
+      {
+       "mot": "caractère",
+       "debut": 299.7,
+       "fin": 300.199
+      },
+      {
+       "mot": "fondamental",
+       "debut": 300.19,
+       "fin": 300.842
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 23,
+   "debut": 302.39,
+   "fin": 316.875,
+   "phrases": [
+    {
+     "texte": "Sur cette base, le Tribunal fédéral reconnaît un droit constitutionnel fédéral non écrit à des conditions minimales d'existence.",
+     "debut": 302.39,
+     "fin": 309.77,
+     "mots": [
+      {
+       "mot": "sur",
+       "debut": 302.39,
+       "fin": 302.74
+      },
+      {
+       "mot": "cette",
+       "debut": 302.74,
+       "fin": 303.206
+      },
+      {
+       "mot": "base",
+       "debut": 303.2,
+       "fin": 303.594
+      },
+      {
+       "mot": "le",
+       "debut": 303.77,
+       "fin": 303.933
+      },
+      {
+       "mot": "tribunal",
+       "debut": 303.93,
+       "fin": 304.411
+      },
+      {
+       "mot": "fédéral",
+       "debut": 304.41,
+       "fin": 304.835
+      },
+      {
+       "mot": "reconnaît",
+       "debut": 304.83,
+       "fin": 305.366
+      },
+      {
+       "mot": "un",
+       "debut": 305.36,
+       "fin": 305.525
+      },
+      {
+       "mot": "droit",
+       "debut": 305.52,
+       "fin": 305.843
+      },
+      {
+       "mot": "constitutionnel",
+       "debut": 305.84,
+       "fin": 306.692
+      },
+      {
+       "mot": "fédéral",
+       "debut": 306.69,
+       "fin": 307.117
+      },
+      {
+       "mot": "non",
+       "debut": 307.11,
+       "fin": 307.329
+      },
+      {
+       "mot": "écrit",
+       "debut": 307.32,
+       "fin": 307.648
+      },
+      {
+       "mot": "à",
+       "debut": 307.64,
+       "fin": 307.754
+      },
+      {
+       "mot": "des",
+       "debut": 307.75,
+       "fin": 307.966
+      },
+      {
+       "mot": "conditions",
+       "debut": 307.96,
+       "fin": 308.55
+      },
+      {
+       "mot": "minimales",
+       "debut": 308.55,
+       "fin": 309.08
+      },
+      {
+       "mot": "d",
+       "debut": 309.08,
+       "fin": 309.77
+      },
+      {
+       "mot": "existence",
+       "debut": 309.08,
+       "fin": 309.77
+      }
+     ]
+    },
+    {
+     "texte": "Mais cette reconnaissance soulève immédiatement une autre question : que peut-on exactement exiger de l'État ?",
+     "debut": 310.39,
+     "fin": 316.875,
+     "mots": [
+      {
+       "mot": "mais",
+       "debut": 310.39,
+       "fin": 310.651
+      },
+      {
+       "mot": "cette",
+       "debut": 310.65,
+       "fin": 310.954
+      },
+      {
+       "mot": "reconnaissance",
+       "debut": 310.95,
+       "fin": 311.712
+      },
+      {
+       "mot": "soulève",
+       "debut": 311.71,
+       "fin": 312.116
+      },
+      {
+       "mot": "immédiatement",
+       "debut": 312.11,
+       "fin": 312.823
+      },
+      {
+       "mot": "une",
+       "debut": 312.82,
+       "fin": 313.026
+      },
+      {
+       "mot": "autre",
+       "debut": 313.02,
+       "fin": 313.329
+      },
+      {
+       "mot": "question",
+       "debut": 313.32,
+       "fin": 313.834
+      },
+      {
+       "mot": "que",
+       "debut": 314.33,
+       "fin": 314.588
+      },
+      {
+       "mot": "peut",
+       "debut": 314.58,
+       "fin": 315.096
+      },
+      {
+       "mot": "on",
+       "debut": 314.58,
+       "fin": 315.096
+      },
+      {
+       "mot": "exactement",
+       "debut": 315.09,
+       "fin": 315.795
+      },
+      {
+       "mot": "exiger",
+       "debut": 315.79,
+       "fin": 316.24
+      },
+      {
+       "mot": "de",
+       "debut": 316.24,
+       "fin": 316.43
+      },
+      {
+       "mot": "l",
+       "debut": 316.43,
+       "fin": 316.875
+      },
+      {
+       "mot": "état",
+       "debut": 316.43,
+       "fin": 316.875
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 24,
+   "debut": 317.82,
+   "fin": 328.938,
+   "phrases": [
+    {
+     "texte": "Il ne s'agit pas d'un droit à un revenu garanti, ni d'un droit à toutes les prestations ordinaires de l'aide sociale.",
+     "debut": 317.82,
+     "fin": 324.138,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 317.82,
+       "fin": 317.983
+      },
+      {
+       "mot": "ne",
+       "debut": 317.98,
+       "fin": 318.143
+      },
+      {
+       "mot": "s",
+       "debut": 318.14,
+       "fin": 318.518
+      },
+      {
+       "mot": "agit",
+       "debut": 318.14,
+       "fin": 318.518
+      },
+      {
+       "mot": "pas",
+       "debut": 318.51,
+       "fin": 318.732
+      },
+      {
+       "mot": "d",
+       "debut": 318.73,
+       "fin": 319.0
+      },
+      {
+       "mot": "un",
+       "debut": 318.73,
+       "fin": 319.0
+      },
+      {
+       "mot": "droit",
+       "debut": 319.0,
+       "fin": 319.321
+      },
+      {
+       "mot": "à",
+       "debut": 319.32,
+       "fin": 319.428
+      },
+      {
+       "mot": "un",
+       "debut": 319.42,
+       "fin": 319.588
+      },
+      {
+       "mot": "revenu",
+       "debut": 319.58,
+       "fin": 319.963
+      },
+      {
+       "mot": "garanti",
+       "debut": 319.96,
+       "fin": 320.445
+      },
+      {
+       "mot": "ni",
+       "debut": 320.44,
+       "fin": 320.605
+      },
+      {
+       "mot": "d",
+       "debut": 320.6,
+       "fin": 320.873
+      },
+      {
+       "mot": "un",
+       "debut": 320.6,
+       "fin": 320.873
+      },
+      {
+       "mot": "droit",
+       "debut": 320.87,
+       "fin": 321.194
+      },
+      {
+       "mot": "à",
+       "debut": 321.19,
+       "fin": 321.301
+      },
+      {
+       "mot": "toutes",
+       "debut": 321.3,
+       "fin": 321.676
+      },
+      {
+       "mot": "les",
+       "debut": 321.67,
+       "fin": 321.89
+      },
+      {
+       "mot": "prestations",
+       "debut": 321.89,
+       "fin": 322.532
+      },
+      {
+       "mot": "ordinaires",
+       "debut": 322.53,
+       "fin": 323.121
+      },
+      {
+       "mot": "de",
+       "debut": 323.12,
+       "fin": 323.282
+      },
+      {
+       "mot": "l",
+       "debut": 323.28,
+       "fin": 323.656
+      },
+      {
+       "mot": "aide",
+       "debut": 323.28,
+       "fin": 323.656
+      },
+      {
+       "mot": "sociale",
+       "debut": 323.65,
+       "fin": 324.138
+      }
+     ]
+    },
+    {
+     "texte": "La Constitution protège seulement le minimum indispensable à une vie digne.",
+     "debut": 324.6,
+     "fin": 328.938,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 324.6,
+       "fin": 324.779
+      },
+      {
+       "mot": "constitution",
+       "debut": 324.77,
+       "fin": 325.53
+      },
+      {
+       "mot": "protège",
+       "debut": 325.53,
+       "fin": 325.992
+      },
+      {
+       "mot": "seulement",
+       "debut": 325.99,
+       "fin": 326.57
+      },
+      {
+       "mot": "le",
+       "debut": 326.57,
+       "fin": 326.743
+      },
+      {
+       "mot": "minimum",
+       "debut": 326.74,
+       "fin": 327.205
+      },
+      {
+       "mot": "indispensable",
+       "debut": 327.2,
+       "fin": 328.014
+      },
+      {
+       "mot": "à",
+       "debut": 328.01,
+       "fin": 328.129
+      },
+      {
+       "mot": "une",
+       "debut": 328.12,
+       "fin": 328.36
+      },
+      {
+       "mot": "vidingue",
+       "debut": 328.36,
+       "fin": 328.938
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 25,
+   "debut": 329.91,
+   "fin": 343.446,
+   "phrases": [
+    {
+     "texte": "Ce minimum comprend ce qui permet de faire face aux besoins les plus élémentaires : manger, se vêtir, disposer d'un abri.",
+     "debut": 329.91,
+     "fin": 337.48,
+     "mots": [
+      {
+       "mot": "ce",
+       "debut": 329.91,
+       "fin": 330.076
+      },
+      {
+       "mot": "minimum",
+       "debut": 330.07,
+       "fin": 330.503
+      },
+      {
+       "mot": "comprend",
+       "debut": 330.5,
+       "fin": 330.983
+      },
+      {
+       "mot": "ce",
+       "debut": 330.98,
+       "fin": 331.143
+      },
+      {
+       "mot": "qui",
+       "debut": 331.14,
+       "fin": 331.356
+      },
+      {
+       "mot": "permet",
+       "debut": 331.35,
+       "fin": 331.73
+      },
+      {
+       "mot": "de",
+       "debut": 331.73,
+       "fin": 331.89
+      },
+      {
+       "mot": "faire",
+       "debut": 331.89,
+       "fin": 332.21
+      },
+      {
+       "mot": "face",
+       "debut": 332.21,
+       "fin": 332.477
+      },
+      {
+       "mot": "aux",
+       "debut": 332.47,
+       "fin": 332.69
+      },
+      {
+       "mot": "besoins",
+       "debut": 332.69,
+       "fin": 333.117
+      },
+      {
+       "mot": "les",
+       "debut": 333.11,
+       "fin": 333.33
+      },
+      {
+       "mot": "plus",
+       "debut": 333.33,
+       "fin": 333.597
+      },
+      {
+       "mot": "élémentaires",
+       "debut": 333.59,
+       "fin": 334.344
+      },
+      {
+       "mot": "manger",
+       "debut": 334.78,
+       "fin": 335.348
+      },
+      {
+       "mot": "se",
+       "debut": 335.34,
+       "fin": 335.562
+      },
+      {
+       "mot": "vêtir",
+       "debut": 335.56,
+       "fin": 336.059
+      },
+      {
+       "mot": "disposer",
+       "debut": 336.05,
+       "fin": 336.698
+      },
+      {
+       "mot": "d",
+       "debut": 336.69,
+       "fin": 337.054
+      },
+      {
+       "mot": "un",
+       "debut": 336.69,
+       "fin": 337.054
+      },
+      {
+       "mot": "abri",
+       "debut": 337.05,
+       "fin": 337.48
+      }
+     ]
+    },
+    {
+     "texte": "L'aide peut être fournie en argent, mais aussi directement sous forme de prestations en nature.",
+     "debut": 338.66,
+     "fin": 343.446,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 338.66,
+       "fin": 339.023
+      },
+      {
+       "mot": "aide",
+       "debut": 338.66,
+       "fin": 339.023
+      },
+      {
+       "mot": "peut",
+       "debut": 339.02,
+       "fin": 339.278
+      },
+      {
+       "mot": "être",
+       "debut": 339.27,
+       "fin": 339.533
+      },
+      {
+       "mot": "fournie",
+       "debut": 339.53,
+       "fin": 339.941
+      },
+      {
+       "mot": "en",
+       "debut": 339.94,
+       "fin": 340.094
+      },
+      {
+       "mot": "argent",
+       "debut": 340.09,
+       "fin": 340.502
+      },
+      {
+       "mot": "mais",
+       "debut": 340.65,
+       "fin": 340.883
+      },
+      {
+       "mot": "aussi",
+       "debut": 340.88,
+       "fin": 341.163
+      },
+      {
+       "mot": "directement",
+       "debut": 341.16,
+       "fin": 341.722
+      },
+      {
+       "mot": "sous",
+       "debut": 341.72,
+       "fin": 341.955
+      },
+      {
+       "mot": "forme",
+       "debut": 341.95,
+       "fin": 342.234
+      },
+      {
+       "mot": "de",
+       "debut": 342.23,
+       "fin": 342.374
+      },
+      {
+       "mot": "prestations",
+       "debut": 342.37,
+       "fin": 342.933
+      },
+      {
+       "mot": "en",
+       "debut": 342.93,
+       "fin": 343.073
+      },
+      {
+       "mot": "nature",
+       "debut": 343.07,
+       "fin": 343.446
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 26,
+   "debut": 344.36,
+   "fin": 359.004,
+   "phrases": [
+    {
+     "texte": "En principe, c'est au législateur et aux autorités compétentes d'organiser les prestations sociales.",
+     "debut": 344.36,
+     "fin": 350.268,
+     "mots": [
+      {
+       "mot": "en",
+       "debut": 344.36,
+       "fin": 344.54
+      },
+      {
+       "mot": "principe",
+       "debut": 344.54,
+       "fin": 345.113
+      },
+      {
+       "mot": "c",
+       "debut": 345.11,
+       "fin": 345.456
+      },
+      {
+       "mot": "est",
+       "debut": 345.11,
+       "fin": 345.456
+      },
+      {
+       "mot": "aux",
+       "debut": 345.45,
+       "fin": 345.685
+      },
+      {
+       "mot": "légistateurs",
+       "debut": 345.68,
+       "fin": 346.43
+      },
+      {
+       "mot": "et",
+       "debut": 346.43,
+       "fin": 346.602
+      },
+      {
+       "mot": "aux",
+       "debut": 346.6,
+       "fin": 346.831
+      },
+      {
+       "mot": "autorités",
+       "debut": 346.83,
+       "fin": 347.404
+      },
+      {
+       "mot": "compétentes",
+       "debut": 347.4,
+       "fin": 348.091
+      },
+      {
+       "mot": "d",
+       "debut": 348.09,
+       "fin": 348.779
+      },
+      {
+       "mot": "organiser",
+       "debut": 348.09,
+       "fin": 348.779
+      },
+      {
+       "mot": "les",
+       "debut": 348.77,
+       "fin": 349.008
+      },
+      {
+       "mot": "prestations",
+       "debut": 349.0,
+       "fin": 349.695
+      },
+      {
+       "mot": "sociales",
+       "debut": 349.69,
+       "fin": 350.268
+      }
+     ]
+    },
+    {
+     "texte": "Le juge constitutionnel n'est pas chargé de fixer tout un budget d'assistance ; il veille à ce que le seuil indispensable soit respecté.",
+     "debut": 350.96,
+     "fin": 359.004,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 350.96,
+       "fin": 351.117
+      },
+      {
+       "mot": "juge",
+       "debut": 351.11,
+       "fin": 351.379
+      },
+      {
+       "mot": "constitutionnel",
+       "debut": 351.37,
+       "fin": 352.218
+      },
+      {
+       "mot": "n",
+       "debut": 352.21,
+       "fin": 352.532
+      },
+      {
+       "mot": "est",
+       "debut": 352.21,
+       "fin": 352.532
+      },
+      {
+       "mot": "pas",
+       "debut": 352.53,
+       "fin": 352.742
+      },
+      {
+       "mot": "chargé",
+       "debut": 352.74,
+       "fin": 353.109
+      },
+      {
+       "mot": "de",
+       "debut": 353.1,
+       "fin": 353.266
+      },
+      {
+       "mot": "fixer",
+       "debut": 353.26,
+       "fin": 353.58
+      },
+      {
+       "mot": "tout",
+       "debut": 353.57,
+       "fin": 353.842
+      },
+      {
+       "mot": "un",
+       "debut": 353.84,
+       "fin": 353.999
+      },
+      {
+       "mot": "budget",
+       "debut": 353.99,
+       "fin": 354.366
+      },
+      {
+       "mot": "d",
+       "debut": 354.36,
+       "fin": 355.1
+      },
+      {
+       "mot": "assistance",
+       "debut": 354.36,
+       "fin": 355.1
+      },
+      {
+       "mot": "il",
+       "debut": 355.5,
+       "fin": 355.688
+      },
+      {
+       "mot": "veille",
+       "debut": 355.68,
+       "fin": 356.118
+      },
+      {
+       "mot": "à",
+       "debut": 356.11,
+       "fin": 356.241
+      },
+      {
+       "mot": "ce",
+       "debut": 356.24,
+       "fin": 356.425
+      },
+      {
+       "mot": "que",
+       "debut": 356.42,
+       "fin": 356.671
+      },
+      {
+       "mot": "le",
+       "debut": 356.67,
+       "fin": 356.855
+      },
+      {
+       "mot": "seuil",
+       "debut": 356.85,
+       "fin": 357.223
+      },
+      {
+       "mot": "indispensable",
+       "debut": 357.22,
+       "fin": 358.083
+      },
+      {
+       "mot": "soit",
+       "debut": 358.08,
+       "fin": 358.39
+      },
+      {
+       "mot": "respecté",
+       "debut": 358.39,
+       "fin": 359.004
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 27,
+   "debut": 359.8,
+   "fin": 370.574,
+   "phrases": [
+    {
+     "texte": "Reste une difficulté très concrète.",
+     "debut": 359.8,
+     "fin": 362.35,
+     "mots": [
+      {
+       "mot": "reste",
+       "debut": 359.796,
+       "fin": 360.225
+      },
+      {
+       "mot": "une",
+       "debut": 360.216,
+       "fin": 360.508
+      },
+      {
+       "mot": "difficulté",
+       "debut": 360.506,
+       "fin": 361.288
+      },
+      {
+       "mot": "très",
+       "debut": 361.286,
+       "fin": 361.642
+      },
+      {
+       "mot": "concrète",
+       "debut": 361.636,
+       "fin": 362.35
+      }
+     ]
+    },
+    {
+     "texte": "Qui peut invoquer ce droit ?",
+     "debut": 362.946,
+     "fin": 364.334,
+     "mots": [
+      {
+       "mot": "qui",
+       "debut": 362.946,
+       "fin": 363.144
+      },
+      {
+       "mot": "peut",
+       "debut": 363.136,
+       "fin": 363.392
+      },
+      {
+       "mot": "invoquer",
+       "debut": 363.386,
+       "fin": 363.838
+      },
+      {
+       "mot": "ce",
+       "debut": 363.836,
+       "fin": 363.987
+      },
+      {
+       "mot": "droit",
+       "debut": 363.986,
+       "fin": 364.334
+      }
+     ]
+    },
+    {
+     "texte": "Seulement les citoyens suisses ?",
+     "debut": 364.766,
+     "fin": 366.382,
+     "mots": [
+      {
+       "mot": "seulement",
+       "debut": 364.766,
+       "fin": 365.274
+      },
+      {
+       "mot": "les",
+       "debut": 365.266,
+       "fin": 365.475
+      },
+      {
+       "mot": "citoyens",
+       "debut": 365.466,
+       "fin": 365.929
+      },
+      {
+       "mot": "suisses",
+       "debut": 365.926,
+       "fin": 366.382
+      }
+     ]
+    },
+    {
+     "texte": "Ou également une personne étrangère qui n'a pas le droit de séjourner dans le pays ?",
+     "debut": 366.746,
+     "fin": 370.574,
+     "mots": [
+      {
+       "mot": "ou",
+       "debut": 366.746,
+       "fin": 366.89
+      },
+      {
+       "mot": "également",
+       "debut": 366.886,
+       "fin": 367.345
+      },
+      {
+       "mot": "une",
+       "debut": 367.336,
+       "fin": 367.527
+      },
+      {
+       "mot": "personne",
+       "debut": 367.526,
+       "fin": 367.936
+      },
+      {
+       "mot": "étrangère",
+       "debut": 367.936,
+       "fin": 368.391
+      },
+      {
+       "mot": "qui",
+       "debut": 368.386,
+       "fin": 368.573
+      },
+      {
+       "mot": "n",
+       "debut": 368.566,
+       "fin": 368.755
+      },
+      {
+       "mot": "a",
+       "debut": 368.566,
+       "fin": 368.755
+      },
+      {
+       "mot": "pas",
+       "debut": 368.746,
+       "fin": 368.937
+      },
+      {
+       "mot": "le",
+       "debut": 368.936,
+       "fin": 369.073
+      },
+      {
+       "mot": "droit",
+       "debut": 369.066,
+       "fin": 369.346
+      },
+      {
+       "mot": "de",
+       "debut": 369.346,
+       "fin": 369.483
+      },
+      {
+       "mot": "séjourner",
+       "debut": 369.476,
+       "fin": 369.937
+      },
+      {
+       "mot": "dans",
+       "debut": 369.936,
+       "fin": 370.165
+      },
+      {
+       "mot": "le",
+       "debut": 370.156,
+       "fin": 370.301
+      },
+      {
+       "mot": "pays",
+       "debut": 370.296,
+       "fin": 370.574
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 28,
+   "debut": 371.526,
+   "fin": 386.36,
+   "phrases": [
+    {
+     "texte": "Pour le Tribunal fédéral, cette protection repose sur des exigences élémentaires d'humanité.",
+     "debut": 371.526,
+     "fin": 376.63,
+     "mots": [
+      {
+       "mot": "pour",
+       "debut": 371.526,
+       "fin": 371.827
+      },
+      {
+       "mot": "le",
+       "debut": 371.826,
+       "fin": 372.005
+      },
+      {
+       "mot": "tribunal",
+       "debut": 371.996,
+       "fin": 372.539
+      },
+      {
+       "mot": "fédéral",
+       "debut": 372.536,
+       "fin": 373.014
+      },
+      {
+       "mot": "cette",
+       "debut": 373.126,
+       "fin": 373.443
+      },
+      {
+       "mot": "protection",
+       "debut": 373.436,
+       "fin": 374.018
+      },
+      {
+       "mot": "repose",
+       "debut": 374.016,
+       "fin": 374.384
+      },
+      {
+       "mot": "sur",
+       "debut": 374.376,
+       "fin": 374.593
+      },
+      {
+       "mot": "des",
+       "debut": 374.586,
+       "fin": 374.802
+      },
+      {
+       "mot": "exigences",
+       "debut": 374.796,
+       "fin": 375.324
+      },
+      {
+       "mot": "élémentaires",
+       "debut": 375.316,
+       "fin": 376.003
+      },
+      {
+       "mot": "d",
+       "debut": 375.996,
+       "fin": 376.63
+      },
+      {
+       "mot": "humanité",
+       "debut": 375.996,
+       "fin": 376.63
+      }
+     ]
+    },
+    {
+     "texte": "Elle appartient aussi aux étrangers, indépendamment de leur statut de séjour.",
+     "debut": 377.346,
+     "fin": 381.462,
+     "mots": [
+      {
+       "mot": "elle",
+       "debut": 377.346,
+       "fin": 377.589
+      },
+      {
+       "mot": "appartient",
+       "debut": 377.586,
+       "fin": 378.106
+      },
+      {
+       "mot": "aussi",
+       "debut": 378.106,
+       "fin": 378.389
+      },
+      {
+       "mot": "aux",
+       "debut": 378.386,
+       "fin": 378.577
+      },
+      {
+       "mot": "étrangers",
+       "debut": 378.576,
+       "fin": 379.094
+      },
+      {
+       "mot": "indépendamment",
+       "debut": 379.396,
+       "fin": 380.156
+      },
+      {
+       "mot": "de",
+       "debut": 380.156,
+       "fin": 380.306
+      },
+      {
+       "mot": "leur",
+       "debut": 380.306,
+       "fin": 380.558
+      },
+      {
+       "mot": "statut",
+       "debut": 380.556,
+       "fin": 380.909
+      },
+      {
+       "mot": "de",
+       "debut": 380.906,
+       "fin": 381.06
+      },
+      {
+       "mot": "séjour",
+       "debut": 381.056,
+       "fin": 381.462
+      }
+     ]
+    },
+    {
+     "texte": "Le droit fondamental ne s'arrête donc pas à la frontière de la nationalité.",
+     "debut": 382.156,
+     "fin": 386.36,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 382.156,
+       "fin": 382.322
+      },
+      {
+       "mot": "droit",
+       "debut": 382.316,
+       "fin": 382.654
+      },
+      {
+       "mot": "fondamental",
+       "debut": 382.646,
+       "fin": 383.318
+      },
+      {
+       "mot": "ne",
+       "debut": 383.316,
+       "fin": 383.484
+      },
+      {
+       "mot": "s",
+       "debut": 383.476,
+       "fin": 383.981
+      },
+      {
+       "mot": "arrête",
+       "debut": 383.476,
+       "fin": 383.981
+      },
+      {
+       "mot": "donc",
+       "debut": 383.976,
+       "fin": 384.258
+      },
+      {
+       "mot": "pas",
+       "debut": 384.256,
+       "fin": 384.479
+      },
+      {
+       "mot": "à",
+       "debut": 384.476,
+       "fin": 384.59
+      },
+      {
+       "mot": "la",
+       "debut": 384.586,
+       "fin": 384.756
+      },
+      {
+       "mot": "frontière",
+       "debut": 384.756,
+       "fin": 385.309
+      },
+      {
+       "mot": "de",
+       "debut": 385.306,
+       "fin": 385.475
+      },
+      {
+       "mot": "la",
+       "debut": 385.466,
+       "fin": 385.641
+      },
+      {
+       "mot": "nationalité",
+       "debut": 385.636,
+       "fin": 386.36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 29,
+   "debut": 387.356,
+   "fin": 399.253,
+   "phrases": [
+    {
+     "texte": "Cela ne signifie pas que chacun reçoit nécessairement les mêmes prestations.",
+     "debut": 387.356,
+     "fin": 390.99,
+     "mots": [
+      {
+       "mot": "cela",
+       "debut": 387.356,
+       "fin": 387.598
+      },
+      {
+       "mot": "ne",
+       "debut": 387.596,
+       "fin": 387.739
+      },
+      {
+       "mot": "signifie",
+       "debut": 387.736,
+       "fin": 388.163
+      },
+      {
+       "mot": "pas",
+       "debut": 388.156,
+       "fin": 388.351
+      },
+      {
+       "mot": "que",
+       "debut": 388.346,
+       "fin": 388.54
+      },
+      {
+       "mot": "chacun",
+       "debut": 388.536,
+       "fin": 388.87
+      },
+      {
+       "mot": "reçoit",
+       "debut": 388.866,
+       "fin": 389.2
+      },
+      {
+       "mot": "nécessairement",
+       "debut": 389.196,
+       "fin": 389.906
+      },
+      {
+       "mot": "les",
+       "debut": 389.906,
+       "fin": 390.095
+      },
+      {
+       "mot": "mêmes",
+       "debut": 390.086,
+       "fin": 390.377
+      },
+      {
+       "mot": "prestations",
+       "debut": 390.376,
+       "fin": 390.99
+      }
+     ]
+    },
+    {
+     "texte": "L'ampleur et la forme de l'aide peuvent varier selon les besoins concrets, notamment lorsque le séjour en Suisse est provisoire.",
+     "debut": 391.975,
+     "fin": 399.253,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 391.975,
+       "fin": 392.525
+      },
+      {
+       "mot": "ampleur",
+       "debut": 391.975,
+       "fin": 392.525
+      },
+      {
+       "mot": "et",
+       "debut": 392.525,
+       "fin": 392.69
+      },
+      {
+       "mot": "la",
+       "debut": 392.685,
+       "fin": 392.854
+      },
+      {
+       "mot": "forme",
+       "debut": 392.845,
+       "fin": 393.183
+      },
+      {
+       "mot": "de",
+       "debut": 393.175,
+       "fin": 393.348
+      },
+      {
+       "mot": "led",
+       "debut": 393.345,
+       "fin": 393.567
+      },
+      {
+       "mot": "peuvent",
+       "debut": 393.565,
+       "fin": 394.006
+      },
+      {
+       "mot": "varier",
+       "debut": 394.005,
+       "fin": 394.39
+      },
+      {
+       "mot": "selon",
+       "debut": 394.385,
+       "fin": 394.719
+      },
+      {
+       "mot": "les",
+       "debut": 394.715,
+       "fin": 394.938
+      },
+      {
+       "mot": "besoins",
+       "debut": 394.935,
+       "fin": 395.377
+      },
+      {
+       "mot": "concrets",
+       "debut": 395.375,
+       "fin": 395.925
+      },
+      {
+       "mot": "notamment",
+       "debut": 396.135,
+       "fin": 396.714
+      },
+      {
+       "mot": "lorsque",
+       "debut": 396.705,
+       "fin": 397.176
+      },
+      {
+       "mot": "le",
+       "debut": 397.175,
+       "fin": 397.349
+      },
+      {
+       "mot": "séjour",
+       "debut": 397.345,
+       "fin": 397.753
+      },
+      {
+       "mot": "en",
+       "debut": 397.745,
+       "fin": 397.926
+      },
+      {
+       "mot": "suisse",
+       "debut": 397.925,
+       "fin": 398.33
+      },
+      {
+       "mot": "est",
+       "debut": 398.325,
+       "fin": 398.561
+      },
+      {
+       "mot": "provisoire",
+       "debut": 398.555,
+       "fin": 399.253
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 30,
+   "debut": 400.205,
+   "fin": 412.089,
+   "phrases": [
+    {
+     "texte": "Appliqué à notre affaire, ce principe écarte déjà le motif initial de la commune : l'absence de statut régulier ne permet pas, à elle seule, de refuser toute assistance indispensable.",
+     "debut": 400.205,
+     "fin": 412.089,
+     "mots": [
+      {
+       "mot": "appliquer",
+       "debut": 400.205,
+       "fin": 400.776
+      },
+      {
+       "mot": "à",
+       "debut": 400.775,
+       "fin": 400.89
+      },
+      {
+       "mot": "notre",
+       "debut": 400.885,
+       "fin": 401.232
+      },
+      {
+       "mot": "affaire",
+       "debut": 401.225,
+       "fin": 401.689
+      },
+      {
+       "mot": "ce",
+       "debut": 401.895,
+       "fin": 402.068
+      },
+      {
+       "mot": "principe",
+       "debut": 402.065,
+       "fin": 402.569
+      },
+      {
+       "mot": "écarte",
+       "debut": 402.565,
+       "fin": 402.958
+      },
+      {
+       "mot": "déjà",
+       "debut": 402.955,
+       "fin": 403.236
+      },
+      {
+       "mot": "le",
+       "debut": 403.235,
+       "fin": 403.403
+      },
+      {
+       "mot": "motif",
+       "debut": 403.395,
+       "fin": 403.737
+      },
+      {
+       "mot": "initial",
+       "debut": 403.735,
+       "fin": 404.182
+      },
+      {
+       "mot": "de",
+       "debut": 404.175,
+       "fin": 404.349
+      },
+      {
+       "mot": "la",
+       "debut": 404.345,
+       "fin": 404.516
+      },
+      {
+       "mot": "commune",
+       "debut": 404.515,
+       "fin": 405.017
+      },
+      {
+       "mot": "l",
+       "debut": 405.485,
+       "fin": 406.15
+      },
+      {
+       "mot": "absence",
+       "debut": 405.485,
+       "fin": 406.15
+      },
+      {
+       "mot": "de",
+       "debut": 406.145,
+       "fin": 406.35
+      },
+      {
+       "mot": "statut",
+       "debut": 406.345,
+       "fin": 406.815
+      },
+      {
+       "mot": "régulier",
+       "debut": 406.815,
+       "fin": 407.414
+      },
+      {
+       "mot": "ne",
+       "debut": 407.405,
+       "fin": 407.613
+      },
+      {
+       "mot": "permet",
+       "debut": 407.605,
+       "fin": 408.079
+      },
+      {
+       "mot": "pas",
+       "debut": 408.075,
+       "fin": 408.345
+      },
+      {
+       "mot": "à",
+       "debut": 408.455,
+       "fin": 408.591
+      },
+      {
+       "mot": "elle",
+       "debut": 408.585,
+       "fin": 408.914
+      },
+      {
+       "mot": "seule",
+       "debut": 408.905,
+       "fin": 409.303
+      },
+      {
+       "mot": "de",
+       "debut": 409.295,
+       "fin": 409.498
+      },
+      {
+       "mot": "refuser",
+       "debut": 409.495,
+       "fin": 410.016
+      },
+      {
+       "mot": "toute",
+       "debut": 410.015,
+       "fin": 410.405
+      },
+      {
+       "mot": "assistance",
+       "debut": 410.405,
+       "fin": 411.117
+      },
+      {
+       "mot": "indispensable",
+       "debut": 411.115,
+       "fin": 412.089
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 31,
+   "debut": 413.035,
+   "fin": 427.225,
+   "phrases": [
+    {
+     "texte": "Mais le gouvernement bernois avait avancé un autre argument : l'abus de droit.",
+     "debut": 413.035,
+     "fin": 417.977,
+     "mots": [
+      {
+       "mot": "mais",
+       "debut": 413.035,
+       "fin": 413.321
+      },
+      {
+       "mot": "le",
+       "debut": 413.315,
+       "fin": 413.492
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 413.485,
+       "fin": 414.231
+      },
+      {
+       "mot": "bernois",
+       "debut": 414.225,
+       "fin": 414.686
+      },
+      {
+       "mot": "avait",
+       "debut": 414.685,
+       "fin": 415.027
+      },
+      {
+       "mot": "avancé",
+       "debut": 415.025,
+       "fin": 415.425
+      },
+      {
+       "mot": "un",
+       "debut": 415.415,
+       "fin": 415.595
+      },
+      {
+       "mot": "autre",
+       "debut": 415.595,
+       "fin": 415.936
+      },
+      {
+       "mot": "argument",
+       "debut": 415.935,
+       "fin": 416.505
+      },
+      {
+       "mot": "l",
+       "debut": 416.965,
+       "fin": 417.386
+      },
+      {
+       "mot": "abus",
+       "debut": 416.965,
+       "fin": 417.386
+      },
+      {
+       "mot": "de",
+       "debut": 417.385,
+       "fin": 417.564
+      },
+      {
+       "mot": "droit",
+       "debut": 417.555,
+       "fin": 417.977
+      }
+     ]
+    },
+    {
+     "texte": "Les trois frères, disait-il, pourraient faire cesser leur détresse en demandant à retrouver leur nationalité tchèque.",
+     "debut": 418.605,
+     "fin": 425.017,
+     "mots": [
+      {
+       "mot": "les",
+       "debut": 418.605,
+       "fin": 418.867
+      },
+      {
+       "mot": "trois",
+       "debut": 418.865,
+       "fin": 419.26
+      },
+      {
+       "mot": "frères",
+       "debut": 419.255,
+       "fin": 419.784
+      },
+      {
+       "mot": "disait",
+       "debut": 419.775,
+       "fin": 420.505
+      },
+      {
+       "mot": "il",
+       "debut": 419.775,
+       "fin": 420.505
+      },
+      {
+       "mot": "pourrait",
+       "debut": 420.745,
+       "fin": 421.201
+      },
+      {
+       "mot": "faire",
+       "debut": 421.195,
+       "fin": 421.502
+      },
+      {
+       "mot": "cesser",
+       "debut": 421.495,
+       "fin": 421.854
+      },
+      {
+       "mot": "leur",
+       "debut": 421.845,
+       "fin": 422.105
+      },
+      {
+       "mot": "détresse",
+       "debut": 422.105,
+       "fin": 422.557
+      },
+      {
+       "mot": "en",
+       "debut": 422.555,
+       "fin": 422.707
+      },
+      {
+       "mot": "demandant",
+       "debut": 422.705,
+       "fin": 423.209
+      },
+      {
+       "mot": "à",
+       "debut": 423.205,
+       "fin": 423.31
+      },
+      {
+       "mot": "retrouver",
+       "debut": 423.305,
+       "fin": 423.812
+      },
+      {
+       "mot": "la",
+       "debut": 423.805,
+       "fin": 423.963
+      },
+      {
+       "mot": "nationalité",
+       "debut": 423.955,
+       "fin": 424.565
+      },
+      {
+       "mot": "tchèque",
+       "debut": 424.565,
+       "fin": 425.017
+      }
+     ]
+    },
+    {
+     "texte": "Ils choisiraient de ne pas le faire.",
+     "debut": 425.805,
+     "fin": 427.225,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 425.805,
+       "fin": 425.963
+      },
+      {
+       "mot": "choisirait",
+       "debut": 425.955,
+       "fin": 426.541
+      },
+      {
+       "mot": "de",
+       "debut": 426.535,
+       "fin": 426.699
+      },
+      {
+       "mot": "ne",
+       "debut": 426.695,
+       "fin": 426.857
+      },
+      {
+       "mot": "pas",
+       "debut": 426.855,
+       "fin": 427.067
+      },
+      {
+       "mot": "le",
+       "debut": 427.065,
+       "fin": 427.225
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 32,
+   "debut": 428.775,
+   "fin": 443.845,
+   "phrases": [
+    {
+     "texte": "Le Tribunal fédéral admet qu'un véritable abus peut, en principe, justifier un refus de prestations.",
+     "debut": 428.775,
+     "fin": 435.097,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 428.775,
+       "fin": 428.999
+      },
+      {
+       "mot": "tribunal",
+       "debut": 428.995,
+       "fin": 429.652
+      },
+      {
+       "mot": "fédéral",
+       "debut": 429.645,
+       "fin": 430.233
+      },
+      {
+       "mot": "admet",
+       "debut": 430.315,
+       "fin": 430.676
+      },
+      {
+       "mot": "qu",
+       "debut": 430.675,
+       "fin": 431.034
+      },
+      {
+       "mot": "un",
+       "debut": 430.675,
+       "fin": 431.034
+      },
+      {
+       "mot": "véritable",
+       "debut": 431.025,
+       "fin": 431.632
+      },
+      {
+       "mot": "abus",
+       "debut": 431.625,
+       "fin": 431.93
+      },
+      {
+       "mot": "peut",
+       "debut": 431.925,
+       "fin": 432.289
+      },
+      {
+       "mot": "en",
+       "debut": 432.285,
+       "fin": 432.468
+      },
+      {
+       "mot": "principe",
+       "debut": 432.465,
+       "fin": 433.066
+      },
+      {
+       "mot": "justifier",
+       "debut": 433.065,
+       "fin": 433.663
+      },
+      {
+       "mot": "un",
+       "debut": 433.655,
+       "fin": 433.842
+      },
+      {
+       "mot": "refus",
+       "debut": 433.835,
+       "fin": 434.201
+      },
+      {
+       "mot": "de",
+       "debut": 434.195,
+       "fin": 434.38
+      },
+      {
+       "mot": "prestation",
+       "debut": 434.375,
+       "fin": 435.097
+      }
+     ]
+    },
+    {
+     "texte": "Encore faut-il montrer que l'aide est utilisée à une fin étrangère à son objet, et non simplement reprocher à quelqu'un ses décisions passées.",
+     "debut": 435.795,
+     "fin": 443.845,
+     "mots": [
+      {
+       "mot": "encore",
+       "debut": 435.795,
+       "fin": 436.16
+      },
+      {
+       "mot": "faut",
+       "debut": 436.155,
+       "fin": 436.571
+      },
+      {
+       "mot": "il",
+       "debut": 436.155,
+       "fin": 436.571
+      },
+      {
+       "mot": "montrer",
+       "debut": 436.565,
+       "fin": 436.982
+      },
+      {
+       "mot": "que",
+       "debut": 436.975,
+       "fin": 437.187
+      },
+      {
+       "mot": "l",
+       "debut": 437.185,
+       "fin": 437.547
+      },
+      {
+       "mot": "aide",
+       "debut": 437.185,
+       "fin": 437.547
+      },
+      {
+       "mot": "est",
+       "debut": 437.545,
+       "fin": 437.752
+      },
+      {
+       "mot": "utilisée",
+       "debut": 437.745,
+       "fin": 438.214
+      },
+      {
+       "mot": "à",
+       "debut": 438.205,
+       "fin": 438.317
+      },
+      {
+       "mot": "une",
+       "debut": 438.315,
+       "fin": 438.523
+      },
+      {
+       "mot": "fin",
+       "debut": 438.515,
+       "fin": 438.728
+      },
+      {
+       "mot": "étrangère",
+       "debut": 438.725,
+       "fin": 439.241
+      },
+      {
+       "mot": "à",
+       "debut": 439.235,
+       "fin": 439.344
+      },
+      {
+       "mot": "son",
+       "debut": 439.335,
+       "fin": 439.55
+      },
+      {
+       "mot": "objet",
+       "debut": 439.545,
+       "fin": 439.909
+      },
+      {
+       "mot": "et",
+       "debut": 440.275,
+       "fin": 440.451
+      },
+      {
+       "mot": "non",
+       "debut": 440.445,
+       "fin": 440.677
+      },
+      {
+       "mot": "simplement",
+       "debut": 440.675,
+       "fin": 441.299
+      },
+      {
+       "mot": "reprocher",
+       "debut": 441.295,
+       "fin": 441.865
+      },
+      {
+       "mot": "à",
+       "debut": 441.865,
+       "fin": 441.978
+      },
+      {
+       "mot": "quelqu",
+       "debut": 441.975,
+       "fin": 442.544
+      },
+      {
+       "mot": "un",
+       "debut": 441.975,
+       "fin": 442.544
+      },
+      {
+       "mot": "ses",
+       "debut": 442.535,
+       "fin": 442.77
+      },
+      {
+       "mot": "décisions",
+       "debut": 442.765,
+       "fin": 443.336
+      },
+      {
+       "mot": "passées",
+       "debut": 443.335,
+       "fin": 443.845
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 33,
+   "debut": 445.105,
+   "fin": 457.545,
+   "phrases": [
+    {
+     "texte": "Or les frères avaient été reconnus comme réfugiés en Suisse.",
+     "debut": 445.105,
+     "fin": 448.483,
+     "mots": [
+      {
+       "mot": "or",
+       "debut": 445.105,
+       "fin": 445.329
+      },
+      {
+       "mot": "les",
+       "debut": 445.325,
+       "fin": 445.546
+      },
+      {
+       "mot": "frères",
+       "debut": 445.545,
+       "fin": 445.927
+      },
+      {
+       "mot": "avaient",
+       "debut": 445.925,
+       "fin": 446.362
+      },
+      {
+       "mot": "été",
+       "debut": 446.355,
+       "fin": 446.579
+      },
+      {
+       "mot": "reconnus",
+       "debut": 446.575,
+       "fin": 447.069
+      },
+      {
+       "mot": "comme",
+       "debut": 447.065,
+       "fin": 447.395
+      },
+      {
+       "mot": "réfugiés",
+       "debut": 447.395,
+       "fin": 447.885
+      },
+      {
+       "mot": "en",
+       "debut": 447.885,
+       "fin": 448.048
+      },
+      {
+       "mot": "suisse",
+       "debut": 448.045,
+       "fin": 448.483
+      }
+     ]
+    },
+    {
+     "texte": "Les juges relèvent qu'on ne pouvait pas leur imposer aussi simplement de se replacer volontairement sous la protection de l'État dont ils avaient fui les persécutions.",
+     "debut": 449.205,
+     "fin": 457.545,
+     "mots": [
+      {
+       "mot": "les",
+       "debut": 449.205,
+       "fin": 449.411
+      },
+      {
+       "mot": "juges",
+       "debut": 449.405,
+       "fin": 449.709
+      },
+      {
+       "mot": "relèvent",
+       "debut": 449.705,
+       "fin": 450.155
+      },
+      {
+       "mot": "qu",
+       "debut": 450.155,
+       "fin": 450.453
+      },
+      {
+       "mot": "on",
+       "debut": 450.155,
+       "fin": 450.453
+      },
+      {
+       "mot": "ne",
+       "debut": 450.445,
+       "fin": 450.602
+      },
+      {
+       "mot": "pouvait",
+       "debut": 450.595,
+       "fin": 450.998
+      },
+      {
+       "mot": "pas",
+       "debut": 450.995,
+       "fin": 451.197
+      },
+      {
+       "mot": "leur",
+       "debut": 451.195,
+       "fin": 451.445
+      },
+      {
+       "mot": "imposer",
+       "debut": 451.445,
+       "fin": 451.842
+      },
+      {
+       "mot": "aussi",
+       "debut": 451.835,
+       "fin": 452.139
+      },
+      {
+       "mot": "simplement",
+       "debut": 452.135,
+       "fin": 452.685
+      },
+      {
+       "mot": "de",
+       "debut": 452.685,
+       "fin": 452.833
+      },
+      {
+       "mot": "se",
+       "debut": 452.825,
+       "fin": 452.982
+      },
+      {
+       "mot": "replacer",
+       "debut": 452.975,
+       "fin": 453.429
+      },
+      {
+       "mot": "volontairement",
+       "debut": 453.425,
+       "fin": 454.173
+      },
+      {
+       "mot": "sous",
+       "debut": 454.165,
+       "fin": 454.42
+      },
+      {
+       "mot": "la",
+       "debut": 454.415,
+       "fin": 454.569
+      },
+      {
+       "mot": "protection",
+       "debut": 454.565,
+       "fin": 455.115
+      },
+      {
+       "mot": "de",
+       "debut": 455.115,
+       "fin": 455.264
+      },
+      {
+       "mot": "l",
+       "debut": 455.255,
+       "fin": 455.611
+      },
+      {
+       "mot": "etat",
+       "debut": 455.255,
+       "fin": 455.611
+      },
+      {
+       "mot": "dont",
+       "debut": 455.605,
+       "fin": 455.859
+      },
+      {
+       "mot": "ils",
+       "debut": 455.855,
+       "fin": 456.057
+      },
+      {
+       "mot": "avaient",
+       "debut": 456.055,
+       "fin": 456.454
+      },
+      {
+       "mot": "fui",
+       "debut": 456.445,
+       "fin": 456.652
+      },
+      {
+       "mot": "les",
+       "debut": 456.645,
+       "fin": 456.851
+      },
+      {
+       "mot": "persécutions",
+       "debut": 456.845,
+       "fin": 457.545
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 34,
+   "debut": 458.505,
+   "fin": 470.849,
+   "phrases": [
+    {
+     "texte": "De plus, leur réintégration dans la nationalité tchèque n'était pas une formalité dont l'issue était certaine.",
+     "debut": 458.505,
+     "fin": 464.757,
+     "mots": [
+      {
+       "mot": "de",
+       "debut": 458.505,
+       "fin": 458.677
+      },
+      {
+       "mot": "plus",
+       "debut": 458.675,
+       "fin": 459.021
+      },
+      {
+       "mot": "le",
+       "debut": 459.015,
+       "fin": 459.193
+      },
+      {
+       "mot": "réintégration",
+       "debut": 459.185,
+       "fin": 459.996
+      },
+      {
+       "mot": "dans",
+       "debut": 459.995,
+       "fin": 460.283
+      },
+      {
+       "mot": "la",
+       "debut": 460.275,
+       "fin": 460.455
+      },
+      {
+       "mot": "nationalité",
+       "debut": 460.455,
+       "fin": 461.143
+      },
+      {
+       "mot": "tchèque",
+       "debut": 461.135,
+       "fin": 461.602
+      },
+      {
+       "mot": "n",
+       "debut": 461.595,
+       "fin": 462.061
+      },
+      {
+       "mot": "était",
+       "debut": 461.595,
+       "fin": 462.061
+      },
+      {
+       "mot": "pas",
+       "debut": 462.055,
+       "fin": 462.291
+      },
+      {
+       "mot": "une",
+       "debut": 462.285,
+       "fin": 462.52
+      },
+      {
+       "mot": "formalité",
+       "debut": 462.515,
+       "fin": 463.094
+      },
+      {
+       "mot": "dont",
+       "debut": 463.085,
+       "fin": 463.38
+      },
+      {
+       "mot": "l",
+       "debut": 463.375,
+       "fin": 463.839
+      },
+      {
+       "mot": "issue",
+       "debut": 463.375,
+       "fin": 463.839
+      },
+      {
+       "mot": "était",
+       "debut": 463.835,
+       "fin": 464.183
+      },
+      {
+       "mot": "certaine",
+       "debut": 464.175,
+       "fin": 464.757
+      }
+     ]
+    },
+    {
+     "texte": "Et ils avaient vécu de nombreuses années en Suisse, où résidait leur mère devenue suisse.",
+     "debut": 465.455,
+     "fin": 470.849,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 465.455,
+       "fin": 465.619
+      },
+      {
+       "mot": "ils",
+       "debut": 465.615,
+       "fin": 465.829
+      },
+      {
+       "mot": "avaient",
+       "debut": 465.825,
+       "fin": 466.249
+      },
+      {
+       "mot": "vécu",
+       "debut": 466.245,
+       "fin": 466.512
+      },
+      {
+       "mot": "de",
+       "debut": 466.505,
+       "fin": 466.669
+      },
+      {
+       "mot": "nombreuses",
+       "debut": 466.665,
+       "fin": 467.247
+      },
+      {
+       "mot": "années",
+       "debut": 467.245,
+       "fin": 467.615
+      },
+      {
+       "mot": "en",
+       "debut": 467.615,
+       "fin": 467.773
+      },
+      {
+       "mot": "suisse",
+       "debut": 467.765,
+       "fin": 468.193
+      },
+      {
+       "mot": "où",
+       "debut": 468.405,
+       "fin": 468.572
+      },
+      {
+       "mot": "résidaient",
+       "debut": 468.565,
+       "fin": 469.183
+      },
+      {
+       "mot": "leurs",
+       "debut": 469.175,
+       "fin": 469.516
+      },
+      {
+       "mot": "mères",
+       "debut": 469.515,
+       "fin": 469.849
+      },
+      {
+       "mot": "devenues",
+       "debut": 469.845,
+       "fin": 470.349
+      },
+      {
+       "mot": "suisses",
+       "debut": 470.345,
+       "fin": 470.849
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 35,
+   "debut": 472.395,
+   "fin": 487.633,
+   "phrases": [
+    {
+     "texte": "Surtout, leur détresse avait une cause immédiate : ils ne pouvaient ni être renvoyés effectivement, ni exercer légalement un emploi.",
+     "debut": 472.395,
+     "fin": 481.391,
+     "mots": [
+      {
+       "mot": "surtout",
+       "debut": 472.395,
+       "fin": 473.263
+      },
+      {
+       "mot": "leur",
+       "debut": 473.565,
+       "fin": 473.869
+      },
+      {
+       "mot": "détresse",
+       "debut": 473.865,
+       "fin": 474.406
+      },
+      {
+       "mot": "avait",
+       "debut": 474.405,
+       "fin": 474.763
+      },
+      {
+       "mot": "une",
+       "debut": 474.755,
+       "fin": 475.002
+      },
+      {
+       "mot": "cause",
+       "debut": 474.995,
+       "fin": 475.359
+      },
+      {
+       "mot": "immédiate",
+       "debut": 475.355,
+       "fin": 476.015
+      },
+      {
+       "mot": "il",
+       "debut": 476.385,
+       "fin": 476.582
+      },
+      {
+       "mot": "ne",
+       "debut": 476.575,
+       "fin": 476.777
+      },
+      {
+       "mot": "pouvait",
+       "debut": 476.775,
+       "fin": 477.297
+      },
+      {
+       "mot": "ni",
+       "debut": 477.295,
+       "fin": 477.492
+      },
+      {
+       "mot": "être",
+       "debut": 477.485,
+       "fin": 477.817
+      },
+      {
+       "mot": "envoyé",
+       "debut": 477.815,
+       "fin": 478.272
+      },
+      {
+       "mot": "effectivement",
+       "debut": 478.265,
+       "fin": 479.246
+      },
+      {
+       "mot": "ni",
+       "debut": 479.245,
+       "fin": 479.441
+      },
+      {
+       "mot": "exercer",
+       "debut": 479.435,
+       "fin": 479.961
+      },
+      {
+       "mot": "légalement",
+       "debut": 479.955,
+       "fin": 480.676
+      },
+      {
+       "mot": "un",
+       "debut": 480.675,
+       "fin": 480.871
+      },
+      {
+       "mot": "emploi",
+       "debut": 480.865,
+       "fin": 481.391
+      }
+     ]
+    },
+    {
+     "texte": "Demander de quoi survivre dans cette situation ne revenait pas à détourner l'aide sociale de sa finalité.",
+     "debut": 482.085,
+     "fin": 487.633,
+     "mots": [
+      {
+       "mot": "demander",
+       "debut": 482.085,
+       "fin": 482.556
+      },
+      {
+       "mot": "de",
+       "debut": 482.555,
+       "fin": 482.713
+      },
+      {
+       "mot": "quoi",
+       "debut": 482.705,
+       "fin": 482.975
+      },
+      {
+       "mot": "survivre",
+       "debut": 482.975,
+       "fin": 483.446
+      },
+      {
+       "mot": "dans",
+       "debut": 483.445,
+       "fin": 483.708
+      },
+      {
+       "mot": "cette",
+       "debut": 483.705,
+       "fin": 484.022
+      },
+      {
+       "mot": "situation",
+       "debut": 484.015,
+       "fin": 484.545
+      },
+      {
+       "mot": "ne",
+       "debut": 484.545,
+       "fin": 484.702
+      },
+      {
+       "mot": "revenait",
+       "debut": 484.695,
+       "fin": 485.173
+      },
+      {
+       "mot": "pas",
+       "debut": 485.165,
+       "fin": 485.382
+      },
+      {
+       "mot": "à",
+       "debut": 485.375,
+       "fin": 485.487
+      },
+      {
+       "mot": "détourner",
+       "debut": 485.485,
+       "fin": 486.01
+      },
+      {
+       "mot": "l",
+       "debut": 486.005,
+       "fin": 486.377
+      },
+      {
+       "mot": "aide",
+       "debut": 486.005,
+       "fin": 486.377
+      },
+      {
+       "mot": "sociale",
+       "debut": 486.375,
+       "fin": 486.796
+      },
+      {
+       "mot": "de",
+       "debut": 486.795,
+       "fin": 486.953
+      },
+      {
+       "mot": "sa",
+       "debut": 486.945,
+       "fin": 487.11
+      },
+      {
+       "mot": "finalité",
+       "debut": 487.105,
+       "fin": 487.633
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 36,
+   "debut": 488.585,
+   "fin": 501.465,
+   "phrases": [
+    {
+     "texte": "Le Tribunal fédéral relève encore un élément décisif : l'ancienne loi bernoise sur l'assistance interdisait de refuser le secours indispensable, même lorsque la personne avait gravement contribué à sa propre situation de besoin.",
+     "debut": 488.585,
+     "fin": 501.465,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 488.585,
+       "fin": 488.741
+      },
+      {
+       "mot": "tribunal",
+       "debut": 488.735,
+       "fin": 489.196
+      },
+      {
+       "mot": "fédéral",
+       "debut": 489.195,
+       "fin": 489.601
+      },
+      {
+       "mot": "relève",
+       "debut": 489.595,
+       "fin": 489.955
+      },
+      {
+       "mot": "encore",
+       "debut": 489.955,
+       "fin": 490.309
+      },
+      {
+       "mot": "un",
+       "debut": 490.305,
+       "fin": 490.461
+      },
+      {
+       "mot": "élément",
+       "debut": 490.455,
+       "fin": 490.866
+      },
+      {
+       "mot": "décisif",
+       "debut": 490.865,
+       "fin": 491.321
+      },
+      {
+       "mot": "l",
+       "debut": 491.815,
+       "fin": 492.431
+      },
+      {
+       "mot": "ancienne",
+       "debut": 491.815,
+       "fin": 492.431
+      },
+      {
+       "mot": "loi",
+       "debut": 492.425,
+       "fin": 492.652
+      },
+      {
+       "mot": "bernoise",
+       "debut": 492.645,
+       "fin": 493.151
+      },
+      {
+       "mot": "sur",
+       "debut": 493.145,
+       "fin": 493.373
+      },
+      {
+       "mot": "l",
+       "debut": 493.365,
+       "fin": 494.093
+      },
+      {
+       "mot": "assistance",
+       "debut": 493.365,
+       "fin": 494.093
+      },
+      {
+       "mot": "interdisait",
+       "debut": 494.085,
+       "fin": 494.759
+      },
+      {
+       "mot": "de",
+       "debut": 494.755,
+       "fin": 494.925
+      },
+      {
+       "mot": "refuser",
+       "debut": 494.925,
+       "fin": 495.368
+      },
+      {
+       "mot": "le",
+       "debut": 495.365,
+       "fin": 495.534
+      },
+      {
+       "mot": "secours",
+       "debut": 495.525,
+       "fin": 495.978
+      },
+      {
+       "mot": "indispensable",
+       "debut": 495.975,
+       "fin": 496.809
+      },
+      {
+       "mot": "même",
+       "debut": 496.805,
+       "fin": 497.086
+      },
+      {
+       "mot": "lorsque",
+       "debut": 497.085,
+       "fin": 497.53
+      },
+      {
+       "mot": "la",
+       "debut": 497.525,
+       "fin": 497.696
+      },
+      {
+       "mot": "personne",
+       "debut": 497.695,
+       "fin": 498.195
+      },
+      {
+       "mot": "avait",
+       "debut": 498.195,
+       "fin": 498.527
+      },
+      {
+       "mot": "gravement",
+       "debut": 498.525,
+       "fin": 499.082
+      },
+      {
+       "mot": "contribué",
+       "debut": 499.075,
+       "fin": 499.636
+      },
+      {
+       "mot": "à",
+       "debut": 499.635,
+       "fin": 499.747
+      },
+      {
+       "mot": "sa",
+       "debut": 499.745,
+       "fin": 499.913
+      },
+      {
+       "mot": "propre",
+       "debut": 499.905,
+       "fin": 500.301
+      },
+      {
+       "mot": "situation",
+       "debut": 500.295,
+       "fin": 500.855
+      },
+      {
+       "mot": "de",
+       "debut": 500.855,
+       "fin": 501.022
+      },
+      {
+       "mot": "besoin",
+       "debut": 501.015,
+       "fin": 501.465
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 37,
+   "debut": 503.015,
+   "fin": 517.285,
+   "phrases": [
+    {
+     "texte": "Autrement dit, une situation de détresse éventuellement imputable à l'intéressé n'est pas automatiquement un abus de droit.",
+     "debut": 503.015,
+     "fin": 509.751,
+     "mots": [
+      {
+       "mot": "autrement",
+       "debut": 503.015,
+       "fin": 503.572
+      },
+      {
+       "mot": "dit",
+       "debut": 503.565,
+       "fin": 503.959
+      },
+      {
+       "mot": "une",
+       "debut": 504.135,
+       "fin": 504.343
+      },
+      {
+       "mot": "situation",
+       "debut": 504.335,
+       "fin": 504.853
+      },
+      {
+       "mot": "de",
+       "debut": 504.845,
+       "fin": 505.006
+      },
+      {
+       "mot": "détresse",
+       "debut": 505.005,
+       "fin": 505.465
+      },
+      {
+       "mot": "éventuellement",
+       "debut": 505.465,
+       "fin": 506.231
+      },
+      {
+       "mot": "imputable",
+       "debut": 506.225,
+       "fin": 506.741
+      },
+      {
+       "mot": "à",
+       "debut": 506.735,
+       "fin": 506.843
+      },
+      {
+       "mot": "l",
+       "debut": 506.835,
+       "fin": 507.506
+      },
+      {
+       "mot": "intéresser",
+       "debut": 506.835,
+       "fin": 507.506
+      },
+      {
+       "mot": "n",
+       "debut": 507.505,
+       "fin": 507.812
+      },
+      {
+       "mot": "est",
+       "debut": 507.505,
+       "fin": 507.812
+      },
+      {
+       "mot": "pas",
+       "debut": 507.805,
+       "fin": 508.016
+      },
+      {
+       "mot": "automatiquement",
+       "debut": 508.015,
+       "fin": 508.833
+      },
+      {
+       "mot": "un",
+       "debut": 508.825,
+       "fin": 508.986
+      },
+      {
+       "mot": "abus",
+       "debut": 508.985,
+       "fin": 509.241
+      },
+      {
+       "mot": "de",
+       "debut": 509.235,
+       "fin": 509.394
+      },
+      {
+       "mot": "droit",
+       "debut": 509.385,
+       "fin": 509.751
+      }
+     ]
+    },
+    {
+     "texte": "Le besoin doit être apprécié pour ce qu'il est.",
+     "debut": 510.445,
+     "fin": 512.665,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 510.445,
+       "fin": 510.6
+      },
+      {
+       "mot": "besoin",
+       "debut": 510.595,
+       "fin": 510.961
+      },
+      {
+       "mot": "doit",
+       "debut": 510.955,
+       "fin": 511.219
+      },
+      {
+       "mot": "être",
+       "debut": 511.215,
+       "fin": 511.478
+      },
+      {
+       "mot": "apprécié",
+       "debut": 511.475,
+       "fin": 511.942
+      },
+      {
+       "mot": "pour",
+       "debut": 511.935,
+       "fin": 512.2
+      },
+      {
+       "mot": "ce",
+       "debut": 512.195,
+       "fin": 512.355
+      },
+      {
+       "mot": "qu",
+       "debut": 512.355,
+       "fin": 512.665
+      },
+      {
+       "mot": "il",
+       "debut": 512.355,
+       "fin": 512.665
+      }
+     ]
+    },
+    {
+     "texte": "Il n'y a abus que si le comportement vise uniquement à obtenir l'aide.",
+     "debut": 513.365,
+     "fin": 517.285,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 513.365,
+       "fin": 513.534
+      },
+      {
+       "mot": "n",
+       "debut": 513.525,
+       "fin": 513.755
+      },
+      {
+       "mot": "y",
+       "debut": 513.525,
+       "fin": 513.755
+      },
+      {
+       "mot": "a",
+       "debut": 513.755,
+       "fin": 513.865
+      },
+      {
+       "mot": "abus",
+       "debut": 513.865,
+       "fin": 514.141
+      },
+      {
+       "mot": "que",
+       "debut": 514.135,
+       "fin": 514.362
+      },
+      {
+       "mot": "si",
+       "debut": 514.355,
+       "fin": 514.527
+      },
+      {
+       "mot": "le",
+       "debut": 514.525,
+       "fin": 514.693
+      },
+      {
+       "mot": "comportement",
+       "debut": 514.685,
+       "fin": 515.41
+      },
+      {
+       "mot": "vise",
+       "debut": 515.405,
+       "fin": 515.686
+      },
+      {
+       "mot": "uniquement",
+       "debut": 515.685,
+       "fin": 516.292
+      },
+      {
+       "mot": "à",
+       "debut": 516.285,
+       "fin": 516.403
+      },
+      {
+       "mot": "obtenir",
+       "debut": 516.395,
+       "fin": 516.844
+      },
+      {
+       "mot": "l",
+       "debut": 516.835,
+       "fin": 517.285
+      },
+      {
+       "mot": "aide",
+       "debut": 516.835,
+       "fin": 517.285
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 38,
+   "debut": 518.305,
+   "fin": 533.333,
+   "phrases": [
+    {
+     "texte": "Le Tribunal fédéral ne retient donc aucun abus manifeste.",
+     "debut": 518.305,
+     "fin": 521.165,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 518.305,
+       "fin": 518.453
+      },
+      {
+       "mot": "tribunal",
+       "debut": 518.445,
+       "fin": 518.897
+      },
+      {
+       "mot": "fédéral",
+       "debut": 518.895,
+       "fin": 519.291
+      },
+      {
+       "mot": "ne",
+       "debut": 519.285,
+       "fin": 519.439
+      },
+      {
+       "mot": "retient",
+       "debut": 519.435,
+       "fin": 519.834
+      },
+      {
+       "mot": "donc",
+       "debut": 519.825,
+       "fin": 520.08
+      },
+      {
+       "mot": "aucun",
+       "debut": 520.075,
+       "fin": 520.376
+      },
+      {
+       "mot": "abus",
+       "debut": 520.375,
+       "fin": 520.623
+      },
+      {
+       "mot": "manifeste",
+       "debut": 520.615,
+       "fin": 521.165
+      }
+     ]
+    },
+    {
+     "texte": "Il admet le recours et annule la décision du gouvernement bernois :",
+     "debut": 522.035,
+     "fin": 525.541,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 522.035,
+       "fin": 522.198
+      },
+      {
+       "mot": "admet",
+       "debut": 522.195,
+       "fin": 522.511
+      },
+      {
+       "mot": "le",
+       "debut": 522.505,
+       "fin": 522.668
+      },
+      {
+       "mot": "recours",
+       "debut": 522.665,
+       "fin": 523.086
+      },
+      {
+       "mot": "et",
+       "debut": 523.085,
+       "fin": 523.242
+      },
+      {
+       "mot": "annule",
+       "debut": 523.235,
+       "fin": 523.608
+      },
+      {
+       "mot": "la",
+       "debut": 523.605,
+       "fin": 523.765
+      },
+      {
+       "mot": "décision",
+       "debut": 523.765,
+       "fin": 524.235
+      },
+      {
+       "mot": "du",
+       "debut": 524.235,
+       "fin": 524.392
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 524.385,
+       "fin": 525.071
+      },
+      {
+       "mot": "bernois",
+       "debut": 525.065,
+       "fin": 525.541
+      }
+     ]
+    },
+    {
+     "texte": "priver les trois frères de toute aide indispensable viole le droit constitutionnel à des conditions minimales d'existence.",
+     "debut": 526.535,
+     "fin": 533.333,
+     "mots": [
+      {
+       "mot": "priver",
+       "debut": 526.535,
+       "fin": 526.924
+      },
+      {
+       "mot": "les",
+       "debut": 526.915,
+       "fin": 527.145
+      },
+      {
+       "mot": "trois",
+       "debut": 527.145,
+       "fin": 527.476
+      },
+      {
+       "mot": "frères",
+       "debut": 527.475,
+       "fin": 527.863
+      },
+      {
+       "mot": "de",
+       "debut": 527.855,
+       "fin": 528.029
+      },
+      {
+       "mot": "toute",
+       "debut": 528.025,
+       "fin": 528.36
+      },
+      {
+       "mot": "aide",
+       "debut": 528.355,
+       "fin": 528.637
+      },
+      {
+       "mot": "indispensable",
+       "debut": 528.635,
+       "fin": 529.41
+      },
+      {
+       "mot": "viole",
+       "debut": 529.405,
+       "fin": 529.742
+      },
+      {
+       "mot": "le",
+       "debut": 529.735,
+       "fin": 529.907
+      },
+      {
+       "mot": "droit",
+       "debut": 529.905,
+       "fin": 530.239
+      },
+      {
+       "mot": "constitutionnel",
+       "debut": 530.235,
+       "fin": 531.123
+      },
+      {
+       "mot": "à",
+       "debut": 531.115,
+       "fin": 531.233
+      },
+      {
+       "mot": "des",
+       "debut": 531.225,
+       "fin": 531.454
+      },
+      {
+       "mot": "conditions",
+       "debut": 531.445,
+       "fin": 532.062
+      },
+      {
+       "mot": "minimales",
+       "debut": 532.055,
+       "fin": 532.615
+      },
+      {
+       "mot": "d",
+       "debut": 532.615,
+       "fin": 533.333
+      },
+      {
+       "mot": "existence",
+       "debut": 532.615,
+       "fin": 533.333
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 39,
+   "debut": 534.595,
+   "fin": 548.986,
+   "phrases": [
+    {
+     "texte": "Il faut être précis :",
+     "debut": 534.595,
+     "fin": 535.857,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 534.595,
+       "fin": 534.777
+      },
+      {
+       "mot": "faut",
+       "debut": 534.775,
+       "fin": 535.077
+      },
+      {
+       "mot": "être",
+       "debut": 535.075,
+       "fin": 535.377
+      },
+      {
+       "mot": "précis",
+       "debut": 535.375,
+       "fin": 535.857
+      }
+     ]
+    },
+    {
+     "texte": "cet arrêt ne leur reconnaît ni un permis de séjour, ni un droit de travailler, ni un revenu déterminé.",
+     "debut": 536.875,
+     "fin": 543.193,
+     "mots": [
+      {
+       "mot": "cet",
+       "debut": 536.875,
+       "fin": 537.127
+      },
+      {
+       "mot": "arrêt",
+       "debut": 537.125,
+       "fin": 537.502
+      },
+      {
+       "mot": "ne",
+       "debut": 537.495,
+       "fin": 537.69
+      },
+      {
+       "mot": "le",
+       "debut": 537.685,
+       "fin": 537.878
+      },
+      {
+       "mot": "reconnaît",
+       "debut": 537.875,
+       "fin": 538.503
+      },
+      {
+       "mot": "ni",
+       "debut": 538.495,
+       "fin": 538.691
+      },
+      {
+       "mot": "un",
+       "debut": 538.685,
+       "fin": 538.878
+      },
+      {
+       "mot": "permis",
+       "debut": 538.875,
+       "fin": 539.316
+      },
+      {
+       "mot": "de",
+       "debut": 539.315,
+       "fin": 539.503
+      },
+      {
+       "mot": "séjour",
+       "debut": 539.495,
+       "fin": 540.004
+      },
+      {
+       "mot": "ni",
+       "debut": 539.995,
+       "fin": 540.191
+      },
+      {
+       "mot": "un",
+       "debut": 540.185,
+       "fin": 540.379
+      },
+      {
+       "mot": "droit",
+       "debut": 540.375,
+       "fin": 540.754
+      },
+      {
+       "mot": "de",
+       "debut": 540.745,
+       "fin": 540.942
+      },
+      {
+       "mot": "travailler",
+       "debut": 540.935,
+       "fin": 541.692
+      },
+      {
+       "mot": "ni",
+       "debut": 541.685,
+       "fin": 541.88
+      },
+      {
+       "mot": "un",
+       "debut": 541.875,
+       "fin": 542.067
+      },
+      {
+       "mot": "revenu",
+       "debut": 542.065,
+       "fin": 542.505
+      },
+      {
+       "mot": "déterminé",
+       "debut": 542.505,
+       "fin": 543.193
+      }
+     ]
+    },
+    {
+     "texte": "Il tranche une question plus fondamentale : pouvaient-ils être privés de toute assistance nécessaire ?",
+     "debut": 543.885,
+     "fin": 548.986,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 543.885,
+       "fin": 544.032
+      },
+      {
+       "mot": "tronche",
+       "debut": 544.025,
+       "fin": 544.404
+      },
+      {
+       "mot": "une",
+       "debut": 544.395,
+       "fin": 544.589
+      },
+      {
+       "mot": "question",
+       "debut": 544.585,
+       "fin": 545.007
+      },
+      {
+       "mot": "plus",
+       "debut": 545.005,
+       "fin": 545.239
+      },
+      {
+       "mot": "fondamentale",
+       "debut": 545.235,
+       "fin": 545.889
+      },
+      {
+       "mot": "pouvait",
+       "debut": 546.255,
+       "fin": 546.827
+      },
+      {
+       "mot": "il",
+       "debut": 546.255,
+       "fin": 546.827
+      },
+      {
+       "mot": "être",
+       "debut": 546.825,
+       "fin": 547.084
+      },
+      {
+       "mot": "privé",
+       "debut": 547.075,
+       "fin": 547.392
+      },
+      {
+       "mot": "de",
+       "debut": 547.385,
+       "fin": 547.546
+      },
+      {
+       "mot": "toute",
+       "debut": 547.545,
+       "fin": 547.855
+      },
+      {
+       "mot": "assistance",
+       "debut": 547.855,
+       "fin": 548.421
+      },
+      {
+       "mot": "nécessaire",
+       "debut": 548.415,
+       "fin": 548.986
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 40,
+   "debut": 550.535,
+   "fin": 564.611,
+   "phrases": [
+    {
+     "texte": "Quatre ans plus tard, en mille neuf cent nonante-neuf, le peuple et les cantons acceptent une nouvelle Constitution fédérale.",
+     "debut": 550.535,
+     "fin": 556.667,
+     "mots": [
+      {
+       "mot": "quatre",
+       "debut": 550.535,
+       "fin": 551.131
+      },
+      {
+       "mot": "ans",
+       "debut": 551.125,
+       "fin": 551.467
+      },
+      {
+       "mot": "plus",
+       "debut": 551.465,
+       "fin": 551.887
+      },
+      {
+       "mot": "tard",
+       "debut": 551.885,
+       "fin": 552.391
+      },
+      {
+       "mot": "en",
+       "debut": 552.385,
+       "fin": 552.643
+      },
+      {
+       "mot": "mille",
+       "debut": 552.635,
+       "fin": 553.147
+      },
+      {
+       "mot": "neuf",
+       "debut": 552.635,
+       "fin": 553.147
+      },
+      {
+       "mot": "cent",
+       "debut": 552.635,
+       "fin": 553.147
+      },
+      {
+       "mot": "nonante",
+       "debut": 552.635,
+       "fin": 553.147
+      },
+      {
+       "mot": "neuf",
+       "debut": 552.635,
+       "fin": 553.147
+      },
+      {
+       "mot": "le",
+       "debut": 553.225,
+       "fin": 553.407
+      },
+      {
+       "mot": "peuple",
+       "debut": 553.405,
+       "fin": 553.742
+      },
+      {
+       "mot": "et",
+       "debut": 553.735,
+       "fin": 553.886
+      },
+      {
+       "mot": "les",
+       "debut": 553.885,
+       "fin": 554.078
+      },
+      {
+       "mot": "cantons",
+       "debut": 554.075,
+       "fin": 554.462
+      },
+      {
+       "mot": "acceptent",
+       "debut": 554.455,
+       "fin": 554.941
+      },
+      {
+       "mot": "une",
+       "debut": 554.935,
+       "fin": 555.133
+      },
+      {
+       "mot": "nouvelle",
+       "debut": 555.125,
+       "fin": 555.564
+      },
+      {
+       "mot": "constitution",
+       "debut": 555.555,
+       "fin": 556.188
+      },
+      {
+       "mot": "fédérale",
+       "debut": 556.185,
+       "fin": 556.667
+      }
+     ]
+    },
+    {
+     "texte": "Le droit dégagé par le Tribunal fédéral y trouve désormais une place explicite, à l'article douze, entré en vigueur en deux mille.",
+     "debut": 557.365,
+     "fin": 564.611,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 557.365,
+       "fin": 557.545
+      },
+      {
+       "mot": "droit",
+       "debut": 557.545,
+       "fin": 557.901
+      },
+      {
+       "mot": "dégagé",
+       "debut": 557.895,
+       "fin": 558.317
+      },
+      {
+       "mot": "par",
+       "debut": 558.315,
+       "fin": 558.555
+      },
+      {
+       "mot": "le",
+       "debut": 558.555,
+       "fin": 558.733
+      },
+      {
+       "mot": "tribunal",
+       "debut": 558.725,
+       "fin": 559.267
+      },
+      {
+       "mot": "fédéral",
+       "debut": 559.265,
+       "fin": 559.742
+      },
+      {
+       "mot": "y",
+       "debut": 559.735,
+       "fin": 559.861
+      },
+      {
+       "mot": "trouve",
+       "debut": 559.855,
+       "fin": 560.276
+      },
+      {
+       "mot": "désormais",
+       "debut": 560.275,
+       "fin": 560.87
+      },
+      {
+       "mot": "une",
+       "debut": 560.865,
+       "fin": 561.108
+      },
+      {
+       "mot": "place",
+       "debut": 561.105,
+       "fin": 561.464
+      },
+      {
+       "mot": "explicite",
+       "debut": 561.455,
+       "fin": 562.058
+      },
+      {
+       "mot": "à",
+       "debut": 562.055,
+       "fin": 562.177
+      },
+      {
+       "mot": "l",
+       "debut": 562.175,
+       "fin": 562.77
+      },
+      {
+       "mot": "article",
+       "debut": 562.175,
+       "fin": 562.77
+      },
+      {
+       "mot": "douze",
+       "debut": 562.765,
+       "fin": 563.008
+      },
+      {
+       "mot": "entrée",
+       "debut": 563.005,
+       "fin": 563.423
+      },
+      {
+       "mot": "en",
+       "debut": 563.415,
+       "fin": 563.602
+      },
+      {
+       "mot": "vigueur",
+       "debut": 563.595,
+       "fin": 564.077
+      },
+      {
+       "mot": "en",
+       "debut": 564.075,
+       "fin": 564.255
+      },
+      {
+       "mot": "deux",
+       "debut": 564.255,
+       "fin": 564.611
+      },
+      {
+       "mot": "mille",
+       "debut": 564.255,
+       "fin": 564.611
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 41,
+   "debut": 565.555,
+   "fin": 576.835,
+   "phrases": [
+    {
+     "texte": "Cet article garantit à quiconque se trouve dans une situation de détresse, sans pouvoir subvenir à son entretien, l'aide et les moyens indispensables pour vivre conformément à la dignité humaine.",
+     "debut": 565.555,
+     "fin": 576.835,
+     "mots": [
+      {
+       "mot": "cet",
+       "debut": 565.555,
+       "fin": 565.789
+      },
+      {
+       "mot": "article",
+       "debut": 565.785,
+       "fin": 566.249
+      },
+      {
+       "mot": "garantit",
+       "debut": 566.245,
+       "fin": 566.767
+      },
+      {
+       "mot": "à",
+       "debut": 566.765,
+       "fin": 566.882
+      },
+      {
+       "mot": "quiconque",
+       "debut": 566.875,
+       "fin": 567.458
+      },
+      {
+       "mot": "se",
+       "debut": 567.455,
+       "fin": 567.63
+      },
+      {
+       "mot": "trouve",
+       "debut": 567.625,
+       "fin": 568.033
+      },
+      {
+       "mot": "dans",
+       "debut": 568.025,
+       "fin": 568.32
+      },
+      {
+       "mot": "une",
+       "debut": 568.315,
+       "fin": 568.551
+      },
+      {
+       "mot": "situation",
+       "debut": 568.545,
+       "fin": 569.126
+      },
+      {
+       "mot": "de",
+       "debut": 569.125,
+       "fin": 569.298
+      },
+      {
+       "mot": "détresse",
+       "debut": 569.295,
+       "fin": 569.874
+      },
+      {
+       "mot": "sans",
+       "debut": 569.865,
+       "fin": 570.161
+      },
+      {
+       "mot": "pouvoir",
+       "debut": 570.155,
+       "fin": 570.622
+      },
+      {
+       "mot": "subvenir",
+       "debut": 570.615,
+       "fin": 571.139
+      },
+      {
+       "mot": "à",
+       "debut": 571.135,
+       "fin": 571.255
+      },
+      {
+       "mot": "son",
+       "debut": 571.255,
+       "fin": 571.485
+      },
+      {
+       "mot": "entretien",
+       "debut": 571.485,
+       "fin": 572.117
+      },
+      {
+       "mot": "l",
+       "debut": 572.115,
+       "fin": 572.52
+      },
+      {
+       "mot": "aide",
+       "debut": 572.115,
+       "fin": 572.52
+      },
+      {
+       "mot": "et",
+       "debut": 572.515,
+       "fin": 572.693
+      },
+      {
+       "mot": "les",
+       "debut": 572.685,
+       "fin": 572.923
+      },
+      {
+       "mot": "moyens",
+       "debut": 572.915,
+       "fin": 573.326
+      },
+      {
+       "mot": "indispensables",
+       "debut": 573.325,
+       "fin": 574.189
+      },
+      {
+       "mot": "pour",
+       "debut": 574.185,
+       "fin": 574.476
+      },
+      {
+       "mot": "vivre",
+       "debut": 574.475,
+       "fin": 574.821
+      },
+      {
+       "mot": "conformément",
+       "debut": 574.815,
+       "fin": 575.569
+      },
+      {
+       "mot": "à",
+       "debut": 575.565,
+       "fin": 575.684
+      },
+      {
+       "mot": "la",
+       "debut": 575.675,
+       "fin": 575.857
+      },
+      {
+       "mot": "dignité",
+       "debut": 575.855,
+       "fin": 576.317
+      },
+      {
+       "mot": "humaine",
+       "debut": 576.315,
+       "fin": 576.835
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 42,
+   "debut": 577.785,
+   "fin": 590.757,
+   "phrases": [
+    {
+     "texte": "Attention cependant : l'article douze ne se confond pas avec l'ensemble de l'aide sociale cantonale.",
+     "debut": 577.785,
+     "fin": 583.109,
+     "mots": [
+      {
+       "mot": "attention",
+       "debut": 577.785,
+       "fin": 578.339
+      },
+      {
+       "mot": "cependant",
+       "debut": 578.335,
+       "fin": 578.949
+      },
+      {
+       "mot": "l",
+       "debut": 579.315,
+       "fin": 579.826
+      },
+      {
+       "mot": "article",
+       "debut": 579.315,
+       "fin": 579.826
+      },
+      {
+       "mot": "douze",
+       "debut": 579.825,
+       "fin": 579.978
+      },
+      {
+       "mot": "ne",
+       "debut": 579.975,
+       "fin": 580.129
+      },
+      {
+       "mot": "se",
+       "debut": 580.125,
+       "fin": 580.281
+      },
+      {
+       "mot": "confond",
+       "debut": 580.275,
+       "fin": 580.685
+      },
+      {
+       "mot": "pas",
+       "debut": 580.685,
+       "fin": 580.887
+      },
+      {
+       "mot": "avec",
+       "debut": 580.885,
+       "fin": 581.139
+      },
+      {
+       "mot": "l",
+       "debut": 581.135,
+       "fin": 581.695
+      },
+      {
+       "mot": "ensemble",
+       "debut": 581.135,
+       "fin": 581.695
+      },
+      {
+       "mot": "de",
+       "debut": 581.695,
+       "fin": 581.846
+      },
+      {
+       "mot": "l",
+       "debut": 581.845,
+       "fin": 582.2
+      },
+      {
+       "mot": "aide",
+       "debut": 581.845,
+       "fin": 582.2
+      },
+      {
+       "mot": "sociale",
+       "debut": 582.195,
+       "fin": 582.604
+      },
+      {
+       "mot": "cantonale",
+       "debut": 582.595,
+       "fin": 583.109
+      }
+     ]
+    },
+    {
+     "texte": "Il fixe un noyau de protection constitutionnelle, tandis que les autres prestations et leurs conditions relèvent des lois applicables.",
+     "debut": 583.605,
+     "fin": 590.757,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 583.605,
+       "fin": 583.769
+      },
+      {
+       "mot": "fixe",
+       "debut": 583.765,
+       "fin": 584.036
+      },
+      {
+       "mot": "un",
+       "debut": 584.035,
+       "fin": 584.196
+      },
+      {
+       "mot": "noyau",
+       "debut": 584.195,
+       "fin": 584.516
+      },
+      {
+       "mot": "de",
+       "debut": 584.515,
+       "fin": 584.676
+      },
+      {
+       "mot": "protection",
+       "debut": 584.675,
+       "fin": 585.263
+      },
+      {
+       "mot": "constitutionnelle",
+       "debut": 585.255,
+       "fin": 586.223
+      },
+      {
+       "mot": "tandis",
+       "debut": 586.215,
+       "fin": 586.596
+      },
+      {
+       "mot": "que",
+       "debut": 586.595,
+       "fin": 586.81
+      },
+      {
+       "mot": "les",
+       "debut": 586.805,
+       "fin": 587.023
+      },
+      {
+       "mot": "autres",
+       "debut": 587.015,
+       "fin": 587.396
+      },
+      {
+       "mot": "prestations",
+       "debut": 587.395,
+       "fin": 588.036
+      },
+      {
+       "mot": "et",
+       "debut": 588.035,
+       "fin": 588.197
+      },
+      {
+       "mot": "leurs",
+       "debut": 588.195,
+       "fin": 588.517
+      },
+      {
+       "mot": "conditions",
+       "debut": 588.515,
+       "fin": 589.103
+      },
+      {
+       "mot": "relèvent",
+       "debut": 589.095,
+       "fin": 589.583
+      },
+      {
+       "mot": "des",
+       "debut": 589.575,
+       "fin": 589.797
+      },
+      {
+       "mot": "lois",
+       "debut": 589.795,
+       "fin": 590.064
+      },
+      {
+       "mot": "applicables",
+       "debut": 590.055,
+       "fin": 590.757
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 43,
+   "debut": 592.315,
+   "fin": 608.543,
+   "phrases": [
+    {
+     "texte": "Cet arrêt enseigne donc deux choses.",
+     "debut": 592.315,
+     "fin": 594.223,
+     "mots": [
+      {
+       "mot": "cet",
+       "debut": 592.315,
+       "fin": 592.528
+      },
+      {
+       "mot": "arrêt",
+       "debut": 592.525,
+       "fin": 592.837
+      },
+      {
+       "mot": "enseigne",
+       "debut": 592.835,
+       "fin": 593.299
+      },
+      {
+       "mot": "donc",
+       "debut": 593.295,
+       "fin": 593.555
+      },
+      {
+       "mot": "deux",
+       "debut": 593.555,
+       "fin": 593.812
+      },
+      {
+       "mot": "choses",
+       "debut": 593.805,
+       "fin": 594.223
+      }
+     ]
+    },
+    {
+     "texte": "D'abord, un droit fondamental peut être reconnu par la jurisprudence avant d'être inscrit dans la Constitution.",
+     "debut": 594.925,
+     "fin": 601.695,
+     "mots": [
+      {
+       "mot": "d",
+       "debut": 594.925,
+       "fin": 595.711
+      },
+      {
+       "mot": "abord",
+       "debut": 594.925,
+       "fin": 595.711
+      },
+      {
+       "mot": "un",
+       "debut": 595.795,
+       "fin": 595.961
+      },
+      {
+       "mot": "droit",
+       "debut": 595.955,
+       "fin": 596.293
+      },
+      {
+       "mot": "fondamental",
+       "debut": 596.285,
+       "fin": 596.956
+      },
+      {
+       "mot": "peut",
+       "debut": 596.955,
+       "fin": 597.232
+      },
+      {
+       "mot": "être",
+       "debut": 597.225,
+       "fin": 597.509
+      },
+      {
+       "mot": "reconnu",
+       "debut": 597.505,
+       "fin": 597.951
+      },
+      {
+       "mot": "par",
+       "debut": 597.945,
+       "fin": 598.172
+      },
+      {
+       "mot": "la",
+       "debut": 598.165,
+       "fin": 598.338
+      },
+      {
+       "mot": "jurisprudence",
+       "debut": 598.335,
+       "fin": 599.167
+      },
+      {
+       "mot": "avant",
+       "debut": 599.505,
+       "fin": 599.812
+      },
+      {
+       "mot": "d",
+       "debut": 599.805,
+       "fin": 600.168
+      },
+      {
+       "mot": "être",
+       "debut": 599.805,
+       "fin": 600.168
+      },
+      {
+       "mot": "inscrit",
+       "debut": 600.165,
+       "fin": 600.576
+      },
+      {
+       "mot": "dans",
+       "debut": 600.575,
+       "fin": 600.83
+      },
+      {
+       "mot": "la",
+       "debut": 600.825,
+       "fin": 600.983
+      },
+      {
+       "mot": "constitution",
+       "debut": 600.975,
+       "fin": 601.695
+      }
+     ]
+    },
+    {
+     "texte": "Ensuite, les besoins indispensables à la dignité humaine ne dépendent pas de la nationalité.",
+     "debut": 602.925,
+     "fin": 608.543,
+     "mots": [
+      {
+       "mot": "ensuite",
+       "debut": 602.925,
+       "fin": 603.474
+      },
+      {
+       "mot": "les",
+       "debut": 603.465,
+       "fin": 603.715
+      },
+      {
+       "mot": "besoins",
+       "debut": 603.715,
+       "fin": 604.198
+      },
+      {
+       "mot": "indispensables",
+       "debut": 604.195,
+       "fin": 605.103
+      },
+      {
+       "mot": "à",
+       "debut": 605.095,
+       "fin": 605.224
+      },
+      {
+       "mot": "la",
+       "debut": 605.215,
+       "fin": 605.405
+      },
+      {
+       "mot": "dignité",
+       "debut": 605.405,
+       "fin": 605.888
+      },
+      {
+       "mot": "humaine",
+       "debut": 605.885,
+       "fin": 606.371
+      },
+      {
+       "mot": "ne",
+       "debut": 606.365,
+       "fin": 606.552
+      },
+      {
+       "mot": "dépendent",
+       "debut": 606.545,
+       "fin": 607.155
+      },
+      {
+       "mot": "pas",
+       "debut": 607.155,
+       "fin": 607.396
+      },
+      {
+       "mot": "de",
+       "debut": 607.395,
+       "fin": 607.577
+      },
+      {
+       "mot": "la",
+       "debut": 607.575,
+       "fin": 607.759
+      },
+      {
+       "mot": "nationalité",
+       "debut": 607.755,
+       "fin": 608.543
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 44,
+   "debut": 609.705,
+   "fin": 621.437,
+   "phrases": [
+    {
+     "texte": "À votre avis, quelle différence juridique faut-il faire entre une personne qui provoque sa propre situation de besoin et une personne qui abuse réellement du droit à l'assistance ?",
+     "debut": 609.705,
+     "fin": 619.379,
+     "mots": [
+      {
+       "mot": "a",
+       "debut": 609.705,
+       "fin": 609.819
+      },
+      {
+       "mot": "votre",
+       "debut": 609.815,
+       "fin": 610.138
+      },
+      {
+       "mot": "avis",
+       "debut": 610.135,
+       "fin": 610.457
+      },
+      {
+       "mot": "quelles",
+       "debut": 610.455,
+       "fin": 610.881
+      },
+      {
+       "mot": "différences",
+       "debut": 610.875,
+       "fin": 611.519
+      },
+      {
+       "mot": "juridiques",
+       "debut": 611.515,
+       "fin": 612.103
+      },
+      {
+       "mot": "faut",
+       "debut": 612.095,
+       "fin": 612.528
+      },
+      {
+       "mot": "il",
+       "debut": 612.095,
+       "fin": 612.528
+      },
+      {
+       "mot": "faire",
+       "debut": 612.525,
+       "fin": 612.846
+      },
+      {
+       "mot": "entre",
+       "debut": 612.845,
+       "fin": 613.165
+      },
+      {
+       "mot": "une",
+       "debut": 613.165,
+       "fin": 613.378
+      },
+      {
+       "mot": "personne",
+       "debut": 613.375,
+       "fin": 613.855
+      },
+      {
+       "mot": "qui",
+       "debut": 613.855,
+       "fin": 614.068
+      },
+      {
+       "mot": "provoque",
+       "debut": 614.065,
+       "fin": 614.546
+      },
+      {
+       "mot": "sa",
+       "debut": 614.545,
+       "fin": 614.705
+      },
+      {
+       "mot": "propre",
+       "debut": 614.705,
+       "fin": 615.077
+      },
+      {
+       "mot": "situation",
+       "debut": 615.075,
+       "fin": 615.608
+      },
+      {
+       "mot": "de",
+       "debut": 615.605,
+       "fin": 615.767
+      },
+      {
+       "mot": "besoin",
+       "debut": 615.765,
+       "fin": 616.139
+      },
+      {
+       "mot": "et",
+       "debut": 616.135,
+       "fin": 616.298
+      },
+      {
+       "mot": "une",
+       "debut": 616.295,
+       "fin": 616.511
+      },
+      {
+       "mot": "personne",
+       "debut": 616.505,
+       "fin": 616.989
+      },
+      {
+       "mot": "qui",
+       "debut": 616.985,
+       "fin": 617.201
+      },
+      {
+       "mot": "abuse",
+       "debut": 617.195,
+       "fin": 617.52
+      },
+      {
+       "mot": "réellement",
+       "debut": 617.515,
+       "fin": 618.104
+      },
+      {
+       "mot": "du",
+       "debut": 618.095,
+       "fin": 618.264
+      },
+      {
+       "mot": "droit",
+       "debut": 618.255,
+       "fin": 618.582
+      },
+      {
+       "mot": "à",
+       "debut": 618.575,
+       "fin": 618.688
+      },
+      {
+       "mot": "l",
+       "debut": 618.685,
+       "fin": 619.379
+      },
+      {
+       "mot": "assistance",
+       "debut": 618.685,
+       "fin": 619.379
+      }
+     ]
+    },
+    {
+     "texte": "Je vous lis en commentaire.",
+     "debut": 620.145,
+     "fin": 621.437,
+     "mots": [
+      {
+       "mot": "je",
+       "debut": 620.145,
+       "fin": 620.283
+      },
+      {
+       "mot": "vous",
+       "debut": 620.275,
+       "fin": 620.514
+      },
+      {
+       "mot": "lis",
+       "debut": 620.505,
+       "fin": 620.699
+      },
+      {
+       "mot": "en",
+       "debut": 620.695,
+       "fin": 620.837
+      },
+      {
+       "mot": "commentaire",
+       "debut": 620.835,
+       "fin": 621.437
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 45,
+   "debut": 622.575,
+   "fin": 634.113,
+   "phrases": [
+    {
+     "texte": "Vous retrouverez l'ATF cent vingt et un, un, trois cent soixante-sept, les considérants essentiels et l'article douze de la Constitution fédérale dans la description.",
+     "debut": 622.575,
+     "fin": 631.745,
+     "mots": [
+      {
+       "mot": "vous",
+       "debut": 622.575,
+       "fin": 622.913
+      },
+      {
+       "mot": "retrouverez",
+       "debut": 622.905,
+       "fin": 623.71
+      },
+      {
+       "mot": "la",
+       "debut": 623.705,
+       "fin": 623.909
+      },
+      {
+       "mot": "tf",
+       "debut": 623.905,
+       "fin": 624.108
+      },
+      {
+       "mot": "cent",
+       "debut": 624.105,
+       "fin": 624.44
+      },
+      {
+       "mot": "vingt",
+       "debut": 624.105,
+       "fin": 624.44
+      },
+      {
+       "mot": "et",
+       "debut": 624.105,
+       "fin": 624.44
+      },
+      {
+       "mot": "un",
+       "debut": 624.105,
+       "fin": 624.44
+      },
+      {
+       "mot": "un",
+       "debut": 624.435,
+       "fin": 624.64
+      },
+      {
+       "mot": "remin",
+       "debut": 624.635,
+       "fin": 625.038
+      },
+      {
+       "mot": "trois",
+       "debut": 625.035,
+       "fin": 625.37
+      },
+      {
+       "mot": "cent",
+       "debut": 625.035,
+       "fin": 625.37
+      },
+      {
+       "mot": "soixante",
+       "debut": 625.035,
+       "fin": 625.37
+      },
+      {
+       "mot": "sept",
+       "debut": 625.035,
+       "fin": 625.37
+      },
+      {
+       "mot": "les",
+       "debut": 625.365,
+       "fin": 625.636
+      },
+      {
+       "mot": "considérences",
+       "debut": 625.635,
+       "fin": 626.565
+      },
+      {
+       "mot": "essentielles",
+       "debut": 626.555,
+       "fin": 627.429
+      },
+      {
+       "mot": "et",
+       "debut": 627.425,
+       "fin": 627.628
+      },
+      {
+       "mot": "l",
+       "debut": 627.625,
+       "fin": 628.292
+      },
+      {
+       "mot": "article",
+       "debut": 627.625,
+       "fin": 628.292
+      },
+      {
+       "mot": "douze",
+       "debut": 628.285,
+       "fin": 628.491
+      },
+      {
+       "mot": "de",
+       "debut": 628.485,
+       "fin": 628.69
+      },
+      {
+       "mot": "la",
+       "debut": 628.685,
+       "fin": 628.89
+      },
+      {
+       "mot": "constitution",
+       "debut": 628.885,
+       "fin": 629.753
+      },
+      {
+       "mot": "fédérale",
+       "debut": 629.745,
+       "fin": 630.35
+      },
+      {
+       "mot": "dans",
+       "debut": 630.345,
+       "fin": 630.683
+      },
+      {
+       "mot": "la",
+       "debut": 630.675,
+       "fin": 630.882
+      },
+      {
+       "mot": "description",
+       "debut": 630.875,
+       "fin": 631.745
+      }
+     ]
+    },
+    {
+     "texte": "À bientôt sur L'étude du droit.",
+     "debut": 632.595,
+     "fin": 634.113,
+     "mots": [
+      {
+       "mot": "à",
+       "debut": 632.595,
+       "fin": 632.695
+      },
+      {
+       "mot": "bientôt",
+       "debut": 632.695,
+       "fin": 633.086
+      },
+      {
+       "mot": "sur",
+       "debut": 633.085,
+       "fin": 633.282
+      },
+      {
+       "mot": "l",
+       "debut": 633.275,
+       "fin": 633.673
+      },
+      {
+       "mot": "étude",
+       "debut": 633.275,
+       "fin": 633.673
+      },
+      {
+       "mot": "du",
+       "debut": 633.665,
+       "fin": 633.82
+      },
+      {
+       "mot": "droit",
+       "debut": 633.815,
+       "fin": 634.113
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
