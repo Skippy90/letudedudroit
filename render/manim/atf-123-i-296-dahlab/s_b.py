@@ -54,7 +54,7 @@ class B1(Sec25):
         ans = VGroup(*[VGroup(tuile(a, CREME, 1.25, 0.6, 22), coche(True, 0.2)).arrange(DOWN, buff=0.1) for a in ("1991", "1992", "1993", "1994")]).arrange(RIGHT, buff=0.25).move_to([1.4, 2.25, 0])
         self.at(S(7, 1) - 0.1, FadeOut(lcl), rt=0.2)
         self.at(W(7, 1, "plusieurs") - 0.2, LaggedStart(*[FadeIn(a, shift=0.15 * UP) for a in ans], lag_ratio=0.25), rt=1.1); self.son("tic", 0.5)
-        lpc = bandeau("Aucun conflit ouvert", 22).next_to(ans, RIGHT, buff=0.3)
+        lpc = bandeau("Aucun conflit ouvert", 22).next_to(ans, UP, buff=0.22)
         self.at(W(7, 1, "aucun") - 0.3, FadeIn(lpc, shift=0.2 * LEFT), rt=0.3)
         # 7.2 — mai 1995 : l'inspectrice scolaire informe la direction générale de l'enseignement primaire
         self.at(S(7, 2) - 0.3, FadeOut(ans), FadeOut(lpc), rt=0.3)

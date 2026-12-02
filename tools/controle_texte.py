@@ -67,4 +67,9 @@ sortie.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8
 for r in res:
     if r["accord"] < 0.9 or r["repetes"]:
         print(f"? {r['ligne']}.{r['phrase']} ({r['debut']:.1f} s, accord {r['accord']}) attendu : {r['attendu']}\n    entendu : {r['entier']}\n    morceaux : {' | '.join(r['morceaux'])}" + (f"\n    répété : {r['repetes']}" if r["repetes"] else ""))
+# débit : une phrase bien plus longue que son texte cache souvent un bégaiement ou une reprise sans silence (0:59 de la v1 de l'ATF 123 I 296)
+D = [((p["fin"] - p["debut"]) / max(1, sum(len(m["mot"]) for m in p["mots"])), L["ligne"], k, p["texte"]) for L in T["lignes"] for k, p in enumerate(L["phrases"], 1)]
+med = sorted(d[0] for d in D)[len(D) // 2]
+for d in D:
+    if d[0] > 1.45 * med: print(f"? {d[1]}.{d[2]} : {d[0] / med:.2f} fois plus lente que la médiane — bégaiement ou reprise à chercher : {d[3]}")
 print("FIN")

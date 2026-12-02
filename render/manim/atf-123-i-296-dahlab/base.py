@@ -78,6 +78,18 @@ def visage(b, h, k="neutre"):
     c = b[1].get_center(); r = 0.13 * h; ep = 3.2 * h; op = b[1].get_fill_opacity()
     g = VGroup(*[Dot(c + np.array([s * 0.42 * r, 0.16 * r, 0]), radius=0.12 * r, color=ENCRE) for s in (-1, 1)])
     m = c + np.array([0, -0.42 * r, 0])
+    if getattr(b, "sympa", False):
+        # personnage sympathique (demande du 2 décembre 2026, « on veut qu'elle soit sympathique ») : joues roses, toujours un sourire ;
+        # jamais de sourcils froncés ni de bouche de travers. Décidée ou perplexe : petit sourire calme. Triste : petite bouche douce, sans grimace.
+        g.add(*[Dot(c + np.array([sg * 0.6 * r, -0.2 * r, 0]), radius=0.15 * r, color="#F2A7A0").set_opacity(0.75) for sg in (-1, 1)])
+        e2 = 0.6 * ep
+        if k == "triste": bo = Line(m + 0.2 * r * LEFT, m + 0.2 * r * RIGHT, color=ENCRE, stroke_width=e2)   # sérieuse, sans grimace
+        elif k == "surpris": bo = Circle(0.13 * r, color=ENCRE, stroke_width=e2).move_to(m)
+        elif k == "content": bo = Arc(radius=0.5 * r, start_angle=PI * 1.2, angle=PI * 0.6, color=ENCRE, stroke_width=e2).move_to(m + np.array([0, 0.02 * r, 0]))
+        else: bo = Arc(radius=0.5 * r, start_angle=PI * 1.3, angle=PI * 0.4, color=ENCRE, stroke_width=e2).move_to(m + np.array([0, 0.04 * r, 0]))
+        bo.set_cap_style(CapStyleType.ROUND); g.add(bo)
+        g.set_opacity(op); g[2:4].set_opacity(0.75 * op); g[4:].set_fill(opacity=0); b.add(g); b.visage = g
+        return b
     if k == "content": g.add(Arc(radius=0.42 * r, start_angle=PI * 1.2, angle=PI * 0.6, color=ENCRE, stroke_width=ep).move_to(m))
     elif k == "triste": g.add(Arc(radius=0.42 * r, start_angle=PI * 0.2, angle=PI * 0.6, color=ENCRE, stroke_width=ep).move_to(m + np.array([0, -0.05 * r, 0])))
     elif k == "surpris": g.add(Circle(0.17 * r, color=ENCRE, stroke_width=ep).move_to(m))
@@ -90,7 +102,8 @@ def visage(b, h, k="neutre"):
         g.add(Line(m + 0.3 * r * LEFT, m + 0.3 * r * RIGHT, color=ENCRE, stroke_width=ep),
               Line(c + np.array([-0.68 * r, 0.56 * r, 0]), c + np.array([-0.2 * r, 0.42 * r, 0]), color=ENCRE, stroke_width=ep), Line(c + np.array([0.68 * r, 0.56 * r, 0]), c + np.array([0.2 * r, 0.42 * r, 0]), color=ENCRE, stroke_width=ep))
     else: g.add(Line(m + 0.25 * r * LEFT, m + 0.25 * r * RIGHT, color=ENCRE, stroke_width=ep))
-    g.set_opacity(op); b.add(g); b.visage = g
+    g.set_opacity(op); g[2:].set_fill(opacity=0)   # bouches au trait : remplies, elles faisaient une « tête bizarre » (2 décembre 2026)
+    b.add(g); b.visage = g
     return b
 
 
@@ -1523,7 +1536,7 @@ def foulard(b, couleur=FOULARD):
 
 def institutrice(h=1.5, humeur="neutre", avec=True):
     """L'institutrice : robe menthe (couleur fixe), avec ou sans son foulard."""
-    b = _bh(h, CREME, femme=True); b[0].set_fill(MENTHE, 1); b.h = h; b.humeur_ = humeur
+    b = _bh(h, CREME, femme=True); b[0].set_fill(MENTHE, 1); b.h = h; b.humeur_ = humeur; b.sympa = True
     _vivant(b, 0.03 * h); visage(b, h, humeur)
     if avec: foulard(b)
     return b
@@ -1542,7 +1555,7 @@ def chapeau_echarpe(b):
 
 def eleve(h=1.1, humeur="neutre", avec=True):
     """L'élève de St. Margrethen : robe ambre, foulard lilas. Jamais nommée."""
-    b = _bh(h, CREME, femme=True); b[0].set_fill(AMBRE, 1); b.h = h; b.humeur_ = humeur
+    b = _bh(h, CREME, femme=True); b[0].set_fill(AMBRE, 1); b.h = h; b.humeur_ = humeur; b.sympa = True
     _vivant(b, 0.03 * h); visage(b, h, humeur)
     if avec: foulard(b, LILAS)
     return b
