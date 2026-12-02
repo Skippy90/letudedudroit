@@ -29,6 +29,27 @@ REF = "/home/claude/d296/son/ref25.npy"
 import os
 if not os.path.exists(REF):
     r_, sr_ = sf.read("/home/claude/a25/son/voix_pre.wav"); assert sr_ == sr; np.save(REF, spectre_de(r_ if r_.ndim == 1 else r_[:, 0]))
+# Rupture de timbre dans l'enregistrement (2 décembre 2026, « un énorme changement de son à 2:31 ») : à partir de la phrase 13.3, le téléphone
+# a été reposé autrement, les aigus tombent d'une douzaine de dB. Les 2 parties sont d'abord ramenées au même timbre, chacune faisant la
+# moitié du chemin (remonter seule la partie sourde remonterait d'autant son bruit de fond). D296_RUPTURE="ligne.phrase" ; vide : aucune.
+RUPT = os.environ.get("D296_RUPTURE", "13.3")
+if RUPT:
+    from scipy.signal import minimum_phase
+    l_, p_ = map(int, RUPT.split(".")); c_ = int((S(l_, p_) - 0.12) * sr)
+    sa, sb = spectre_de(v[:c_]), spectre_de(v[c_:]); sa -= sa.mean(); sb -= sb.mean(); d_ = np.clip(sa - sb, -16, 16) / 2
+    d_ = np.convolve(np.pad(d_, 1, mode="edge"), [0.25, 0.5, 0.25], mode="valid")
+    def filtre(x, g):
+        fr0 = np.concatenate([[0, 60], centres, [12000, sr / 2]]); g0 = np.concatenate([[0, 0], g, [g[-1], g[-1] / 2]])
+        return fftconvolve(x, minimum_phase(firwin2(2049, fr0 / (sr / 2), 10 ** (2 * g0 / 20)), method="homomorphic"), mode="full")[:len(x)]
+    va, vb = filtre(v, -d_), filtre(v, d_); m_ = int(0.04 * sr); w_ = np.zeros(len(v)); w_[c_ + m_:] = 1; w_[c_ - m_:c_ + m_] = np.linspace(0, 1, 2 * m_)
+    v = va * (1 - w_) + vb * w_
+    # Les deux premières phrases après la rupture (13.3 et 14.1) sont encore plus sourdes que la suite (mesure : 5 à 8 dB de moins dans
+    # les aigus) : elles reçoivent un complément au-dessus de 1,5 kHz, +5 dB à partir de 3 kHz.
+    a2, b2 = int((S(13, 3) - 0.12) * sr), int((S(15, 1) - 0.3) * sr); g2 = np.interp(np.log2(centres), np.log2([1500, 3000]), [0, 5.0])
+    vc = filtre(v, g2); w2 = np.zeros(len(v)); w2[a2 + m_:b2 - m_] = 1; w2[a2 - m_:a2 + m_] = np.linspace(0, 1, 2 * m_); w2[b2 - m_:b2 + m_] = np.linspace(1, 0, 2 * m_)
+    v = v * (1 - w2) + vc * w2
+    sa2, sb2 = spectre_de(v[:c_]), spectre_de(v[c_:]); sa2 -= sa2.mean(); sb2 -= sb2.mean()
+    print("rupture de timbre à", RUPT, ": écart entre les 2 parties avant", " ".join(f"{x:+.0f}" for x in sa - sb), "; après", " ".join(f"{x:+.0f}" for x in sa2 - sb2))
 ref = np.load(REF); ref = ref - ref.mean(); s_ = spectre_de(v); s_ = s_ - s_.mean()
 FORCE = float(os.environ.get("D296_EQ", "0.5")); g_ = FORCE * np.clip(ref - s_, -8, 8); g_ = np.convolve(np.pad(g_, 1, mode="edge"), [0.25, 0.5, 0.25], mode="valid")
 fr_ = np.concatenate([[0, 60], centres, [12000, sr / 2]]); gd = np.concatenate([[0, 0], g_, [g_[-1] / 2, 0]])

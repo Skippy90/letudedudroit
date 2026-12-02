@@ -57,7 +57,7 @@ droit constitutionnel suisse, Tribunal fédéral, ATF 123 I 296, Dahlab, foulard
 
 ## Réglages dans YouTube Studio
 
-- Fichier vidéo : ATF_123_I_296_Dahlab_v2.mp4 (1080p, 10 min 45 s).
+- Fichier vidéo : ATF_123_I_296_Dahlab_v3.mp4 (1080p, 10 min 45 s).
 - Miniature : miniature-atf-123-i-296.png (l'institutrice devant le tableau noir, « Enseigner avec un foulard ? »).
 - Sous-titres : ATF_123_I_296_Dahlab_sous-titres.srt (français, « avec minutage »).
 - Langue de la vidéo : français. Catégorie : Éducation. « Non, elle n'est pas conçue pour les enfants. »

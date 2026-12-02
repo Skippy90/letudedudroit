@@ -8,3 +8,4 @@
 - `kit_publication.py` : fiche de publication avec les minutages ; `fiche.py` : fiche de cours ; `mini.py` et `miniature/m.html` : miniature.
 - Contrôle du texte de la narration : `tools/controle_texte.py` (retranscription phrase par phrase et par morceaux courts).
 - Version 2 (2 décembre 2026) : bégaiement de 0:59 retiré, visage sympathique de l'institutrice et de l'élève, voix nettoyée ; 10 min 45 s, −15,5 LUFS.
+- Version 3 (2 décembre 2026) : rupture de timbre à la phrase 13.3 (2:31) corrigée dans `son/egaliser.py` ; −15,6 LUFS.
