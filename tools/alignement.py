@@ -283,6 +283,12 @@ def main(slug: str) -> None:
     brut = tmp / "brut.wav"
     reglages_f = dossier / "reglages.json"
     reglages = json.loads(reglages_f.read_text(encoding="utf-8")) if reglages_f.exists() else {}
+    # reglages.json : {"absentes": [52]} : séquences de la fin du script qui n'ont pas été enregistrées (la vidéo s'arrête avant,
+    # en attendant une retouche). Seules des séquences finales peuvent être retirées : la numérotation des autres ne bouge pas.
+    absentes = sorted(reglages.get("absentes", []))
+    if absentes:
+        assert absentes == list(range(len(blocs) - len(absentes) + 1, len(blocs) + 1)), "« absentes » : seulement les dernières séquences"
+        blocs = blocs[: len(blocs) - len(absentes)]
     isolation = reglages.get("isolation", False)
     # Nettoyage du bruit : aucun par défaut (l'enregistrement brut sonne mieux que ses versions
     # débruitées) ; "rnnoise" sur demande dans reglages.json.

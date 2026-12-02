@@ -1,0 +1,9 @@
+# ATF 123 I 296 (affaire Dahlab) — production des images
+
+- `base.py` : briques du style rouge ; section « ATF 123 I 296 » : institutrice et élève (foulard), chapeau et écharpe, enfants, tableau noir, école, drapeaux de Genève et de Saint-Gall (vérifiés), lettre, journal, pétition, couvre-chef interdit, question, `sursaut` (petit mouvement pour qu'aucun plan ne reste fixe plus de quatre secondes). Chemins de travail : `/home/claude/d296`, sorties dans `/tmp/d296v`, kit commun `/home/claude/proto` (voir `docs/passation-grands-arrets.md`).
+- `temps.py` : instants. `D296_TIMINGS=timings_estimes.json` avant l'enregistrement ; ensuite le `timings.json` de l'enregistrement aligné. La séquence 52 (sortie) n'a pas été enregistrée : `"absentes": [52]` dans `voice/arrets/atf-123-i-296-dahlab/reglages.json`, sortie muette dans `s_f.py`.
+- `tout.sh v1` : chaîne complète sur la voix ; `tout.sh v1 son` : son, texte du bas et encodage seulement ; `refaire.sh v1 "s_d D1 d1"` : quelques sections puis le son. La chaîne s'arrête si le son échoue (elle a une fois encodé une ancienne piste).
+- `son/` : `egaliser.py` (timbre à moitié vers la vidéo 25, filtre à phase minimale, limiteur à anticipation ; `PLUS = 8.5`, la narration étant montée à −24), `mix.py`.
+- Texte de voix coupé à une reprise : séquence 25 (« Deuxième question. Que signifie… »), table `VOIX` de `sequences.py`.
+- `kit_publication.py` : fiche de publication avec les minutages ; `fiche.py` : fiche de cours ; `mini.py` et `miniature/m.html` : miniature.
+- Contrôle du texte de la narration : `tools/controle_texte.py` (retranscription phrase par phrase et par morceaux courts).

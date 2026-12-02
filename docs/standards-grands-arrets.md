@@ -42,6 +42,9 @@ Le dossier porte la référence de l'arrêt tant que le numéro dans la série n
   4. les passages que la machine ne peut pas trancher sont donnés à l'autrice avec leur minutage, dans la vidéo ;
   5. **reprises cachées** : chaque phrase dont une prise a été écartée, ou que l'autrice a relue, est aussi retranscrite **par morceaux de deux secondes environ, coupés aux silences** de l'enregistrement brut. Sur un long extrait, la transcription lisse les accrocs : à 8:09 de la vidéo sur l'ATF 121 I 367, « ni un revue de lit… un revenu déterminé » n'apparaissait qu'en morceaux courts.
 - **Relecture partielle** (demande du 25 novembre 2026, « 8:09 y a une reprise ») : quand l'autrice bute dans une phrase puis relit seulement une partie, l'alignement garde la première prise, complète mais ratée. Couper le texte de voix à la ponctuation (table `VOIX` de `sequences.py`, sans toucher au script) pour que le montage garde la relecture, puis décaler les numéros de phrase dans les scènes et dans `temps.py`. Exemples dans l'ATF 121 I 367 : 13 (« gouvernement, »), 17 (« alors : »), 38 (« bernois : »), 39 (« précis : »).
+- **Contrôle du texte** (`tools/controle_texte.py`, 2 décembre 2026, ATF 123 I 296) : chaque phrase de la narration montée est retranscrite en entier, et par morceaux courts pour les phrases à prises multiples ou douteuses. Il a révélé deux reprises que l'alignement avait gardées (« Deuxième question. Que signifie la… que signifie la neutralité », « L'affaire ne s'arrête pas en Suisse. L'institutrice… L'affaire ne s'arrête pas en Suisse »). Il est lent (plus d'une heure sur 2 cœurs) : le lancer dès que le montage passe `controle_voix.py`, avant le rendu en haute définition, et attendre son résultat avant d'encoder.
+- **Séquence non enregistrée en fin de script** : `{"absentes": [52]}` dans `reglages.json` ; la vidéo se termine par la sortie muette (référence de l'arrêt, nom de la chaîne). Le dire à l'autrice, qui peut ajouter la phrase à la fin d'un enregistrement ; on ne synthétise jamais sa voix.
+- **Un rendu partiel suffit après une retouche du montage** : comparer la durée attendue de chaque section (`temps.py`) à celle de son fichier rendu ; seules les sections dont la durée change sont rendues de nouveau (`refaire.sh`).
 - Une prise ratée sans rechange : proposer de réenregistrer **la phrase d'avant, la phrase, la phrase d'après** (on ne garde que celle du milieu), ou une coupe si le sens reste complet. Pour montrer un passage, envoyer un extrait audio de l'enregistrement brut, avec des minutages en minutes et secondes, en précisant s'il s'agit de l'enregistrement ou de la vidéo.
 - On ne synthétise jamais la voix de l'autrice.
 
@@ -59,6 +62,7 @@ Le dossier porte la référence de l'arrêt tant que le numéro dans la série n
   - **une question qui clôt les faits ou une partie se détache** (demande du 25 novembre 2026, « une petite pause avant “Est-ce juridiquement possible ?” ») : environ 1,1 s avant, 1,2 s après ;
   - **tout silence de plus d'une demi-seconde à l'intérieur d'une phrase** (souffle, jonction entre deux morceaux de prise, reprise abandonnée) est ramené à 0,35 s ;
   - pendant une pause voulue, l'image se pose : rien de nouveau n'apparaît.
+- **La chaîne s'arrête si le son échoue** (2 décembre 2026) : un bruitage inconnu de `mix.py` a fait échouer le mixage, et l'encodage a repris une ancienne piste. `tout.sh` efface `mix.wav` avant de le refaire et s'arrête en cas d'échec ; lire `mix.log` avant de mesurer le niveau.
 - **Bruitages** discrets (mixés à 0,22) ; jamais de son strident (le « zip » est banni, remplacé par un souffle).
 - Dire ce que la mesure montre, et rappeler que le résultat ne peut pas être écouté par l'agent : c'est l'oreille de l'autrice qui tranche.
 
@@ -187,9 +191,10 @@ Ouverte le 26 novembre 2026 avec FR-01, Morsang-sur-Orge. Tout ce qui précède 
 ## 9. Ce qui est automatisé, et où
 
 - Briques graphiques : `render/manim/atf-129-i-232/base.py`, section « STANDARDS GRANDS ARRÊTS », et `render/manim/atf-121-i-367/base.py` (Berne, membre du gouvernement, guichet, demande, réfugié, toit, parapluie, étagère des prestations, geste de désigner, objets donnés de main en main). À extraire dans `render/manim/commun/` à la prochaine vidéo, sans changer les noms.
+- ATF 123 I 296 (`render/manim/atf-123-i-296-dahlab/base.py`) : institutrice et élève avec foulard, chapeau et écharpe, enfants, tableau noir, école nommée, drapeaux de Genève et de Saint-Gall, lettre, journal, pétition, couvre-chef interdit, carte de question, `sursaut` (aucun plan fixe de plus de quatre secondes).
 - Texte du bas et sous-titres : `srt.py`, `ass.py`.
 - Son : `son/egaliser.py` (timbre de référence, niveau, limiteur doux), `son/mix.py` (rythme, bruitages).
-- Contrôles de la voix : `tools/controle_voix.py`.
+- Contrôles de la voix : `tools/controle_voix.py` (coupes, silences, niveau, timbre) et `tools/controle_texte.py` (texte, reprises cachées).
 - Chaîne complète : `tout.sh <version>` ; `tout.sh <version> son` pour ne refaire que le son et l'encodage. Ne jamais lancer deux `tout.sh` en même temps : ils écrivent dans les mêmes fichiers.
 - Kit de publication : `kit_maj.py <publication.md> <version> <durée>` recalcule chapitres, durée, écran de fin et points d'écoute (`render/manim/atf-121-i-367/`).
 
