@@ -11,3 +11,4 @@
 - Version 3 (2 décembre 2026) : rupture de timbre à la phrase 13.3 (2:31) corrigée dans `son/egaliser.py` ; −15,6 LUFS.
 - Version 4 (4 décembre 2026) : **nouvel enregistrement complet** (timbre stable), sortie dite par l'autrice (séquence 52 réécrite), texte de voix coupé à la reprise de la séquence 49 ; `D296_RUPTURE` vide, `PLUS = 7.5` ; 10 min 54 s, −15,4 LUFS.
 - Version 5 (4 décembre 2026) : faux départs retirés aux phrases 11.2 (2:17) et 32 (texte de voix coupé à « argument. ») ; 10 min 55 s, −15,3 LUFS.
+- Version 6 (4 décembre 2026) : cheveux pour les femmes et les filles (`cheveux`), expressions de l'institutrice qui suivent le récit, davantage d'interactions (bras tendus, mains levées, juges qui désignent, intérêts posés sur la balance), audit complet de la voix (`tools/audit_voix.py`).

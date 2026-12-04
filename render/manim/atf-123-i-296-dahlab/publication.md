@@ -57,7 +57,7 @@ droit constitutionnel suisse, Tribunal fédéral, ATF 123 I 296, Dahlab, foulard
 
 ## Réglages dans YouTube Studio
 
-- Fichier vidéo : ATF_123_I_296_Dahlab_v5.mp4 (1080p, 10 min 55 s).
+- Fichier vidéo : ATF_123_I_296_Dahlab_v6.mp4 (1080p, 10 min 55 s).
 - Miniature : miniature-atf-123-i-296.png (l'institutrice devant le tableau noir, « Enseigner avec un foulard ? »).
 - Sous-titres : ATF_123_I_296_Dahlab_sous-titres.srt (français, « avec minutage »).
 - Langue de la vidéo : français. Catégorie : Éducation. « Non, elle n'est pas conçue pour les enfants. »
@@ -70,8 +70,8 @@ droit constitutionnel suisse, Tribunal fédéral, ATF 123 I 296, Dahlab, foulard
 
 1. Écouter les passages où la reconnaissance vocale hésite (minutages de la vidéo) :
 - 2:14 : « Pour la direction, cela ne suffit pas… » (faux départ retiré)
-   - 6:27 : « Le Tribunal fédéral ajoute un autre argument. » puis « Le port du foulard… » (deux prises raccordées, faux départ retiré)
-   - 10:01 : « L'appréciation d'un risque peut suffire… » (dit deux fois, première prise retirée)
+   - 6:27 : « Le Tribunal fédéral ajoute un autre argument. » puis « Le port du foulard… » (deux prises raccordées)
+   - 9:54 : « L'arrêt montre aussi… » (la machine entend « La règle »), puis « L'appréciation d'un risque… » (première prise retirée)
    - 1:00 : « … nommée par le Conseil d'État genevois. » (fin mal reconnue par la machine)
    - 5:30 : « … soumis à l'obligation scolaire. » (coupe juste avant un faux départ)
    - 8:41 : « … devant le Tribunal administratif saint-gallois. » (seconde prise gardée)

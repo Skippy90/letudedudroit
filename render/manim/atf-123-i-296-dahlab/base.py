@@ -21,7 +21,36 @@ def _vivant(m, amp, per=None):
     m.add_updater(u); return m
 
 
-_bh, _ur, _lp = bonhomme, urne, loupe
+_bh0, _ur, _lp = bonhomme, urne, loupe
+CHEVEUX = ["#3B2314", "#1B1B1F", "#8A5A2B", "#B9792A", "#A6421F"]   # brun, noir, châtain, blond foncé, roux
+_n_cheveux = [0]
+
+
+def cheveux(b, h, couleur=None, style=None):
+    """Des cheveux pour une silhouette de femme ou de fille (demande du 4 décembre 2026 : « donne des cheveux aux femmes à partir de
+    maintenant dans les vidéos »). Dessinés devant la tête sans toucher au visage : une calotte à raie au milieu, puis selon le style
+    des mèches longues, un carré, un chignon ou des couettes. Couleur et style tournent d'un personnage à l'autre, sauf si on les fixe."""
+    k = _n_cheveux[0]; _n_cheveux[0] += 1
+    couleur = couleur or CHEVEUX[k % len(CHEVEUX)]; style = style or ("long", "chignon", "carre", "long", "couettes")[k % 5]
+    if getattr(b, "cheveux", None) is not None: b.remove(b.cheveux)
+    c = b[1].get_center(); r = 0.13 * h
+    cal = Difference(Circle(1.13 * r).move_to(c + [0, 0.06 * r, 0]), Circle(1.5 * r).move_to(c + [0, -0.95 * r, 0]), fill_color=couleur, fill_opacity=1, stroke_width=0)
+    g = VGroup(cal)
+    def meche(sg, bas):
+        return RoundedRectangle(corner_radius=0.2 * r, width=0.46 * r, height=(0.35 + bas) * r, fill_color=couleur, fill_opacity=1, stroke_width=0).move_to(c + [sg * 0.98 * r, (0.35 - bas) * r / 2, 0])
+    if style == "long": g.add(meche(-1, 1.75), meche(1, 1.75))
+    elif style == "carre": g.add(meche(-1, 0.95), meche(1, 0.95))
+    elif style == "chignon": g.add(Circle(0.5 * r, fill_color=couleur, fill_opacity=1, stroke_width=0).move_to(c + [0, 1.3 * r, 0]))
+    elif style == "couettes": g.add(*[Circle(0.42 * r, fill_color=couleur, fill_opacity=1, stroke_width=0).move_to(c + [sg * 1.25 * r, 0.25 * r, 0]) for sg in (-1, 1)])
+    g.set_opacity(b[1].get_fill_opacity()); b.add(g); b.cheveux = g
+    return b
+
+
+def _bh(h=1.0, couleur=CREME, femme=False, *a, **k):
+    """La silhouette de base ; une femme a des cheveux (standard du 4 décembre 2026)."""
+    b = _bh0(h, couleur, femme, *a, **k)
+    if femme: cheveux(b, h)
+    return b
 def bonhomme(h=1.0, *a, **k): return _vivant(_bh(h, *a, **k), 0.03 * h)
 def urne(e=1.0):
     g = _ur(e); _vivant(g[0], 0.05 * e, 1.9); return g
@@ -83,12 +112,19 @@ def visage(b, h, k="neutre"):
         # jamais de sourcils froncés ni de bouche de travers. Décidée ou perplexe : petit sourire calme. Triste : petite bouche douce, sans grimace.
         g.add(*[Dot(c + np.array([sg * 0.6 * r, -0.2 * r, 0]), radius=0.15 * r, color="#F2A7A0").set_opacity(0.75) for sg in (-1, 1)])
         e2 = 0.6 * ep
-        if k == "triste": bo = Line(m + 0.2 * r * LEFT, m + 0.2 * r * RIGHT, color=ENCRE, stroke_width=e2)   # sérieuse, sans grimace
-        elif k == "surpris": bo = Circle(0.13 * r, color=ENCRE, stroke_width=e2).move_to(m)
+        # Demande du 4 décembre 2026 (« la dame au voile sourit tout le temps ») : l'expression suit le récit. Elle sourit quand tout va
+        # bien ; au repos la bouche est presque droite ; décidée, droite ; triste, les coins tombent un peu et les sourcils se lèvent au
+        # milieu ; perplexe, bouche de côté et un sourcil levé. Toujours au trait fin, avec les joues : jamais de grimace.
+        def sourcils(pente, haut=0.52):
+            return [Line(c + np.array([sg * 0.6 * r, (haut - pente * 0.14) * r, 0]), c + np.array([sg * 0.24 * r, (haut + pente * 0.14) * r, 0]), color=ENCRE, stroke_width=0.5 * ep).set_cap_style(CapStyleType.ROUND) for sg in (-1, 1)]
+        if k == "triste": bo = Arc(radius=0.55 * r, start_angle=PI * 0.36, angle=PI * 0.28, color=ENCRE, stroke_width=e2).move_to(m + np.array([0, -0.02 * r, 0])); g.add(*sourcils(1))
+        elif k == "surpris": bo = Circle(0.13 * r, color=ENCRE, stroke_width=e2).move_to(m); g.add(*sourcils(0, 0.6))
         elif k == "content": bo = Arc(radius=0.5 * r, start_angle=PI * 1.2, angle=PI * 0.6, color=ENCRE, stroke_width=e2).move_to(m + np.array([0, 0.02 * r, 0]))
-        else: bo = Arc(radius=0.5 * r, start_angle=PI * 1.3, angle=PI * 0.4, color=ENCRE, stroke_width=e2).move_to(m + np.array([0, 0.04 * r, 0]))
+        elif k == "decide": bo = Line(m + 0.22 * r * LEFT, m + 0.22 * r * RIGHT, color=ENCRE, stroke_width=e2)
+        elif k == "perplexe": bo = Line(m + np.array([-0.05 * r, -0.03 * r, 0]), m + np.array([0.33 * r, 0.04 * r, 0]), color=ENCRE, stroke_width=e2); g.add(sourcils(0, 0.62)[1])
+        else: bo = Arc(radius=1.1 * r, start_angle=PI * 1.41, angle=PI * 0.18, color=ENCRE, stroke_width=e2).move_to(m + np.array([0, 0.02 * r, 0]))
         bo.set_cap_style(CapStyleType.ROUND); g.add(bo)
-        g.set_opacity(op); g[2:4].set_opacity(0.75 * op); g[4:].set_fill(opacity=0); b.add(g); b.visage = g
+        g.set_opacity(op); g[2:4].set_opacity(0.75 * op); g[4:].set_fill(opacity=0); b.add(g); b.visage = g   # l'ordre compte : yeux, joues, puis traits
         return b
     if k == "content": g.add(Arc(radius=0.42 * r, start_angle=PI * 1.2, angle=PI * 0.6, color=ENCRE, stroke_width=ep).move_to(m))
     elif k == "triste": g.add(Arc(radius=0.42 * r, start_angle=PI * 0.2, angle=PI * 0.6, color=ENCRE, stroke_width=ep).move_to(m + np.array([0, -0.05 * r, 0])))
@@ -653,9 +689,10 @@ def baguette(p, cible, ep=5):
     return VGroup(Line(a, cible, color=ENCRE, stroke_width=ep).set_cap_style(CapStyleType.ROUND), Circle(0.07, fill_color=CREME, fill_opacity=1, stroke_color=ENCRE, stroke_width=2).move_to(cible))
 
 
-def agent(h=1.4, humeur="neutre"):
-    """Une personne de l'administration : silhouette claire, col sombre."""
-    p = _bh(h, CREME); p.h = h
+def agent(h=1.4, humeur="neutre", femme=False, cheveu=None):
+    """Une personne de l'administration : silhouette claire, col sombre. femme=True : robe et cheveux (inspectrice, directrice)."""
+    p = _bh(h, CREME, femme=femme); p.h = h
+    if femme and cheveu: cheveux(p, h, *cheveu)
     p.add(Rectangle(width=0.2 * h, height=0.07 * h, fill_color=ENCRE, fill_opacity=1, stroke_width=0).move_to([0, 0.63 * h, 0]))
     _vivant(p, 0.03 * h); visage(p, h, humeur)
     return p
@@ -1259,7 +1296,7 @@ def organisateur(h=1.35, humeur="content"):
 
 def spectateurs(n=4, h=1.05):
     cols = [MENTHE, CIEL, LILAS, CREME, MENTHE, CIEL]
-    g = VGroup(*[_bh(h * (0.94 + 0.06 * (k % 2)), cols[k % len(cols)]) for k in range(n)]).arrange(RIGHT, buff=0.12, aligned_edge=DOWN)
+    g = VGroup(*[_bh(h * (0.94 + 0.06 * (k % 2)), cols[k % len(cols)], femme=(k % 2 == 1)) for k in range(n)]).arrange(RIGHT, buff=0.12, aligned_edge=DOWN)   # une personne sur deux est une femme
     for b in g: b.h = h; _vivant(b, 0.03 * h); visage(b, h, "neutre")
     return g
 
@@ -1526,6 +1563,7 @@ FOULARD = "#7FB7E6"          # couleur fixe du foulard de l'institutrice ; l'él
 def foulard(b, couleur=FOULARD):
     """Pose un foulard sur une silhouette : il couvre les cheveux et le cou, le visage reste entier (standard : toujours un visage)."""
     h = b.h; c = b[1].get_center(); r = 0.13 * h
+    if getattr(b, "cheveux", None) is not None: b.remove(b.cheveux); b.cheveux = None   # le foulard couvre les cheveux
     drap = Polygon(c + [-1.05 * r, -0.2 * r, 0], c + [1.05 * r, -0.2 * r, 0], c + [1.75 * r, -2.0 * r, 0], c + [-1.75 * r, -2.0 * r, 0], fill_color=couleur, fill_opacity=1, stroke_width=0).round_corners(0.3 * r)
     tour = Circle(1.3 * r, fill_color=couleur, fill_opacity=1, stroke_width=0).move_to(c + [0, 0.1 * r, 0])
     face = Circle(0.92 * r, fill_color=CREME, fill_opacity=1, stroke_width=0).move_to(c + [0, -0.1 * r, 0])
@@ -1536,7 +1574,7 @@ def foulard(b, couleur=FOULARD):
 
 def institutrice(h=1.5, humeur="neutre", avec=True):
     """L'institutrice : robe menthe (couleur fixe), avec ou sans son foulard."""
-    b = _bh(h, CREME, femme=True); b[0].set_fill(MENTHE, 1); b.h = h; b.humeur_ = humeur; b.sympa = True
+    b = _bh(h, CREME, femme=True); b[0].set_fill(MENTHE, 1); b.h = h; b.humeur_ = humeur; b.sympa = True; cheveux(b, h, CHEVEUX[0], "long")
     _vivant(b, 0.03 * h); visage(b, h, humeur)
     if avec: foulard(b)
     return b
@@ -1555,7 +1593,7 @@ def chapeau_echarpe(b):
 
 def eleve(h=1.1, humeur="neutre", avec=True):
     """L'élève de St. Margrethen : robe ambre, foulard lilas. Jamais nommée."""
-    b = _bh(h, CREME, femme=True); b[0].set_fill(AMBRE, 1); b.h = h; b.humeur_ = humeur; b.sympa = True
+    b = _bh(h, CREME, femme=True); b[0].set_fill(AMBRE, 1); b.h = h; b.humeur_ = humeur; b.sympa = True; cheveux(b, h, CHEVEUX[1], "long")
     _vivant(b, 0.03 * h); visage(b, h, humeur)
     if avec: foulard(b, LILAS)
     return b
@@ -1566,7 +1604,7 @@ def enfants(n=5, h=0.72, humeur="content"):
     cols = [AMBRE, CIEL, LILAS, CREME, "#F6A5A5", MENTHE]
     g = VGroup()
     for k in range(n):
-        b = _bh(h * (0.92 + 0.08 * (k % 2)), CREME, femme=(k % 2 == 0)); b[0].set_fill(cols[k % len(cols)], 1); b.h = h; _vivant(b, 0.04 * h); visage(b, h, humeur); g.add(b)
+        b = _bh(h * (0.92 + 0.08 * (k % 2)), CREME, femme=(k % 2 == 0)); b[0].set_fill(cols[k % len(cols)], 1); b.h = h; (cheveux(b, h, CHEVEUX[(k // 2 + 2) % 5], ("couettes", "long", "carre")[(k // 2) % 3]) if k % 2 == 0 else None); _vivant(b, 0.04 * h); visage(b, h, humeur); g.add(b)
     g.arrange(RIGHT, buff=0.14 * h, aligned_edge=DOWN); g.h = h
     return g
 

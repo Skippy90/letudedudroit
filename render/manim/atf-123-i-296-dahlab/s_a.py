@@ -14,28 +14,29 @@ class A(Sec25):
         ins = institutrice(2.1, "content").move_to([-3.1, -1.0, 0]); lins = sous(ins, "L'institutrice", 22)
         tb = tableau_noir(1.1).move_to([-5.75, -0.1, 0])
         enf = enfants(5, 1.05).move_to([0.6, -1.55, 0]); lenf = sous(enf, "De jeunes enfants", 22)
+        bi = bras_tendu(ins, -1); mains = VGroup(main_levee(enf[1], 1.05), main_levee(enf[3], 1.05, -1))   # elle montre le tableau, des mains se lèvent
         ec = ecole(1.15, "ÉCOLE PRIMAIRE").move_to([3.9, 1.75, 0]); lec = sous(ec, "École publique", 22)
         self.at(W(1, 2, "institutrice") - 0.35, FadeIn(ins, shift=0.3 * UP), FadeIn(lins), FadeIn(tb, shift=0.2 * RIGHT), rt=0.45); self.son("plop")
         self.at(W(1, 2, "jeunes") - 0.3, LaggedStart(*[FadeIn(b, shift=0.25 * UP) for b in enf], lag_ratio=0.12), FadeIn(lenf), rt=0.6); self.son("hop", 0.5)
-        self.at(W(1, 2, "école") - 0.3, FadeIn(ec, shift=0.2 * DOWN), FadeIn(lec), rt=0.4)
+        self.at(W(1, 2, "école") - 0.3, FadeIn(ec, shift=0.2 * DOWN), FadeIn(lec), FadeIn(bi), FadeIn(mains, shift=0.1 * UP), rt=0.4)
         # 1.3 — elle porte le foulard islamique
         an = Circle(0.5, color=AMBRE, stroke_width=7).move_to(ins[1].get_center() + 0.03 * UP)
         lf = bandeau("Le foulard islamique", 24).next_to(an, RIGHT, buff=0.3)
         self.at(W(1, 3, "foulard") - 0.35, Create(an), FadeIn(lf, shift=0.2 * LEFT), rt=0.45); self.son("plop")
         # 2.1 — aucun prosélytisme reproché
-        self.at(S(2, 1) - 0.35, FadeOut(cal), FadeOut(dg), FadeOut(ec), FadeOut(lec), FadeOut(an), FadeOut(lf), rt=0.3)
+        self.at(S(2, 1) - 0.35, FadeOut(cal), FadeOut(dg), FadeOut(ec), FadeOut(lec), FadeOut(an), FadeOut(lf), FadeOut(bi), FadeOut(mains), rt=0.3)
         c1 = ligne_coche(True, "Aucun prosélytisme reproché", None, 30).move_to([-6.6, 2.75, 0], aligned_edge=LEFT)
         self.at(W(2, 1, "prosélytisme") - 0.3, FadeIn(c1, shift=0.2 * RIGHT), rt=0.4); self.son("ding", 0.5)
         # 2.2 — aucun parent ne s'est plaint
         pr = parents(1.7, "content").move_to([5.3, -1.2, 0]); lpr = sous(pr, "Les parents", 22)
         c2 = ligne_coche(True, "Aucune plainte des parents", None, 30).next_to(c1, DOWN, buff=0.28, aligned_edge=LEFT)
         self.at(W(2, 2, "parent") - 0.35, FadeIn(pr, shift=0.3 * LEFT), FadeIn(lpr), rt=0.4)
-        self.at(W(2, 2, "plaint") - 0.3, FadeIn(c2, shift=0.2 * RIGHT), rt=0.4); self.son("ding", 0.5)
+        self.at(W(2, 2, "plaint") - 0.3, FadeIn(c2, shift=0.2 * RIGHT), *[b.animate(rate_func=there_and_back).shift(0.15 * UP) for b in pr], rt=0.4); self.son("ding", 0.5)
         # 2.3 — pourtant : l'ordre de retirer le foulard pendant les cours
         ag = agent(1.8, "decide").move_to([5.6, 2.2, 0]); lag = sous(ag, "Les autorités scolaires", 21, 0.12)
         self.at(W(2, 3, "autorités") - 0.4, FadeIn(ag, shift=0.3 * LEFT), FadeIn(lag), rt=0.4); self.son("thud", 0.4)
         lt = lettre(1.0, "ORDRE", ROUGE).move_to(main_de(ag, -1) + 0.3 * LEFT)
-        self.at(W(2, 3, "ordonnent") - 0.3, FadeIn(lt, scale=0.4), rt=0.25)
+        self.at(W(2, 3, "ordonnent") - 0.3, FadeIn(lt, scale=0.4), FadeIn(bras_tendu(ag, -1)), rt=0.25)
         self.play(donner(lt, ins.get_right() + [0.95, 1.0, 0], 0.5, 0.6)); self.son("hop", 0.5)
         lo = bandeau("Retirer le foulard pendant les cours", 23).next_to(lt, RIGHT, buff=0.25)
         humeur(ins, "triste"); humeur(enf, "surpris")
