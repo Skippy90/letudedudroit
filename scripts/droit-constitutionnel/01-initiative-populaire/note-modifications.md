@@ -6,7 +6,7 @@
 
 | Passage | Modification | Source |
 | --- | --- | --- |
-| 02 | 58,25 % ; la révision entre en vigueur dès l'acceptation par le peuple et les cantons, sauf si le texte prévoit autre chose | art. 195 Cst. ; art. 15 al. 3 LDP ; FF 2024 996 |
+| 59 (ex-02) | La révision entre en vigueur dès l'acceptation par le peuple et les cantons, sauf si le texte prévoit autre chose | art. 195 Cst. ; art. 15 al. 3 LDP ; FF 2024 996 |
 | 14 | Comité de 7 à 27 personnes ayant le droit de vote | art. 68 al. 1 let. e LDP |
 | 16 | Examen préliminaire formel (liste, titre, traductions), pas de contrôle de validité | art. 69 al. 1 à 3 LDP |
 | 21 | Attestation de la qualité d'électeur normalement avant le dépôt, par le service désigné par le droit cantonal | art. 62 et 70 LDP |
@@ -20,7 +20,7 @@
 
 ## Corrections ajoutées, non demandées (à valider)
 
-- **03** : « ne vient ni du Conseil fédéral ni du Parlement » remplace « n'est pas née d'un projet de loi ordinaire » (une loi ordinaire ne modifie pas la Constitution).
+- **01 à 03** : nouvelle accroche sans date (demande du 4 décembre) ; la votation du 3 mars 2024 n'apparaît plus qu'aux passages 57 à 59, et la règle d'entrée en vigueur passe du passage 02 au passage 59.
 - **17** : c'est le titre et le texte qui sont publiés dans la Feuille fédérale (art. 69 al. 4 LDP).
 - **27** : le Parlement « recommande » l'acceptation ou le rejet, au lieu de « peut recommander » (art. 139 al. 5 Cst.).
 - **33** : « rapport intrinsèque », terme de l'art. 75 al. 2 LDP.
@@ -41,4 +41,4 @@ Passages 08, 19, 20, 25, 29, 30, 34, 48, 51, 56, 67, 73.
 
 ## Durée
 
-1 978 mots, contre 1 835 dans la version 1 : la nouvelle conclusion et les précisions juridiques ajoutent environ une minute. Compter 12 à 13 minutes à débit calme. Pour tenir 12 minutes, la version 1 proposait de condenser les passages 11 à 13 et 42 à 50.
+1977 mots, contre 1 835 dans la version 1 : la nouvelle conclusion et les précisions juridiques ajoutent environ une minute. Compter 12 à 13 minutes à débit calme. Pour tenir 12 minutes, la version 1 proposait de condenser les passages 11 à 13 et 42 à 50.

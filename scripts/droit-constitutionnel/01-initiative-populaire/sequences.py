@@ -10,15 +10,15 @@ PARTIES = [(1, "01 — Introduction : comment les citoyens peuvent changer la Co
            (51, "07 — Comment se déroule la votation ?"), (60, "08 — Que se passe-t-il si l'initiative est acceptée ?"),
            (65, "09 — Initiative ou référendum : quelle différence ?"), (70, "10 — Les cinq choses à retenir"), (76, "11 — La question pour toi")]
 # Passages modifiés : corrections juridiques du brief, phrases raccourcies, conclusion
-TEXTE_MODIFIE = {2, 3, 8, 14, 16, 17, 19, 20, 21, 25, 27, 29, 30, 31, 33, 34, 39, 40, 46, 48, 51, 53, 54, 55, 56, 58, 62, 67, 73, 82}
+TEXTE_MODIFIE = {1, 2, 3, 8, 14, 16, 17, 19, 20, 21, 25, 27, 29, 30, 31, 33, 34, 39, 40, 46, 48, 51, 53, 54, 55, 56, 58, 59, 62, 67, 73, 82}
 DIRECTION_MODIFIEE = set()
 _E = {1: ("INTRODUCTION", "récit, posé"), 7: ("DÉFINITION", "clair, pédagogique"), 14: ("LANCEMENT", "pas à pas"), 24: ("AUTORITÉS", "posé"),
       31: ("VALIDITÉ", "précis, sans hâte"), 42: ("CONTRE-PROJET", "clair"), 51: ("VOTATION", "pas à pas"), 60: ("MISE EN ŒUVRE", "posé"),
       65: ("RÉFÉRENDUM", "net, comparatif"), 70: ("À RETENIR", "détaché, un point à la fois"), 76: ("QUESTION", "direct, souriant")}
 T = {
-1: "Le 3 mars 2024, les Suisses votent sur une proposition qui va modifier le système des retraites : l'introduction d'une treizième rente AVS.",
-2: "Avec 58,25 % des voix, le peuple accepte. Une majorité des cantons aussi. La Constitution est modifiée le jour même : une révision entre en vigueur dès que le peuple et les cantons l'acceptent, sauf si le texte prévoit autre chose.",
-3: "Pourtant, cette proposition ne vient ni du Conseil fédéral ni du Parlement. Elle arrive devant les électeurs grâce à un mécanisme particulier de la démocratie suisse : l'initiative populaire.",
+1: "En Suisse, 100 000 signatures peuvent suffire pour faire voter tout le pays sur une modification de la Constitution.",
+2: "Pas besoin d'être élu. Pas besoin de siéger au Parlement. Il faut une idée, un texte, et des citoyens prêts à signer.",
+3: "C'est ainsi qu'est née la treizième rente AVS. La proposition ne venait ni du Conseil fédéral ni du Parlement. Le peuple et les cantons l'ont pourtant acceptée dans les urnes. Ce mécanisme porte un nom : l'initiative populaire.",
 4: "Ce mécanisme permet aux citoyens de proposer eux-mêmes une modification de la Constitution fédérale. Mais entre la première idée et la votation populaire, il existe toute une procédure.",
 5: "Qui peut lancer une initiative ? Pourquoi faut-il réunir 100 000 signatures ? Quel est le rôle du Conseil fédéral et du Parlement ? Et une initiative peut-elle être refusée avant même que les citoyens aient pu voter ?",
 6: "Aujourd'hui, nous allons suivre les différentes étapes d'une initiative populaire fédérale, de sa création jusqu'à son éventuelle entrée en vigueur.",
@@ -74,7 +74,7 @@ T = {
 56: "Une initiative peut donc gagner le vote du peuple et être rejetée quand même, faute de majorité des cantons.",
 57: "Reprenons maintenant notre exemple du début : la treizième rente AVS.",
 58: "Le 3 mars 2024, cette initiative recueille 58,25 % de oui. Elle obtient aussi quinze voix cantonales sur vingt-trois.",
-59: "La double majorité étant atteinte, la modification constitutionnelle a été acceptée.",
+59: "La double majorité est atteinte : la modification est acceptée. Elle entre en vigueur dès ce moment, sauf si le texte prévoit autre chose.",
 60: "Une initiative acceptée ne signifie pas toujours que toutes les nouvelles règles peuvent être appliquées dès le lendemain.",
 61: "Certaines dispositions constitutionnelles sont suffisamment précises pour produire directement des effets. D'autres nécessitent des lois et des mesures d'exécution.",
 62: "Pour la treizième rente AVS, le Parlement a dû fixer les modalités : elle est versée une fois par an, en décembre, dès 2026. Son financement, lui, reste débattu : le 29 novembre 2026, la hausse de la TVA prévue pour y contribuer a été rejetée en votation.",
@@ -108,7 +108,7 @@ VOIX = [("3 mars 2024", "trois mars deux mille vingt-quatre"), ("58,25 %", "cinq
         ("entre 7 et 27", "entre sept et vingt-sept"), ("16 décembre 1977", "seize décembre mille neuf cent septante-sept"),
         ("29 novembre 2026", "vingt-neuf novembre deux mille vingt-six"), ("dès 2026", "dès deux mille vingt-six")]
 NOTES = [
- "Passage 02 : entrée en vigueur dès l'acceptation par le peuple et les cantons (art. 195 Cst.), à moins que le projet n'en dispose autrement (art. 15 al. 3 LDP). Résultat officiel : 58,25 % de oui (FF 2024 996).",
+ "Passage 59 : entrée en vigueur dès l'acceptation par le peuple et les cantons (art. 195 Cst.), à moins que le projet n'en dispose autrement (art. 15 al. 3 LDP).",
  "Passage 14 : comité de sept à vingt-sept auteurs ayant le droit de vote (art. 68 al. 1 let. e LDP).",
  "Passages 16 et 17 : examen préliminaire formel (art. 69 al. 1 à 3 LDP) ; publication du titre et du texte dans la Feuille fédérale (art. 69 al. 4), délai de dix-huit mois dès la publication (art. 71 al. 1 LDP, art. 139 al. 1 Cst.).",
  "Passages 19 à 21 : droit de vote fédéral (art. 136 Cst.) ; attestation de la qualité d'électeur par le service compétent selon le droit cantonal, avant le dépôt (art. 62 et 70 LDP) ; aboutissement (art. 72 LDP).",

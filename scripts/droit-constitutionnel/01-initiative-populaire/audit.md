@@ -1,6 +1,6 @@
 # Audit — L'initiative populaire en Suisse : comment ça marche ?
 
-Droit constitutionnel, épisode 01. Version finale du 4 décembre 2026, 82 passages, 1 978 mots. Les numéros sont ceux des passages de `script.md` et des blocs de `tts.txt`. À valider par la relectrice.
+Droit constitutionnel, épisode 01. Version finale du 4 décembre 2026, 82 passages, 1977 mots. Les numéros sont ceux des passages de `script.md` et des blocs de `tts.txt`. À valider par la relectrice.
 
 ## Sources consultées
 
@@ -15,8 +15,9 @@ Droit constitutionnel, épisode 01. Version finale du 4 décembre 2026, 82 passa
 
 | Passage | Article | Ce que le script lui fait dire | Point d'attention | Validé |
 | --- | --- | --- | --- | --- |
-| 02 | art. 195 Cst. ; art. 15 al. 3 LDP | Entrée en vigueur dès l'acceptation, sauf si le texte prévoit autre chose | La réserve figure dans la LDP, pas à l'art. 195 | ☐ |
-| 02, 58 | FF 2024 996 | 58,25 % de oui ; 15 voix cantonales sur 23 | 15 = 14 voix et 2 demi-voix | ☐ |
+| 59 | art. 195 Cst. ; art. 15 al. 3 LDP | Entrée en vigueur dès l'acceptation, sauf si le texte prévoit autre chose | La réserve figure dans la LDP, pas à l'art. 195 | ☐ |
+| 58 | FF 2024 996 | 58,25 % de oui ; 15 voix cantonales sur 23 | 15 = 14 voix et 2 demi-voix | ☐ |
+| 01–03 | art. 139 al. 1 Cst. | 100 000 signatures peuvent mener à un vote national ; la treizième rente AVS vient d'une initiative | Accroche sans date ; l'exemple daté reste aux passages 57 à 59 | ☐ |
 | 09 | art. 138 et 139 Cst. | Révision totale ; révision partielle | — | ☐ |
 | 11–13 | art. 139 al. 2 Cst. | Projet rédigé ou termes généraux | « La plupart » : non sourcé | ☐ |
 | 14 | art. 68 al. 1 let. e LDP | Comité de 7 à 27 personnes ayant le droit de vote | — | ☐ |

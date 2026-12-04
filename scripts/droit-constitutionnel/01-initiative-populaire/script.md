@@ -12,9 +12,9 @@ La promotion des fiches de révision figure uniquement dans la conclusion (passa
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 1 | **INTRODUCTION** — récit, posé.  | Le 3 mars 2024, les Suisses votent sur une proposition qui va modifier le système des retraites : l'introduction d'une treizième rente AVS. |
-| 2 | **INTRODUCTION** — récit, posé.  | Avec 58,25 % des voix, le peuple accepte. Une majorité des cantons aussi. La Constitution est modifiée le jour même : une révision entre en vigueur dès que le peuple et les cantons l'acceptent, sauf si le texte prévoit autre chose. |
-| 3 | **INTRODUCTION** — récit, posé.  | Pourtant, cette proposition ne vient ni du Conseil fédéral ni du Parlement. Elle arrive devant les électeurs grâce à un mécanisme particulier de la démocratie suisse : l'initiative populaire. |
+| 1 | **INTRODUCTION** — récit, posé.  | En Suisse, 100 000 signatures peuvent suffire pour faire voter tout le pays sur une modification de la Constitution. |
+| 2 | **INTRODUCTION** — récit, posé.  | Pas besoin d'être élu. Pas besoin de siéger au Parlement. Il faut une idée, un texte, et des citoyens prêts à signer. |
+| 3 | **INTRODUCTION** — récit, posé.  | C'est ainsi qu'est née la treizième rente AVS. La proposition ne venait ni du Conseil fédéral ni du Parlement. Le peuple et les cantons l'ont pourtant acceptée dans les urnes. Ce mécanisme porte un nom : l'initiative populaire. |
 | 4 | **INTRODUCTION** — récit, posé.  | Ce mécanisme permet aux citoyens de proposer eux-mêmes une modification de la Constitution fédérale. Mais entre la première idée et la votation populaire, il existe toute une procédure. |
 | 5 | **INTRODUCTION** — récit, posé.  | Qui peut lancer une initiative ? Pourquoi faut-il réunir 100 000 signatures ? Quel est le rôle du Conseil fédéral et du Parlement ? Et une initiative peut-elle être refusée avant même que les citoyens aient pu voter ? |
 | 6 | **INTRODUCTION** — récit, posé.  | Aujourd'hui, nous allons suivre les différentes étapes d'une initiative populaire fédérale, de sa création jusqu'à son éventuelle entrée en vigueur. |
@@ -100,7 +100,7 @@ La promotion des fiches de révision figure uniquement dans la conclusion (passa
 | 56 | **VOTATION** — pas à pas.  | Une initiative peut donc gagner le vote du peuple et être rejetée quand même, faute de majorité des cantons. |
 | 57 | **VOTATION** — pas à pas.  | Reprenons maintenant notre exemple du début : la treizième rente AVS. |
 | 58 | **VOTATION** — pas à pas.  | Le 3 mars 2024, cette initiative recueille 58,25 % de oui. Elle obtient aussi quinze voix cantonales sur vingt-trois. |
-| 59 | **VOTATION** — pas à pas.  | La double majorité étant atteinte, la modification constitutionnelle a été acceptée. |
+| 59 | **VOTATION** — pas à pas.  | La double majorité est atteinte : la modification est acceptée. Elle entre en vigueur dès ce moment, sauf si le texte prévoit autre chose. |
 
 ## 08 — Que se passe-t-il si l'initiative est acceptée ?
 
