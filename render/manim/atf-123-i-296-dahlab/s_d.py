@@ -98,10 +98,10 @@ class D2(Sec25):
         duo = VGroup(fe, eg, ho).arrange(RIGHT, buff=0.5).move_to([2.2, -0.9, 0])
         self.at(S(32, 1), FadeIn(js2, shift=0.2 * UP), FadeIn(ljs2), rt=0.4)
         te = tuile("Égalité entre les femmes et les hommes", CREME, 7.2, 0.8, 25).move_to([2.2, 1.75, 0]); vf = bandeau("« valeur fondamentale »", 21).next_to(te, DOWN, buff=0.15)
-        self.at(W(32, 1, "égalité") - 0.6, FadeIn(duo, shift=0.2 * UP), FadeIn(te, shift=0.2 * DOWN), rt=0.45); self.son("plop")
+        self.at(W(32, 2, "égalité") - 0.6, FadeIn(duo, shift=0.2 * UP), FadeIn(te, shift=0.2 * DOWN), rt=0.45); self.son("plop")
         dc = bandeau("Foulard : « difficilement conciliable », selon le Tribunal", 21).next_to(duo, DOWN, buff=0.3)
-        self.at(W(32, 1, "difficilement") - 0.3, FadeIn(dc, shift=0.1 * UP), rt=0.3)
-        self.at(W(32, 1, "valeur") - 0.3, FadeIn(vf, shift=0.1 * DOWN), rt=0.3)
+        self.at(W(32, 2, "difficilement") - 0.3, FadeIn(dc, shift=0.1 * UP), rt=0.3)
+        self.at(W(32, 2, "valeur") - 0.3, FadeIn(vf, shift=0.1 * DOWN), rt=0.3)
         # 33 — une portée symbolique donnée à la tenue ; une paix confessionnelle fragile
         self.vider(S(33, 1) - 0.4, garder=(tt,), rt=0.35)
         ins3 = institutrice(2.2, "neutre").move_to([-4.4, -0.7, 0]); ps = tuile("Une portée symbolique\ndonnée à la tenue", AMBRE, 4.4, 1.15, 23).next_to(ins3, RIGHT, buff=0.5).shift(0.6 * UP)

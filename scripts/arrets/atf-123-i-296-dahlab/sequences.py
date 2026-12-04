@@ -129,7 +129,9 @@ VOIX = [("ATF 123 I 296", "ATF cent vingt-trois, un, deux cent nonante-six"), ("
     # coupe gardée de l'enregistrement du 2 décembre 2026 : faux départ « Que signifie la… » après « Deuxième question »
     ("Deuxième question : que signifie", "Deuxième question. Que signifie"),
     # relecture partielle (enregistrement du 4 décembre 2026) : « L'appréciation d'un risque… » dit deux fois
-    ("démontré : l'appréciation", "démontré. L'appréciation"), ("18 ans après", "Dix-huit ans après"), ("3 questions", "trois questions"), ("3 jours", "trois jours"), ("3 ans", "trois ans"), ("18 ans", "dix-huit ans"), ("4 et 8 ans", "quatre et huit ans"), ("Les 2 personnes", "Les deux personnes")]
+    ("démontré : l'appréciation", "démontré. L'appréciation"),
+    # relecture partielle (enregistrement du 4 décembre 2026) : seule la seconde moitié de la phrase 32 a été relue
+    ("argument : le port", "argument. Le port"), ("18 ans après", "Dix-huit ans après"), ("3 questions", "trois questions"), ("3 jours", "trois jours"), ("3 ans", "trois ans"), ("18 ans", "dix-huit ans"), ("4 et 8 ans", "quatre et huit ans"), ("Les 2 personnes", "Les deux personnes")]
 NOTES = [
  "Source primaire : ATF 123 I 296, IIe Cour de droit public, arrêt du 12 novembre 1997, X. contre Conseil d'État du canton de Genève (recours de droit public), en français ; seul un extrait est publié. Faits p. 297 à 299 ; consid. 2 (liberté de conscience et de croyance), 3 (base légale), 4 (intérêt public et proportionnalité).",
  "Le nom : l'arrêt publié écrit « X. ». Le nom n'est public que par la décision de Strasbourg (Dahlab c. Suisse). Décision de l'autrice du 2 décembre 2026 : le nom une seule fois (séquence 4), ensuite « l'institutrice » ou « l'enseignante ». L'élève de St. Margrethen, mineure, n'est jamais nommée.",
