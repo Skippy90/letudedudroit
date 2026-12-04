@@ -57,9 +57,9 @@ class E1(Sec25):
         # 40 — pas de discrimination ; requête irrecevable ; la décision suisse n'est pas désavouée
         self.vider(S(40, 1) - 0.4, rt=0.35)
         fe = institutrice(1.9, "neutre").move_to([-4.9, -0.7, 0]); ho = candidat(1.9, 3, "neutre", femme=False).move_to([-2.2, -0.7, 0])
-        sg = Star(5, outer_radius=0.2, inner_radius=0.09, fill_color=AMBRE, fill_opacity=1, stroke_color=ENCRE, stroke_width=2).move_to(ho[0].get_center() + [0, 0.25, 0]); lh = sous(ho, "Une autre tenue religieuse", 18)
+        tenue_religieuse(ho); lh = sous(ho, "Une autre tenue religieuse", 18)
         eg = T("=", 56).move_to([-3.55, -0.7, 0]); mr = tuile("La même règle", CREME, 3.4, 0.7, 24).move_to([-3.55, 1.5, 0])
-        self.at(W(40, 1, "homme") - 0.8, FadeIn(fe, shift=0.2 * UP), FadeIn(ho, shift=0.2 * UP), FadeIn(sg), FadeIn(lh), rt=0.45)
+        self.at(W(40, 1, "homme") - 0.8, FadeIn(fe, shift=0.2 * UP), FadeIn(ho, shift=0.2 * UP), FadeIn(lh), rt=0.45)
         self.play(FadeIn(eg, scale=1.5), FadeIn(mr, shift=0.2 * DOWN), run_time=0.35); self.son("plop")
         dc = decision("Requête irrecevable", False, "DÉCISION · STRASBOURG", 1.0).scale(1.2).move_to([3.4, 1.7, 0]); mf = bandeau("manifestement mal fondée", 22).next_to(dc, DOWN, buff=0.2)
         self.at(W(40, 2, "irrecevable") - 0.5, FadeIn(dc, scale=1.3), rt=0.35); self.son("thud", 0.7); humeur(fe, "triste")
@@ -120,7 +120,8 @@ class E2(Sec25):
         self.at(S(45, 1), FadeIn(dp, shift=0.2 * DOWN), rt=0.4); self.son("ding", 0.5)
         vA = vignette(-3.45, None, "L'enseignante", "représente l'État", l=6.3, h=4.2, y=-0.35, taille=27); vB = vignette(3.45, None, "L'élève", "titulaire de la liberté", l=6.3, h=4.2, y=-0.35, taille=27)
         for v in (vA, vB): v.t[0].set_opacity(0)
-        iA = institutrice(1.8, "neutre").move_to([-4.7, -1.2, 0]); dA = drapeau_ch(1.2).next_to(iA, RIGHT, buff=0.3, aligned_edge=DOWN); nA = tuile("doit incarner\nla neutralité", CREME, 2.9, 1.0, 20).move_to([-1.9, -1.45, 0])
+        iA = institutrice(1.8, "neutre").move_to([-5.5, -1.2, 0]); dA = drapeau_ch(1.2).next_to(iA, RIGHT, buff=0.3, aligned_edge=DOWN); nA = tuile("doit incarner\nla neutralité", CREME, 2.7, 1.0, 20).move_to([-1.85, -1.45, 0])
+        assert nA.get_left()[0] > dA.get_right()[0] + 0.15, "45 : la tuile touche le drapeau"
         self.at(W(45, 2, "institutrice") - 0.5, FadeIn(vA, shift=0.2 * UP), FadeIn(iA), rt=0.4); self.son("plop")
         self.at(W(45, 2, "représentait") - 0.3, FadeIn(dA, shift=0.2 * DOWN), rt=0.3)
         self.at(W(45, 2, "incarner") - 0.4, FadeIn(nA, shift=0.2 * LEFT), rt=0.3)

@@ -518,8 +518,13 @@ def traite(l1, l2, gros=None, embleme="etoiles", rs=None):
     if embleme == "balance": em = balance(0.4).set_color(OR)
     else:
         em = VGroup(Circle(0.36, color=OR, stroke_width=3), Ellipse(width=0.34, height=0.72, color=OR, stroke_width=2), Line(0.36 * LEFT, 0.36 * RIGHT, color=OR, stroke_width=2), Line(0.36 * UP, 0.36 * DOWN, color=OR, stroke_width=2))
-    em.move_to(f.get_center() + 0.85 * UP)
-    tt = _titres(l1, l2, OR, 2.0, 18).move_to(f.get_center() + 0.1 * UP)
+    # L'emblème tient dans le haut de la couverture, au-dessus du titre (4 décembre 2026, « un léger overlay à 3:22 » : la balance,
+    # redéfinie plus grande pour la scène de la pesée, descendait sur le mot « Convention »).
+    if em.width > 1.15: em.scale_to_fit_width(1.15)
+    if em.height > 0.72: em.scale_to_fit_height(0.72)
+    em.move_to(f.get_center() + 0.95 * UP)
+    tt = _titres(l1, l2, OR, 2.0, 18).move_to(f.get_center() + 0.02 * UP)
+    assert em.get_bottom()[1] > tt.get_top()[1] + 0.08, "traité : l'emblème touche le titre"
     ruban = VGroup(Polygon([-0.12, 0, 0], [0.12, 0, 0], [0.16, -0.5, 0], [0, -0.38, 0], [-0.16, -0.5, 0], fill_color=ROUGE, fill_opacity=1, stroke_width=0), Circle(0.2, fill_color=OR, fill_opacity=1, stroke_width=0)).move_to(f.get_corner(DR) + 0.42 * LEFT + 0.5 * UP)
     g = VGroup(ombre, f, filet, em, tt, ruban)
     if gros: g.add(T(gros, 40, CREME).move_to(f.get_center() + 0.75 * DOWN + 0.2 * LEFT))
@@ -1577,6 +1582,17 @@ def institutrice(h=1.5, humeur="neutre", avec=True):
     b = _bh(h, CREME, femme=True); b[0].set_fill(MENTHE, 1); b.h = h; b.humeur_ = humeur; b.sympa = True; cheveux(b, h, CHEVEUX[0], "long")
     _vivant(b, 0.03 * h); visage(b, h, humeur)
     if avec: foulard(b)
+    return b
+
+
+def tenue_religieuse(b, couleur=LILAS):
+    """Une tenue religieuse quelconque, sans symbole : une calotte unie et une étole. JAMAIS d'étoile, de croix, de croissant ni d'insigne
+    sur un personnage (4 décembre 2026 : une étoile jaune sur la poitrine d'un homme « d'une autre confession » a dû être retirée ;
+    elle évoquait l'insigne imposé aux Juifs). La tenue ne désigne aucune religion réelle."""
+    h = b.h; c = b[1].get_center(); r = 0.13 * h; y0 = b[0].get_top()[1]
+    cal = Intersection(Circle(1.1 * r).move_to(c), Rectangle(width=3 * r, height=r).move_to(c + [0, 1.02 * r, 0]), fill_color=couleur, fill_opacity=1, stroke_width=0)
+    et = VGroup(*[RoundedRectangle(corner_radius=0.1 * r, width=0.42 * r, height=2.6 * r, fill_color=couleur, fill_opacity=1, stroke_width=0).move_to([c[0] + sg * 0.62 * r, y0 - 1.3 * r, 0]) for sg in (-1, 1)])
+    g = VGroup(et, cal); b.add(g); b.tenue = g
     return b
 
 

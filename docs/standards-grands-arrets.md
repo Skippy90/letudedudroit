@@ -29,6 +29,8 @@ Le dossier porte la référence de l'arrêt tant que le numéro dans la série n
 - Institutions cantonales : nom officiel français à la première occurrence (« Conseil-exécutif bernois »), forme courante ensuite.
 - Une phrase de l'autrice sans source est signalée, avec l'état réel de la pratique ; elle décide de la garder ou de la couper.
 - « Cour EDH » pour la Cour, « CEDH » pour la Convention. Strasbourg n'est pas l'Union européenne : jamais d'étoiles.
+- **Vidéo qui parle de religion : les choix d'image sont annoncés et répertoriés avec leur minutage** (demande du 4 décembre 2026, « si c'est une vidéo qui parle de religion, les choix doivent être annoncés et répertoriés temporellement ») : avant le rendu, la liste de tout ce qui représente une religion, une tenue, une conversion ou un lieu de culte est soumise à l'autrice ; à la livraison, cette liste figure dans le kit de publication (section « Choix visuels liés à la religion ») et dans `religion.md`, chaque ligne avec son minutage dans la vidéo. Rien de ce genre n'est décidé seul.
+- **Aucun symbole religieux, aucun insigne sur un personnage** (4 décembre 2026, ATF 123 I 296) : une étoile jaune posée sur un homme « d'une autre confession » a dû être retirée d'urgence, elle évoquait l'insigne imposé aux Juifs. Pour « une autre tenue religieuse », une tenue sans symbole qui ne désigne aucune religion réelle (`tenue_religieuse` : calotte unie et étole). Avant de livrer, relire chaque image en se demandant ce qu'elle peut évoquer hors du contexte de la vidéo ; au moindre doute, retirer.
 - Partis et personnes : le parti auteur est nommé, jamais son logo ; les particuliers ne sont pas nommés. La chaîne ne prend pas position.
 
 ## 3. La voix
@@ -161,6 +163,8 @@ Dossier ambre, cadenas doré, loupe à verre bleu, urne à bandeau menthe, fenê
 | Scènes | aucun « DEPASSEMENT », aucun « MOT INTROUVABLE » dans les journaux de rendu. La machine écrit parfois un mot autrement (accord, nom propre) : `W()` prend alors le mot le plus proche ; un nom propre se repère par son début (« mor » pour Morsang) |
 | Planches | planche-contact de chaque section, images de la vidéo finale aux endroits modifiés |
 | Chevauchements | **avant toute livraison, version muette comprise** : la vidéo entière est relue sur planches-contact (une image toutes les trois secondes), puis les images douteuses sont agrandies. Aucun objet, tampon, étiquette ou loupe sur un personnage, un texte ou une autre étiquette ; rien de coupé par le bord (une étiquette placée « à droite de » un groupe large sort vite du cadre : regarder les bords de chaque image). À refaire après le recalage sur la voix, qui déplace les apparitions (demande du 1er décembre 2026) |
+| Images sensibles | religion, origine, politique : répertoire minuté remis à l'autrice ; aucun symbole ni insigne sur un personnage |
+| Emblèmes sur les livres | l'emblème tient au-dessus du titre (contrôle dans `traite`) |
 | Chapitres | recalculés à chaque changement de durée, dix secondes au moins entre deux |
 
 ## 7. Miniature, kit de publication, fiche

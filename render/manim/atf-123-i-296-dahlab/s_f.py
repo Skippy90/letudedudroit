@@ -45,9 +45,9 @@ class Ff(Sec25):
         gA = VGroup(*[institutrice(1.4, "neutre", avec=False), candidat(1.4, 3, "neutre", femme=False), candidat(1.4, 2, "neutre", femme=True)]).arrange(RIGHT, buff=0.3, aligned_edge=DOWN).move_to([-3.45, -1.45, 0])
         iB = institutrice(1.4, "content"); hB = candidat(1.4, 3, "content", femme=False); fB = candidat(1.4, 2, "content", femme=True)
         gB = VGroup(iB, hB, fB).arrange(RIGHT, buff=0.3, aligned_edge=DOWN).move_to([3.45, -1.45, 0])
-        sB = Star(5, outer_radius=0.15, inner_radius=0.07, fill_color=AMBRE, fill_opacity=1, stroke_color=ENCRE, stroke_width=2).move_to(hB[0].get_center() + [0, 0.18, 0])
+        tenue_religieuse(hB)   # une autre tenue, sans aucun symbole
         self.at(W(50, 2, "empêcher") - 0.8, FadeIn(vA, shift=0.2 * UP), FadeIn(gA), rt=0.45); self.son("plop")
-        self.at(W(50, 3, "acceptant") - 0.8, FadeIn(vB, shift=0.2 * UP), FadeIn(gB), FadeIn(sB), rt=0.45); self.son("plop")
+        self.at(W(50, 3, "acceptant") - 0.8, FadeIn(vB, shift=0.2 * UP), FadeIn(gB), rt=0.45); self.son("plop")
         # 51 — les deux affaires côte à côte ; concilier
         self.vider(S(51, 1) - 0.4, rt=0.35)
         iG = institutrice(1.9, "neutre").move_to([-6.1, 0.3, 0]); cG = VGroup(T("1997 · Genève", 26), T("L'enseignante : interdit en classe", 21, CREME, False)).arrange(DOWN, buff=0.1, aligned_edge=LEFT).next_to(iG, RIGHT, buff=0.4)
