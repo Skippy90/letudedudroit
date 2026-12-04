@@ -57,7 +57,7 @@ class E1(Sec25):
         # 40 — pas de discrimination ; requête irrecevable ; la décision suisse n'est pas désavouée
         self.vider(S(40, 1) - 0.4, rt=0.35)
         fe = institutrice(1.9, "neutre").move_to([-4.9, -0.7, 0]); ho = candidat(1.9, 3, "neutre", femme=False).move_to([-2.2, -0.7, 0])
-        tenue_religieuse(ho); lh = sous(ho, "Une autre tenue religieuse", 18)
+        tenue_bouddhiste(ho); lh = sous(ho, "Une autre tenue religieuse", 18)
         eg = T("=", 56).move_to([-3.55, -0.7, 0]); mr = tuile("La même règle", CREME, 3.4, 0.7, 24).move_to([-3.55, 1.5, 0])
         self.at(W(40, 1, "homme") - 0.8, FadeIn(fe, shift=0.2 * UP), FadeIn(ho, shift=0.2 * UP), FadeIn(lh), rt=0.45)
         self.play(FadeIn(eg, scale=1.5), FadeIn(mr, shift=0.2 * DOWN), run_time=0.35); self.son("plop")

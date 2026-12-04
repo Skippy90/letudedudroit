@@ -13,3 +13,4 @@
 - Version 5 (4 décembre 2026) : faux départs retirés aux phrases 11.2 (2:17) et 32 (texte de voix coupé à « argument. ») ; 10 min 55 s, −15,3 LUFS.
 - Version 6 (4 décembre 2026) : cheveux pour les femmes et les filles (`cheveux`), expressions de l'institutrice qui suivent le récit, davantage d'interactions (bras tendus, mains levées, juges qui désignent, intérêts posés sur la balance), audit complet de la voix (`tools/audit_voix.py`).
 - Version 7 (4 décembre 2026) : étoiles retirées (remplacées par `tenue_religieuse`, sans symbole), couverture de la Convention et vignette de la séquence 45 corrigées, répertoire minuté des choix liés à la religion (`religion.md`).
+- Version 8 (4 décembre 2026) : l'homme « d'une autre confession » porte la robe d'un moine bouddhiste (`tenue_bouddhiste`), choix de l'autrice.

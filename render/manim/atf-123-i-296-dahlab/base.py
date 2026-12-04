@@ -1596,6 +1596,21 @@ def tenue_religieuse(b, couleur=LILAS):
     return b
 
 
+SAFRAN, SAFRAN_2 = "#E98A2B", "#C4661A"
+
+
+def tenue_bouddhiste(b):
+    """La robe d'un moine bouddhiste (choix de l'autrice, 4 décembre 2026, pour « un homme portant la tenue d'une autre confession ») :
+    robe safran, drapé plus sombre qui passe sur l'épaule gauche et laisse l'épaule droite nue ; tête nue, aucun symbole."""
+    h = b.h; co = b[0]; co.set_fill(SAFRAN, 1)
+    hg, hd, bg, bd = co.get_corner(UL), co.get_corner(UR), co.get_corner(DL), co.get_corner(DR); l = hd[0] - hg[0]; ht = hg[1] - bg[1]
+    # à l'image, l'épaule gauche du personnage est à droite : le drapé part de là et descend vers la hanche opposée
+    drape = Polygon(hd + [-0.02 * l, -0.02 * ht, 0], hd + [-0.34 * l, -0.02 * ht, 0], bg + [0.12 * l, 0.42 * ht, 0], bg + [0.12 * l, 0.2 * ht, 0], hd + [-0.02 * l, -0.3 * ht, 0], fill_color=SAFRAN_2, fill_opacity=1, stroke_width=0)
+    epaule = Polygon(hg + [0.03 * l, -0.02 * ht, 0], hg + [0.5 * l, -0.02 * ht, 0], hg + [0.05 * l, -0.3 * ht, 0], fill_color=CREME, fill_opacity=1, stroke_width=0).round_corners(0.03 * h)
+    g = VGroup(epaule, drape); b.add(g); b.tenue = g
+    return b
+
+
 def chapeau_echarpe(b):
     """La tenue de la rentrée 1996 : un chapeau et une écharpe à la place du foulard."""
     h = b.h; c = b[1].get_center(); r = 0.13 * h
