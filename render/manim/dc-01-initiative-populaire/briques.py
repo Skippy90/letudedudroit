@@ -1,0 +1,176 @@
+"""Briques propres à « L'initiative populaire en Suisse » : carte des cantons, logo, listes de signatures, bulletins, voix cantonales."""
+from base import *
+from base import _vivant
+import json as _js
+
+_CH = _js.load(open("/home/claude/geo/cantons_ch.json"))   # contours : paquet swiss-maps 4.7.0 (géodonnées de l'Office fédéral de la statistique), année 2026
+SIGLES = {1: "ZH", 2: "BE", 3: "LU", 4: "UR", 5: "SZ", 6: "OW", 7: "NW", 8: "GL", 9: "ZG", 10: "FR", 11: "SO", 12: "BS", 13: "BL", 14: "SH", 15: "AR", 16: "AI",
+          17: "SG", 18: "GR", 19: "AG", 20: "TG", 21: "TI", 22: "VD", 23: "VS", 24: "NE", 25: "GE", 26: "JU"}
+DEMI = (6, 7, 12, 13, 15, 16)      # art. 142 al. 4 Cst. : Obwald, Nidwald, Bâle-Ville, Bâle-Campagne, Appenzell Rhodes-Extérieures et Rhodes-Intérieures
+LAC = "#9FD3F2"
+
+
+def carte_ch(l=6.0, couleur=CREME, trait=ROUGE_2, ep=1.6, lacs=True):
+    """La Suisse et ses 26 cantons. g.c[numéro] : le canton ; g.lacs : les lacs."""
+    k = np.cos(np.radians(46.8))
+    def pr(p): return [np.array([(x - 8.23) * k, y - 46.8, 0]) for x, y in p]
+    g = VGroup(); g.c = {}
+    for n, d in _CH["cantons"].items():
+        c = VGroup(*[Polygon(*pr(p[::(3 if len(p) > 120 else 1)]), fill_color=couleur, fill_opacity=1, stroke_color=trait, stroke_width=ep) for p in d["polys"] if len(p) >= 8])
+        g.c[int(n)] = c; g.add(c)
+    g.lacs = VGroup(*[Polygon(*pr(p[::(2 if len(p) > 60 else 1)]), fill_color=LAC, fill_opacity=1, stroke_width=0) for p in _CH["lacs"] if len(p) >= 8])
+    if lacs: g.add(g.lacs)
+    g.scale(l / g.width); return g
+
+
+def symbole(e=1.0):
+    """Le symbole de la marque : un toit et trois étages blancs, de plus en plus transparents vers le bas (docs/marque/symbole.svg)."""
+    u = e / 100
+    toit = VMobject(color=WHITE, stroke_width=20 * e * 0.55).set_points_as_corners([np.array([-144 * u, 56 * u, 0]), np.array([0, 152 * u, 0]), np.array([144 * u, 56 * u, 0])])
+    toit.joint_type = LineJointType.ROUND; toit.cap_style = CapStyleType.ROUND
+    et = VGroup(*[RoundedRectangle(corner_radius=10 * u, width=212 * u, height=52 * u, fill_color=WHITE, fill_opacity=o, stroke_width=0).move_to([0, y * u, 0]) for y, o in ((14, 1), (-54, 0.85), (-122, 0.7))])
+    g = VGroup(toit, et); g.toit, g.etages = toit, et; return g
+
+
+def feuille(titre_, lignes, e=1.0, taille=22):
+    return page(titre_, lignes, taille=taille).scale(e)
+
+
+def gribouillis(l=0.5, couleur=ENCRE, graine=0):
+    r = np.random.default_rng(graine); n = 7
+    pts = [np.array([l * i / (n - 1) - l / 2, (0.05 + 0.03 * r.random()) * (-1) ** i, 0]) for i in range(n)]
+    return VMobject(color=couleur, stroke_width=2.5).set_points_smoothly(pts)
+
+
+def liste_sig(e=1.0, n=5, signees=0, titre_="LISTE DE SIGNATURES"):
+    """Une liste de signatures : en-tête, lignes ; g.sig : les signatures (les « signees » premières sont visibles)."""
+    f = RoundedRectangle(corner_radius=0.06, width=2.2, height=2.75, fill_color=CREME, fill_opacity=1, stroke_width=0)
+    ombre = f.copy().set_fill(ROUGE_4, 0.6).shift(0.08 * DOWN + 0.08 * RIGHT)
+    b = Rectangle(width=2.2, height=0.42, fill_color=ROUGE_3, fill_opacity=1, stroke_width=0).move_to(f.get_top() + 0.21 * DOWN)
+    tt = T(titre_, 12).move_to(b)
+    lg = VGroup(*[Line([-0.9, 0, 0], [0.9, 0, 0], color=ENCRE, stroke_width=1.5).set_opacity(0.45).move_to(f.get_top() + (0.85 + 0.42 * i) * DOWN) for i in range(n)])
+    sig = VGroup(*[gribouillis(0.75, ENCRE, i).move_to(lg[i].get_center() + 0.12 * UP + 0.35 * LEFT) for i in range(n)])
+    for i in range(signees, n): sig[i].set_opacity(0)
+    g = VGroup(ombre, f, b, tt, lg, sig).scale(e); g.sig = sig; g.lignes = lg; return g
+
+
+def bulletin(mot="OUI", e=1.0, couleur=None):
+    f = RoundedRectangle(corner_radius=0.05, width=1.5, height=1.05, fill_color=CREME, fill_opacity=1, stroke_color=ENCRE, stroke_width=2)
+    t0 = T("Bulletin de vote", 11, ENCRE, False).move_to(f.get_top() + 0.2 * DOWN)
+    t = T(mot, 30, couleur or (VERT_OK if mot == "OUI" else ROUGE if mot == "NON" else ENCRE)).move_to(f.get_center() + 0.12 * DOWN)
+    return VGroup(f, t0, t).scale(e)
+
+
+def permis(e=1.0):
+    """Un titre de séjour, sans drapeau ni pays : en-tête, portrait, lignes."""
+    f = RoundedRectangle(corner_radius=0.08, width=1.9, height=1.2, fill_color=CREME, fill_opacity=1, stroke_color=ENCRE, stroke_width=2.5)
+    tt = T("PERMIS DE SÉJOUR", 11, ENCRE).move_to(f.get_top() + 0.2 * DOWN)
+    p = VGroup(Circle(0.14, fill_color=ENCRE, fill_opacity=0.55, stroke_width=0), RoundedRectangle(corner_radius=0.1, width=0.42, height=0.26, fill_color=ENCRE, fill_opacity=0.55, stroke_width=0)).arrange(DOWN, buff=0.03).move_to(f.get_left() + [0.42, -0.14, 0])
+    lg = VGroup(*[Line(ORIGIN, [0.85 - 0.15 * (i % 2), 0, 0], color=ENCRE, stroke_width=2.5).set_opacity(0.5) for i in range(3)]).arrange(DOWN, buff=0.14, aligned_edge=LEFT).move_to(f.get_center() + [0.38, -0.14, 0])
+    return VGroup(f, tt, p, lg).scale(e)
+
+
+def voix_cantons(e=1.0):
+    """Les 23 voix cantonales : 20 cases entières et 6 demi-cases. g.cases : liste (case, poids)."""
+    cs = []
+    for i in range(20): cs.append((RoundedRectangle(corner_radius=0.06, width=0.5, height=0.5, fill_color=CREME, fill_opacity=0.25, stroke_color=CREME, stroke_width=2), 1.0))
+    for i in range(6): cs.append((RoundedRectangle(corner_radius=0.06, width=0.5, height=0.23, fill_color=CREME, fill_opacity=0.25, stroke_color=CREME, stroke_width=2), 0.5))
+    pleines = VGroup(*[c for c, p in cs[:20]]).arrange_in_grid(2, 10, buff=0.1)
+    demies = VGroup(*[c for c, p in cs[20:]]).arrange_in_grid(2, 3, buff=(0.1, 0.14)).next_to(pleines, RIGHT, buff=0.35)
+    g = VGroup(pleines, demies).scale(e); g.cases = cs; g.pleines, g.demies = pleines, demies; return g
+
+
+def batiment(nom, e=1.0, taille=22, icone=None):
+    b = (icone or palais_ch(1.0)).copy().scale(e); l = bandeau(nom, taille).next_to(b, DOWN, buff=0.15)
+    g = VGroup(b, l); g.b, g.l = b, l; return g
+
+
+def compteur(n, taille=44, couleur=CREME):
+    return T(f"{n:,}".replace(",", " "), taille, couleur)
+
+
+CIT = [None, "it", "yu", "autre"]     # habits : crème, menthe, ambre, lilas
+
+
+def cit(k=0, h=1.3, humeur="content"):
+    """Un citoyen ou une citoyenne, sans signe distinctif : une couleur d'habit, un visage simple."""
+    b = bonhomme(h, [CREME, MENTHE, AMBRE, LILAS, CIEL][k % 5], femme=(k % 2 == 1)); b.h = h; visage(b, h, humeur); return b
+
+
+def groupe(n=3, h=1.3, humeur="content", k0=0, buff=0.18):
+    return VGroup(*[cit(k0 + i, h, humeur) for i in range(n)]).arrange(RIGHT, buff=buff * h, aligned_edge=DOWN)
+
+
+def ampoule(e=1.0):
+    v = Circle(0.42, fill_color=AMBRE, fill_opacity=1, stroke_color=ENCRE, stroke_width=3)
+    c = RoundedRectangle(corner_radius=0.04, width=0.34, height=0.22, fill_color=ENCRE, fill_opacity=1, stroke_width=0).next_to(v, DOWN, buff=-0.05)
+    r = VGroup(*[Line(ORIGIN, 0.2 * UP, color=AMBRE, stroke_width=5).move_to(0.72 * np.array([np.cos(a), np.sin(a), 0])).rotate(a - PI / 2) for a in np.linspace(0.15 * PI, 0.85 * PI, 5)])
+    return _vivant(VGroup(c, v, r).scale(e), 0.04 * e)
+
+
+def fleche(a, b, couleur=AMBRE): return fl(a, b, couleur)
+
+
+def entre(m, d=UP): return FadeIn(m, shift=0.22 * d)
+
+
+class Ini(Sec25):
+    """Socle des sections : mêmes mouvements que les grands arrêts, raccourcis d'écriture."""
+    def ap(self, t, *ms, d=UP, rt=0.4, son=None, g=0.5):
+        self.at(t, *[entre(m, d) for m in ms], rt=rt)
+        if son: self.son(son, g)
+
+    ZOOM, CY = 1.02, -0.22      # cadre un peu plus serré que les grands arrêts : les schémas occupent mieux l'image
+
+    def vie(self):
+        cam = self.camera.frame; self._t = 0.0; self._t0 = 0.0; self._cur = 1.0; Z, CY = self.ZOOM, self.CY
+        def respire(f, dt):
+            self._t += dt; x = self._t
+            u = min(1.0, max(0.0, (x - self._t0 - 0.3) / 10.0)); cible = 1 - 0.03 * u * u * (3 - 2 * u)
+            self._cur += (cible - self._cur) * min(1.0, dt * 5)
+            f.set(width=Z * config.frame_width * self._cur)
+            f.move_to([0.05 * np.sin(TAU * x / 19), CY + 0.05 * np.sin(TAU * x / 13), 0])
+        cam.set(width=Z * config.frame_width); cam.move_to([0, CY, 0]); cam.add_updater(respire); self.add(cam)
+        def colle(m):
+            k = cam.width / (1.1125 * config.frame_width)
+            m.set(width=m.w0 * k); m.move_to(cam.get_center() + np.array([0, (m.y0 + 0.45) * k, 0]))
+        self.filc.w0, self.filc.y0 = self.filc.width, self.filc.get_y(); self.filc.add_updater(colle)
+        self.fond.add_updater(lambda m: m.move_to(cam.get_center()))
+
+    def chap(self, k, titre_):
+        super().chapitre(k, titre_, k + 1)
+
+
+def croix(m, couleur=ENCRE, ep=9):
+    return VGroup(Line(m.get_corner(UL), m.get_corner(DR), color=couleur, stroke_width=ep), Line(m.get_corner(UR), m.get_corner(DL), color=couleur, stroke_width=ep))
+
+
+def cercle(m, couleur=AMBRE, buff=0.18):
+    return RoundedRectangle(corner_radius=0.25, width=m.width + 2 * buff, height=m.height + 2 * buff, color=couleur, stroke_width=7).move_to(m)
+
+
+def article(s, taille=26):
+    """Le bloc « Art. N » : la disposition affichée au moment où elle devient pertinente."""
+    t = T(s, taille, ENCRE); c = croix_suisse(0.42)
+    f = RoundedRectangle(corner_radius=0.12, width=t.width + 1.25, height=0.72, fill_color=CREME, fill_opacity=1, stroke_width=0)
+    cz = RoundedRectangle(corner_radius=0.08, width=0.5, height=0.5, fill_color=ROUGE, fill_opacity=1, stroke_width=0).move_to(f.get_left() + 0.45 * RIGHT)
+    c.move_to(cz); t.move_to(f.get_center() + 0.3 * RIGHT)
+    return VGroup(f, cz, c, t)
+
+
+def cadre(x, titre_, l=6.5, h=4.3, y=-0.25, taille=28):
+    """Cadre d'une vignette : fond sombre, titre en pastille."""
+    f = RoundedRectangle(corner_radius=0.2, width=l, height=h, fill_color=ROUGE_3, fill_opacity=0.75, stroke_width=0).move_to([x, y, 0])
+    t = puce(titre_, taille).move_to(f.get_top() + 0.5 * DOWN)
+    g = VGroup(f, t); g.f, g.t = f, t; return g
+
+
+def barre_h(l, h=0.5, couleur=CREME):
+    return RoundedRectangle(corner_radius=0.08, width=max(l, 0.2), height=h, fill_color=couleur, fill_opacity=1, stroke_width=0)
+
+
+def lien_casse(a, b):
+    """Deux bouts de chaîne qui ne se rejoignent pas."""
+    a, b = np.array(a, dtype=float), np.array(b, dtype=float); m = (a + b) / 2; u = (b - a) / np.linalg.norm(b - a)
+    return VGroup(Line(a, m - 0.35 * u, color=CREME, stroke_width=7), Line(m + 0.35 * u, b, color=CREME, stroke_width=7),
+                  Line(m + [-0.18, 0.3, 0], m + [0.18, -0.3, 0], color=AMBRE, stroke_width=7))
