@@ -102,7 +102,10 @@ T = {
 def _e(n):
     return _E[max(k for k in _E if k <= n)]
 S = [(n, _e(n)[0] if n != 82 else "CONCLUSION", _e(n)[1] if n != 82 else "chaleureux", "", T[n]) for n in range(1, 83)]
-VOIX = [("3 mars 2024", "trois mars deux mille vingt-quatre"), ("58,25 %", "cinquante-huit virgule vingt-cinq pour cent"),
+# Passage 16 : la phrase a été lue en deux prises ; le texte de voix est coupé au deux-points pour le montage
+# Passages 2 et 52 : découpage du texte de voix calé sur la lecture (une seule coulée au 2 ; trois prises au 52)
+VOIX = [("est formel : il porte", "est formel. Il porte"), ("Pas besoin d'être élu. Pas besoin", "Pas besoin d'être élu, pas besoin"),
+        ("la double majorité : la majorité du peuple et la majorité des cantons.", "la double majorité. La majorité du peuple. Et la majorité des cantons."), ("3 mars 2024", "trois mars deux mille vingt-quatre"), ("58,25 %", "cinquante-huit virgule vingt-cinq pour cent"),
         ("100 000", "cent mille"), ("120 000", "cent vingt mille"), ("50 000", "cinquante mille"), ("100 jours", "cent jours"),
         ("article 138", "article cent trente-huit"), ("article 139, alinéa 3,", "article cent trente-neuf, alinéa trois,"), ("article 139", "article cent trente-neuf"),
         ("entre 7 et 27", "entre sept et vingt-sept"), ("16 décembre 1977", "seize décembre mille neuf cent septante-sept"),
