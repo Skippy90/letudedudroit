@@ -109,7 +109,7 @@ Les indications « à l'écran » seront écrites dans `visuals.md` après l'enr
 | 49 | **ENSEIGNEMENT** — académique. Souligner « sans qu'un préjudice concret ». | L'arrêt montre aussi qu'une restriction peut être jugée proportionnée sans qu'un préjudice concret ait été démontré : l'appréciation d'un risque peut suffire, dans certaines circonstances. |
 | 50 | **QUESTION OUVERTE** — engager. Questionner sans effet de manche. Silence après. | Et c'est là que se trouve la question la plus délicate. Un État religieusement neutre doit-il empêcher ses représentants de manifester visiblement leurs convictions ? Ou peut-il rester neutre en acceptant que ceux qui le servent affichent des croyances différentes ? |
 | 51 | **CLÔTURE** — posé. Rassembler les 2 affaires. | L'arrêt de 1997 répond pour l'école publique genevoise. L'affaire de St. Margrethen rappelle que la solution change lorsqu'il s'agit d'une élève. Protéger la neutralité de l'institution et protéger la liberté des individus : tout l'enjeu est de les concilier. |
-| 52 | **SORTIE** — souriant. Relâcher, sourire final. | C'était l'ATF 123 I 296, un grand arrêt suisse sur la liberté religieuse et la neutralité de l'État. Vous êtes sur L'étude du droit, la chaîne qui raconte et explique les décisions qui ont façonné notre droit. |
+| 52 | **SORTIE** — souriant. Relâcher, sourire final. | C'est tout pour aujourd'hui. À bientôt sur L'étude du droit. |
 <!-- FIN SEQUENCES -->
 
 ## Notes

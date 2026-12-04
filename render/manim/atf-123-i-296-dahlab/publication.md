@@ -13,18 +13,18 @@ Genève, années 1990. Une institutrice de l'école primaire publique porte le f
 
 Chapitres
 0:00 Une institutrice, un foulard, une question
-0:48 Les faits : Genève, 1989-1996
-1:48 L'interdiction et les recours
-2:45 Croire et manifester : la liberté religieuse
-3:42 Les 3 questions du Tribunal fédéral
-3:55 1. La base légale
-4:52 2. La neutralité de l'État
-5:39 3. Le foulard et la proportionnalité
-6:55 L'affaire à Strasbourg
-8:07 L'élève de St. Margrethen (ATF 142 I 49)
-8:50 Enseignante et élève : la différence
-9:15 À retenir
-9:53 La question ouverte
+0:51 Les faits : Genève, 1989-1996
+1:55 L'interdiction et les recours
+2:55 Croire et manifester : la liberté religieuse
+3:54 Les 3 questions du Tribunal fédéral
+4:07 1. La base légale
+5:07 2. La neutralité de l'État
+5:53 3. Le foulard et la proportionnalité
+7:09 L'affaire à Strasbourg
+8:21 L'élève de St. Margrethen (ATF 142 I 49)
+9:05 Enseignante et élève : la différence
+9:28 À retenir
+10:04 La question ouverte
 
 Décisions et articles cités :
 • ATF 123 I 296, IIe Cour de droit public, arrêt du 12 novembre 1997 (extrait publié, en français), sur le site du Tribunal fédéral
@@ -57,11 +57,11 @@ droit constitutionnel suisse, Tribunal fédéral, ATF 123 I 296, Dahlab, foulard
 
 ## Réglages dans YouTube Studio
 
-- Fichier vidéo : ATF_123_I_296_Dahlab_v3.mp4 (1080p, 10 min 45 s).
+- Fichier vidéo : ATF_123_I_296_Dahlab_v4.mp4 (1080p, 10 min 54 s).
 - Miniature : miniature-atf-123-i-296.png (l'institutrice devant le tableau noir, « Enseigner avec un foulard ? »).
 - Sous-titres : ATF_123_I_296_Dahlab_sous-titres.srt (français, « avec minutage »).
 - Langue de la vidéo : français. Catégorie : Éducation. « Non, elle n'est pas conçue pour les enfants. »
-- Écran de fin : à partir de 10:30, sur les 15 dernières secondes, qui sont muettes.
+- Écran de fin : à partir de 10:40, sur les 15 dernières secondes, qui sont muettes.
 - Playlist : « Grands arrêts de droit constitutionnel ».
 - Sujet sensible : prévoir de modérer les commentaires (réglage « Retenir les commentaires potentiellement inappropriés »).
 - Après la mise en ligne : épingler le commentaire, mettre la fiche PDF sur letudedudroit.ch.
@@ -69,16 +69,12 @@ droit constitutionnel suisse, Tribunal fédéral, ATF 123 I 296, Dahlab, foulard
 ## À vérifier avant de publier
 
 1. Écouter les passages où la reconnaissance vocale hésite (minutages de la vidéo) :
-- 0:54 : « Une jeune institutrice y commence sa carrière. » (bégaiement retiré)
-   - 1:27 : « … reçue par la directrice générale » (la machine entend « direction »)
-   - 2:24 : « Le 16 octobre 1996 » (la machine entend une autre année)
-   - 3:35 : « De l'autre, les autorités genevoises… » (jonction après un faux départ)
-   - 4:53 : « Deuxième question. Que signifie… » (faux départ retiré)
-   - 6:56 : « L'affaire ne s'arrête pas en Suisse. » (seconde prise gardée)
-   - 8:04 : « La décision suisse n'est donc pas désavouée. » (la machine n'entend pas « donc »)
-   - 0:11 : « Aucun parent ne s'est plaint de sa tenue. »
-   - 1:43 : « L'institutrice conteste. »
-   - 1:48 : « … confirme l'interdiction. »
+- 10:00 : « L'appréciation d'un risque peut suffire… » (dit deux fois, première prise retirée)
+   - 1:00 : « … nommée par le Conseil d'État genevois. » (fin mal reconnue par la machine)
+   - 5:30 : « … soumis à l'obligation scolaire. » (coupe juste avant un faux départ)
+   - 8:40 : « … devant le Tribunal administratif saint-gallois. » (seconde prise gardée)
+   - 6:57 : « Après avoir pesé ces intérêts, il la juge proportionnée. »
+   - 10:35 : « C'est tout pour aujourd'hui. À bientôt sur L'étude du droit. » (dernière prise gardée)
 2. Relire l'arrêt sur bger.ch (consid. 2b, 3 et 4b) et la décision sur HUDOC : l'agent n'a eu accès qu'à des copies. Remplacer ensuite, dans la description, les liens généraux par les liens exacts.
 3. Rouvrir l'art. 15 Cst. sur Fedlex (vérifié le 21 novembre 2026, pas rouvert le 2 décembre).
 4. Valider la séquence 22 (« Ces règles prolongent l'article 27, alinéa 3 »), si ce n'est pas déjà fait, et cocher l'audit.

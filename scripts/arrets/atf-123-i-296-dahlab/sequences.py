@@ -113,7 +113,8 @@ S = [
 (51, "CLÔTURE", "posé", "Rassembler les 2 affaires.",
  "L'arrêt de 1997 répond pour l'école publique genevoise. L'affaire de St. Margrethen rappelle que la solution change lorsqu'il s'agit d'une élève. Protéger la neutralité de l'institution et protéger la liberté des‿individus : tout l'enjeu est de les concilier."),
 (52, "SORTIE", "souriant", "Relâcher, sourire final.",
- "C'était l'ATF 123 I 296, un grand‿arrêt suisse sur la liberté religieuse et la neutralité de l'État. Vous‿êtes sur L'étude du droit, la chaîne qui raconte et explique les décisions qui ont façonné notre droit."),
+ # sortie dite par l'autrice à l'enregistrement du 4 décembre 2026 (elle remplace « C'était l'ATF 123 I 296, un grand arrêt suisse… »)
+ "C'est tout pour aujourd'hui. À bientôt sur L'étude du droit."),
 ]
 VOIX = [("ATF 123 I 296", "ATF cent vingt-trois, un, deux cent nonante-six"), ("ATF 142 I 49", "ATF cent quarante-deux, un, quarante-neuf"),
  ("St. Margrethen", "Sankt Margrethen"),
@@ -125,8 +126,10 @@ VOIX = [("ATF 123 I 296", "ATF cent vingt-trois, un, deux cent nonante-six"), ("
  ("article 120, alinéa 2", "article cent vingt, alinéa deux"), ("article 27, alinéa 3", "article vingt-sept, alinéa trois"),
  ("article 49", "article quarante-neuf"), ("article 15", "article quinze"), ("article 14", "article quatorze"), ("article 9", "article neuf"), ("article 6", "article six"),
  ("3 jours plus tard", "Trois jours plus tard"),
-    # relecture partielle (enregistrement du 2 décembre 2026) : faux départ « Que signifie la… » après « Deuxième question »
-    ("Deuxième question : que signifie", "Deuxième question. Que signifie"), ("18 ans après", "Dix-huit ans après"), ("3 questions", "trois questions"), ("3 jours", "trois jours"), ("3 ans", "trois ans"), ("18 ans", "dix-huit ans"), ("4 et 8 ans", "quatre et huit ans"), ("Les 2 personnes", "Les deux personnes")]
+    # coupe gardée de l'enregistrement du 2 décembre 2026 : faux départ « Que signifie la… » après « Deuxième question »
+    ("Deuxième question : que signifie", "Deuxième question. Que signifie"),
+    # relecture partielle (enregistrement du 4 décembre 2026) : « L'appréciation d'un risque… » dit deux fois
+    ("démontré : l'appréciation", "démontré. L'appréciation"), ("18 ans après", "Dix-huit ans après"), ("3 questions", "trois questions"), ("3 jours", "trois jours"), ("3 ans", "trois ans"), ("18 ans", "dix-huit ans"), ("4 et 8 ans", "quatre et huit ans"), ("Les 2 personnes", "Les deux personnes")]
 NOTES = [
  "Source primaire : ATF 123 I 296, IIe Cour de droit public, arrêt du 12 novembre 1997, X. contre Conseil d'État du canton de Genève (recours de droit public), en français ; seul un extrait est publié. Faits p. 297 à 299 ; consid. 2 (liberté de conscience et de croyance), 3 (base légale), 4 (intérêt public et proportionnalité).",
  "Le nom : l'arrêt publié écrit « X. ». Le nom n'est public que par la décision de Strasbourg (Dahlab c. Suisse). Décision de l'autrice du 2 décembre 2026 : le nom une seule fois (séquence 4), ensuite « l'institutrice » ou « l'enseignante ». L'élève de St. Margrethen, mineure, n'est jamais nommée.",

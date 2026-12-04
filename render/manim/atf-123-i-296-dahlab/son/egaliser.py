@@ -32,7 +32,7 @@ if not os.path.exists(REF):
 # Rupture de timbre dans l'enregistrement (2 décembre 2026, « un énorme changement de son à 2:31 ») : à partir de la phrase 13.3, le téléphone
 # a été reposé autrement, les aigus tombent d'une douzaine de dB. Les 2 parties sont d'abord ramenées au même timbre, chacune faisant la
 # moitié du chemin (remonter seule la partie sourde remonterait d'autant son bruit de fond). D296_RUPTURE="ligne.phrase" ; vide : aucune.
-RUPT = os.environ.get("D296_RUPTURE", "13.3")
+RUPT = os.environ.get("D296_RUPTURE", "")   # enregistrement du 4 décembre 2026 : timbre stable, aucune rupture (celui du 2 décembre : "13.3")
 if RUPT:
     from scipy.signal import minimum_phase
     l_, p_ = map(int, RUPT.split(".")); c_ = int((S(l_, p_) - 0.12) * sr)
@@ -65,7 +65,7 @@ def borne(l): return 0.0 if l == 1 else (B(l) if l <= DERNIERE else len(v) / sr)
 def niveau(a, b):
     x = v[int(a * sr):int(b * sr)]; p = int(0.05 * sr); k = len(x) // p; r = np.sqrt((x[:k * p].reshape(k, p) ** 2).mean(1)); r = r[r > 10 ** (-38 / 20)]
     return 20 * np.log10(np.sqrt((r ** 2).mean()) + 1e-9)
-niv = {l: niveau(S(l), E(l)) for l in range(1, DERNIERE + 1)}; PLUS = 8.5; cible = float(np.median(list(niv.values()))) + PLUS   # après égalisation du timbre ; la narration est montée bas (-22 LUFS) pour ne pas solliciter le limiteur du montage
+niv = {l: niveau(S(l), E(l)) for l in range(1, DERNIERE + 1)}; PLUS = 7.5; cible = float(np.median(list(niv.values()))) + PLUS   # après égalisation du timbre ; la narration est montée bas (-22 LUFS) pour ne pas solliciter le limiteur du montage
 gain = np.ones(len(v)); r = int(0.05 * sr)
 for l in range(1, DERNIERE + 1):
     g = 10 ** ((np.clip(cible - PLUS - niv[l], -8, 8) + PLUS) / 20); i0, i1 = int(borne(l) * sr), int(borne(l + 1) * sr); gain[i0:i1] = g

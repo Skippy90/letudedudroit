@@ -34,8 +34,8 @@ class Ff(Sec25):
         t49 = puce("Proportionnée, même sans préjudice démontré ?", 28).move_to([0, 2.75, 0])
         self.at(S(49, 1), FadeIn(t49, shift=0.2 * DOWN), rt=0.4); self.son("ding", 0.5)
         self.at(W(49, 1, "préjudice") - 0.6, FadeIn(p1, shift=0.2 * DOWN), rt=0.4); self.son("thud", 0.4)
-        self.at(W(49, 1, "risque") - 0.5, FadeIn(p2, shift=0.2 * UP), rt=0.4); self.son("plop")
-        self.at(W(49, 1, "suffire") - 0.4, FadeIn(ps, shift=0.1 * UP), rt=0.3)
+        self.at(W(49, 2, "risque") - 0.5, FadeIn(p2, shift=0.2 * UP), rt=0.4); self.son("plop")
+        self.at(W(49, 2, "suffire") - 0.4, FadeIn(ps, shift=0.1 * UP), rt=0.3)
         # 50 — la question ouverte : deux manières d'être neutre
         self.vider(S(50, 1) - 0.4, rt=0.35)
         q = question(["Un État neutre : jusque dans l'apparence de ceux qui le servent ?"], 28).move_to([0, 2.65, 0])
@@ -64,10 +64,10 @@ class Ff(Sec25):
         self.vider(t0 - 0.4, rt=0.35)
         ref = puce("ATF 123 I 296", 44).move_to([0, 1.6, 0]); dt = bandeau("Liberté religieuse et neutralité de l'État · 12 novembre 1997", 22).next_to(ref, DOWN, buff=0.25)
         self.at(t0, FadeIn(ref, scale=1.2), rt=0.45); self.son("ding", 0.5)
-        self.at(W(52, 1, "liberté") - 0.3 if dit else t0 + 0.8, FadeIn(dt, shift=0.1 * UP), rt=0.35)
+        self.at(S(52, 1) + 0.8 if dit else t0 + 0.8, FadeIn(dt, shift=0.1 * UP), rt=0.35)
         logo = T("L'étude du droit", 64).move_to([0, -1.0, 0]); sl = T("Les décisions qui ont façonné notre droit", 24, CREME, False).next_to(logo, DOWN, buff=0.3)
         self.at(S(52, 2) - 0.05 if dit else t0 + 1.8, FadeIn(logo, scale=0.8), rt=0.45); self.son("joie")
-        self.at(W(52, 2, "décisions") - 0.3 if dit else t0 + 2.6, FadeIn(sl, shift=0.1 * UP), rt=0.35)
+        self.at(S(52, 2) + 0.9 if dit else t0 + 2.6, FadeIn(sl, shift=0.1 * UP), rt=0.35)
         self.fin()
 
 
