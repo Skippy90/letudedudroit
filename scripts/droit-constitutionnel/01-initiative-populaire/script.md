@@ -163,10 +163,11 @@ L'autorité compétente est **l'Assemblée fédérale**. Elle déclare l'initiat
 
 ## Pour la réalisation (demandes de l'autrice, 4 décembre 2026)
 
-- Le logo « L'étude du droit » revient au début de la vidéo.
-- Effet d'entrée souhaité pour cette vidéo : on voit la Suisse en carte, puis on « entre dedans ».
+- Effet d'entrée : la carte de la Suisse, dans laquelle on entre, sur les mots « En Suisse » (jamais d'ouverture muette).
+- Logo « L'étude du droit » avec la marque sonore après l'accroche, entre les passages 5 et 6.
+- Cadence : voix à sa vitesse réelle, vidéo de 13 min 50 avec l'écran de fin.
 - Trois éléments visuels récurrents (version 1) : le parcours procédural qui avance à chaque chapitre, les dispositions constitutionnelles affichées quand elles deviennent pertinentes, la votation sur la treizième rente AVS comme illustration.
 - Choix d'image validés par l'autrice le 4 décembre 2026 : passage 20, un personnage comme les autres, sans signe distinctif, avec une carte « permis de séjour » et une signature grisée ; treizième rente AVS, un bulletin et les chiffres officiels, sans personnage ni slogan.
-- Durée : l'autrice garde les 82 passages (voix montée de 14 minutes, vidéo de 12 min 30 après resserrement des silences).
+- Durée : l'autrice garde les 82 passages (voix montée de 14 minutes).
 - Enregistrement de l'autrice du 4 décembre 2026 (voix humaine), monté dans `voice/droit-constitutionnel/01-initiative-populaire/`.
 - Identité visuelle, montage et autres paramètres de production : ceux du projet, inchangés.

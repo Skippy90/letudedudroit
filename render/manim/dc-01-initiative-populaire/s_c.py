@@ -50,7 +50,7 @@ class C1(Ini):
         self.at(W(16, 4, "fond") - 0.4, FadeIn(ar), rt=0.3)
         # 17.1 — le titre et le texte sont publiés dans la Feuille fédérale
         self.vider(S(17, 1) - 0.4, rt=0.3)
-        jo = feuille("Feuille fédérale", ["Initiative populaire", "Titre et texte"], 0.85).move_to([-3.9, 0.0, 0]); lj = sous(jo, "Publication du titre et du texte", 22)
+        jo = feuille_federale(("Initiative populaire", "Titre et texte"), 0.95).move_to([-3.9, 0.35, 0]); lj = sous(jo, "Publication du titre et du texte", 22)
         self.ap(W(17, 1, "publiés") - 0.6, jo, rt=0.35, son="plop"); self.play(FadeIn(lj), run_time=0.3)
         # 17.2 — la publication fait partir le délai
         y = -0.1; x0, x1 = 0.2, 6.3

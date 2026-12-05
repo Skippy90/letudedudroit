@@ -83,7 +83,8 @@ def fermeture():
     return passe_bas(rng.normal(size=len(tt)), 2600) * np.sin(np.pi * tt / 0.16) * 2.5 * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 70 * tt)))
 SONS = {"plop": (glisse(520, 240, 0.09), 0.5), "ding": (note(1320, 0.5), 0.3), "joie": (suite([523, 659, 784]), 0.3),
         "triste": (np.concatenate([glisse(392, 370, 0.22), glisse(311, 277, 0.34)]), 0.28), "thud": (Tm, 0.45), "hop": (glisse(420, 760, 0.07), 0.35),
-        "zip": (fermeture(), 0.3), "flic": (passe_bas(rng.normal(size=int(0.07 * SR)), 5000) * np.linspace(1, 0, int(0.07 * SR)) ** 2 * 2.5, 0.3), "grelot": (grelot(), 0.5), "souffle": (souffle(0.6), 0.16), "tic": (note(880, 0.12), 0.22)}
+        "zip": (fermeture(), 0.3), "flic": (passe_bas(rng.normal(size=int(0.07 * SR)), 5000) * np.linspace(1, 0, int(0.07 * SR)) ** 2 * 2.5, 0.3), "grelot": (grelot(), 0.5), "souffle": (souffle(0.6), 0.16), "tic": (note(880, 0.12), 0.22),
+        "marque": (np.concatenate([suite([523, 659, 784], 0.11), note(1047, 0.7)]), 0.34)}     # marque sonore : trois étages, puis le toit
 nb_sons = 0
 for fjs in sorted(glob.glob("/tmp/iniv/sons-*.json")):
     dj = json.load(open(fjs))

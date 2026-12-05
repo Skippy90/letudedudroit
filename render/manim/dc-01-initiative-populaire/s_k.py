@@ -63,7 +63,7 @@ class K1(Ini):
         # 82.5 — à bientôt
         self.vider(S(82, 5) - 0.4, rt=0.3)
         sy = symbole(0.8).move_to([0, 1.15, 0]); nom = T("L’étude du droit", 60, WHITE).move_to([0, -1.2, 0])
-        self.at(S(82, 5) - 0.05, FadeIn(sy, scale=0.8), FadeIn(nom, shift=0.15 * UP), rt=0.4); self.son("joie")
+        self.at(S(82, 5) - 0.05, FadeIn(sy, scale=0.8), FadeIn(nom, shift=0.15 * UP), rt=0.4); self.son("marque", 1.0)
         self.fin()
 
 

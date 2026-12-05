@@ -1,43 +1,31 @@
 from briques import *
+from temps import E
 
 
 class A(Ini):
     L0, L1 = 1, 7
 
-    def ouverture(self):
-        """Logo de la chaîne, puis la carte de la Suisse dans laquelle on entre (demandes de l'autrice, 4 décembre 2026)."""
-        self._sons = []
-        cam = self.camera.frame; cam.set(width=1.1125 * config.frame_width); cam.move_to([0, -0.45, 0])
-        f0 = Rectangle(width=20, height=12, stroke_width=0, fill_color=ROUGE, fill_opacity=1).move_to([0, -0.45, 0]); self.add(f0)
-        sy = symbole(1.0).move_to([0, 0.75, 0]); nom = T("L’étude du droit", 64, WHITE).move_to([0, -1.95, 0])
-        sg = T("Le droit suisse, une notion à la fois.", 26, WHITE, False).next_to(nom, DOWN, buff=0.3)
-        self.wait(0.15)
-        for k in (2, 1, 0):
-            self.play(FadeIn(sy.etages[k], shift=0.25 * UP), run_time=0.22); self.son("plop", 0.6)
-        self.play(Create(sy.toit), run_time=0.3); self.son("ding", 0.6)
-        self.play(FadeIn(nom, shift=0.15 * UP), run_time=0.35)
-        self.play(FadeIn(sg), run_time=0.3)
-        self.wait(0.75)
-        ch = carte_ch(7.6).move_to([0, -0.35, 0])
-        self.play(FadeOut(VGroup(sy, nom, sg), shift=0.3 * UP), run_time=0.3)
-        self.play(LaggedStart(*[FadeIn(ch.c[n], scale=0.6) for n in sorted(ch.c)], lag_ratio=0.03), FadeIn(ch.lacs), run_time=0.9); self.son("hop", 0.6)
-        self.play(ch.animate(rate_func=there_and_back).scale(1.04), run_time=0.5)
-        self.wait(0.35)
-        cible = ch.c[2].get_center()      # on entre par le canton de Berne, au centre de la carte
-        self.son("souffle", 1.0)
-        self.play(ch.animate(rate_func=rate_functions.ease_in_cubic).scale(16, about_point=cible).shift(np.array([0, -0.45, 0]) - cible), run_time=1.25)
-        self.remove(f0); self.debut(); self.add(ch)
-        self.play(FadeOut(ch), run_time=0.35); self.remove(ch)
+    def logo(self, duree=2.7):
+        """Le logo de la chaîne avec sa marque sonore : trois étages, puis le toit. Se joue tout de suite, en temps de vidéo."""
+        sy = symbole(0.9).move_to([0, 0.95, 0]); nom = T("L’étude du droit", 60, WHITE).move_to([0, -1.55, 0])
+        self.son("marque", 1.0)
+        for k in (2, 1, 0): self.play(FadeIn(sy.etages[k], shift=0.25 * UP), run_time=0.11)
+        self.play(Create(sy.toit), FadeIn(nom, shift=0.15 * UP), run_time=0.35)
+        self.wait(duree - 0.68 - 0.3); self.play(FadeOut(VGroup(sy, nom), shift=0.2 * UP), run_time=0.3)
 
     def construct(self):
-        self.ouverture()
-        # 1.1 — 100 000 signatures peuvent faire voter tout le pays sur une modification de la Constitution
+        self.debut()
+        # « En Suisse » : la carte, dans laquelle on entre aussitôt (demande de l'autrice)
         ch = carte_ch(3.3).move_to([-5.1, 0.75, 0])
+        gd = carte_ch(8.6).move_to([0, 0.0, 0]); self.add(gd)
         ls = liste_sig(0.85, 5, 5).move_to([-1.55, 0.75, 0]); n1 = puce("100 000 signatures", 30).next_to(ls, DOWN, buff=0.22)
         ur = urne(1.25).move_to([2.0, 0.6, 0]); lu = sous(ur, "Tout le pays vote", 22)
         co = constit(None, 0.72).move_to([5.3, 0.7, 0])
         VGroup(ch, ls, n1, ur, lu, co).scale(1.18).move_to([0, -0.15, 0])
-        self.ap(S(1, 1) - 0.05, ch, rt=0.4)
+        cible = gd.c[2].get_center(); self.son("souffle", 1.0)
+        self.at(S(1, 1) + 0.08, gd.animate(rate_func=rate_functions.ease_in_cubic).scale(16, about_point=cible), rt=0.5)
+        self.add(ch); self.bring_to_front(gd); self.play(FadeOut(gd), run_time=0.22); self.remove(gd)
+        # 1.1 — 100 000 signatures peuvent faire voter tout le pays sur une modification de la Constitution
         self.ap(W(1, 1, "signatures") - 0.5, ls, rt=0.35, son="plop"); self.play(FadeIn(n1, scale=0.8), run_time=0.3)
         f1 = fleche(ls.get_right() + [0.2, 0, 0], ur.get_left() + [-0.2, 0.1, 0])
         self.at(W(1, 1, "voter") - 0.45, GrowArrow(f1), rt=0.25); self.play(entre(ur), FadeIn(lu), run_time=0.35); self.son("hop")
@@ -109,8 +97,10 @@ class A(Ini):
         for k in range(4):
             self.at(S(5, k + 1) - 0.05, FadeIn(qs[k], scale=0.85), rt=0.35); self.son("plop" if k < 3 else "ding")
         self.sursaut(P(5, 4, 0.6), qs[3])
+        # le logo et la marque sonore, entre l'accroche et « Aujourd'hui… »
+        self.vider(E(5) - 0.02, rt=0.3)
+        self.wait(0.15); self.logo()
         # 6.1 — aujourd'hui : les étapes, de la création à l'entrée en vigueur
-        self.vider(S(6, 1) - 0.4, rt=0.3)
         tt = puce("L'initiative populaire fédérale", 42).move_to([0, 2.3, 0])
         d1 = feuille("Initiative populaire", ["Art. …", "Texte proposé"], 0.55).move_to([-5.2, -0.5, 0]); e1 = sous(d1, "La création", 22)
         c3 = constit(None, 0.72).move_to([5.2, -0.4, 0]); e3 = sous(c3, "L'entrée en vigueur", 22)

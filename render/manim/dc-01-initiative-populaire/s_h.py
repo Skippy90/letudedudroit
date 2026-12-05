@@ -1,4 +1,5 @@
 from briques import *
+from temps import E
 
 
 class H1(Ini):
@@ -127,5 +128,5 @@ class J1(Ini):
             self.at(t0[k] + 0.25, entre(ls[k], RIGHT), *[m.animate.set_opacity(0.5) for m in ls[:k]], rt=0.35); self.son("ding", 0.45)
             if k == 2: self.at(W(73, 2, "forme") - 0.5, sub.animate.set_opacity(1), rt=0.3)
             self.sursaut(t0[k] + 2.6, ls[k][0])
-        self.at(E(75) - 0.2 if False else F_(75) + 0.1, *[m.animate.set_opacity(1) for m in ls], rt=0.4)
+        self.at(E(75) + 0.1, *[m.animate.set_opacity(1) for m in ls], rt=0.4)
         self.fin()

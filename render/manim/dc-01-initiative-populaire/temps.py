@@ -45,9 +45,9 @@ def B(l):
 CHAPITRES = (14, 24, 51, 60)
 BLOCS = {7, 9, 10, 19, 22, 28, 31, 32, 33, 37, 39, 42, 44, 48, 52, 57, 65, 70, 76, 81, 82}
 VIRAGES = {15, 23, 30, 38, 41}
-P_PHRASE, P_SEQ, P_VIRAGE, P_BLOC, P_CHAPITRE = 0.38, 0.6, 0.85, 1.0, 1.0
-PAUSES = {((79, 1), (80, 1)): 0.9, ((80, 2), (81, 1)): 1.6}     # la question finale, puis un silence pour réfléchir
-OUVERTURE = 6.4      # secondes de vidéo avant la première phrase : logo, puis la carte de la Suisse dans laquelle on entre
+P_PHRASE, P_SEQ, P_VIRAGE, P_BLOC, P_CHAPITRE = 0.55, 0.85, 1.05, 1.25, 1.2     # cadence posée (demande de l'autrice, 5 décembre 2026)
+PAUSES = {((79, 1), (80, 1)): 0.9, ((80, 2), (81, 1)): 1.6, ((5, 4), (6, 1)): 3.6}     # 5 → 6 : le logo et la marque sonore, après l'accroche     # la question finale, puis un silence pour réfléchir
+OUVERTURE = 0.0      # secondes de vidéo avant la première phrase : logo, puis la carte de la Suisse dans laquelle on entre
 AJOUTS = [(B(l) + 0.01, 1.2) for l in CHAPITRES] + [(0.0, OUVERTURE * 1.05)]
 _c = sorted(PH)
 for _a, _b in zip(_c, _c[1:]):
@@ -85,7 +85,7 @@ def _silences_internes():
 INTERNES = [] if ESTIMATION else _silences_internes()
 AJOUTS += [tuple(x) for x in INTERNES]
 FIN = E(DERNIERE) + 1.0   # sortie muette si la séquence 52 n'est pas enregistrée
-K = 1.0 if ESTIMATION else 1.05   # la voix réelle est légèrement accélérée (hauteur conservée)
+K = 1.0 if ESTIMATION else 1.0   # la voix réelle est légèrement accélérée (hauteur conservée)
 
 
 def M0(t): return t + sum(s for x, s in AJOUTS if x < t)

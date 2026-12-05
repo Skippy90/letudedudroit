@@ -174,3 +174,53 @@ def lien_casse(a, b):
     a, b = np.array(a, dtype=float), np.array(b, dtype=float); m = (a + b) / 2; u = (b - a) / np.linalg.norm(b - a)
     return VGroup(Line(a, m - 0.35 * u, color=CREME, stroke_width=7), Line(m + 0.35 * u, b, color=CREME, stroke_width=7),
                   Line(m + [-0.18, 0.3, 0], m + [0.18, -0.3, 0], color=AMBRE, stroke_width=7))
+
+
+ROUGE_LIVRE = "#B5121B"
+
+
+def _croix(e=0.1, couleur=WHITE, o=1.0):
+    return VGroup(Rectangle(width=3 * e, height=e, fill_color=couleur, fill_opacity=o, stroke_width=0), Rectangle(width=e, height=3 * e, fill_color=couleur, fill_opacity=o, stroke_width=0))
+
+
+def constit(gros=None, e=1.0):
+    """La Constitution fédérale, à la manière de la brochure rouge de la Chancellerie fédérale : couverture rouge semée de petites croix suisses,
+    titre en blanc. Dessin de la chaîne (demande de l'autrice, 5 décembre 2026), pas une reproduction de la brochure."""
+    f = RoundedRectangle(corner_radius=0.07, width=2.5, height=3.3, fill_color=ROUGE_LIVRE, fill_opacity=1, stroke_color=CREME, stroke_width=3.5)
+    ombre = RoundedRectangle(corner_radius=0.07, width=2.5, height=3.3, fill_color=ROUGE_4, fill_opacity=0.7, stroke_width=0).shift(0.11 * DOWN + 0.11 * RIGHT)
+    tranche = Rectangle(width=0.16, height=3.3, fill_color="#8E0D15", fill_opacity=1, stroke_width=0).align_to(f, LEFT)
+    semis = VGroup()
+    for i in range(6):
+        for j in range(8):
+            x = -0.86 + 0.36 * i + (0.18 if j % 2 else 0); y = -1.4 + 0.4 * j
+            if x > 1.08 or (j == 0 and abs(x) < 0.6): continue
+            semis.add(_croix(0.045, WHITE, 0.3).move_to([x + 0.08, y, 0]))
+    cart = RoundedRectangle(corner_radius=0.05, width=2.02, height=1.5 if not gros else 1.3, fill_color=ROUGE_LIVRE, fill_opacity=1, stroke_width=0).move_to([0.08, 0.62 if not gros else 0.72, 0])
+    ecu = VGroup(RoundedRectangle(corner_radius=0.05, width=0.36, height=0.36, fill_color=WHITE, fill_opacity=1, stroke_width=0), _croix(0.075, ROUGE_LIVRE)).move_to(cart.get_top() + 0.27 * DOWN)
+    tt = VGroup(T("Constitution", 19, WHITE), T("fédérale", 19, WHITE)).arrange(DOWN, buff=0.07).next_to(ecu, DOWN, buff=0.1)
+    g = VGroup(ombre, f, tranche, semis, cart, ecu, tt)
+    if gros:
+        et = VGroup(RoundedRectangle(corner_radius=0.08, width=2.0, height=0.72, fill_color=WHITE, fill_opacity=1, stroke_width=0), T(gros, 27, ROUGE_LIVRE)).move_to([0.08, -0.62, 0]); g.add(et)
+    g.add(T("RS 101", 13, WHITE, False).set_opacity(0.85).move_to([0.08, -1.42, 0]))
+    return g.scale(e)
+
+
+def feuille_federale(lignes=("Initiative populaire", "Titre et texte"), e=1.0):
+    """La Feuille fédérale : un journal officiel — bandeau avec la croix, date, deux colonnes de texte, et l'avis publié dans un encadré."""
+    L, H = 3.3, 4.0
+    f = RoundedRectangle(corner_radius=0.05, width=L, height=H, fill_color="#F7F1E3", fill_opacity=1, stroke_width=0)
+    ombre = f.copy().set_fill(ROUGE_4, 0.6).shift(0.1 * DOWN + 0.1 * RIGHT)
+    pli = Polygon(f.get_corner(UR) + [-0.42, 0, 0], f.get_corner(UR) + [0, -0.42, 0], f.get_corner(UR) + [-0.42, -0.42, 0], fill_color="#D9CFB8", fill_opacity=1, stroke_width=0)
+    coin = Polygon(f.get_corner(UR) + [-0.42, 0.01, 0], f.get_corner(UR) + [0.01, 0.01, 0], f.get_corner(UR) + [0.01, -0.42, 0], fill_color=ROUGE, fill_opacity=1, stroke_width=0)
+    ecu = VGroup(RoundedRectangle(corner_radius=0.04, width=0.34, height=0.34, fill_color=ROUGE_LIVRE, fill_opacity=1, stroke_width=0), _croix(0.07, WHITE)).move_to(f.get_corner(UL) + [0.36, -0.36, 0])
+    tt = T("Feuille fédérale", 17, ENCRE).next_to(ecu, RIGHT, buff=0.14)
+    f1 = Line(f.get_left() + [0.18, 0, 0], f.get_right() + [-0.18, 0, 0], color=ENCRE, stroke_width=3).move_to([0, H / 2 - 0.68, 0])
+    dt = T("FF · Publication officielle", 11, ENCRE, False).move_to([0, H / 2 - 0.86, 0]).align_to(f1, LEFT)
+    f2 = f1.copy().set_stroke(width=1.2).move_to([0, H / 2 - 1.02, 0])
+    enc = RoundedRectangle(corner_radius=0.06, width=L - 0.4, height=1.1, fill_color=WHITE, fill_opacity=1, stroke_color=ROUGE_LIVRE, stroke_width=3.5).move_to([0, H / 2 - 1.75, 0])
+    tx = VGroup(*[T(x, 17 if k == 0 else 15, ROUGE_LIVRE if k == 0 else ENCRE, k == 0) for k, x in enumerate(lignes)]).arrange(DOWN, buff=0.1).move_to(enc)
+    cols = VGroup()
+    for cx in (-0.76, 0.76):
+        for k in range(6):
+            cols.add(Line([cx - 0.62, 0, 0], [cx + (0.62 if k % 3 != 2 else 0.25), 0, 0], color=ENCRE, stroke_width=2).set_opacity(0.38).shift([0, H / 2 - 2.6 - 0.2 * k, 0]))
+    g = VGroup(ombre, f, coin, pli, ecu, tt, f1, dt, f2, cols, enc, tx); g.avis = VGroup(enc, tx); return g.scale(e)

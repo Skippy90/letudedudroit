@@ -14,16 +14,16 @@ Fiches de révision (articles essentiels, schémas, cas pratiques corrigés) : [
 
 Chapitres
 0:00 Introduction
-1:02 Qu'est-ce qu'une initiative populaire ?
-2:20 Lancer une initiative : comité, Chancellerie, signatures
-3:49 Le Conseil fédéral et le Parlement
-4:42 Les conditions de validité
-6:43 Le contre-projet
-7:53 La votation et la double majorité
-9:05 Après l'acceptation : la mise en œuvre
-9:58 Initiative ou référendum ?
-10:50 Cinq choses à retenir
-11:31 La question pour vous
+1:03 Qu'est-ce qu'une initiative populaire ?
+2:28 Lancer une initiative : comité, Chancellerie, signatures
+4:05 Le Conseil fédéral et le Parlement
+5:03 Les conditions de validité
+7:14 Le contre-projet
+8:30 La votation et la double majorité
+9:50 Après l'acceptation : la mise en œuvre
+10:47 Initiative ou référendum ?
+11:43 Cinq choses à retenir
+12:28 La question pour vous
 
 Correction du cas pratique
 Les 120 000 signatures valables ne garantissent pas que l'initiative sera soumise au vote. Si les deux propositions n'ont pas de rapport intrinsèque entre elles, l'initiative ne respecte pas le principe de l'unité de la matière (art. 139 al. 3 Cst., précisé par l'art. 75 al. 2 LDP). L'autorité compétente est l'Assemblée fédérale : elle déclare l'initiative totalement ou partiellement nulle.
@@ -39,7 +39,7 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Fichiers
 
-- Vidéo : `Initiative_populaire_v3.mp4` (1920 × 1080) ; version légère 1280 × 720.
+- Vidéo : `Initiative_populaire_v4.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Initiative_populaire_sous-titres.srt`.
 - Miniature : `miniature-initiative-populaire.png` (« 100 000 signatures, et après ? »).
 

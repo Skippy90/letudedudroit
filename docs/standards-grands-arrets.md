@@ -213,3 +213,14 @@ Ouverte le 26 novembre 2026 avec FR-01, Morsang-sur-Orge. Tout ce qui précède 
 
 Toute nouvelle demande récurrente de l'autrice est ajoutée ici le jour même, avec la brique ou le contrôle qui l'applique.
 - Reprise par une autre session ou un autre modèle : `docs/passation-grands-arrets.md` (état des pull requests, chaîne de production, chemins à adapter, erreurs à surveiller) ; outils `tools/transcrire_secours.py` et `tools/extrait_audio.py`.
+
+## 10. Vidéos généralistes de droit constitutionnel (5 décembre 2026, « L'initiative populaire »)
+
+Demandes de l'autrice après la première version ; elles valent pour les vidéos généralistes, pas pour les grands arrêts.
+
+- **Cadence** : la voix reste à sa vitesse réelle (pas d'accélération de 5 %) et les silences ne sont resserrés que légèrement (`temps.py` : `K = 1.0`, pauses de 0,55 à 1,25 s). Une vidéo de 14 minutes ne pose pas de problème.
+- **Jamais d'ouverture muette** : l'effet d'entrée se joue sur les premiers mots (ici la carte de la Suisse sur « En Suisse », zoom en une demi-seconde), puis l'image rejoint le rythme du texte.
+- **Logo et marque sonore** : le logo de la chaîne arrive après l'accroche, juste avant l'annonce du plan (« Aujourd'hui… », ou « Bienvenue sur L'étude du droit » si la phrase est enregistrée), avec la marque sonore (`son/mix.py`, son « marque » : trois notes pour les étages, une pour le toit). Même marque sur le logo de fin.
+- **Constitution fédérale** : couverture rouge semée de petites croix suisses, titre blanc, à la manière de la brochure de la Chancellerie fédérale (`briques.py`, `constit`). Dessin de la chaîne, pas une reproduction.
+- **Feuille fédérale** : son propre dessin de journal officiel, avec l'avis publié dans un encadré (`briques.py`, `feuille_federale`).
+
