@@ -53,7 +53,7 @@ class F1(Ini):
         L = 5.6; x0 = -6.4
         b1 = barre_h(L * 0.52, 0.65, VERT_OK).move_to([x0, 0.9, 0], aligned_edge=LEFT); b2 = barre_h(L * 0.48, 0.65, ROUGE_4).move_to([x0, 0.05, 0], aligned_edge=LEFT)
         p1 = T("52 % de oui", 30).next_to(b1, RIGHT, buff=0.2); lp = bandeau("Les votants", 22).move_to([x0 + 0.9, 1.75, 0])
-        vx = carte_ch(4.1).move_to([3.7, 0.15, 0]); lc = bandeau("Les cantons : 10 oui, 13 non", 22).move_to([3.7, 1.95, 0])
+        vx = carte_ch(4.1).move_to([3.7, 0.15, 0]); lc = bandeau("Une majorité de cantons : non", 22).move_to([3.7, 1.95, 0])
         OUI_ = [1, 2, 22, 25, 24, 10, 26, 21, 23, 12, 13]; NON_ = [n for n in vx.c if n not in OUI_]      # exemple fictif : 9 cantons et 2 demi-cantons disent oui (10 voix), les autres non (13 voix)
         self.at(S(60, 1) - 0.02, FadeIn(im, scale=0.85), rt=0.3)
         self.at(W(60, 1, "cinquante") - 0.4, FadeIn(lp), GrowFromEdge(b1, LEFT), GrowFromEdge(b2, LEFT), FadeIn(p1), rt=0.5); self.son("ding")

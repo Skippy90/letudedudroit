@@ -41,7 +41,7 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Fichiers
 
-- Vidéo : `Referendum_v5.mp4` (1920 × 1080) ; version légère 1280 × 720.
+- Vidéo : `Referendum_v6.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Referendum_sous-titres.srt`.
 - Miniature : `miniature-referendum.png` (« Loi adoptée. Le peuple peut dire non. »).
 
@@ -54,4 +54,4 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 - Passage 20 (2:46) : la machine entend « Elle doit également être soumise au peuple et aux cantons » au lieu de « obligatoirement ». L'agent ne peut pas écouter : à réécouter. Les sous-titres suivent le script (« obligatoirement »).
 - Le lien des fiches de révision, et le lien du script (branche `main` seulement après fusion).
 - L'écran de fin annonce le script, les fiches et la licence CC BY-SA 4.0 : à confirmer si les fiches ne sont pas libres.
-- À 4:50, huit cantons sont colorés pour l'exemple (mention à l'écran) : aucun cas réel n'est visé.
+- À 4:50, huit cantons sont colorés pour l'exemple, et de 7:55 à 8:15 une carte montre un vote fictif (« Exemple fictif » à l'écran) : aucun cas réel n'est visé.
