@@ -1,4 +1,5 @@
 from briques import *
+from temps import E, M
 
 
 class D1(Ini):
@@ -23,6 +24,7 @@ class D1(Ini):
         bs = VGroup(bulletin("OUI", 1.0), bulletin("NON", 1.0)).arrange(RIGHT, buff=0.5).move_to([0, -1.7, 0])
         self.at(W(31, 2, "peuple") - 0.4, entre(ur, DOWN), FadeIn(lu), rt=0.3); self.son("plop")
         self.at(W(31, 2, "accepter") - 0.35, entre(bs[0]), rt=0.25); self.at(W(31, 2, "rejeter") - 0.35, entre(bs[1]), rt=0.25); self.son("tic")
+        self.play(glisser_bulletins(ur, list(ci)), run_time=0.9)
         # 32.1 — elles peuvent lancer un référendum facultatif
         self.vider(S(32, 1) - 0.4, rt=0.3)
         nm = puce("Le référendum facultatif", 46).move_to([0, 0.4, 0])
@@ -33,9 +35,10 @@ class D1(Ini):
         ls = liste_sig(0.85, 5, 5).move_to([-4.8, -0.35, 0]); n1 = puce("50 000 citoyens", 30).move_to([-1.2, 0.35, 0]); dv = bandeau("ayant le droit de vote", 22).next_to(n1, DOWN, buff=0.18)
         fr = frise_delai(2.6, 6.3, -0.2, "Publication", "100 jours", 22)
         self.at(W(33, 1, "article") - 0.3, FadeIn(ar, shift=0.15 * DOWN), rt=0.3)
-        self.at(W(33, 1, "cinquante") - 0.4, entre(ls), FadeIn(n1, scale=0.8), rt=0.35); self.son("ding")
+        self.at(W(33, 1, "cinquante") - 0.5, entre(ls), rt=0.25)
+        c_ = compteur_anime(self, [-1.2, 0.35, 0], 0, 50000, 0.8, 34); self.remove(c_); self.add(n1); self.son("ding")
         self.at(W(33, 1, "droit") - 0.3, FadeIn(dv, shift=0.1 * UP), rt=0.25)
-        self.at(W(33, 1, "délai") - 0.5, FadeIn(fr.dep, scale=0.7), Create(fr.axe), rt=0.3); self.play(Create(fr.plein), FadeIn(fr.arr, scale=0.7), run_time=0.7); self.son("zip", 0.5)
+        self.at(W(33, 1, "délai") - 0.5, FadeIn(fr.dep, scale=0.7), Create(fr.axe), rt=0.3); self.play(Create(fr.plein), FadeIn(fr.arr, scale=0.7), run_time=0.7); self.son("hop", 0.6)
         # 34.1 — ou huit cantons
         self.at(S(34, 1) - 0.4, FadeOut(VGroup(ls, dv, fr, ar)), n1.animate.move_to([-3.9, 1.4, 0]), rt=0.35)
         ou = T("ou", 34).move_to([0, 1.4, 0]); n2 = puce("8 cantons", 30).move_to([3.9, 1.4, 0])
@@ -43,21 +46,24 @@ class D1(Ini):
         self.at(S(34, 1) - 0.02, entre(l1), rt=0.3)
         self.at(W(34, 1, "huit") - 0.4, FadeIn(ou), FadeIn(n2, scale=0.8), FadeIn(ca, scale=0.85), rt=0.35); self.son("ding")
         huit = [22, 25, 24, 26, 10, 23, 21, 2]     # huit cantons pris pour l'exemple : aucun cas réel visé
-        self.play(LaggedStart(*[ca.c[n].animate.set_fill(AMBRE) for n in huit], lag_ratio=0.12), run_time=0.9); self.son("zip", 0.5)
+        self.play(LaggedStart(*[ca.c[n].animate.set_fill(AMBRE) for n in huit], lag_ratio=0.12), run_time=0.9); self.son("hop", 0.6)
         ex = T("Huit cantons pris pour l'exemple", 16, CREME, False).set_opacity(0.85).next_to(ca, DOWN, buff=0.12); self.play(FadeIn(ex), run_time=0.2)
         # 35.1 — l'initiative : 100 000 signatures en dix-huit mois
         self.vider(S(35, 1) - 0.4, rt=0.3)
         vA = cadre(-3.65, "L'initiative populaire", 6.7, 4.4, -0.3, 26); vB = cadre(3.65, "Le référendum facultatif", 6.7, 4.4, -0.3, 26)
-        a1 = T("100 000 signatures", 34).move_to([-3.65, 0.55, 0]); a2 = T("18 mois", 34).move_to([-3.65, -0.95, 0])
-        b1 = T("50 000 signatures", 34).move_to([3.65, 0.55, 0]); b2 = T("100 jours", 34).move_to([3.65, -0.95, 0])
+        pA = pile_listes(4, 0.4).move_to([-6.0, 0.45, 0]); a1 = T("100 000 signatures", 27).move_to([-2.85, 0.45, 0])
+        cA = calendrier_jours(18, 0.72).move_to([-6.0, -1.4, 0]); a2 = T("18 mois", 27).move_to([-3.9, -1.4, 0])
+        pB = pile_listes(2, 0.4).move_to([1.2, 0.45, 0]); b1 = T("50 000 signatures", 27).move_to([4.3, 0.6, 0])
+        cB = calendrier_jours(100, 0.72).move_to([1.2, -1.4, 0]); b2 = T("100 jours", 27).move_to([3.3, -1.25, 0])
         self.at(S(35, 1) - 0.02, FadeIn(vA, shift=0.2 * UP), rt=0.3)
-        self.at(W(35, 1, "cent") - 0.3, FadeIn(a1, scale=0.8), rt=0.3); self.son("plop")
-        self.at(W(35, 1, "dix") - 0.3, FadeIn(a2, scale=0.8), rt=0.3); self.son("plop")
+        self.at(W(35, 1, "cent") - 0.3, LaggedStart(*[entre(p) for p in pA], lag_ratio=0.2), FadeIn(a1, scale=0.8), rt=0.45); self.son("plop")
+        self.at(W(35, 1, "dix") - 0.3, entre(cA, DOWN), FadeIn(a2, scale=0.8), rt=0.3); self.son("plop")
         # 35.2 — le référendum : moins de signatures, délai bien plus court
         self.at(S(35, 2) - 0.02, FadeIn(vB, shift=0.2 * UP), rt=0.3)
-        m1 = bandeau("Moins de signatures", 22).next_to(b1, DOWN, buff=0.15); m2 = bandeau("Délai bien plus court", 22).next_to(b2, DOWN, buff=0.15)
-        self.at(W(35, 2, "moins") - 0.3, FadeIn(b1, scale=0.8), FadeIn(m1), rt=0.3); self.son("ding")
-        self.at(W(35, 2, "délai") - 0.3, FadeIn(b2, scale=0.8), FadeIn(m2), rt=0.3); self.son("ding")
+        m1 = bandeau("Moins de signatures", 20).next_to(b1, DOWN, buff=0.14); m2 = bandeau("Délai bien plus court", 20).next_to(b2, DOWN, buff=0.14).align_to(b2, LEFT)
+        self.at(W(35, 2, "moins") - 0.3, LaggedStart(*[entre(p) for p in pB], lag_ratio=0.2), FadeIn(b1, scale=0.8), FadeIn(m1), rt=0.4); self.son("ding")
+        self.at(W(35, 2, "délai") - 0.3, entre(cB, DOWN), FadeIn(b2, scale=0.8), FadeIn(m2), rt=0.3); self.son("ding")
+        self.sursaut(E(35, 2) - 0.4, cA, cB)
         self.fin()
 
 
@@ -98,14 +104,14 @@ class D2(Ini):
         # 41.1 — pas contre une décision administrative, une ordonnance ou un jugement
         self.vider(S(41, 1) - 0.4, rt=0.3)
         tn = puce("Pas de référendum fédéral contre…", 34).move_to([0, 2.75, 0])
-        ns = [VGroup(page("Décision", ["administrative"], l=3.4, taille=20).scale(1.0), bandeau("Une décision administrative", 20)).arrange(DOWN, buff=0.2),
-              VGroup(page("Ordonnance", ["Art. 1", "Art. 2"], l=3.4, taille=20).scale(1.0), bandeau("Une ordonnance", 20)).arrange(DOWN, buff=0.2),
-              VGroup(page("Jugement", ["Tribunal"], l=3.4, taille=20).scale(1.0), bandeau("Un jugement", 20)).arrange(DOWN, buff=0.2)]
+        ns = [VGroup(decision_admin(1.25), bandeau("Une décision administrative", 20)).arrange(DOWN, buff=0.2),
+              VGroup(ordonnance(0.72), bandeau("Une ordonnance", 20)).arrange(DOWN, buff=0.2),
+              VGroup(jugement(1.1), bandeau("Un jugement", 20)).arrange(DOWN, buff=0.2)]
         for n, x in zip(ns, (-4.7, 0, 4.7)): n.move_to([x, 0.3, 0])
         self.at(S(41, 1) - 0.02, FadeIn(tn, scale=0.85), rt=0.3)
         xs = []
         for k, m in enumerate(("décision", "ordonnance", "jugement")):
-            self.ap(W(41, 1, m) - 0.4, ns[k], rt=0.25); x = barre_x(ns[k][0], 8); xs.append(x); self.play(Create(x), run_time=0.2); self.son("tic")
+            self.ap(W(41, 1, m) - 0.4, ns[k], rt=0.25); x = pastille_non(ns[k][0], 0.32); xs.append(x); self.play(FadeIn(x, scale=1.8), run_time=0.2); self.son("tic")
         # 41.2 — l'acte doit appartenir à une catégorie soumise au référendum
         ct = VGroup(coche(True, 0.3), bandeau("L'acte doit appartenir à une catégorie prévue", 24)).arrange(RIGHT, buff=0.2).move_to([0, -2.3, 0])
         self.at(W(41, 2, "catégorie") - 0.6, FadeIn(ct, shift=0.15 * UP), rt=0.3); self.son("ding")

@@ -15,6 +15,7 @@ class Bb(Ini):
         self.at(W(9, 1, "citoyens") - 0.4, LaggedStart(*[entre(b) for b in ci], lag_ratio=0.1), FadeIn(lci), rt=0.5)
         f1 = fleche(ci.get_right() + [0.2, 0, 0], pa.get_left() + [-0.25, 0, 0]); e1 = bandeau("élisent", 20).next_to(f1, UP, buff=0.12)
         self.at(W(9, 1, "élisent") - 0.35, GrowArrow(f1), FadeIn(e1), entre(pa, LEFT), FadeIn(lpa), rt=0.4); self.son("plop")
+        self.play(glisser_bulletins(pa, list(ci), lag=0.1), run_time=0.8)
         f2 = fleche(pa.get_right() + [0.25, 0, 0], lo.get_left() + [-0.2, 0, 0]); e2 = bandeau("adoptent", 20).next_to(f2, UP, buff=0.12)
         self.at(W(9, 1, "adoptent") - 0.35, GrowArrow(f2), FadeIn(e2), entre(lo, LEFT), FadeIn(llo), rt=0.4); self.son("plop")
         # 10.1 — en Suisse : complétée par la démocratie directe
@@ -37,6 +38,7 @@ class Bb(Ini):
         self.ap(W(11, 2, "décision") - 0.5, au, de, rt=0.35, son="plop")
         fa = fleche(de.get_right() + [0.25, 0, 0], ur.get_left() + [-0.35, 0, 0])
         self.at(W(11, 2, "vote") - 0.45, GrowArrow(fa), entre(ur, LEFT), FadeIn(lu), rt=0.4); self.son("hop")
+        d2_ = de.copy(); self.add(d2_); self.play(d2_.animate(path_arc=-0.5).scale(0.3).move_to(ur.get_top()), run_time=0.6); self.play(FadeOut(d2_, shift=0.2 * DOWN), run_time=0.2)
         # 12.1 — tous les référendums ne fonctionnent pas de la même manière
         self.vider(S(12, 1) - 0.4, rt=0.3)
         at_ = puce("Attention : deux formes", 40).move_to([0, 2.7, 0])

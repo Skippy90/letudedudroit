@@ -13,7 +13,10 @@ class F1(Ini):
         ac = loi_f("Acte", "adopté", 0.6).move_to([4.6, 0.6, 0]); u = urne(1.0).next_to(ac, DOWN, buff=0.3)
         self.at(W(54, 1, "électeurs") - 0.4, LaggedStart(*[entre(b) for b in el], lag_ratio=0.1), FadeIn(lel), rt=0.45)
         self.at(W(54, 1, "documents") - 0.4, entre(en, DOWN), FadeIn(len_), rt=0.3); self.son("plop")
-        self.at(W(54, 1, "prononcer") - 0.4, entre(ac, LEFT), entre(u, LEFT), rt=0.35); self.son("hop")
+        evs = VGroup(*[enveloppe(0.45).move_to(en) for _ in el]); self.add(evs)
+        self.play(LaggedStart(*[e_.animate(path_arc=0.6).move_to(b.get_top() + 0.3 * UP) for e_, b in zip(evs, el)], lag_ratio=0.15), run_time=0.8); self.son("hop", 0.6)
+        self.at(W(54, 1, "prononcer") - 0.4, entre(ac, LEFT), entre(u, LEFT), FadeOut(evs), rt=0.35); self.son("hop")
+        self.play(glisser_bulletins(u, list(el), lag=0.12), run_time=1.0)
         # 55.1 — la question : acceptez-vous la modification ?
         self.vider(S(55, 1) - 0.4, rt=0.3)
         q = question(["Acceptez-vous", "la modification de la loi ?"], 34, 8.2).move_to([0, 1.5, 0])
@@ -50,17 +53,19 @@ class F1(Ini):
         L = 5.6; x0 = -6.4
         b1 = barre_h(L * 0.52, 0.65, VERT_OK).move_to([x0, 0.9, 0], aligned_edge=LEFT); b2 = barre_h(L * 0.48, 0.65, ROUGE_4).move_to([x0, 0.05, 0], aligned_edge=LEFT)
         p1 = T("52 % de oui", 30).next_to(b1, RIGHT, buff=0.2); lp = bandeau("Les votants", 22).move_to([x0 + 0.9, 1.75, 0])
-        vx = voix_cantons(0.7).move_to([3.4, 0.6, 0]); lc = bandeau("Les cantons : 10 oui, 13 non", 22).next_to(vx, UP, buff=0.25)
+        vx = carte_ch(4.1).move_to([3.7, 0.15, 0]); lc = bandeau("Les cantons : 10 oui, 13 non", 22).move_to([3.7, 1.95, 0])
+        OUI_ = [1, 2, 22, 25, 24, 10, 26, 21, 23, 12, 13]; NON_ = [n for n in vx.c if n not in OUI_]      # exemple fictif : 9 cantons et 2 demi-cantons disent oui (10 voix), les autres non (13 voix)
         self.at(S(60, 1) - 0.02, FadeIn(im, scale=0.85), rt=0.3)
         self.at(W(60, 1, "cinquante") - 0.4, FadeIn(lp), GrowFromEdge(b1, LEFT), GrowFromEdge(b2, LEFT), FadeIn(p1), rt=0.5); self.son("ding")
-        self.at(W(60, 1, "rejetée") - 0.4, FadeIn(vx, scale=0.9), rt=0.3); self.play(LaggedStart(*remplir(vx, 10), lag_ratio=0.05), FadeIn(lc), run_time=0.6); self.son("zip", 0.5)
+        self.at(W(60, 1, "rejetée") - 0.5, FadeIn(vx, scale=0.9), rt=0.3); self.play(colorer_cantons(vx, OUI_, NON_, 0.04), FadeIn(lc), run_time=0.9); self.son("hop", 0.6)
+        fx_ = T("Exemple fictif", 16, CREME, False).set_opacity(0.85).next_to(vx, DOWN, buff=0.05); self.add(fx_)
         # 61.1 — au référendum facultatif : acceptée quand même
-        r1 = VGroup(bandeau("Loi · référendum facultatif", 22), VGroup(RoundedRectangle(corner_radius=0.1, width=3.6, height=0.8, color=VERT_OK, stroke_width=6, fill_color=CREME, fill_opacity=1), T("ACCEPTÉE", 30, VERT_OK))).arrange(RIGHT, buff=0.3).move_to([0, -1.3, 0])
+        r1 = VGroup(bandeau("Loi · référendum facultatif", 22), VGroup(RoundedRectangle(corner_radius=0.1, width=3.6, height=0.8, color=VERT_OK, stroke_width=6, fill_color=CREME, fill_opacity=1), T("ACCEPTÉE", 30, VERT_OK))).arrange(RIGHT, buff=0.3).move_to([-2.95, -1.25, 0])
         self.at(W(61, 1, "facultatif") - 0.5, FadeIn(r1[0], shift=0.15 * UP), rt=0.3)
         self.at(W(61, 1, "acceptée") - 0.3, FadeIn(r1[1], scale=1.5), rt=0.25); self.son("thud", 0.6)
         self.sursaut(W(61, 1, "seule"), b1, p1)
         # 62.1 — une révision de la Constitution, à la double majorité, pourrait échouer
-        r2 = VGroup(bandeau("Constitution · double majorité", 22), tampon("REJETÉE", 28)).arrange(RIGHT, buff=0.3).move_to([0, -2.35, 0])
+        r2 = VGroup(bandeau("Constitution · double majorité", 22), tampon("REJETÉE", 28)).arrange(RIGHT, buff=0.3).move_to([-2.95, -2.3, 0])
         self.at(W(62, 1, "révision") - 0.4, FadeIn(r2[0], shift=0.15 * UP), rt=0.3)
         self.at(W(62, 1, "échouer") - 0.4, FadeIn(r2[1], scale=1.5), rt=0.25); self.son("thud", 0.6)
         # 63.1 — une distinction essentielle des droits politiques

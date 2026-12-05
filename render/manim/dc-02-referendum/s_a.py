@@ -38,6 +38,7 @@ class A(Ini):
         f2 = fleche(ls.get_right() + [0.25, 0, 0], ur.get_left() + [-0.35, 0, 0])
         self.at(W(1, 2, "peuple") - 0.45, GrowArrow(f2), entre(ur, LEFT), rt=0.35); self.son("hop")
         self.at(W(1, 2, "dernier") - 0.3, FadeIn(lu, shift=0.15 * UP), rt=0.3); self.son("ding")
+        self.play(glisser_bulletins(ur, [ur.get_top() + [-1.6, 1.0, 0], ur.get_top() + [1.5, 1.1, 0], ur.get_top() + [-0.9, 1.5, 0]]), run_time=0.9)
         # 2.1 — c'est ce qui est arrivé au mariage pour tous
         self.vider(S(2, 1) - 0.4, rt=0.3)
         al = alliances(1.25).move_to([0, 0.75, 0]); tm = puce("Le mariage pour tous", 44).move_to([0, -1.2, 0])
@@ -63,7 +64,7 @@ class A(Ini):
         # 3.2 — ils récoltent les signatures nécessaires pour demander une votation
         l3 = liste_sig(0.8, 5, 0).move_to([1.2, -1.45, 0])
         self.ap(S(3, 2) - 0.02, l3, rt=0.3)
-        self.at(W(3, 2, "signatures") - 0.5, LaggedStart(*[s.animate.set_opacity(1) for s in l3.sig], lag_ratio=0.25), rt=0.8); self.son("zip", 0.5)
+        self.at(W(3, 2, "signatures") - 0.5, tracer_signatures(l3, range(5)), *[b.animate(rate_func=there_and_back).shift(0.15 * UP) for b in op], rt=0.9); self.son("hop", 0.6)
         u3 = urne(1.1).move_to([5.0, -1.45, 0]); f3 = fleche(l3.get_right() + [0.2, 0, 0], u3.get_left() + [-0.3, 0, 0])
         self.at(W(3, 2, "votation") - 0.45, GrowArrow(f3), entre(u3, LEFT), rt=0.35); self.son("plop")
         # 4.1 — 26 septembre 2021 : le peuple se prononce sur une loi déjà adoptée
@@ -75,6 +76,7 @@ class A(Ini):
         self.ap(S(4, 1) - 0.02, c4, d=DOWN, rt=0.3, son="tic")
         self.at(W(4, 1, "peuple") - 0.35, LaggedStart(*[entre(b) for b in pe], lag_ratio=0.1), FadeIn(lpe), rt=0.5)
         self.at(W(4, 1, "prononcer") - 0.4, entre(u4, DOWN), rt=0.3); self.son("plop")
+        self.play(glisser_bulletins(u4, list(pe), lag=0.12), run_time=1.0)
         self.at(W(4, 1, "loi") - 0.3, entre(cc4, LEFT), rt=0.3); self.at(W(4, 1, "déjà") - 0.3, FadeIn(l4, shift=0.15 * UP), rt=0.3); self.son("ding", 0.4)
         # 5.1 — 64,1 % des votants acceptent
         self.vider(S(5, 1) - 0.4, rt=0.3)

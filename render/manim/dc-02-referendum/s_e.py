@@ -1,4 +1,5 @@
 from briques import *
+from temps import E, M
 
 
 class E1(Ini):
@@ -20,18 +21,21 @@ class E1(Ini):
         self.at(S(43, 2) - 0.4, FadeOut(VGroup(pa, f1, lo, f2)), jo.animate.scale(0.7).move_to([-5.4, 0.2, 0]), rt=0.4)
         fr = frise_delai(-3.2, 5.6, 0.0, "Publication", "100 jours", 22); sb = sablier(1.0).move_to([1.2, 1.2, 0])
         self.at(W(43, 2, "courir") - 0.4, FadeIn(fr.dep, scale=0.7), Create(fr.axe), entre(sb), rt=0.4); self.son("tic")
-        self.at(P(43, 2, 0.7), Create(fr.plein), FadeIn(fr.arr, scale=0.7), rt=0.8); self.son("zip", 0.5)
+        self.at(P(43, 2, 0.7), Create(fr.plein), FadeIn(fr.arr, scale=0.7), rt=0.8); self.son("hop", 0.6)
         ar = article("Art. 141 al. 1 de la Constitution", 20).move_to([1.2, -1.8, 0]); self.play(FadeIn(ar), run_time=0.3)
         # 44.1 — organiser une récolte de signatures
         self.vider(S(44, 1) - 0.4, garder=(tt,), rt=0.3)
         ci = groupe(3, 1.45, "decide", 0).move_to([-5.0, -0.4, 0]); l1 = liste_sig(1.0, 5, 0).move_to([-0.9, -0.2, 0])
         self.at(S(44, 1) - 0.02, LaggedStart(*[entre(b) for b in ci], lag_ratio=0.12), rt=0.4)
         self.ap(W(44, 1, "récolte") - 0.4, l1, d=LEFT, rt=0.3, son="plop")
-        self.at(W(44, 1, "signatures") - 0.5, LaggedStart(*[s.animate.set_opacity(1) for s in l1.sig[:3]], lag_ratio=0.3), rt=0.7); self.son("zip", 0.5)
+        st_ = stylo(1.0).move_to(l1.get_center() + [-0.9, 0.5, 0])
+        self.at(W(44, 1, "signatures") - 0.9, *self.marche(list(ci), [[-4.4, -0.4, 0], [-3.6, -0.4, 0], [-2.8, -0.4, 0]]), FadeIn(st_), rt=0.5)
+        self.play(tracer_signatures(l1, [0, 1, 2]), st_.animate.shift(0.9 * DOWN + 0.5 * RIGHT), run_time=0.8); self.son("hop", 0.6)
         # 45.1 — au moins 50 000 signatures valables de citoyens ayant le droit de vote fédéral
-        n1 = puce("Au moins 50 000", 34).move_to([3.9, 1.0, 0]); v1 = ligne_coche(True, "Signatures valables", None, 24).move_to([3.9, -0.1, 0])
+        n1 = puce("Au moins 50 000", 34).move_to([3.9, 1.0, 0]); lmin = None; v1 = ligne_coche(True, "Signatures valables", None, 24).move_to([3.9, -0.1, 0])
         v2 = ligne_coche(True, "Droit de vote fédéral", None, 24).move_to([3.9, -0.9, 0]); v2.align_to(v1, LEFT)
-        self.at(W(45, 1, "cinquante") - 0.4, FadeIn(n1, scale=0.8), *[s.animate.set_opacity(1) for s in l1.sig[3:]], rt=0.35); self.son("ding")
+        self.at(W(45, 1, "cinquante") - 0.5, tracer_signatures(l1, [3, 4]), FadeOut(st_), rt=0.4)
+        c_ = compteur_anime(self, [3.9, 1.0, 0], 0, 50000, 0.7, 40); self.remove(c_); self.add(n1); self.son("ding")
         self.at(W(45, 1, "valables") - 0.3, entre(v1, LEFT), rt=0.25); self.at(W(45, 1, "droit") - 0.3, entre(v2, LEFT), rt=0.25)
         # 46.1 — chaque signature respecte les exigences légales
         self.at(S(46, 1) - 0.35, FadeOut(VGroup(ci, n1, v1, v2)), l1.animate.move_to([-4.8, -0.2, 0]), rt=0.35)
@@ -50,7 +54,8 @@ class E1(Ini):
         ch = batiment("Chancellerie fédérale", 1.4, 22).move_to([4.6, 0.0, 0])
         self.ap(S(47, 1) - 0.02, pl, rt=0.3); self.at(W(47, 1, "attestations") - 0.4, FadeIn(ta, scale=1.5), rt=0.2); self.son("tic")
         self.ap(W(47, 1, "Chancellerie") - 0.9, ch, d=LEFT, rt=0.35, son="plop")
-        self.play(VGroup(pl, ta).animate.move_to([0.9, 0.0, 0]), run_time=0.6); self.son("hop")
+        por = cit(2, 1.3, "content").next_to(pl, LEFT, buff=0.15); self.play(entre(por), run_time=0.2)
+        self.play(VGroup(pl, ta).animate.move_to([1.6, 0.0, 0]), *self.marche([por], [[0.3, -0.25, 0]]), run_time=0.8); self.son("hop")
         av = VGroup(sablier(0.7), bandeau("Avant la fin du délai", 22)).arrange(RIGHT, buff=0.2).move_to([0, -2.3, 0])
         self.at(W(47, 1, "avant") - 0.3, FadeIn(av, shift=0.15 * UP), rt=0.3); self.son("tic")
         ar3 = article("Art. 59a de la loi sur les droits politiques", 20).move_to([0, 1.9, 0]); self.play(FadeIn(ar3), run_time=0.3)
@@ -66,10 +71,11 @@ class E2(Ini):
         ch = batiment("Chancellerie fédérale", 1.25, 22).move_to([-5.0, 0.3, 0])
         pl = liste_sig(0.9, 5, 5).move_to([-0.9, 0.3, 0]); lp = loupe(1.1).move_to(pl.get_center() + [0.5, 0.4, 0])
         cf = puce("Contrôle final", 32).move_to([-0.9, 2.5, 0])
-        cp = VGroup(T("Signatures valables", 24, CREME, False), compteur(50000, 44)).arrange(DOWN, buff=0.2).move_to([4.2, 0.6, 0]); q = T("Assez ?", 30, AMBRE).next_to(cp, DOWN, buff=0.3)
+        cp = VGroup(T("Signatures valables", 24, CREME, False), compteur(50000, 44)).arrange(DOWN, buff=0.2).move_to([4.2, 0.6, 0]); nb_ = cp[1]; cp.remove(nb_); q = T("Assez ?", 30, AMBRE).next_to(nb_, DOWN, buff=0.3)
         self.ap(S(48, 1) - 0.02, ch, pl, rt=0.3)
         self.at(W(48, 1, "contrôle") - 0.4, FadeIn(cf, scale=0.8), FadeIn(lp, scale=0.5), rt=0.3); self.son("tic")
-        self.at(W(48, 1, "nombre") - 0.4, FadeIn(cp, shift=0.15 * UP), lp.animate(rate_func=there_and_back).shift(0.3 * DOWN), rt=0.4)
+        self.at(W(48, 1, "nombre") - 0.5, FadeIn(cp, shift=0.15 * UP), lp.animate(rate_func=there_and_back).shift(0.3 * DOWN), rt=0.3)
+        c_ = compteur_anime(self, nb_.get_center(), 0, 50000, 0.8, 44); self.remove(c_); cp.add(nb_); self.add(nb_)
         self.at(W(48, 1, "suffisant") - 0.3, FadeIn(q, scale=0.8), rt=0.25); self.son("plop")
         # 49.1 — elle constate officiellement l'aboutissement
         ab = VGroup(RoundedRectangle(corner_radius=0.1, width=4.6, height=1.0, color=VERT_OK, stroke_width=7, fill_color=CREME, fill_opacity=1), T("ABOUTI", 40, VERT_OK)).rotate(-0.08).move_to([4.2, -0.3, 0])
@@ -87,12 +93,17 @@ class E2(Ini):
         ar2 = article("Art. 59c de la loi sur les droits politiques", 20).move_to([0, -2.6, 0]); self.play(FadeIn(ar2), run_time=0.3)
         # 51.1 — et si les signatures manquent, ou si personne ne demande le référendum ?
         self.vider(S(51, 1) - 0.4, rt=0.3)
-        a = VGroup(liste_sig(0.7, 5, 2), bandeau("Pas assez de signatures", 22)).arrange(DOWN, buff=0.2).move_to([-5.1, 0.6, 0])
-        b = VGroup(sablier(1.1), bandeau("Aucune demande dans le délai", 22)).arrange(DOWN, buff=0.3).move_to([-0.65, 0.6, 0]); b.align_to(a, DOWN)
-        self.ap(W(51, 1, "insuffisantes") - 0.6, a, rt=0.3, son="tic"); self.ap(W(51, 1, "aucun") - 0.3, b, rt=0.3, son="tic")
+        a = VGroup(liste_sig(0.7, 5, 2), bandeau("Pas assez de signatures", 22)).arrange(DOWN, buff=0.2).move_to([-5.2, 0.1, 0])
+        b = VGroup(sablier(1.1), bandeau("Aucune demande dans le délai", 22)).arrange(DOWN, buff=0.3).move_to([0.0, 0.1, 0]); b.align_to(a, DOWN)
+        qq = question(["Et si le référendum n'aboutit pas ?"], 34, 9.0).move_to([0, 2.55, 0])
+        pi = VGroup(*[T("?", 60, AMBRE) for _ in range(2)]); pi[0].next_to(a[0], RIGHT, buff=0.25); pi[1].next_to(b[0], RIGHT, buff=0.3)
+        self.at(S(51, 1) - 0.02, FadeIn(qq, scale=0.85), rt=0.35); self.son("plop")
+        self.ap(W(51, 1, "insuffisantes") - 0.6, a, rt=0.3, son="tic"); self.play(FadeIn(pi[0], scale=0.5), run_time=0.2)
+        self.ap(W(51, 1, "aucun") - 0.3, b, rt=0.3, son="tic"); self.play(FadeIn(pi[1], scale=0.5), run_time=0.2)
+        self.sursaut(E(51, 1) - 0.5, qq, *pi)
         # 51.2 — la loi peut entrer en vigueur, sans votation
-        lo = loi_f("Loi", "fédérale", 0.7).move_to([4.7, 0.9, 0]); ev = VGroup(coche(True, 0.28), bandeau("Entrée en vigueur", 22)).arrange(RIGHT, buff=0.15).next_to(lo, DOWN, buff=0.25)
-        self.at(W(51, 2, "loi") - 0.4, entre(lo, LEFT), rt=0.3); self.at(W(51, 2, "vigueur") - 0.4, FadeIn(ev, shift=0.1 * UP), rt=0.3); self.son("ding")
+        lo = loi_f("Loi", "fédérale", 0.7).move_to([5.0, 0.4, 0]); ev = VGroup(coche(True, 0.28), bandeau("Entrée en vigueur", 22)).arrange(RIGHT, buff=0.15).next_to(lo, DOWN, buff=0.25)
+        self.at(W(51, 2, "loi") - 0.4, entre(lo, LEFT), FadeOut(pi), rt=0.3); self.at(W(51, 2, "vigueur") - 0.4, FadeIn(ev, shift=0.1 * UP), rt=0.3); self.son("ding")
         sv = bandeau("Sans votation populaire", 22).next_to(ev, DOWN, buff=0.2); self.at(W(51, 2, "sans") - 0.3, FadeIn(sv, shift=0.1 * UP), rt=0.25)
         # 52.1 — un moyen pour les citoyens de demander que le peuple tranche
         self.vider(S(52, 1) - 0.4, rt=0.3)

@@ -385,3 +385,93 @@ def frise_delai(x0, x1, y, a="Publication", b="100 jours", taille=20):
     dep = VGroup(Circle(0.16, fill_color=AMBRE, fill_opacity=1, stroke_width=0).move_to([x0, y, 0]), bandeau(a, taille).move_to([x0, y - 0.55, 0]))
     arr = VGroup(Circle(0.16, fill_color=CREME, fill_opacity=1, stroke_width=0).move_to([x1, y, 0]), bandeau(b, taille).move_to([x1, y - 0.55, 0]))
     g = VGroup(axe, plein, dep, arr); g.axe, g.plein, g.dep, g.arr = axe, plein, dep, arr; return g
+
+
+def ordonnance(e=1.0):
+    """Une ordonnance : cahier clair, bandeau sombre « Conseil fédéral », le mot « Ordonnance », lignes d'articles."""
+    f = RoundedRectangle(corner_radius=0.06, width=2.3, height=2.9, fill_color=CREME, fill_opacity=1, stroke_width=0)
+    ombre = f.copy().set_fill(ROUGE_4, 0.6).shift(0.1 * DOWN + 0.1 * RIGHT)
+    bande = Rectangle(width=2.3, height=0.56, fill_color=ENCRE, fill_opacity=1, stroke_width=0).align_to(f, UP)
+    cx = croix_suisse(0.8).move_to(bande.get_left() + 0.34 * RIGHT); lf = T("Conseil fédéral", 12).move_to(bande.get_center() + 0.2 * RIGHT)
+    tt = T("Ordonnance", 24, ENCRE).move_to(f.get_center() + 0.5 * UP)
+    lg = VGroup(*[VGroup(T("Art. " + str(k + 1), 13, ROUGE), Line(ORIGIN, [1.1 - 0.25 * (k % 2), 0, 0], color=ENCRE, stroke_width=2.5).set_opacity(0.45)).arrange(RIGHT, buff=0.15) for k in range(3)]).arrange(DOWN, buff=0.24, aligned_edge=LEFT).move_to(f.get_center() + 0.55 * DOWN)
+    return VGroup(ombre, f, bande, cx, lf, tt, lg).scale(e)
+
+
+def jugement(e=1.0):
+    """Un jugement : la feuille des décisions, en-tête « JUGEMENT », une balance, le sceau à ruban."""
+    g = decision("Tribunal", True, "JUGEMENT", 1.0); g[4].set_stroke(ENCRE); g[5].set_color(ENCRE)
+    b = balance(0.26).set_color(CREME).next_to(g, UP, buff=0.12)
+    return VGroup(g, b).scale(e)
+
+
+def decision_admin(e=1.0):
+    """Une décision administrative : la feuille des décisions, en-tête « DÉCISION », l'administration en dispositif."""
+    g = decision("Administration", True, "DÉCISION", 1.0); g[4].set_stroke(ENCRE); g[5].set_color(ENCRE)
+    return g.scale(e)
+
+
+# ---------- Gestes et objets en mouvement (demande de l'autrice, 5 décembre 2026 : « plus d'illustrations et d'interactions ») ----------
+def petit_bulletin(e=1.0, couleur=CREME):
+    return RoundedRectangle(corner_radius=0.03 * e, width=0.34 * e, height=0.44 * e, fill_color=couleur, fill_opacity=1, stroke_color=ENCRE, stroke_width=2)
+
+
+def glisser_bulletins(ur, sources, e=1.0, lag=0.18):
+    """Animation : un bulletin part de chaque source (personnage ou point), décrit un arc et disparaît dans la fente de l'urne."""
+    fente = ur.get_top() + 0.1 * DOWN; an = []
+    for k, s in enumerate(sources):
+        p = s.get_top() + 0.1 * UP if hasattr(s, "get_top") else np.array(s, dtype=float)
+        b = petit_bulletin(e).move_to(p).set_opacity(0)
+        an.append(Succession(b.animate(run_time=0.01).set_opacity(1), b.animate(path_arc=-0.9 if p[0] < fente[0] else 0.9, run_time=0.5).move_to(fente + 0.25 * UP),
+                             b.animate(run_time=0.18).move_to(fente + 0.15 * DOWN).set_opacity(0)))
+    return LaggedStart(*an, lag_ratio=lag)
+
+
+def tracer_signatures(liste, ks):
+    """Animation : les signatures d'indices ks se tracent, l'une après l'autre."""
+    for k in ks: liste.sig[k].set_stroke(opacity=1)
+    return LaggedStart(*[Create(liste.sig[k]) for k in ks], lag_ratio=0.5)
+
+
+def stylo(e=1.0):
+    c = RoundedRectangle(corner_radius=0.04, width=0.12, height=0.7, fill_color=CIEL_S, fill_opacity=1, stroke_color=ENCRE, stroke_width=2)
+    p = Polygon(c.get_corner(DL), c.get_corner(DR), c.get_bottom() + 0.16 * DOWN, fill_color=ENCRE, fill_opacity=1, stroke_width=0)
+    return VGroup(c, p).rotate(-0.6).scale(e)
+
+
+CIEL_S = "#9FD3F2"
+
+
+def compteur_anime(scene, pos, a, b, rt=1.0, taille=44, suffixe=""):
+    """Un nombre qui monte de a à b (séparateur de milliers : espace). Rend le nombre final, resté à l'écran."""
+    v = ValueTracker(a)
+    def dessine():
+        n = int(round(v.get_value() / 1000.0) * 1000) if b >= 10000 else int(round(v.get_value()))
+        return T(f"{n:,}".replace(",", " ") + suffixe, taille, CREME).move_to(pos)
+    m = always_redraw(dessine); scene.add(m); scene.play(v.animate.set_value(b), run_time=rt, rate_func=rate_functions.ease_out_cubic)
+    fin = T(f"{b:,}".replace(",", " ") + suffixe, taille, CREME).move_to(pos); scene.remove(m); scene.add(fin); return fin
+
+
+def colorer_cantons(ca, oui, non=(), lag=0.05):
+    """Animation : les cantons « oui » passent au vert, les « non » au rouge sombre."""
+    return LaggedStart(*[ca.c[n].animate.set_fill(VERT_OK) for n in oui], *[ca.c[n].animate.set_fill(ROUGE_4) for n in non], lag_ratio=lag)
+
+
+def pile_listes(n=3, e=0.55):
+    g = VGroup(*[liste_sig(e, 5, 5) for _ in range(n)])
+    for k, p in enumerate(g): p.shift(0.16 * k * RIGHT + 0.11 * k * DOWN)
+    return g
+
+
+def calendrier_jours(n=100, e=1.0):
+    """Un bloc de calendrier : le nombre de jours en gros."""
+    f = RoundedRectangle(corner_radius=0.1, width=1.7, height=1.6, fill_color=CREME, fill_opacity=1, stroke_width=0)
+    b = Rectangle(width=1.7, height=0.4, fill_color=ROUGE_LIVRE, fill_opacity=1, stroke_width=0).align_to(f, UP)
+    an = VGroup(*[Circle(0.06, fill_color=ENCRE, fill_opacity=1, stroke_width=0).move_to(b.get_center() + [x, 0.12, 0]) for x in (-0.45, 0.45)])
+    t = T(str(n), 40, ENCRE).move_to(f.get_center() + 0.02 * UP); j = T("jours" if n > 30 else "mois", 16, ENCRE, False).move_to(f.get_center() + 0.52 * DOWN)
+    return VGroup(f, b, an, t, j).scale(e)
+
+
+def pastille_non(m, r=0.3):
+    """Une petite pastille rouge à croix, dans le coin d'un document : « pas ici », sans cacher le dessin."""
+    return coche(False, r).move_to(m.get_corner(UR) + [-0.05, -0.05, 0])

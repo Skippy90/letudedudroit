@@ -15,7 +15,7 @@ class H1(Ini):
         fr = frise_delai(-3.3, 2.2, 0.3, "Publication", "Fin du délai", 20); ev = VGroup(coche(True, 0.3), bandeau("En vigueur", 22)).arrange(RIGHT, buff=0.15).move_to([5.0, 0.3, 0])
         pr = bandeau("En principe", 22).move_to([-0.55, 1.5, 0])
         self.ap(W(76, 1, "loi") - 0.4, lo, rt=0.3); self.play(FadeIn(pr), run_time=0.2)
-        self.at(W(76, 1, "après") - 0.9, FadeIn(fr.dep, scale=0.7), Create(fr.axe), rt=0.3); self.play(Create(fr.plein), FadeIn(fr.arr, scale=0.7), run_time=0.6); self.son("zip", 0.5)
+        self.at(W(76, 1, "après") - 0.9, FadeIn(fr.dep, scale=0.7), Create(fr.axe), rt=0.3); self.play(Create(fr.plein), FadeIn(fr.arr, scale=0.7), run_time=0.6); self.son("hop", 0.6)
         fa = fleche([2.9, 0.3, 0], [3.7, 0.3, 0]); self.at(W(76, 1, "délai") - 0.1, GrowArrow(fa), FadeIn(ev, shift=0.15 * RIGHT), rt=0.3); self.son("ding")
         # 76.2 — et si un référendum aboutit : seulement après l'acceptation en votation
         u = VGroup(urne(0.85), bandeau("Si référendum : après le oui du peuple", 20)).arrange(RIGHT, buff=0.25).move_to([0.9, -1.9, 0])
@@ -32,26 +32,36 @@ class H1(Ini):
         # 78 et 79 — deux cas, côte à côte
         self.vider(S(78, 1) - 0.4, garder=(tt,), rt=0.3)
         vA = cadre(-3.65, "Avec base constitutionnelle", 6.8, 4.5, -0.55, 24); vB = cadre(3.65, "Sans base constitutionnelle", 6.8, 4.5, -0.55, 24)
-        def lignes(x, a, b, c):
-            g = VGroup(*[T(s, 23, CREME, k == 0) for k, s in enumerate((a, b, c))]).arrange(DOWN, buff=0.34).move_to([x, -1.0, 0]); return g
-        A = lignes(-3.65, "Référendum facultatif", "Le vote vient après l'entrée en vigueur", "Sans oui du peuple dans l'année : fin")
-        Bq = lignes(3.65, "Référendum obligatoire", "Peuple et cantons votent", "Sans double oui dans l'année : fin")
-        d1 = bandeau("Plus d'un an", 20).move_to([-3.65, 0.45, 0]); d2 = bandeau("Plus d'un an", 20).move_to([3.65, 0.45, 0])
+        def frise_u(x, titre_, qui, fin_):
+            """Une loi urgente en image : en vigueur tout de suite, le vote dans l'année, et la fin faute de oui."""
+            h = T(titre_, 24).move_to([x, -0.1, 0])
+            y = -1.0; x0, x1 = x - 2.3, x + 1.9
+            axe = Line([x0, y, 0], [x1, y, 0], color=AMBRE, stroke_width=9)
+            dep = VGroup(eclair(0.5).move_to([x0, y + 0.45, 0]), Circle(0.14, fill_color=AMBRE, fill_opacity=1, stroke_width=0).move_to([x0, y, 0]), T("En vigueur", 17, CREME, False).move_to([x0 + 0.1, y - 0.38, 0]))
+            an = bandeau("dans l'année", 17).move_to([(x0 + x1) / 2, y + 0.38, 0])
+            ur = VGroup(urne(0.6).move_to([x1 + 0.45, y + 0.1, 0]), T(qui, 17, CREME, False).move_to([x1 + 0.2, y - 0.62, 0]))
+            f_ = VGroup(sablier(0.5), T(fin_, 19, CREME, False)).arrange(RIGHT, buff=0.2).move_to([x, -2.3, 0])
+            g = VGroup(h, axe, dep, an, ur, f_); g.h, g.axe, g.dep, g.an, g.ur, g.f = h, axe, dep, an, ur, f_; return g
+        A = frise_u(-3.65, "Référendum facultatif", "Le peuple vote", "Sans oui : la loi s'arrête")
+        Bq = frise_u(3.65, "Référendum obligatoire", "Peuple et cantons", "Sans double oui : elle s'arrête")
+        d1 = bandeau("Plus d'un an", 20).move_to([-3.65, 0.5, 0]); d2 = bandeau("Plus d'un an", 20).move_to([3.65, 0.5, 0])
         # 78.1 — base constitutionnelle, plus d'un an : référendum facultatif
         self.at(W(78, 1, "base") - 0.4, FadeIn(vA, shift=0.2 * UP), rt=0.3); self.son("plop")
-        self.at(W(78, 1, "plus") - 0.3, FadeIn(d1), rt=0.25); self.at(W(78, 1, "facultatif") - 0.5, FadeIn(A[0], scale=0.85), rt=0.3); self.son("ding")
+        self.at(W(78, 1, "plus") - 0.3, FadeIn(d1), rt=0.25); self.at(W(78, 1, "facultatif") - 0.5, FadeIn(A.h, scale=0.85), rt=0.3); self.son("ding")
         # 78.2 — le vote intervient après l'entrée en vigueur
-        self.at(W(78, 2, "après") - 0.4, FadeIn(A[1], shift=0.1 * UP), rt=0.3)
+        self.at(S(78, 2) - 0.02, FadeIn(A.dep, scale=0.7), rt=0.25); self.son("tic")
+        self.at(W(78, 2, "après") - 0.5, Create(A.axe), FadeIn(A.an), rt=0.5); self.play(entre(A.ur, LEFT), run_time=0.3); self.son("plop")
         # 78.3 — pas acceptée dans l'année : elle cesse de produire effet
-        self.at(W(78, 3, "dans") - 0.3, FadeIn(A[2], shift=0.1 * UP), rt=0.3); self.son("tic")
+        self.at(W(78, 3, "dans") - 0.5, FadeIn(A.f, shift=0.1 * UP), rt=0.3); self.son("tic")
+        self.sursaut(W(78, 3, "cesse"), A.f)
         # 79.1 — aucune base constitutionnelle : référendum obligatoire
         self.at(W(79, 1, "aucune") - 0.4, FadeIn(vB, shift=0.2 * UP), FadeIn(d2), VGroup(vA, A, d1).animate.set_opacity(0.4), rt=0.3); self.son("plop")
         vA.f.set_opacity(0.3)
-        self.at(W(79, 1, "obligatoire") - 0.4, FadeIn(Bq[0], scale=0.85), rt=0.3); self.son("ding")
+        self.at(W(79, 1, "obligatoire") - 0.4, FadeIn(Bq.h, scale=0.85), rt=0.3); self.son("ding")
         # 79.2 — peuple et cantons doivent l'accepter dans l'année
-        self.at(W(79, 2, "peuple") - 0.3, FadeIn(Bq[1], shift=0.1 * UP), rt=0.3)
-        self.at(W(79, 2, "sinon") - 0.3, FadeIn(Bq[2], shift=0.1 * UP), rt=0.3); self.son("tic")
-        ar2 = article("Art. 165 al. 2 et 3 de la Constitution", 18).move_to([0, -3.0 + 0.3, 0])
+        self.at(S(79, 2) - 0.02, FadeIn(Bq.dep, scale=0.7), Create(Bq.axe), FadeIn(Bq.an), rt=0.5)
+        self.at(W(79, 2, "accepter") - 0.5, entre(Bq.ur, LEFT), rt=0.3); self.son("plop")
+        self.at(W(79, 2, "sinon") - 0.3, FadeIn(Bq.f, shift=0.1 * UP), rt=0.3); self.son("tic")
         # 80.1 — des cas particuliers
         self.at(S(80, 1) - 0.3, VGroup(vA, A, d1).animate.set_opacity(1), rt=0.3); vA.f.set_opacity(0.75)
         self.sursaut(W(80, 1, "cas") - 0.2, vA, vB)
@@ -92,7 +102,7 @@ class I1(Ini):
         m2 = bandeau("Après : ils demandent un vote", 22).move_to([3.65, -1.85, 0])
         self.at(S(86, 1) - 0.3, VGroup(vB, c2, k2, u2, l2).animate.set_opacity(1), VGroup(vA, c1, k1, f1, l1, m1).animate.set_opacity(0.4), rt=0.3); vB.f.set_opacity(0.75); vA.f.set_opacity(0.3)
         self.at(W(86, 1, "après") - 0.4, FadeIn(m2, shift=0.1 * UP), rt=0.3); self.son("plop")
-        self.sursaut(W(86, 1, "peuple"), u2)
+        self.at(W(86, 1, "peuple") - 0.3, glisser_bulletins(u2, list(c2), 0.7), rt=0.8)
         # 87.1 — révision constitutionnelle : référendum obligatoire, sans signatures
         self.vider(S(87, 1) - 0.4, rt=0.3)
         k3 = constit(None, 0.8).move_to([-4.6, 0.2, 0]); u3 = urne(1.4).move_to([0.2, 0.4, 0]); lu = sous(u3, "Référendum obligatoire", 22)
@@ -129,16 +139,19 @@ class J1(Ini):
                "Si le référendum aboutit, le peuple décide du sort de l'acte"]
         ls = VGroup()
         for k, s in enumerate(txt):
-            n = VGroup(Circle(0.3, fill_color=CREME, fill_opacity=1, stroke_width=0), T(str(k + 1), 26, ROUGE)); t = T(s, 28, CREME, False)
-            ls.add(VGroup(n, t).arrange(RIGHT, buff=0.3))
-        ls.arrange(DOWN, buff=0.5, aligned_edge=LEFT).move_to([0, -0.3, 0])
+            n = VGroup(Circle(0.3, fill_color=CREME, fill_opacity=1, stroke_width=0), T(str(k + 1), 26, ROUGE)); t = T(s, 26, CREME, False)
+            ic = [urne(0.5), constit(None, 0.24), liste_sig(0.28, 5, 5), groupe(3, 0.6), bulletin("OUI", 0.5)][k]; ic.clear_updaters()
+            cz = VGroup(Rectangle(width=1.35, height=0.85, stroke_width=0, fill_opacity=0), ic)
+            ls.add(VGroup(n, cz, t).arrange(RIGHT, buff=0.25))
+        ls.arrange(DOWN, buff=0.22, aligned_edge=LEFT).move_to([0, -0.35, 0])
         if ls.width > 13.4: ls.scale_to_fit_width(13.4)
         inst = [S(90, 1), S(91, 1), S(92, 1), S(93, 1), S(94, 1)]
         for k in range(5):
-            self.at(inst[k] + 0.15, FadeIn(ls[k], shift=0.25 * RIGHT), *([ls[k - 1].animate.set_opacity(0.55)] if k else []), rt=0.35); self.son("plop")
+            self.at(inst[k] + 0.15, FadeIn(ls[k], shift=0.25 * RIGHT), *([VGroup(ls[k - 1][0], ls[k - 1][2]).animate.set_opacity(0.55)] if k else []), rt=0.35); self.son("plop")
+            self.play(ls[k][1][1].animate(rate_func=there_and_back).scale(1.1), run_time=0.35)
             fin_k = (inst[k + 1] if k < 4 else E(94)) - 0.6
             t = inst[k] + 3.5
             while t < fin_k:
-                self.sursaut(t, ls[k][0]); t += 3.5
-        self.at(E(94) - 0.3, *[l.animate.set_opacity(1) for l in ls], rt=0.3)
+                self.sursaut(t, ls[k][1][1]); t += 3.5
+        self.at(E(94) - 0.3, *[VGroup(l[0], l[2]).animate.set_opacity(1) for l in ls], rt=0.3)
         self.fin()

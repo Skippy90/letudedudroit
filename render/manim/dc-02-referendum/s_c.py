@@ -44,7 +44,8 @@ class C1(Ini):
         # 21.1 — article 140, alinéa 1
         ar = article("Art. 140 al. 1 de la Constitution", 24).move_to([0, -2.5, 0])
         self.at(W(21, 1, "article") - 0.3, FadeIn(ar, shift=0.15 * UP), rt=0.3); self.son("ding", 0.4)
-        self.sursaut(P(21, 1, 0.7), ar)
+        self.at(P(21, 1, 0.55), glisser_bulletins(ca, list(pe), lag=0.1), colorer_cantons(ca, [1, 2, 22, 25, 24, 10, 26, 21, 23, 12, 13, 19, 3, 11]), rt=1.0); self.son("hop", 0.6)
+        self.play(*[m.animate.set_fill(CREME) for n, m in ca.c.items()], run_time=0.3)
         # 22.1 — révisions constitutionnelles, et d'autres décisions importantes
         self.vider(S(22, 1) - 0.4, rt=0.3)
         tq = puce("Quand le vote est-il obligatoire ?", 34).move_to([0, 2.75, 0])
@@ -94,7 +95,7 @@ class C2(Ini):
         self.play(GrowFromEdge(bo, LEFT), GrowFromEdge(bn, LEFT), FadeIn(lo), FadeIn(ln), run_time=0.4)
         vx = voix_cantons(0.72).move_to([3.65, 0.0, 0]); t12 = bandeau("Au moins 12 voix sur 23", 22).move_to([3.65, -1.6, 0])
         self.at(W(26, 1, "voix") - 0.7, FadeIn(vB, shift=0.2 * UP), FadeIn(vx, scale=0.9), rt=0.35); self.son("plop")
-        self.play(LaggedStart(*remplir(vx, 12), lag_ratio=0.05), FadeIn(t12), run_time=0.7); self.son("zip", 0.5)
+        self.play(LaggedStart(*remplir(vx, 12), lag_ratio=0.05), FadeIn(t12), run_time=0.7); self.son("hop", 0.6)
         ar2 = article("Art. 142 al. 2 à 4 de la Constitution", 18).move_to([0, -3.0 + 0.32, 0])
         # 27.1 — une nuance importante
         self.vider(S(27, 1) - 0.4, rt=0.3)
