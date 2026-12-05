@@ -214,17 +214,36 @@ Ouverte le 26 novembre 2026 avec FR-01, Morsang-sur-Orge. Tout ce qui précède 
 Toute nouvelle demande récurrente de l'autrice est ajoutée ici le jour même, avec la brique ou le contrôle qui l'applique.
 - Reprise par une autre session ou un autre modèle : `docs/passation-grands-arrets.md` (état des pull requests, chaîne de production, chemins à adapter, erreurs à surveiller) ; outils `tools/transcrire_secours.py` et `tools/extrait_audio.py`.
 
-## 10. Vidéos généralistes de droit constitutionnel (5 décembre 2026, « L'initiative populaire »)
+## 10. Vidéos généralistes de droit constitutionnel
 
-Demandes de l'autrice après la première version ; elles valent pour les vidéos généralistes, pas pour les grands arrêts.
+Normes fixées par l'autrice les 4 et 5 décembre 2026 sur l'épisode 01 (« L'initiative populaire »). Elles s'appliquent d'office à toutes les vidéos généralistes suivantes (épisode 02, « Le référendum », et après). Les sections 1 à 7 restent valables, sauf sur les points ci-dessous.
 
-- **Cadence** : la voix reste à sa vitesse réelle (pas d'accélération de 5 %) et les silences ne sont resserrés que légèrement (`temps.py` : `K = 1.0`, pauses de 0,55 à 1,25 s). Une vidéo de 14 minutes ne pose pas de problème.
-- **Jamais d'ouverture muette** : l'effet d'entrée se joue sur les premiers mots (ici, sur « En Suisse » : fond uni, le seul contour du pays, qu'on traverse en une demi-seconde, puis coupe franche vers la scène ; zoom centré sur le milieu du pays), puis l'image rejoint le rythme du texte.
-- **Logo et marque sonore** : le logo de la chaîne arrive après l'accroche, juste avant l'annonce du plan (« Aujourd'hui… », ou « Bienvenue sur L'étude du droit » si la phrase est enregistrée), avec la marque sonore (`son/mix.py`, son « marque » : trois notes pour les étages, une pour le toit). Même marque sur le logo de fin.
-- **Constitution fédérale** : couverture rouge semée de petites croix suisses, titre blanc, à la manière de la brochure de la Chancellerie fédérale (`briques.py`, `constit`). Dessin de la chaîne, pas une reproduction.
-- **Feuille fédérale** : son propre dessin de journal officiel, avec l'avis publié dans un encadré (`briques.py`, `feuille_federale`).
-- **Pas de nettoyage du son par défaut** (5 décembre 2026, « pourquoi ça donne l'impression que je zozote ? », « parchielle, conchtitution ») : la réduction de l'écho et du bruit (`son/nettoyer.py`) transformait les « s » en « ch » sur un enregistrement correct. Les mesures de spectre ne le montraient pas ; l'autrice a tranché sur quatre extraits du même passage (brut, nettoyage seul, égalisation seule, traitement complet) et a gardé l'égalisation seule. `tout.sh` saute désormais le nettoyage (`D296_NETTOYAGE=0`) ; il ne se rallume que pour un enregistrement très faible ou très réverbéré, et toujours après écoute d'extraits par l'autrice. Sans nettoyage, le niveau monte d'environ 1,5 dB : `PLUS = 6.0` dans `son/egaliser.py`.
-- **Contrôle automatique du cadrage** (5 décembre 2026, « prêts à signer est hors cadre », « des problèmes de cadrage ») : après chaque mouvement, `_cadre_controle` (`briques.py`) vérifie que tout ce qui est visible tient dans l'image la plus serrée (la caméra avance de 3 % sur chaque plan) et au-dessus du fil conducteur ; il écrit « HORS CADRE », avec le minutage, dans le journal de rendu. Zéro ligne « HORS CADRE » avant tout rendu en haute définition, en plus des planches-contact : une étiquette centrée sous un objet placé près du bord dépasse facilement sans que la planche le montre. À reprendre dans le socle commun des prochaines vidéos.
-- **Pas d'égalisation non plus quand l'enregistrement est bon** (5 décembre 2026, « il y a un truc qui pourrit mon audio, la version originale est plus claire, un grésillement ou un truc flou ») : le filtre de timbre relevait les aigus de 3 dB et le limiteur retouchait près de 2 % des échantillons. Réglage retenu pour cet enregistrement : aucun filtre (`D296_EQ=0`, sauté dans `egaliser.py`), seulement la mise à niveau par séquence et un limiteur sur les crêtes (`PLUS = 4.5`, 0,8 % d'échantillons retouchés), vidéo à −16,8 LUFS. On ne monte pas plus fort si cela oblige le limiteur à travailler. Toujours comparer à l'enregistrement brut sur un extrait avant de livrer.
-- **Remarques du 5 décembre 2026 à la relecture de l'épisode 01** : un cadre de mise en évidence ne touche jamais un titre (1:45) ; une étiquette ne se pose pas sur le trait qui relie deux tuiles (5:47) ; **jamais de bouclier, toujours le parapluie** (6:15, déjà dit en section 4) ; un traité se montre avec l'icône du traité, pas une feuille (6:34) ; « pouce, abonnement, cloche » se montrent en **icônes** dessinées par la chaîne, pas en tuiles de texte (`pouce`, `bouton_abo`, `cloche` dans `briques.py`). Contrôle des chevauchements entre éléments porteurs de texte : `_chevauchements` (`briques.py`), lignes « CHEVAUCHEMENT » du journal à regarder une à une (un tampon sur une feuille est voulu).
+### Script
+- **Accroche sans date** : la vidéo ne s'ouvre jamais sur une date (« une introduction catchy qui ne donne pas l'impression que la vidéo est périmée »). L'exemple daté vient après l'accroche.
+- **« Bienvenue sur L'étude du droit »** après l'accroche, avant l'annonce du plan.
+- **Promotion des fiches** uniquement dans la conclusion.
+- Passages numérotés conservés ; phrases longues scindées ; peu de numéros d'articles dans la narration ; correction du cas pratique rédigée pour la description.
 
+### Son
+- **Voix à sa vitesse réelle** : pas d'accélération (`temps.py`, `K = 1.0`), silences à peine resserrés (0,55 à 1,25 s). Une vidéo de 14 minutes ne pose pas de problème.
+- **Aucun traitement de la voix au-delà de la mise à niveau** : pas de nettoyage (il changeait les « s » en « ch »), pas d'égalisation (« un grésillement ou un truc flou », « la version originale est plus claire »). `tout.sh` : `D296_NETTOYAGE=0`, `D296_EQ=0`. On ne monte pas plus fort si le limiteur doit retoucher plus de 1 % du son (épisode 01 : −16,8 LUFS).
+- Ces étages ne se rallument que pour un enregistrement très faible ou très réverbéré, et **toujours après écoute par l'autrice du même extrait à chaque étage**, enregistrement brut compris. Les mesures de spectre ne suffisent pas.
+- **Marque sonore** sur le logo (`son/mix.py`, son « marque »), à l'accroche et à la fin.
+
+### Image
+- **Jamais d'ouverture muette.** L'effet d'entrée se joue sur les premiers mots, puis coupe franche vers la scène. Épisode 01 : fond uni, le seul contour de la Suisse (`contour_ch`), traversé en une demi-seconde sur « En Suisse », zoom centré sur le milieu du pays.
+- **Logo** après l'accroche, juste avant « Bienvenue sur L'étude du droit », et à la fin.
+- **Constitution fédérale** : couverture rouge semée de petites croix suisses, titre blanc, à la manière de la brochure de la Chancellerie (`constit`). Dessin de la chaîne, pas une reproduction.
+- **Feuille fédérale** : son propre dessin de journal officiel (`feuille_federale`).
+- **Traité** : toujours l'icône du traité (`traite`), jamais une feuille.
+- **Protection** : le parapluie (`parapluie`), jamais le bouclier.
+- **Pouce, abonnement, cloche** : des icônes dessinées par la chaîne (`pouce`, `bouton_abo`, `cloche`), pas des tuiles de texte.
+- **Choix d'image sensibles** (origine, politique, religion, couples) soumis à l'autrice avant tout rendu. Épisode 01 : personne étrangère = personnage comme les autres, carte « permis de séjour », signature grisée ; votation = bulletin et chiffres officiels, sans personnage ni slogan.
+
+### Contrôles avant tout rendu en haute définition
+- **Cadrage** : zéro ligne « HORS CADRE » dans les journaux (`_cadre_controle`, `briques.py`). Tout tient dans l'image la plus serrée et au-dessus du fil du bas.
+- **Chevauchements** : lignes « CHEVAUCHEMENT » regardées une à une (`_chevauchements`) ; un tampon sur une feuille est voulu.
+- Ce que les contrôles ne voient pas, à chercher à l'œil sur les planches : un cadre de mise en évidence qui touche un titre, une étiquette posée sur un trait, un manche ou un objet sur un autre objet.
+- Après une correction, dire ce qui a été revu à l'image et ce qui ne l'a pas été.
+
+Socle à reprendre : `render/manim/dc-01-initiative-populaire/` (`briques.py`, `temps.py`, `tout.sh`, `son/`).

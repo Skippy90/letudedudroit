@@ -10,6 +10,8 @@ Le script de référence (vidéo 1, « Qu'est-ce qu'une infraction ? Les trois �
 
 **Série « grands arrêts de droit constitutionnel » (texte de l'autrice, voix humaine, style rouge)** : lis `docs/standards-grands-arrets.md` avant de commencer et applique-le d'office. Il consigne les demandes récurrentes de l'autrice (déroulement, qualité de la voix, personnages, institutions, design des décisions, texte du bas, miniature, contrôles avant livraison). Toute nouvelle demande récurrente y est ajoutée le jour même.
 
+**Vidéos généralistes de droit constitutionnel (initiative populaire, référendum…)** : lis la section 10 du même fichier avant de commencer. Elle fixe l'accroche sans date, la voix à sa vitesse réelle et sans traitement, l'entrée sur les premiers mots, le logo avec sa marque sonore, les dessins de la Constitution et de la Feuille fédérale, et les contrôles de cadrage et de chevauchement.
+
 ## Règle absolue : zéro affirmation juridique sans source vérifiée
 
 1. Chaque article cité dans un script est vérifié contre la version en vigueur sur Fedlex (`https://www.fedlex.admin.ch`) au moment de la rédaction. Tu notes la date de la version consultée.
