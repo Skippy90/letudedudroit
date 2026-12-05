@@ -99,27 +99,32 @@ class A(Ini):
         # 6.1 — un instrument de la démocratie directe : le référendum
         self.vider(S(6, 1) - 0.4, rt=0.3)
         dd = bandeau("Un instrument de la démocratie directe suisse", 28).move_to([0, 1.6, 0]); nm = puce("Le référendum", 62).move_to([0, -0.2, 0])
-        self.at(W(6, 1, "instruments") - 0.5, FadeIn(dd, shift=0.15 * UP), rt=0.35)
+        h6 = VGroup(code_civil(0.4), fl([0, 0, 0], [0.6, 0, 0], AMBRE), liste_sig(0.45, 5, 5), fl([0, 0, 0], [0.6, 0, 0], AMBRE), urne(0.8), fl([0, 0, 0], [0.6, 0, 0], AMBRE), alliances(0.6)).arrange(RIGHT, buff=0.3).move_to([0, 0.3, 0])
+        for m in h6.get_family(): m.clear_updaters()
+        self.at(S(6, 1) - 0.02, LaggedStart(*[FadeIn(m, shift=0.2 * RIGHT) for m in h6], lag_ratio=0.15), rt=1.0); self.son("hop", 0.6)
+        self.at(W(6, 1, "instruments") - 0.5, h6.animate.scale(0.6).move_to([0, 2.75, 0]), FadeIn(dd, shift=0.15 * UP), rt=0.35)
         self.at(W(6, 1, "référendum") - 0.4, FadeIn(nm, scale=0.7), rt=0.4); self.son("thud", 0.5)
         # 7 — les trois questions
         self.vider(S(7, 1) - 0.4, rt=0.3)
         qs = [question(["Comment", "fonctionne-t-il ?"], 30, 5.4), question(["Vote automatique,", "ou 50 000 signatures ?"], 30, 6.2), question(["Et si les électeurs", "rejettent la loi ?"], 30, 5.8)]
-        qs[0].move_to([-3.6, 1.6, 0]); qs[1].move_to([3.3, 1.6, 0]); qs[2].move_to([0, -1.0, 0])
+        qs[0].move_to([-2.6, 1.7, 0]); qs[1].move_to([3.6, 1.7, 0]); qs[2].move_to([1.2, -0.9, 0])
+        pq = cit(3, 2.1, "perplexe").move_to([-5.4, -1.1, 0]); pts = VGroup(*[T("?", 54, AMBRE).move_to(pq.get_top() + [dx, dy, 0]) for dx, dy in ((-0.5, 0.35), (0.45, 0.55), (1.0, 0.1))])
+        self.play(entre(pq), run_time=0.25)
         for k in range(3):
-            self.at(S(7, k + 1) - 0.02, FadeIn(qs[k], scale=0.85), rt=0.35); self.son("plop" if k < 2 else "ding")
+            self.at(S(7, k + 1) - 0.02, FadeIn(qs[k], scale=0.85), FadeIn(pts[k], scale=0.4), pq.animate(rate_func=there_and_back).shift(0.12 * UP), rt=0.35); self.son("plop" if k < 2 else "ding")
         self.sursaut(P(7, 2, 0.6), qs[1]); self.sursaut(P(7, 3, 0.6), qs[2])
         # le logo et la marque sonore, entre l'accroche et « Bienvenue »
         self.vider(E(7) - 0.02, rt=0.3)
         self.wait(0.15); self.logo()
         # 8.1 — bienvenue
-        tt = puce("Le référendum en Suisse", 46).move_to([0, 2.45, 0])
+        tt = puce("Le référendum en Suisse", 46).move_to([0, 2.7, 0])
         self.at(S(8, 1) - 0.02, FadeIn(tt, scale=0.85), rt=0.4)
         # 8.2 — les étapes d'un référendum, et ses deux grandes formes
-        ch2 = Line([-5.6, 0.75, 0], [5.6, 0.75, 0], color=CREME, stroke_width=6)
+        ch2 = Line([-5.6, 1.0, 0], [5.6, 1.0, 0], color=CREME, stroke_width=6)
         rep = VGroup(*[Circle(0.15, fill_color=CREME, fill_opacity=1, stroke_width=0).move_to(ch2.point_from_proportion(a)) for a in (0, 0.25, 0.5, 0.75, 1)])
         le = bandeau("Les étapes", 22).next_to(ch2, UP, buff=0.3)
         self.at(W(8, 2, "étapes") - 0.5, Create(ch2), LaggedStart(*[FadeIn(r, scale=0.3) for r in rep], lag_ratio=0.2), FadeIn(le), rt=0.7); self.son("hop")
-        a = tuile("Le référendum obligatoire", CREME, 5.6, 1.1, 28).move_to([-3.3, -1.3, 0]); b = tuile("Le référendum facultatif", CREME, 5.6, 1.1, 28).move_to([3.3, -1.3, 0])
+        a = carte_icone(vers(constit(None, 0.36), urne(0.7)), "Le référendum obligatoire", 5.8, 2.4, 24).move_to([-3.3, -1.25, 0]); b = carte_icone(vers(liste_sig(0.42, 5, 5), urne(0.7)), "Le référendum facultatif", 5.8, 2.4, 24).move_to([3.3, -1.25, 0])
         self.at(W(8, 2, "obligatoire") - 0.4, FadeIn(a, shift=0.2 * UP), rt=0.3); self.son("plop")
         self.at(W(8, 2, "facultatif") - 0.4, FadeIn(b, shift=0.2 * UP), rt=0.3); self.son("plop")
         self.fin()

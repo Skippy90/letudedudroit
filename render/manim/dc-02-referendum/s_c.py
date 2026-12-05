@@ -16,16 +16,19 @@ class C1(Ini):
         self.debut(0); self.chap(1, "Référendum obligatoire")
         # 17.1 — commençons par le référendum obligatoire
         co = constit(None, 0.95).move_to([4.9, -0.1, 0])
+        o17 = carte_icone(vers(constit(None, 0.6), urne(1.1)), "Le vote est automatique", 6.6, 3.2, 28).move_to([0, 0.1, 0])
+        self.at(S(17, 1) + 0.1, FadeIn(o17, scale=0.85), rt=0.35); self.son("plop")
+        self.at(S(18, 1) - 0.35, FadeOut(o17, shift=0.2 * UP), rt=0.25)
         # 18.1 — le Parlement souhaite modifier la Constitution
         pa = ic_parlement(1.5).move_to([-4.9, 0.1, 0]); lpa = sous(pa, "Le Parlement", 24)
         self.ap(W(18, 1, "Parlement") - 0.4, pa, lpa, rt=0.35, son="plop")
         self.at(W(18, 1, "Constitution") - 0.5, entre(co, LEFT), rt=0.35); self.son("ding")
         # 18.2 — il prépare un projet, en débat et l'adopte
         pr = page("Projet", ["Modification", "de la Constitution"], taille=22).scale(0.7).move_to([0, 1.3, 0])
-        et = VGroup(*[bandeau(x, 22) for x in ("1. Préparer", "2. Débattre", "3. Adopter")]).arrange(RIGHT, buff=0.3).move_to([0, -1.2, 0])
-        self.ap(W(18, 2, "projet") - 0.4, pr, et[0], rt=0.3, son="plop")
-        self.at(W(18, 2, "débat") - 0.3, FadeIn(et[1], shift=0.15 * UP), rt=0.25)
-        ok = coche(True, 0.3).move_to(pr.get_corner(UR)); self.at(P(18, 2, 0.78), FadeIn(et[2], shift=0.15 * UP), FadeIn(ok, scale=0.5), rt=0.25); self.son("ding")
+        et = VGroup(VGroup(stylo(1.1), bandeau("Préparer", 20)).arrange(DOWN, buff=0.18), VGroup(VGroup(bulle_mot("Pour", "#BFE3C0"), bulle_mot("Contre", "#F2C14E", cote=-1)).arrange(RIGHT, buff=0.12), bandeau("Débattre", 20)).arrange(DOWN, buff=0.18), VGroup(tampon_vert("ADOPTÉ", 22), bandeau("Adopter", 20)).arrange(DOWN, buff=0.18)).arrange(RIGHT, buff=0.7, aligned_edge=DOWN).move_to([0.1, -1.45, 0])
+        self.ap(W(18, 2, "projet") - 0.4, pr, et[0], rt=0.3, son="plop"); self.play(et[0][0].animate(rate_func=there_and_back).shift(0.25 * RIGHT + 0.1 * DOWN), run_time=0.3)
+        self.at(W(18, 2, "débat") - 0.3, FadeIn(et[1][1]), LaggedStart(FadeIn(et[1][0][0], scale=0.4), FadeIn(et[1][0][1], scale=0.4), lag_ratio=0.5), rt=0.4); self.son("tic")
+        ok = coche(True, 0.3).move_to(pr.get_corner(UR)); self.at(P(18, 2, 0.78), FadeIn(et[2][1]), FadeIn(et[2][0], scale=1.8), FadeIn(ok, scale=0.5), rt=0.25); self.son("thud", 0.5)
         # 19.1 — contrairement à une loi ordinaire : pas d'entrée en vigueur sur la seule décision du Parlement
         fa = fleche(pr.get_right() + [0.25, 0, 0], co.get_left() + [-0.25, 0.6, 0])
         self.at(W(19, 1, "modification") - 0.4, FadeOut(et), GrowArrow(fa), rt=0.3)
@@ -86,7 +89,11 @@ class C2(Ini):
         self.vider(S(25, 1) - 0.4, rt=0.3)
         td = puce("La double majorité", 44).move_to([0, 2.7, 0])
         vA = cadre(-3.65, "La majorité des votants", 6.7, 4.2, -0.5, 26); vB = cadre(3.65, "La majorité des cantons", 6.7, 4.2, -0.5, 26)
-        self.at(W(25, 1, "double") - 0.4, FadeIn(td, scale=0.8), rt=0.35); self.son("thud", 0.5)
+        p25 = groupe(5, 1.3, "content").move_to([-3.4, -0.2, 0]); c25 = carte_ch(4.4).move_to([3.5, -0.1, 0]); et25 = T("et", 40).move_to([0.2, -0.1, 0])
+        self.at(W(25, 1, "peuple") - 0.4, LaggedStart(*[entre(b) for b in p25], lag_ratio=0.08), rt=0.4); self.son("plop")
+        self.at(W(25, 1, "cantons") - 0.4, FadeIn(et25), FadeIn(c25, scale=0.85), rt=0.35); self.son("plop")
+        self.at(W(25, 1, "double") - 0.4, FadeIn(td, scale=0.8), *[b.animate(rate_func=there_and_back).shift(0.15 * UP) for b in p25], rt=0.35); self.son("thud", 0.5)
+        self.at(S(26, 1) - 0.4, FadeOut(VGroup(p25, c25, et25)), rt=0.3)
         # 26.1 — la majorité des votants et la majorité des voix cantonales
         pe = groupe(6, 1.05, "content").move_to([-3.65, 0.25, 0])
         bo = barre_h(3.4, 0.5, VERT_OK).move_to([-6.3, -1.3, 0], aligned_edge=LEFT); bn = barre_h(2.5, 0.5, ROUGE).move_to([-6.3, -1.95, 0], aligned_edge=LEFT).set_stroke(CREME, 2)
@@ -113,13 +120,13 @@ class C2(Ini):
         self.at(W(27, 3, "principe") - 0.9, FadeIn(q, scale=0.85), rt=0.35); self.son("ding")
         # 28.1 — le référendum obligatoire n'exige pas toujours la double majorité
         self.vider(S(28, 1) - 0.4, rt=0.3)
-        a = tuile("Peuple et cantons", CREME, 5.4, 1.1, 28).move_to([-3.3, 0.9, 0]); b = tuile("Peuple seul", CREME, 5.4, 1.1, 28).move_to([3.3, 0.9, 0])
+        a = carte_icone(VGroup(groupe(3, 0.8), carte_ch(1.9)).arrange(RIGHT, buff=0.3), "Peuple et cantons", 5.6, 2.4, 24).move_to([-3.3, 0.75, 0]); b = carte_icone(groupe(4, 0.8), "Peuple seul", 5.6, 2.4, 24).move_to([3.3, 0.75, 0])
         la = bandeau("Art. 140 al. 1", 22).next_to(a, DOWN, buff=0.2); lb = bandeau("Art. 140 al. 2", 22).next_to(b, DOWN, buff=0.2)
         tr = puce("Obligatoire ≠ toujours double majorité", 34).move_to([0, 2.7, 0])
         self.at(S(28, 1) - 0.02, FadeIn(tr, scale=0.85), rt=0.35); self.son("plop")
         self.at(W(28, 1, "systématiquement") - 0.4, FadeIn(a, shift=0.2 * UP), FadeIn(la), FadeIn(b, shift=0.2 * UP), FadeIn(lb), rt=0.4)
         # 28.2 — identifier la catégorie
-        lp = loupe(1.0).move_to([0, -1.0, 0]); ic = bandeau("Identifier la catégorie", 26).next_to(lp, DOWN, buff=0.2)
+        lp = loupe(0.9).move_to([0, -1.35, 0]); ic = bandeau("Identifier la catégorie", 26).next_to(lp, DOWN, buff=0.2)
         self.at(W(28, 2, "identifier") - 0.3, FadeIn(lp, scale=0.5), FadeIn(ic), rt=0.3); self.son("ding")
         self.play(lp.animate.move_to(a.get_corner(DR)), run_time=0.5); self.play(lp.animate.move_to(b.get_corner(DL)), run_time=0.6)
         self.fin()

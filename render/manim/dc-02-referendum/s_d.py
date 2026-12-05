@@ -7,6 +7,9 @@ class D1(Ini):
 
     def construct(self):
         self.debut(1); self.chap(2, "Référendum facultatif")
+        o29 = carte_icone(vers(liste_sig(0.7, 5, 5), urne(1.1)), "Des signatures, puis un vote", 6.8, 3.2, 28).move_to([0, 0.1, 0])
+        self.at(S(29, 1) + 0.1, FadeIn(o29, scale=0.85), rt=0.35); self.son("plop")
+        self.at(S(30, 1) - 0.35, FadeOut(o29, shift=0.2 * UP), rt=0.25)
         # 30.1 — le Parlement adopte une nouvelle loi fédérale
         pa = ic_parlement(1.4).move_to([-5.0, 0.3, 0]); lpa = sous(pa, "Le Parlement", 24)
         lo = loi_f("Nouvelle", "loi", 0.85).move_to([-0.6, 0.3, 0])
@@ -14,7 +17,7 @@ class D1(Ini):
         f1 = fleche(pa.get_right() + [0.25, 0, 0], lo.get_left() + [-0.25, 0, 0])
         self.at(W(30, 1, "loi") - 0.5, GrowArrow(f1), entre(lo, LEFT), rt=0.35); self.son("ding")
         # 31.1 — certaines personnes estiment qu'elle ne devrait pas entrer en vigueur
-        ci = groupe(3, 1.5, "perplexe", 1).move_to([4.5, 0.1, 0]); lci = sous(ci, "Des citoyens", 22)
+        ci = trio(1.5, "perplexe").move_to([4.5, 0.1, 0]); lci = sous(ci, "Trois citoyens", 22)
         bu = bulle_pensee("Pas d'accord", 22).next_to(ci, UP, buff=0.15)
         self.at(W(31, 1, "personnes") - 0.4, LaggedStart(*[entre(b) for b in ci], lag_ratio=0.12), FadeIn(lci), rt=0.45)
         self.at(W(31, 1, "pas") - 0.4, FadeIn(bu, scale=0.7), rt=0.3); self.son("tic")
@@ -28,9 +31,12 @@ class D1(Ini):
         # 32.1 — elles peuvent lancer un référendum facultatif
         self.vider(S(32, 1) - 0.4, rt=0.3)
         nm = puce("Le référendum facultatif", 46).move_to([0, 0.4, 0])
-        self.at(W(32, 1, "référendum") - 0.5, FadeIn(nm, scale=0.75), rt=0.35); self.son("thud", 0.5)
+        g32 = trio(1.6, "decide").move_to([-2.6, -1.4, 0]); l32 = liste_sig(0.8, 5, 0).move_to([3.2, -1.3, 0])
+        self.at(W(32, 1, "lancer") - 0.3, LaggedStart(*[entre(b) for b in g32], lag_ratio=0.1), rt=0.4)
+        self.at(W(32, 1, "référendum") - 0.5, FadeIn(nm, scale=0.75), entre(l32, LEFT), rt=0.35); self.son("thud", 0.5)
+        self.play(*[b.animate(rate_func=there_and_back).shift(0.18 * UP) for b in g32], tracer_signatures(l32, [0, 1]), run_time=0.6)
         # 33.1 — article 141 : 50 000 citoyens, dans les 100 jours
-        self.at(S(33, 1) - 0.4, nm.animate.scale(0.6).move_to([0, 2.8, 0]), rt=0.35)
+        self.at(S(33, 1) - 0.4, nm.animate.scale(0.6).move_to([0, 2.8, 0]), FadeOut(VGroup(g32, l32)), rt=0.35)
         ar = article("Art. 141 de la Constitution", 22).move_to([0, 1.85, 0])
         ls = liste_sig(0.85, 5, 5).move_to([-4.8, -0.35, 0]); n1 = puce("50 000 citoyens", 30).move_to([-1.2, 0.35, 0]); dv = bandeau("ayant le droit de vote", 22).next_to(n1, DOWN, buff=0.18)
         fr = frise_delai(2.6, 6.3, -0.2, "Publication", "100 jours", 22)

@@ -59,6 +59,8 @@ class K1(Ini):
         self.vider(S(104, 1) - 0.4, rt=0.3)
         tf = puce("Nos fiches de révision", 38).move_to([0, 2.4, 0])
         fs = VGroup(feuille("Fiche", ["Les articles", "essentiels"], 0.72), feuille("Fiche", ["Les schémas"], 0.72), feuille("Fiche", ["Les cas pratiques", "corrigés"], 0.72)).arrange(RIGHT, buff=0.5).move_to([0, 0.1, 0])
+        etu = cit(1, 1.3, "content").move_to([-6.0, -2.1, 0]); liv = livres(0.75, "Droit suisse").next_to(etu, RIGHT, buff=0.2).align_to(etu, DOWN)
+        self.at(S(104, 1) + 0.1, entre(etu), entre(liv), rt=0.3)
         self.at(W(104, 1, "fiches") - 0.5, FadeIn(tf, scale=0.85), rt=0.35); self.son("ding")
         for k, m in enumerate(("articles", "schémas", "cas")):
             self.ap(W(104, 1, m) - 0.4, fs[k], rt=0.3, son="plop")

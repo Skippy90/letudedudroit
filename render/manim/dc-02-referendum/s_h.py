@@ -68,10 +68,12 @@ class H1(Ini):
         # 80.2 — à retenir d'abord : obligatoire ou facultatif
         self.vider(S(80, 2) - 0.4, rt=0.3)
         rt_ = puce("À retenir d'abord", 34).move_to([0, 2.6, 0])
-        a = tuile("Référendum obligatoire", CREME, 5.6, 1.2, 30).move_to([-3.4, 0.2, 0]); b = tuile("Référendum facultatif", CREME, 5.6, 1.2, 30).move_to([3.4, 0.2, 0])
-        self.at(W(80, 2, "retenez") - 0.4, FadeIn(rt_, scale=0.85), rt=0.3)
-        self.at(W(80, 2, "obligatoire") - 0.4, FadeIn(a, shift=0.2 * UP), rt=0.3); self.son("plop")
-        self.at(W(80, 2, "facultatif") - 0.4, FadeIn(b, shift=0.2 * UP), rt=0.3); self.son("plop")
+        a = carte_icone(vers(constit(None, 0.42), urne(0.8)), "Référendum obligatoire", 5.9, 2.8, 26).move_to([-3.4, -0.2, 0]); b = carte_icone(vers(liste_sig(0.5, 5, 5), urne(0.8)), "Référendum facultatif", 5.9, 2.8, 26).move_to([3.4, -0.2, 0])
+        self.at(S(80, 2) - 0.02, FadeIn(rt_, scale=0.85), rt=0.3)
+        self.at(S(80, 2) + 0.5, FadeIn(a, shift=0.2 * UP), FadeIn(b, shift=0.2 * UP), rt=0.4); self.son("plop")
+        self.sursaut(W(80, 2, "retenez") - 0.2, rt_)
+        self.at(W(80, 2, "obligatoire") - 0.3, a.ic.animate(rate_func=there_and_back).scale(1.15), rt=0.4); self.son("ding", 0.4)
+        self.at(W(80, 2, "facultatif") - 0.3, b.ic.animate(rate_func=there_and_back).scale(1.15), rt=0.4); self.son("ding", 0.4)
         self.fin()
 
 
@@ -113,8 +115,8 @@ class I1(Ini):
         self.at(W(87, 1, "sans") - 0.4, entre(ls, LEFT), rt=0.25); self.play(Create(bx), ls.animate.set_opacity(0.5), FadeIn(ss), run_time=0.3); self.son("tic")
         # 88.1 — ces mécanismes se complètent
         self.vider(S(88, 1) - 0.4, rt=0.3)
-        ts = [tuile(x, CREME, 4.3, 1.0, 24) for x in ("Initiative populaire", "Référendum obligatoire", "Référendum facultatif")]
-        for t, x in zip(ts, (-4.7, 0, 4.7)): t.move_to([x, 1.3, 0])
+        ts = [carte_icone(ic, x, 4.3, 2.2, 22) for ic, x in ((vers(groupe(2, 0.7), constit(None, 0.32)), "Initiative populaire"), (vers(constit(None, 0.32), urne(0.6)), "Référendum obligatoire"), (vers(liste_sig(0.36, 5, 5), urne(0.6)), "Référendum facultatif"))]
+        for t, x in zip(ts, (-4.7, 0, 4.7)): t.move_to([x, 1.45, 0])
         self.at(S(88, 1) - 0.02, LaggedStart(*[FadeIn(t, shift=0.2 * UP) for t in ts], lag_ratio=0.25), rt=0.6); self.son("plop")
         # 88.2 — le peuple participe à plusieurs étapes de l'élaboration du droit
         ch = Line([-5.8, -0.9, 0], [5.8, -0.9, 0], color=CREME, stroke_width=6); pe = groupe(5, 1.0, "content").move_to([0, -2.0, 0])
@@ -132,26 +134,24 @@ class J1(Ini):
         # 89.1 — cinq éléments à retenir
         tt = puce("Cinq choses à retenir", 40).move_to([0, 2.75, 0])
         self.at(W(89, 1, "cinq") - 0.4, FadeIn(tt, scale=0.85), rt=0.35); self.son("ding")
-        txt = ["Le référendum soumet une décision des autorités au vote du peuple",
-               "Obligatoire : automatique, dans les cas prévus par la Constitution",
-               "Facultatif : 50 000 citoyens ou 8 cantons, en 100 jours",
-               "Facultatif : majorité du peuple · Obligatoire : souvent aussi les cantons",
-               "Si le référendum aboutit, le peuple décide du sort de l'acte"]
-        ls = VGroup()
-        for k, s in enumerate(txt):
-            n = VGroup(Circle(0.3, fill_color=CREME, fill_opacity=1, stroke_width=0), T(str(k + 1), 26, ROUGE)); t = T(s, 26, CREME, False)
-            ic = [urne(0.5), constit(None, 0.24), liste_sig(0.28, 5, 5), groupe(3, 0.6), bulletin("OUI", 0.5)][k]; ic.clear_updaters()
-            cz = VGroup(Rectangle(width=1.35, height=0.85, stroke_width=0, fill_opacity=0), ic)
-            ls.add(VGroup(n, cz, t).arrange(RIGHT, buff=0.25))
-        ls.arrange(DOWN, buff=0.22, aligned_edge=LEFT).move_to([0, -0.35, 0])
-        if ls.width > 13.4: ls.scale_to_fit_width(13.4)
+        donnees_ = [(urne(1.0), ["Un vote", "du peuple", "sur une décision"]),
+                    (constit(None, 0.5), ["Obligatoire", "automatique,", "selon la Constitution"]),
+                    (vers(liste_sig(0.4, 5, 5), calendrier_jours(100, 0.5)), ["Facultatif", "50 000 citoyens", "ou 8 cantons"]),
+                    (VGroup(groupe(3, 0.7), carte_ch(1.5)).arrange(RIGHT, buff=0.15), ["Les majorités", "peuple seul, ou", "peuple et cantons"]),
+                    (VGroup(bulletin("OUI", 0.6), bulletin("NON", 0.6)).arrange(RIGHT, buff=0.12), ["S'il aboutit", "le peuple", "décide"])]
+        cs = VGroup()
+        for k, (ic, lg) in enumerate(donnees_):
+            c = carte_icone(ic, "", 2.52, 3.9, 19, lg)
+            n = VGroup(Circle(0.3, fill_color=CREME, fill_opacity=1, stroke_width=0), T(str(k + 1), 26, ROUGE)).move_to(c.f.get_corner(UL) + [0.12, -0.12, 0])
+            c.add(n); c.n = n; cs.add(c)
+        cs.arrange(RIGHT, buff=0.14).move_to([0, -0.45, 0])
         inst = [S(90, 1), S(91, 1), S(92, 1), S(93, 1), S(94, 1)]
         for k in range(5):
-            self.at(inst[k] + 0.15, FadeIn(ls[k], shift=0.25 * RIGHT), *([VGroup(ls[k - 1][0], ls[k - 1][2]).animate.set_opacity(0.55)] if k else []), rt=0.35); self.son("plop")
-            self.play(ls[k][1][1].animate(rate_func=there_and_back).scale(1.1), run_time=0.35)
+            self.at(inst[k] + 0.15, FadeIn(cs[k], shift=0.3 * UP, scale=0.9), rt=0.35); self.son("plop")
+            self.play(cs[k].ic.animate(rate_func=there_and_back).scale(1.12), run_time=0.35)
             fin_k = (inst[k + 1] if k < 4 else E(94)) - 0.6
-            t = inst[k] + 3.5
+            t = inst[k] + 3.4
             while t < fin_k:
-                self.sursaut(t, ls[k][1][1]); t += 3.5
-        self.at(E(94) - 0.3, *[VGroup(l[0], l[2]).animate.set_opacity(1) for l in ls], rt=0.3)
+                self.sursaut(t, cs[k].ic, h=0.1); t += 3.4
+        self.at(E(94) - 0.4, LaggedStart(*[c.ic.animate(rate_func=there_and_back).shift(0.12 * UP) for c in cs], lag_ratio=0.15), rt=0.4)
         self.fin()

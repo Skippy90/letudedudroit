@@ -475,3 +475,63 @@ def calendrier_jours(n=100, e=1.0):
 def pastille_non(m, r=0.3):
     """Une petite pastille rouge à croix, dans le coin d'un document : « pas ici », sans cacher le dessin."""
     return coche(False, r).move_to(m.get_corner(UR) + [-0.05, -0.05, 0])
+
+
+def carte_icone(icone, texte, l=5.4, h=2.3, taille=26, lignes=None):
+    """Une carte illustrée : le dessin en haut, peu de mots en dessous (remplace les tuiles de texte seul)."""
+    f = RoundedRectangle(corner_radius=0.22, width=l, height=h, fill_color=ROUGE_3, fill_opacity=0.9, stroke_color=CREME, stroke_width=2.5)
+    tx = VGroup(*[T(x, taille, CREME, k == 0) for k, x in enumerate(lignes or [texte])]).arrange(DOWN, buff=0.1)
+    if tx.width > l - 0.3: tx.scale_to_fit_width(l - 0.3)
+    tx.move_to(f.get_bottom() + (0.22 + tx.height / 2) * UP)
+    zone = h - tx.height - 0.55
+    if icone.height > zone: icone.scale_to_fit_height(zone)
+    if icone.width > l - 0.5: icone.scale_to_fit_width(l - 0.5)
+    icone.move_to([f.get_x(), (f.get_top()[1] - 0.15 + tx.get_top()[1] + 0.15) / 2, 0])
+    for m in icone.get_family(): m.clear_updaters()
+    g = VGroup(f, icone, tx); g.f, g.ic, g.tx = f, icone, tx; return g
+
+
+def bulle_mot(mot, couleur=CREME, taille=18, cote=1):
+    """Une petite bulle de parole (« Pour », « Contre »)."""
+    t = T(mot, taille, ENCRE); f = RoundedRectangle(corner_radius=0.16, width=t.width + 0.4, height=t.height + 0.3, fill_color=couleur, fill_opacity=1, stroke_width=0)
+    q = Polygon(f.get_bottom() + [-0.12 * cote, 0.03, 0], f.get_bottom() + [0.1 * cote, 0.03, 0], f.get_bottom() + [0.22 * cote, -0.2, 0], fill_color=couleur, fill_opacity=1, stroke_width=0)
+    return VGroup(q, f, t.move_to(f))
+
+
+def vers(a, b):
+    """Icône « a → b » : deux dessins reliés par une flèche."""
+    return VGroup(a, fl([0, 0, 0], [0.6, 0, 0], AMBRE), b).arrange(RIGHT, buff=0.18)
+
+
+def tampon_vert(mot, taille=20):
+    t = T(mot, taille, VERT_OK)
+    return VGroup(RoundedRectangle(corner_radius=0.08, width=t.width + 0.4, height=t.height + 0.3, color=VERT_OK, stroke_width=4, fill_color=CREME, fill_opacity=1), t).rotate(-0.06)
+
+
+# ---------- Fil concret (choix de l'autrice, 5 décembre 2026 : « C ») : trois citoyens récurrents, la même loi, la carte du parcours ----------
+def trio(h=1.4, humeur="decide"):
+    """Les trois citoyens qu'on suit d'un bout à l'autre : toujours les mêmes couleurs (menthe, ambre, lilas)."""
+    return groupe(3, h, humeur, 1)
+
+
+def la_loi(e=0.8):
+    """La loi qu'on suit comme un objet : toujours le même cahier."""
+    return loi_f("Nouvelle", "loi", e)
+
+
+NOMS_PARCOURS = ["Parlement", "Publication", "Signatures", "Chancellerie", "Votation", "En vigueur"]
+
+
+def parcours(actif=0):
+    """La carte du parcours, en haut de l'écran : six étapes, un cadre ambre sur l'étape où l'on se trouve. g.aller(k) : animation vers l'étape k."""
+    ics = [ic_parlement(0.34), feuille_federale(("Loi", ""), 0.15), liste_sig(0.2, 5, 5), palais_ch(0.3), urne(0.42), coche(True, 0.2)]
+    xs = [-5.75 + 2.3 * k for k in range(6)]; st = VGroup()
+    for k, (ic, n) in enumerate(zip(ics, NOMS_PARCOURS)):
+        for m in ic.get_family(): m.clear_updaters()
+        if ic.height > 0.58: ic.scale_to_fit_height(0.58)
+        ic.move_to([xs[k], 3.18, 0]); st.add(VGroup(ic, T(n, 15, CREME).move_to([xs[k], 2.68, 0])))
+    lien = VGroup(*[Line([xs[k] + 0.75, 3.1, 0], [xs[k + 1] - 0.75, 3.1, 0], color=CREME, stroke_width=3).set_opacity(0.5) for k in range(5)])
+    cadre_ = RoundedRectangle(corner_radius=0.14, width=1.75, height=1.12, color=AMBRE, stroke_width=5).move_to([xs[actif], 2.97, 0])
+    g = VGroup(lien, st, cadre_); g.st, g.cadre, g.xs = st, cadre_, xs
+    g.aller = lambda k: [cadre_.animate.move_to([xs[k], 2.97, 0]), st[k].animate(rate_func=there_and_back).shift(0.08 * UP)]
+    return g

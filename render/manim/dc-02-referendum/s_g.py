@@ -42,11 +42,11 @@ class G1(Ini):
         self.at(W(69, 1, "soixante") - 0.4, GrowFromEdge(bo, LEFT), rt=0.4); self.play(GrowFromEdge(bn, LEFT), FadeIn(po, scale=0.8), run_time=0.3); self.son("joie")
         # 70.1 — pas de double majorité : référendum facultatif sur une loi
         self.vider(S(70, 1) - 0.4, garder=(al, tm), rt=0.3)
-        a = VGroup(coche(True, 0.36), T("Majorité du peuple : 64,1 %", 32)).arrange(RIGHT, buff=0.3).move_to([-0.6, 1.0, 0])
-        b = VGroup(Circle(0.36, color=CREME, stroke_width=5), T("Majorité des cantons : pas exigée", 32)).arrange(RIGHT, buff=0.3).move_to([0, -0.1, 0]); b.align_to(a, LEFT)
-        pq = bandeau("Référendum facultatif sur une modification de loi", 24).move_to([0, -1.5, 0])
-        self.at(S(70, 1) - 0.02, entre(a, RIGHT), rt=0.3)
-        self.at(W(70, 1, "double") - 0.2, entre(b, RIGHT), rt=0.3); self.son("tic")
+        a = carte_icone(VGroup(groupe(4, 0.9), T("64,1 %", 34)).arrange(RIGHT, buff=0.35), "Majorité du peuple", 5.8, 2.5, 24).move_to([-3.4, 0.55, 0]); ca_ = coche(True, 0.34).move_to(a.get_corner(UR) + [-0.1, -0.1, 0]); a.add(ca_)
+        b = carte_icone(carte_ch(2.6).set_opacity(0.55), "Majorité des cantons : pas exigée", 6.2, 2.5, 22).move_to([3.4, 0.55, 0])
+        pq = bandeau("Référendum facultatif sur une modification de loi", 24).move_to([0, -1.55, 0])
+        self.at(S(70, 1) - 0.02, FadeIn(a, scale=0.85), rt=0.3); self.son("ding", 0.4)
+        self.at(W(70, 1, "nécessaire") - 0.4, FadeIn(b, scale=0.85), rt=0.3); self.son("tic")
         self.at(W(70, 1, "facultatif") - 0.5, FadeIn(pq, shift=0.15 * UP), rt=0.3); self.son("ding", 0.4)
         # 71.1 — le Conseil fédéral fixe l'entrée en vigueur au 1er juillet 2022
         self.vider(S(71, 1) - 0.4, garder=(al, tm), rt=0.3)
@@ -69,14 +69,14 @@ class G1(Ini):
         # 73.1 — demander un référendum ne veut pas dire que la loi sera rejetée
         self.vider(S(73, 1) - 0.4, rt=0.3)
         mc = puce("Souvent mal compris", 34).move_to([0, 2.7, 0])
-        a2 = tuile("Demander un référendum", CREME, 5.6, 1.1, 28).move_to([-3.6, 0.6, 0]); ne = T("≠", 64).move_to([0, 0.6, 0]); b2 = tuile("Rejeter la loi", CREME, 4.6, 1.1, 28).move_to([3.4, 0.6, 0])
+        a2 = carte_icone(vers(pile_listes(2, 0.4), urne(0.7)), "Demander un référendum", 5.4, 2.3, 24).move_to([-3.7, 0.75, 0]); ne = T("≠", 64).move_to([-0.2, 0.75, 0]); b2 = carte_icone(VGroup(loi_f("Loi", "", 0.4), tampon("REFUSÉE", 22)).arrange(RIGHT, buff=0.25), "Rejeter la loi", 5.0, 2.3, 24).move_to([3.3, 0.75, 0])
         self.at(W(73, 1, "mal") - 0.5, FadeIn(mc, scale=0.85), rt=0.3); self.son("tic")
         self.at(W(73, 1, "demander") - 0.3, FadeIn(a2, shift=0.2 * UP), rt=0.3)
         self.at(W(73, 1, "signifie") - 0.3, FadeIn(ne, scale=0.6), rt=0.25); self.at(W(73, 1, "rejetteront") - 0.5, FadeIn(b2, shift=0.2 * UP), rt=0.3); self.son("plop")
         # 74.1 — le référendum donne une décision populaire
-        u2 = urne(1.1).move_to([-3.6, -1.6, 0])
+        u2 = urne(1.0).move_to([-3.6, -1.75, 0])
         self.at(W(74, 1, "décision") - 0.5, entre(u2), rt=0.3); self.son("hop")
         # 74.2 — le résultat dépend du vote
-        bs = VGroup(bulletin("OUI", 0.9), T("ou", 28), bulletin("NON", 0.9)).arrange(RIGHT, buff=0.35).move_to([2.6, -1.6, 0])
+        bs = VGroup(bulletin("OUI", 0.9), T("ou", 28), bulletin("NON", 0.9)).arrange(RIGHT, buff=0.35).move_to([2.6, -1.75, 0])
         self.at(W(74, 2, "résultat") - 0.3, LaggedStart(*[entre(x) for x in bs], lag_ratio=0.3), rt=0.6); self.son("ding")
         self.fin()
