@@ -39,7 +39,7 @@ class K1(Ini):
         # 82.1 — pouce, abonnement, cloche
         self.vider(S(82, 1) - 0.4, rt=0.3)
         mc = puce("Cette vidéo vous a aidé ?", 36).move_to([0, 2.4, 0])
-        ics = [pouce(0.95), bouton_abo(1.25), cloche(1.5)]      # des icônes, pas du texte (demande de l'autrice) ; dessins de la chaîne
+        ics = [pouce(0.95, pastille=True), bouton_abo(1.25), cloche(1.5)]      # des icônes, pas du texte (demande de l'autrice) ; dessins de la chaîne
         for i, x in zip(ics, (-4.4, 0.0, 4.4)): i.move_to([x, 0.35, 0])
         act = VGroup(*[VGroup(i, bandeau(n, 24).move_to([i.get_x(), -1.35, 0])) for i, n in zip(ics, ("Un pouce bleu", "S'abonner", "Activer la cloche"))])
         self.at(S(82, 1) + 0.2, FadeIn(mc, scale=0.85), rt=0.35)
