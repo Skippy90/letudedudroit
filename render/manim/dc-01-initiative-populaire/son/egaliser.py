@@ -53,7 +53,9 @@ if RUPT:
 ref = np.load(REF); ref = ref - ref.mean(); s_ = spectre_de(v); s_ = s_ - s_.mean()
 FORCE = float(os.environ.get("D296_EQ", "0.5")); g_ = FORCE * np.clip(ref - s_, -8, 8); g_ = np.convolve(np.pad(g_, 1, mode="edge"), [0.25, 0.5, 0.25], mode="valid")
 fr_ = np.concatenate([[0, 60], centres, [12000, sr / 2]]); gd = np.concatenate([[0, 0], g_, [g_[-1] / 2, 0]])
-if os.environ.get("D296_PHASE", "min") == "min":
+if FORCE == 0:
+    pass      # aucun filtre : le timbre de l'enregistrement est gardé tel quel (demande du 5 décembre 2026)
+elif os.environ.get("D296_PHASE", "min") == "min":
     # Filtre à phase minimale : un filtre symétrique « sonne » aussi avant chaque attaque (pré-écho) dès que la correction est forte.
     from scipy.signal import minimum_phase
     h_ = minimum_phase(firwin2(2049, fr_ / (sr / 2), 10 ** (2 * gd / 20)), method="homomorphic"); v = fftconvolve(v, h_, mode="full")[:len(v)]
@@ -65,7 +67,7 @@ def borne(l): return 0.0 if l == 1 else (B(l) if l <= DERNIERE else len(v) / sr)
 def niveau(a, b):
     x = v[int(a * sr):int(b * sr)]; p = int(0.05 * sr); k = len(x) // p; r = np.sqrt((x[:k * p].reshape(k, p) ** 2).mean(1)); r = r[r > 10 ** (-38 / 20)]
     return 20 * np.log10(np.sqrt((r ** 2).mean()) + 1e-9)
-niv = {l: niveau(S(l), E(l)) for l in range(1, DERNIERE + 1)}; PLUS = 6.0; cible = float(np.median(list(niv.values()))) + PLUS   # après égalisation du timbre ; la narration est montée bas (-22 LUFS) pour ne pas solliciter le limiteur du montage
+niv = {l: niveau(S(l), E(l)) for l in range(1, DERNIERE + 1)}; PLUS = 4.5; cible = float(np.median(list(niv.values()))) + PLUS   # après égalisation du timbre ; la narration est montée bas (-22 LUFS) pour ne pas solliciter le limiteur du montage
 gain = np.ones(len(v)); r = int(0.05 * sr)
 for l in range(1, DERNIERE + 1):
     g = 10 ** ((np.clip(cible - PLUS - niv[l], -8, 8) + PLUS) / 20); i0, i1 = int(borne(l) * sr), int(borne(l + 1) * sr); gain[i0:i1] = g

@@ -15,7 +15,7 @@ class E1(Ini):
         self.ap(W(31, 1, "forme") - 0.7, ts[0], d=LEFT, rt=0.3, son="ding", g=0.4); self.ap(W(31, 1, "matière") - 0.7, ts[1], d=LEFT, rt=0.3, son="ding", g=0.4)
         self.ap(W(31, 1, "respect") - 0.4, ts[2], d=LEFT, rt=0.3, son="ding", g=0.4)
         # 31.2 — une limite non écrite : l'initiative manifestement inexécutable
-        ne = VGroup(RoundedRectangle(corner_radius=0.12, width=8.6, height=0.9, stroke_color=AMBRE, stroke_width=5, fill_color=ROUGE_3, fill_opacity=0.8), T("Manifestement inexécutable", 28, AMBRE)).move_to([2.2, -1.95, 0])
+        ne = VGroup(RoundedRectangle(corner_radius=0.12, width=8.6, height=0.9, stroke_color=AMBRE, stroke_width=5, fill_color=ROUGE_3, fill_opacity=0.8), T("Manifestement inexécutable", 28, AMBRE)).move_to([2.2, -2.3, 0])
         ne[0].set_stroke(AMBRE, 5); ln = bandeau("Limite non écrite, issue de la pratique", 22).next_to(ne, UP, buff=0.12)
         self.at(W(31, 2, "limite") - 0.4, FadeIn(ln, shift=0.1 * UP), rt=0.3)
         self.at(W(31, 2, "manifestement") - 0.4, FadeIn(ne, scale=0.9), rt=0.35); self.son("plop")
