@@ -48,7 +48,7 @@ class A(Ini):
         self.at(S(2, 2) - 0.4, *[FadeOut(m) for m in (pa, lpa, bx, t1, t2)], c1.animate.move_to([-5.3, -0.7, 0]), rt=0.3)
         am = ampoule(1.3).move_to([-2.3, 0.1, 0]); la = sous(am, "Une idée", 24)
         tx = feuille("Initiative populaire", ["Art. …", "Texte proposé"], 0.8).move_to([1.3, 0.05, 0]); lt = sous(tx, "Un texte", 24)
-        gc = groupe(3, 1.6, "content", 2).move_to([5.2, -0.1, 0]); lg = sous(gc, "Des citoyens prêts à signer", 22)
+        gc = groupe(3, 1.6, "content", 2).move_to([4.6, -0.1, 0]); lg = sous(gc, "Des citoyens prêts à signer", 22)
         self.ap(W(2, 2, "idée") - 0.35, am, la, rt=0.3, son="ding")
         self.ap(W(2, 2, "texte") - 0.35, tx, lt, rt=0.3, son="plop")
         self.ap(W(2, 2, "citoyens") - 0.35, gc, lg, rt=0.35, son="hop")

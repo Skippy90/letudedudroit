@@ -62,6 +62,6 @@ class D1(Ini):
         self.ap(W(30, 1, "soutenue") - 0.4, ct, rt=0.35); self.play(FadeIn(n, scale=0.85), entre(i3, LEFT), run_time=0.35); self.son("plop")
         tn = tampon("NULLE", 44).move_to(i3.get_center() + [0, -0.3, 0])
         self.at(W(30, 1, "nulle") - 0.3, FadeIn(tn, scale=1.8), rt=0.2); self.son("thud", 0.7); humeur(ct, "surpris")
-        cv = bandeau("Si les conditions de validité ne sont pas remplies", 22).next_to(i3, DOWN, buff=0.3)
+        cv = bandeau("Conditions de validité non remplies", 22).next_to(i3, DOWN, buff=0.3)
         self.at(W(30, 1, "conditions") - 0.4, FadeIn(cv, shift=0.1 * UP), rt=0.3)
         self.fin()

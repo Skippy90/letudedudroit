@@ -39,7 +39,7 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Fichiers
 
-- Vidéo : `Initiative_populaire_v7.mp4` (1920 × 1080) ; version légère 1280 × 720.
+- Vidéo : `Initiative_populaire_v8.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Initiative_populaire_sous-titres.srt`.
 - Miniature : `miniature-initiative-populaire.png` (« 100 000 signatures, et après ? »).
 

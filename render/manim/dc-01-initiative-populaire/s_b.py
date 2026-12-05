@@ -42,8 +42,8 @@ class Bb(Ini):
         t9 = puce("Deux possibilités", 40).move_to([0, 2.6, 0])
         self.at(S(9, 1) + 0.2, FadeIn(t9, scale=0.85), rt=0.4)
         # 9.2 — art. 138 : révision totale ; 9.3 — art. 139 : révision partielle
-        a = constit("Art. 138", 0.85).move_to([-3.6, 0.15, 0]); la = VGroup(puce("Révision totale", 30), bandeau("Toute la Constitution", 22)).arrange(DOWN, buff=0.15).next_to(a, DOWN, buff=0.22)
-        b = constit("Art. 139", 0.85).move_to([3.6, 0.15, 0]); lb = VGroup(puce("Révision partielle", 30), bandeau("Modifier ou ajouter des dispositions", 22)).arrange(DOWN, buff=0.15).next_to(b, DOWN, buff=0.22)
+        a = constit("Art. 138", 0.85).move_to([-3.6, 0.5, 0]); la = VGroup(puce("Révision totale", 30), bandeau("Toute la Constitution", 22)).arrange(DOWN, buff=0.15).next_to(a, DOWN, buff=0.22)
+        b = constit("Art. 139", 0.85).move_to([3.6, 0.5, 0]); lb = VGroup(puce("Révision partielle", 30), bandeau("Modifier ou ajouter des dispositions", 22)).arrange(DOWN, buff=0.15).next_to(b, DOWN, buff=0.22)
         self.ap(S(9, 2) - 0.05, a, rt=0.35, son="plop"); self.at(W(9, 2, "totale") - 0.4, FadeIn(la[0], scale=0.85), rt=0.3); self.play(FadeIn(la[1]), run_time=0.25)
         self.ap(S(9, 3) - 0.05, b, rt=0.35, son="plop"); self.at(W(9, 3, "partielle") - 0.4, FadeIn(lb[0], scale=0.85), rt=0.3)
         self.at(W(9, 3, "modifier") - 0.3, FadeIn(lb[1], shift=0.1 * UP), rt=0.3)

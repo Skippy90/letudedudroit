@@ -121,7 +121,7 @@ class Ini(Sec25):
         self.at(t, *[entre(m, d) for m in ms], rt=rt)
         if son: self.son(son, g)
 
-    ZOOM, CY = 1.02, -0.22      # cadre un peu plus serré que les grands arrêts : les schémas occupent mieux l'image
+    ZOOM, CY = 1.07, -0.25      # cadre un peu plus serré que les grands arrêts : les schémas occupent mieux l'image
 
     def vie(self):
         cam = self.camera.frame; self._t = 0.0; self._t0 = 0.0; self._cur = 1.0; Z, CY = self.ZOOM, self.CY
@@ -233,3 +233,34 @@ def contour_ch(l=8.6, couleur=CREME, ep=9):
     c = Polygon(*[np.array([(x - 8.23) * k, y - 46.8, 0]) for x, y in p], color=couleur, stroke_width=ep, fill_opacity=0)
     c.joint_type = LineJointType.ROUND
     g = VGroup(c); g.centre = VectorizedPoint(ORIGIN); g.add(g.centre); g.scale(l / g.width); return g
+
+
+def _cadre_controle(self):
+    """Contrôle de cadrage : après chaque mouvement, tout ce qui est visible doit tenir dans l'image, au-dessus du fil conducteur.
+    Marges prises sur le cadre le plus serré (la caméra avance de 3 % sur chaque plan). Écrit « HORS CADRE » dans le journal."""
+    import os
+    if os.environ.get("INI_CADRE", "1") == "0" or not hasattr(self, "filc"): return
+    demi = 0.97 * self.ZOOM * config.frame_width / 2 - 0.12; cy = self.CY
+    xg, xd, yh, yb = -demi, demi, cy + demi * 9 / 16 - 0.05, -3.0
+    exclus = {id(m) for m in (self.fond, self.filc, self.deco, self.camera.frame)}
+    vus = self.__dict__.setdefault("_hc", set())
+    for top in self.mobjects:
+        if id(top) in exclus or not isinstance(top, VMobject): continue
+        for m in top.family_members_with_points():
+            if max(m.get_fill_opacity(), m.get_stroke_opacity() if m.get_stroke_width() > 0 else 0) < 0.15: continue
+            if m.width > 13.5 or m.height > 7.6: continue      # fonds, cartons plein écran
+            l, r, b, t = m.get_left()[0], m.get_right()[0], m.get_bottom()[1], m.get_top()[1]
+            if l < xg or r > xd or t > yh or b < yb:
+                cle = (id(top), round(top.get_center()[0], 1), round(top.get_center()[1], 1))
+                if cle in vus: break
+                vus.add(cle)
+                from temps import M
+                tv = self.renderer.time + M(self.T0)
+                print(f"HORS CADRE {type(self).__name__} à {int(tv // 60)}:{tv % 60:04.1f} : {type(top).__name__} x {top.get_left()[0]:.2f}..{top.get_right()[0]:.2f} y {top.get_bottom()[1]:.2f}..{top.get_top()[1]:.2f} (limites x ±{demi:.2f}, y {yb:.1f}..{yh:.2f})")
+                break
+
+
+_play0 = Ini.play
+def _play(self, *a, **k):
+    _play0(self, *a, **k); _cadre_controle(self)
+Ini.play = _play

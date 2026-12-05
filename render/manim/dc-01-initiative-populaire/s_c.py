@@ -89,7 +89,7 @@ class C2(Ini):
         self.at(W(19, 2, "signer") - 0.4, LaggedStart(*[FadeIn(c, scale=0.4) for c in cks], lag_ratio=0.15), rt=0.5); humeur(VGroup(*[hb[k] for k in (0, 1, 2, 4)]), "content")
         # 20.1 — une personne étrangère domiciliée en Suisse ne peut pas signer valablement
         self.vider(S(20, 1) - 0.4, rt=0.3)
-        pe = cit(3, 2.1, "neutre").move_to([-4.8, -0.35, 0]); pm = permis(1.15).next_to(pe, RIGHT, buff=0.35).shift(0.9 * UP); lpe = sous(pe, "Domiciliée en Suisse", 22)
+        pe = cit(3, 2.1, "neutre").move_to([-4.1, -0.35, 0]); pm = permis(1.15).next_to(pe, RIGHT, buff=0.35).shift(0.9 * UP); lpe = sous(pe, "Domiciliée en Suisse", 22)
         li = liste_sig(1.15, 5, 3).move_to([3.3, -0.1, 0])
         self.ap(S(20, 1) - 0.05, pe, lpe, rt=0.35)
         self.at(W(20, 1, "étrangère") - 0.3, FadeIn(pm, scale=0.6), rt=0.3); self.son("plop")
@@ -115,7 +115,7 @@ class C2(Ini):
         av = puce("Avant le dépôt", 30).move_to([-2.6, 2.6, 0])
         self.at(W(21, 2, "avant") - 0.4, FadeIn(av, scale=0.85), rt=0.3); self.son("ding")
         # 21.3 — après le dépôt, la Chancellerie fédérale fait le décompte final
-        ch = batiment("Chancellerie fédérale", 1.2, 22).move_to([5.4, 0.9, 0])
+        ch = batiment("Chancellerie fédérale", 1.2, 22).move_to([5.0, 0.9, 0])
         self.ap(S(21, 3) - 0.05, ch, d=LEFT, rt=0.35)
         self.at(W(21, 3, "Chancellerie") - 0.2, VGroup(l2, ta).animate(path_arc=-0.5).scale(0.6).move_to(ch.b.get_left() + [-0.85, 0.0, 0]), rt=0.6); self.son("hop")
         dc = puce("Le décompte final", 28).next_to(ch, UP, buff=0.3)
@@ -123,7 +123,7 @@ class C2(Ini):
         # 22.1 — 100 000 signatures valables dans le délai : l'initiative a abouti
         self.vider(S(22, 1) - 0.4, rt=0.3)
         ts = VGroup(*[liste_sig(0.55, 5, 5) for _ in range(5)]).arrange(RIGHT, buff=-0.55).move_to([-4.3, 0.1, 0])
-        n = puce("100 000 signatures valables", 30).next_to(ts, DOWN, buff=0.3)
+        n = puce("100 000 signatures valables", 24).next_to(ts, DOWN, buff=0.3)
         self.at(W(22, 1, "cent") - 0.4, LaggedStart(*[entre(t) for t in ts], lag_ratio=0.12), rt=0.5); self.play(FadeIn(n, scale=0.85), run_time=0.3); self.son("plop")
         dl = VGroup(sablier(0.8), bandeau("Dans les 18 mois", 22)).arrange(RIGHT, buff=0.2).next_to(ts, UP, buff=0.35)
         self.at(W(22, 1, "délai") - 0.4, FadeIn(dl), rt=0.3)
