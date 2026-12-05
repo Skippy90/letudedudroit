@@ -219,7 +219,7 @@ Toute nouvelle demande récurrente de l'autrice est ajoutée ici le jour même, 
 Demandes de l'autrice après la première version ; elles valent pour les vidéos généralistes, pas pour les grands arrêts.
 
 - **Cadence** : la voix reste à sa vitesse réelle (pas d'accélération de 5 %) et les silences ne sont resserrés que légèrement (`temps.py` : `K = 1.0`, pauses de 0,55 à 1,25 s). Une vidéo de 14 minutes ne pose pas de problème.
-- **Jamais d'ouverture muette** : l'effet d'entrée se joue sur les premiers mots (ici la carte de la Suisse sur « En Suisse », zoom en une demi-seconde), puis l'image rejoint le rythme du texte.
+- **Jamais d'ouverture muette** : l'effet d'entrée se joue sur les premiers mots (ici, sur « En Suisse » : fond uni, le seul contour du pays, qu'on traverse en une demi-seconde, puis coupe franche vers la scène ; zoom centré sur le milieu du pays), puis l'image rejoint le rythme du texte.
 - **Logo et marque sonore** : le logo de la chaîne arrive après l'accroche, juste avant l'annonce du plan (« Aujourd'hui… », ou « Bienvenue sur L'étude du droit » si la phrase est enregistrée), avec la marque sonore (`son/mix.py`, son « marque » : trois notes pour les étages, une pour le toit). Même marque sur le logo de fin.
 - **Constitution fédérale** : couverture rouge semée de petites croix suisses, titre blanc, à la manière de la brochure de la Chancellerie fédérale (`briques.py`, `constit`). Dessin de la chaîne, pas une reproduction.
 - **Feuille fédérale** : son propre dessin de journal officiel, avec l'avis publié dans un encadré (`briques.py`, `feuille_federale`).

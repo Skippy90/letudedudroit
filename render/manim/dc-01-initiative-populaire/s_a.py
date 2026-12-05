@@ -1,5 +1,5 @@
 from briques import *
-from temps import E
+from temps import E, M
 
 
 class A(Ini):
@@ -14,17 +14,20 @@ class A(Ini):
         self.wait(duree - 0.68 - 0.3); self.play(FadeOut(VGroup(sy, nom), shift=0.2 * UP), run_time=0.3)
 
     def construct(self):
-        self.debut()
-        # « En Suisse » : la carte, dans laquelle on entre aussitôt (demande de l'autrice)
+        # « En Suisse » : fond uni, seul le contour du pays ; on le traverse, puis coupe franche vers la scène (demande de l'autrice)
+        cam = self.camera.frame; cam.set(width=self.ZOOM * config.frame_width); cam.move_to([0, self.CY, 0])
+        f0 = Rectangle(width=20, height=12, stroke_width=0, fill_color=ROUGE, fill_opacity=1).move_to([0, self.CY, 0])
+        gd = contour_ch(7.6).move_to([0, self.CY, 0]); self.add(f0, gd)
+        t_z = M(S(1, 1)) + 0.08
+        self.wait(t_z); cible = gd.centre.get_center()
+        self.play(gd.animate(rate_func=rate_functions.ease_in_cubic).scale(18, about_point=cible), run_time=0.5)
+        self.remove(f0, gd); self.debut(); self._sons.append((round(t_z, 3), "souffle", 1.0))
         ch = carte_ch(3.3).move_to([-5.1, 0.75, 0])
-        gd = carte_ch(8.6).move_to([0, 0.0, 0]); self.add(gd)
         ls = liste_sig(0.85, 5, 5).move_to([-1.55, 0.75, 0]); n1 = puce("100 000 signatures", 24).next_to(ls, DOWN, buff=0.22)
         ur = urne(1.25).move_to([2.0, 0.6, 0]); lu = sous(ur, "Tout le pays vote", 22)
         co = constit(None, 0.72).move_to([5.3, 0.7, 0])
         VGroup(ch, ls, n1, ur, lu, co).scale_to_fit_width(13.0).move_to([0, -0.15, 0])
-        cible = gd.c[2].get_center(); self.son("souffle", 1.0)
-        self.at(S(1, 1) + 0.08, gd.animate(rate_func=rate_functions.ease_in_cubic).scale(16, about_point=cible), rt=0.5)
-        self.add(ch); self.bring_to_front(gd); self.play(FadeOut(gd), run_time=0.22); self.remove(gd)
+        self.play(FadeIn(ch, scale=1.15), run_time=0.2)
         # 1.1 — 100 000 signatures peuvent faire voter tout le pays sur une modification de la Constitution
         self.ap(W(1, 1, "signatures") - 0.5, ls, rt=0.35, son="plop"); self.play(FadeIn(n1, scale=0.8), run_time=0.3)
         f1 = fleche(ls.get_right() + [0.2, 0, 0], ur.get_left() + [-0.2, 0.1, 0])

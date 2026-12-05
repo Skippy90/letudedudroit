@@ -20,6 +20,7 @@ def carte_ch(l=6.0, couleur=CREME, trait=ROUGE_2, ep=1.6, lacs=True):
         g.c[int(n)] = c; g.add(c)
     g.lacs = VGroup(*[Polygon(*pr(p[::(2 if len(p) > 60 else 1)]), fill_color=LAC, fill_opacity=1, stroke_width=0) for p in _CH["lacs"] if len(p) >= 8])
     if lacs: g.add(g.lacs)
+    g.centre = VectorizedPoint(ORIGIN); g.add(g.centre)      # centre géographique du pays (Älggi-Alp, Obwald : 46,80° N, 8,23° E)
     g.scale(l / g.width); return g
 
 
@@ -224,3 +225,11 @@ def feuille_federale(lignes=("Initiative populaire", "Titre et texte"), e=1.0):
         for k in range(6):
             cols.add(Line([cx - 0.62, 0, 0], [cx + (0.62 if k % 3 != 2 else 0.25), 0, 0], color=ENCRE, stroke_width=2).set_opacity(0.38).shift([0, H / 2 - 2.6 - 0.2 * k, 0]))
     g = VGroup(ombre, f, coin, pli, ecu, tt, f1, dt, f2, cols, enc, tx); g.avis = VGroup(enc, tx); return g.scale(e)
+
+
+def contour_ch(l=8.6, couleur=CREME, ep=9):
+    """Le contour de la Suisse, sans rien dedans : un seul trait. g.centre : centre géographique du pays."""
+    k = np.cos(np.radians(46.8)); p = max(_CH["pays"], key=len)[::3]
+    c = Polygon(*[np.array([(x - 8.23) * k, y - 46.8, 0]) for x, y in p], color=couleur, stroke_width=ep, fill_opacity=0)
+    c.joint_type = LineJointType.ROUND
+    g = VGroup(c); g.centre = VectorizedPoint(ORIGIN); g.add(g.centre); g.scale(l / g.width); return g
