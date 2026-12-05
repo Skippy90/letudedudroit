@@ -309,12 +309,15 @@ BLEU_POUCE = "#3B82F6"
 
 
 def pouce(e=1.0, couleur=BLEU_POUCE):
-    """Un pouce levé, dessin de la chaîne : poing arrondi, pouce dressé, manchette."""
-    poing = RoundedRectangle(corner_radius=0.16, width=0.95, height=0.85, fill_color=couleur, fill_opacity=1, stroke_color=ENCRE, stroke_width=3).move_to([0.2, -0.1, 0])
-    doigt = RoundedRectangle(corner_radius=0.15, width=0.34, height=0.85, fill_color=couleur, fill_opacity=1, stroke_color=ENCRE, stroke_width=3).rotate(-0.25).move_to([0.02, 0.5, 0])
-    plis = VGroup(*[Line([0.25, y, 0], [0.62, y, 0], color=ENCRE, stroke_width=2.5).set_opacity(0.55) for y in (0.1, -0.1, -0.3)])
-    manche = RoundedRectangle(corner_radius=0.06, width=0.3, height=0.9, fill_color=CREME, fill_opacity=1, stroke_color=ENCRE, stroke_width=3).move_to([-0.52, -0.12, 0])
-    return _vivant(VGroup(doigt, poing, plis, manche).scale(e), 0.04 * e)
+    """Un pouce levé, dessin de la chaîne : silhouette pleine dans une pastille crème (aplat, sans contour)."""
+    fonce = "#1D4ED8"
+    pastille = Circle(1.0, fill_color=CREME, fill_opacity=1, stroke_width=0)
+    paume = RoundedRectangle(corner_radius=0.2, width=0.78, height=0.74, fill_color=couleur, fill_opacity=1, stroke_width=0).move_to([0.14, -0.2, 0])
+    doigt = RoundedRectangle(corner_radius=0.15, width=0.3, height=0.86, fill_color=couleur, fill_opacity=1, stroke_width=0).rotate(-0.3).move_to([-0.02, 0.33, 0])
+    phal = VGroup(*[RoundedRectangle(corner_radius=0.085, width=0.36, height=0.17, fill_color=couleur, fill_opacity=1, stroke_color=fonce, stroke_width=1.5).move_to([0.46, 0.06 - 0.172 * k, 0]) for k in range(4)])
+    manche = RoundedRectangle(corner_radius=0.07, width=0.26, height=0.72, fill_color=fonce, fill_opacity=1, stroke_width=0).move_to([-0.48, -0.21, 0])
+    main = VGroup(doigt, paume, phal, manche).move_to([0.0, 0.02, 0])
+    return _vivant(VGroup(pastille, main).scale(e), 0.04 * e)
 
 
 def bouton_abo(e=1.0):

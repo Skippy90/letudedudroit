@@ -237,7 +237,7 @@ Normes fixées par l'autrice les 4 et 5 décembre 2026 sur l'épisode 01 (« L'i
 - **Feuille fédérale** : son propre dessin de journal officiel (`feuille_federale`).
 - **Traité** : toujours l'icône du traité (`traite`), jamais une feuille.
 - **Protection** : le parapluie (`parapluie`), jamais le bouclier.
-- **Pouce, abonnement, cloche** : des icônes dessinées par la chaîne (`pouce`, `bouton_abo`, `cloche`), pas des tuiles de texte.
+- **Pouce, abonnement, cloche** : des icônes dessinées par la chaîne (`pouce`, `bouton_abo`, `cloche`), pas des tuiles de texte. Le pouce est un aplat bleu dans une pastille crème, sans contour (la première version, à gros traits, a été jugée « très moche »).
 - **Choix d'image sensibles** (origine, politique, religion, couples) soumis à l'autrice avant tout rendu. Épisode 01 : personne étrangère = personnage comme les autres, carte « permis de séjour », signature grisée ; votation = bulletin et chiffres officiels, sans personnage ni slogan.
 
 ### Contrôles avant tout rendu en haute définition
