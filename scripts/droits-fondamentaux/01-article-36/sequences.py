@@ -6,12 +6,12 @@ SOUS_TITRE = "Droits fondamentaux · Épisode 01 · 49 passages · version revue
 REF = "Article 36"
 ENTETE = "L’ÉTUDE DU DROIT / DROITS FONDAMENTAUX · SCRIPT DE VOIX OFF · VERSION REVUE"
 PARTIES = [(1, '01 — Les faits : une manifestation interdite'), (9, '02 — Les droits fondamentaux en jeu'), (13, '03 — Première condition : la base légale'), (18, "04 — Deuxième condition : l'intérêt public ou les droits d'autrui"), (22, '05 — Troisième condition : la proportionnalité'), (35, "06 — Quatrième condition : l'essence du droit fondamental"), (38, '07 — Les pièges classiques'), (41, "08 — Conclusion : ce qu'il faut retenir"), (44, '09 — La question pour toi'), (46, '10 — Conclusion de la chaîne')]
-TEXTE_MODIFIE = {26, 27, 31, 44}
+TEXTE_MODIFIE = {2, 26, 27, 31, 44}
 DIRECTION_MODIFIEE = set()
 _E = {1: ('LES FAITS', 'récit, posé'), 9: ('LES DROITS', 'clair, pédagogique'), 13: ('BASE LÉGALE', 'pas à pas'), 18: ('INTÉRÊT PUBLIC', 'pas à pas'), 22: ('PROPORTIONNALITÉ', 'précis, sans hâte'), 35: ('ESSENCE', 'net'), 38: ('PIÈGES', 'vif, détaché'), 41: ('À RETENIR', 'détaché, un point à la fois'), 44: ('QUESTION', 'direct, souriant'), 46: ('CONCLUSION', 'chaleureux')}
 T = {
 1: "Peut-on interdire une manifestation au nom de la sécurité routière ? Et si l'interdiction est prévue par la loi, cela suffit-il à la rendre constitutionnelle ?",
-2: "En juillet 2023, une organisation demande l'autorisation de manifester sur un tronçon de l'autoroute N01, à l'entrée de Lausanne, entre la Bourdonnette et la Maladière.",
+2: "En juillet 2023, une organisation demande l'autorisation de manifester sur un tronçon de l'autoroute, à l'entrée de Lausanne, entre la Bourdonnette et la Maladière.",
 3: "Son‿objectif : protester contre la politique d'élargissement des‿autoroutes. Elle prévoit une journée de rassemblement, des cortèges et des‿activités ouvertes au public.",
 4: "La manifestation devait avoir lieu le 20 avril 2024, de sept heures à minuit, avec des‿activités ouvertes au public jusqu'à vingt-deux‿heures. Environ mille personnes étaient‿attendues. Pour l'organiser, il aurait fallu fermer une partie de l'autoroute.",
 5: "L'Office fédéral des routes refuse. Il invoque les‿intérêts publics touchés, notamment la circulation et la sécurité. Le Tribunal administratif fédéral confirme ce refus.",
@@ -63,7 +63,9 @@ T = {
 def _e(n):
     return _E[max(k for k in _E if k <= n)]
 S = [(n, _e(n)[0], _e(n)[1], "", T[n]) for n in range(1, 50)]
-VOIX = [('juillet 2023', 'juillet deux mille vingt-trois'), ('N01', 'N zéro un'), ('20 avril 2024', 'vingt avril deux mille vingt-quatre'), ('4 mars 2026', 'quatre mars deux mille vingt-six'),
+# Relectures partielles du 6 décembre 2026 : le texte de voix est coupé à la ponctuation pour que le montage garde la dernière prise de chaque partie
+VOIX = [('Quatrième exigence : l\'essence', 'Quatrième exigence. L\'essence'), ('Et dans la proportionnalité : aptitude', 'Et dans la proportionnalité. Aptitude'),
+        ('juillet 2023', 'juillet deux mille vingt-trois'), ("l'autoroute, à l'entrée de Lausanne", "l'autoroute. À l'entrée de Lausanne"), ('20 avril 2024', 'vingt avril deux mille vingt-quatre'), ('4 mars 2026', 'quatre mars deux mille vingt-six'),
         ('24 novembre 2024', 'vingt-quatre novembre deux mille vingt-quatre'), ("qu'en 2022", "qu'en deux mille vingt-deux"),
         ('article 36, alinéa 3', 'article trente-six, alinéa trois'), ('article 36', 'article trente-six'), ('article 16', 'article seize'), ('article 22', 'article vingt-deux')]
 NOTES = [
@@ -83,7 +85,8 @@ NOTES = [
  "Passage 37 : l'arrêt statue sur la proportionnalité (art. 36 al. 3 Cst.) et n'examine pas l'essence du droit (al. 4).",
  "Passages 09, 12, 14, 15, 18, 22, 35 : art. 16, 22 et 36 Cst. Passage 36 : art. 10 al. 3 Cst. Textes ouverts sur Fedlex le 6 décembre 2026 : Constitution (état le 3 mars 2024), loi sur la circulation routière (état le 1er juillet 2026). La loi sur les routes nationales et l'ordonnance sur les règles de la circulation routière n'ont pas été ouvertes sur Fedlex : elles sont citées d'après l'arrêt.",
  "Passage 14 : « au sens formel » vient de la jurisprudence et de la doctrine ; l'art. 36 al. 1 dit seulement « prévues par une loi ».",
- "Passage 02 : « N01 » (terme de l'arrêt) se dit « N zéro un » ; le public connaît ce tronçon sous le nom d'autoroute A1. À choisir par l'autrice.",
+ "Passage 02 : « N01 » retiré du texte. L'autrice ne l'a pas lu à l'enregistrement du 6 décembre 2026 (« sur un tronçon de l'autoroute, à l'entrée de Lausanne »). L'arrêt parle de la N01.",
+ "Passage 30 : à l'enregistrement, la dernière prise dit « 24 octobre 2024 » ; la prise précédente, complète, dit bien « 24 novembre 2024 » : c'est elle qui est montée.",
  "Passages 08, 28, 30, 39 à 44 : les lignes non numérotées du texte remis sont rattachées au passage qui les précède ; la numérotation est conservée.",
 ]
 DIRECTION_GENERALE = "Direction générale : ton clair et calme, phrases détachées, une respiration entre deux passages. Les numéros d'articles et les dates se disent en toutes lettres (voir tts.txt)."
