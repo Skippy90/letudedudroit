@@ -21,12 +21,16 @@ nom = q.REF.replace(" ", "_")
 ENTETE = getattr(q, "ENTETE", "L’ÉTUDE DU DROIT / SCRIPT DE VOIX OFF · VERSION DÉFINITIVE")
 ACTES = getattr(q, "ACTES", {})
 COUL = getattr(q, "COULEUR", "#DA291C")
+# Facultatif : LANGUE = "en" pour un script enregistré en anglais (mode d'emploi et intitulés en anglais, pas de paragraphe sur les liaisons)
+EN = getattr(q, "LANGUE", "fr") == "en"
+COLS = ("MARGIN · VOICE DIRECTION", "TEXT TO RECORD") if EN else ("MARGE · DIRECTION VOCALE", "TEXTE À ENREGISTRER")
+TITRE_NOTES = "Legal notes · Do not read on air" if EN else "Notes juridiques · Ne pas lire à l’antenne"
 
 # --- script.md : le tableau des séquences est remplacé entre les deux repères, le reste du fichier est conservé
 tab = []
 bornes = [p[0] for p in q.PARTIES] + [len(q.S) + 1]
 for (deb, titre), fin in zip(q.PARTIES, bornes[1:]):
-    tab += [f"## {titre}", "", "| N° | Direction de voix | Texte à enregistrer |", "| --- | --- | --- |"]
+    tab += [f"## {titre}", "", ("| No. | Voice direction | Text to record |" if EN else "| N° | Direction de voix | Texte à enregistrer |"), "| --- | --- | --- |"]
     tab += [f"| {n} | **{e}** — {ton}. {d} | {net(t)} |" for n, e, ton, d, t in q.S if deb <= n < fin] + [""]
 f = D / "script.md"; s = f.read_text(encoding="utf-8")
 a, b = "<!-- SEQUENCES -->", "<!-- FIN SEQUENCES -->"
@@ -60,6 +64,12 @@ lignes = "".join(
     f'<tr class="{"m" if n in q.TEXTE_MODIFIE else ""}"><td class="g">{f"<div class=acte>{html.escape(ACTES[n])}</div>" if n in ACTES else ""}<b class="n">{n:02d}</b> <b>{html.escape(e)}</b> <span class="ton">| {html.escape(ton)}</span>'
     f'<div class="d{" dm" if n in q.DIRECTION_MODIFIEE else ""}">{html.escape(d)}</div></td><td class="t">{n}. {cellule(t)}</td></tr>'
     for n, e, ton, d, t in q.S)
+MODE_FR = """<div class="mode"><b>Mode d’emploi.</b> Lire uniquement la colonne de droite. Les consignes en marge dirigent l’intention, le débit et les silences. Les numéros restent fixes pour le montage.<br>
+<b>Liaisons.</b> Le signe <span class="tie">‿</span> et les deux lettres <span class="l">soulignées en rouge</span> marquent une liaison à faire : « <span>le</span><span class="l">s</span><span class="tie">‿</span><span class="l">a</span>utorités » se lit « lé-z-autorités ». Seules les liaisons obligatoires ou attendues en lecture soignée sont marquées ; ailleurs, lire naturellement.<br>
+<b>Repères.</b> Trait ambre à gauche du texte : séquence corrigée après l’audit. Consigne en brun : consigne ajustée.</div>"""
+MODE_EN = """<div class="mode"><b>How to use.</b> Read the right-hand column only. The margin notes guide intention, pace and pauses. The numbers stay fixed for editing.<br>
+<b>Markers.</b> Amber line to the left of the text: passage adapted or flagged for the author’s review. Numbers and article references are spelled out in tts.txt.</div>"""
+MODE = MODE_EN if EN else MODE_FR
 page = f"""<!doctype html><meta charset="utf-8"><style>
 @page{{size:A4 landscape;margin:13mm 14mm 14mm}}
 body{{font-family:Inter,Helvetica,Arial,sans-serif;font-size:12.5pt;line-height:1.5;color:#161616}}
@@ -75,11 +85,9 @@ h2{{font-size:13pt;margin:0 0 8pt;page-break-before:always}}li{{font-size:10pt;l
 .acte{{font-size:8.5pt;letter-spacing:1.5px;font-weight:700;color:{COUL};margin-bottom:4pt}}
 </style><div class="h">{html.escape(ENTETE)}</div>
 <h1>{html.escape(q.TITRE)}</h1><div class="st">{html.escape(q.SOUS_TITRE)}</div>
-<div class="mode"><b>Mode d’emploi.</b> Lire uniquement la colonne de droite. Les consignes en marge dirigent l’intention, le débit et les silences. Les numéros restent fixes pour le montage.<br>
-<b>Liaisons.</b> Le signe <span class="tie">‿</span> et les deux lettres <span class="l">soulignées en rouge</span> marquent une liaison à faire : « <span>le</span><span class="l">s</span><span class="tie">‿</span><span class="l">a</span>utorités » se lit « lé-z-autorités ». Seules les liaisons obligatoires ou attendues en lecture soignée sont marquées ; ailleurs, lire naturellement.<br>
-<b>Repères.</b> Trait ambre à gauche du texte : séquence corrigée après l’audit. Consigne en brun : consigne ajustée.</div>
-<table><thead><tr><th>MARGE · DIRECTION VOCALE</th><th>TEXTE À ENREGISTRER</th></tr></thead>{lignes}</table>
-<h2>Notes juridiques · Ne pas lire à l’antenne</h2><ul>{"".join(f"<li>{html.escape(x)}</li>" for x in q.NOTES)}</ul>
+{MODE}
+<table><thead><tr><th>{COLS[0]}</th><th>{COLS[1]}</th></tr></thead>{lignes}</table>
+<h2>{TITRE_NOTES}</h2><ul>{"".join(f"<li>{html.escape(x)}</li>" for x in q.NOTES)}</ul>
 <div class="dg">{html.escape(q.DIRECTION_GENERALE)}</div>"""
 h = SORTIE / f"{nom}_script_definitif.html"; h.write_text(page, encoding="utf-8")
 pdf = SORTIE / f"{nom}_script_definitif_annote.pdf"
@@ -87,7 +95,7 @@ subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gp
 h.unlink()
 
 # --- Word
-donnees = {"entete": ENTETE, "titre": q.TITRE, "sous_titre": q.SOUS_TITRE, "notes": q.NOTES, "direction_generale": q.DIRECTION_GENERALE,
+donnees = {"langue": "en" if EN else "fr", "entete": ENTETE, "titre": q.TITRE, "sous_titre": q.SOUS_TITRE, "notes": q.NOTES, "direction_generale": q.DIRECTION_GENERALE,
            "sequences": [{"n": n, "etiquette": e, "ton": ton, "direction": d, "morceaux": morceaux(t), "m": n in q.TEXTE_MODIFIE, "dm": n in q.DIRECTION_MODIFIEE, "acte": ACTES.get(n, "")} for n, e, ton, d, t in q.S]}
 j = SORTIE / "_script.json"; j.write_text(json.dumps(donnees, ensure_ascii=False), encoding="utf-8")
 docx = SORTIE / f"{nom}_script_definitif.docx"
