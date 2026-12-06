@@ -1,8 +1,8 @@
 # L'État peut-il limiter nos libertés ? L'article 36 de la Constitution | Droit suisse
 
-Droits fondamentaux, épisode 01. Vidéo généraliste, texte de l'autrice remis le 6 décembre 2026 (49 passages), revu le même jour : Constitution et loi sur la circulation routière vérifiées sur Fedlex, trois passages retouchés (marqués dans le PDF), numérotation conservée.
+Droits fondamentaux, épisode 01. Vidéo généraliste, texte de l'autrice remis le 6 décembre 2026 (49 passages), revu le même jour : Constitution et loi sur la circulation routière vérifiées sur Fedlex, audit achevé contre le texte intégral de l'arrêt 1C_122/2025, quatre passages retouchés (marqués dans le PDF), numérotation conservée.
 
-**En attente de validation. L'arrêt 1C_122/2025 n'a pas pu être ouvert** (contrôle de sécurité du site du Tribunal fédéral) : cinq points restent À VÉRIFIER, listés dans `audit.md`. Ne pas enregistrer les passages 04, 26, 27, 31 et 37 avant ce contrôle.
+**En attente de validation.** Sources et tableau d'audit : `audit.md`. `tts.txt` reprend exactement ce texte, une phrase par ligne, nombres en toutes lettres.
 
 La promotion des fiches de révision et l'appel à l'abonnement figurent uniquement dans la conclusion (passages 46 et 47).
 
@@ -62,7 +62,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 28 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Le Tribunal fédéral note aussi qu'en 2022, le passage du Tour de France avait entraîné la fermeture du même secteur pendant plusieurs heures. Cela prouvait qu'une fermeture était techniquement possible, pas qu'il fallait forcément autoriser cette manifestation. Les autres solutions devaient être examinées concrètement. |
 | 29 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Au-delà des solutions possibles, vient la pesée des intérêts : quels sacrifices le refus impose-t-il aux manifestants ? Et quels intérêts de la collectivité protège-t-il ? |
 | 30 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Le lieu avait une force symbolique : protester contre l'élargissement des autoroutes, sur une autoroute. L'affaire s'inscrivait dans le débat précédant la votation fédérale du 24 novembre 2024. Les juges soulignent aussi que l'effet d'appel d'une manifestation dépend de sa résonance médiatique, pas seulement du nombre de passants qui la voient. |
-| 31 | **PROPORTIONNALITÉ** — précis, sans hâte.  | En face, le tronçon concerné accueillait environ vingt mille véhicules un samedi. Sa fermeture pouvait perturber la circulation et les déplacements d'autres usagers. Ces intérêts comptaient réellement, eux aussi. |
+| 31 | **PROPORTIONNALITÉ** — précis, sans hâte.  | En face, le tronçon concerné accueillait environ vingt mille véhicules un samedi. Sa fermeture pouvait perturber la circulation et les déplacements d'autres usagers. Ces intérêts comptaient réellement, eux aussi. Mais les juges relèvent que ce tronçon est nettement moins fréquenté que d'autres autoroutes de la région. Et des itinéraires de report existaient. |
 | 32 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Mais la circulation automobile n'a pas automatiquement priorité sur la liberté de réunion. Une autorité doit rechercher une conciliation concrète entre les intérêts en présence. |
 | 33 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Le Tribunal fédéral conclut que le refus pur et simple violait la proportionnalité : des mesures moins incisives n'avaient pas été suffisamment examinées. |
 | 34 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Attention à la nuance : le Tribunal fédéral n'a pas proclamé un droit absolu de manifester sur toutes les autoroutes. Il a censuré la manière dont cette demande précise avait été refusée. |
@@ -116,7 +116,7 @@ La **nécessité**, deuxième volet du principe de proportionnalité, pose princ
 
 - [Constitution fédérale (RS 101), art. 10, 16, 22 et 36](https://www.fedlex.admin.ch/eli/cc/1999/404/fr)
 - [Loi fédérale sur la circulation routière (RS 741.01), art. 43](https://www.fedlex.admin.ch/eli/cc/1959/679_705_685/fr)
-- Tribunal fédéral, arrêt 1C_122/2025 du 4 mars 2026 (non publié au Recueil officiel à ce jour ; cité par son numéro) : À OUVRIR
+- [Tribunal fédéral, arrêt 1C_122/2025 du 4 mars 2026 (cité par son numéro, pas de référence ATF)](https://search.bger.ch/ext/eurospider/live/fr/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F04-03-2026-1C_122-2025&lang=fr&type=show_document) ; [copie du texte intégral](https://entscheidsuche.ch/dok/CH_BGer/CH_BGer_001_1C-122-2025_2026-03-04.html)
 - [LawInside, « La liberté de manifester… sur l'autoroute », 8 avril 2026 (résumé de l'arrêt)](https://lawinside.ch/1709/)
 
 Le lien vers droit-bilingue.ch du texte remis est remplacé par Fedlex.

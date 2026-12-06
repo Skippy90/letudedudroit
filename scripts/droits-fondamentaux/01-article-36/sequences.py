@@ -1,12 +1,12 @@
 """Source unique du script « L'État peut-il limiter nos libertés ? » (droits fondamentaux, épisode 01, article 36 Cst.).
 Lu par tools/script_arret_annote.py. Texte de l'autrice (6 décembre 2026) ; M = passage modifié par l'agent, à valider.
-L'arrêt 1C_122/2025 n'a pas pu être ouvert : voir NOTES, points À VÉRIFIER."""
+Audit achevé le 6 décembre 2026 contre le texte intégral de l'arrêt 1C_122/2025 (copie entscheidsuche.ch indiquée par l'autrice)."""
 TITRE = "L'État peut-il limiter nos libertés ? L'article 36 de la Constitution | Droit suisse"
-SOUS_TITRE = "Droits fondamentaux · Épisode 01 · 49 passages · version revue du 6 décembre 2026 · arrêt non relu : points à vérifier en dernière page"
+SOUS_TITRE = "Droits fondamentaux · Épisode 01 · 49 passages · version revue du 6 décembre 2026"
 REF = "Article 36"
-ENTETE = "L’ÉTUDE DU DROIT / DROITS FONDAMENTAUX · SCRIPT DE VOIX OFF · VERSION REVUE, ARRÊT À VÉRIFIER"
+ENTETE = "L’ÉTUDE DU DROIT / DROITS FONDAMENTAUX · SCRIPT DE VOIX OFF · VERSION REVUE"
 PARTIES = [(1, '01 — Les faits : une manifestation interdite'), (9, '02 — Les droits fondamentaux en jeu'), (13, '03 — Première condition : la base légale'), (18, "04 — Deuxième condition : l'intérêt public ou les droits d'autrui"), (22, '05 — Troisième condition : la proportionnalité'), (35, "06 — Quatrième condition : l'essence du droit fondamental"), (38, '07 — Les pièges classiques'), (41, "08 — Conclusion : ce qu'il faut retenir"), (44, '09 — La question pour toi'), (46, '10 — Conclusion de la chaîne')]
-TEXTE_MODIFIE = {26, 27, 44}
+TEXTE_MODIFIE = {26, 27, 31, 44}
 DIRECTION_MODIFIEE = set()
 _E = {1: ('LES FAITS', 'récit, posé'), 9: ('LES DROITS', 'clair, pédagogique'), 13: ('BASE LÉGALE', 'pas à pas'), 18: ('INTÉRÊT PUBLIC', 'pas à pas'), 22: ('PROPORTIONNALITÉ', 'précis, sans hâte'), 35: ('ESSENCE', 'net'), 38: ('PIÈGES', 'vif, détaché'), 41: ('À RETENIR', 'détaché, un point à la fois'), 44: ('QUESTION', 'direct, souriant'), 46: ('CONCLUSION', 'chaleureux')}
 T = {
@@ -40,7 +40,7 @@ T = {
 28: "Le Tribunal fédéral note aussi qu'en 2022, le passage du Tour de France avait‿entraîné la fermeture du même secteur pendant plusieurs‿heures. Cela prouvait qu'une fermeture était techniquement possible, pas qu'il fallait forcément autoriser cette manifestation. Les‿autres solutions devaient‿être examinées concrètement.",
 29: "Au-delà des solutions possibles, vient la pesée des‿intérêts : quels sacrifices le refus impose-t-il aux manifestants ? Et quels‿intérêts de la collectivité protège-t-il ?",
 30: "Le lieu avait‿une force symbolique : protester contre l'élargissement des‿autoroutes, sur une autoroute. L'affaire s'inscrivait dans le débat précédant la votation fédérale du 24 novembre 2024. Les juges soulignent aussi que l'effet d'appel d'une manifestation dépend de sa résonance médiatique, pas seulement du nombre de passants qui la voient.",
-31: "En face, le tronçon concerné accueillait environ vingt mille véhicules un samedi. Sa fermeture pouvait perturber la circulation et les déplacements d'autres‿usagers. Ces‿intérêts comptaient réellement, eux‿aussi.",
+31: "En face, le tronçon concerné accueillait environ vingt mille véhicules un samedi. Sa fermeture pouvait perturber la circulation et les déplacements d'autres‿usagers. Ces‿intérêts comptaient réellement, eux‿aussi. Mais les juges relèvent que ce tronçon est nettement moins fréquenté que d'autres‿autoroutes de la région. Et des‿itinéraires de report existaient.",
 32: "Mais la circulation automobile n'a pas‿automatiquement priorité sur la liberté de réunion. Une autorité doit rechercher une conciliation concrète entre les‿intérêts en présence.",
 33: "Le Tribunal fédéral conclut que le refus pur et simple violait la proportionnalité : des mesures moins‿incisives n'avaient pas‿été suffisamment examinées.",
 34: "Attention à la nuance : le Tribunal fédéral n'a pas proclamé un droit absolu de manifester sur toutes les‿autoroutes. Il a censuré la manière dont cette demande précise avait‿été refusée.",
@@ -67,17 +67,23 @@ VOIX = [('juillet 2023', 'juillet deux mille vingt-trois'), ('N01', 'N zéro un'
         ('24 novembre 2024', 'vingt-quatre novembre deux mille vingt-quatre'), ("qu'en 2022", "qu'en deux mille vingt-deux"),
         ('article 36, alinéa 3', 'article trente-six, alinéa trois'), ('article 36', 'article trente-six'), ('article 16', 'article seize'), ('article 22', 'article vingt-deux')]
 NOTES = [
- "ARRÊT NON RELU. Le site du Tribunal fédéral impose un contrôle de sécurité que l'agent ne contourne pas ; l'arrêt 1C_122/2025 du 4 mars 2026 n'a donc pas été ouvert. Les faits ont été comparés à un résumé (LawInside, 8 avril 2026) et à la presse. Les points ci-dessous marqués À VÉRIFIER doivent être contrôlés dans l'arrêt avant l'enregistrement.",
- "À VÉRIFIER, passage 04 : activités ouvertes au public « jusqu'à vingt-deux heures ».",
- "À VÉRIFIER, passage 26 : les juges jugent trop dangereux de laisser une voie ouverte à côté des manifestants ; le programme (concerts, jeux, activités pour enfants).",
- "À VÉRIFIER, passage 27 : les solutions citées (fermeture de quelques heures, giratoire de la Maladière ouvert, cortège seul, dimanche). Le résumé ne cite que la réduction de la durée, la limitation des activités et l'encadrement policier.",
- "À VÉRIFIER, passage 31 : « environ vingt mille véhicules un samedi ». Selon le résumé, le Tribunal fédéral relativise la gêne : tronçon en bout d'autoroute, peu fréquenté le samedi, report absorbable. À dire si l'arrêt le confirme.",
- "À VÉRIFIER, passage 37 : l'arrêt ne constate pas de violation distincte de l'essence de la liberté de réunion (le résumé n'en parle pas).",
- "Concorde avec le résumé : demande de juillet 2023 pour un tronçon de la N01 à Lausanne ; 20 avril 2024, de 7 h à minuit ; environ 1000 personnes ; refus de l'Office fédéral des routes, confirmé par le Tribunal administratif fédéral ; violation de la proportionnalité ; pas de renvoi, la date étant passée : constat de la violation ; Tour de France 2022 ; votation du 24 novembre 2024 ; effet d'appel et résonance médiatique.",
- "Passages 09, 12, 14, 15, 18, 22, 35 : art. 16, 22 et 36 Cst. Passage 36 : art. 10 al. 3 Cst. Passage 16 : art. 43 al. 3 LCR (« l'accès y est interdit aux piétons »). Textes ouverts sur Fedlex le 6 décembre 2026 : Constitution (état le 3 mars 2024), loi sur la circulation routière (état le 1er juillet 2026). La loi sur les routes nationales n'a pas été ouverte.",
- "Passage 14 : « au sens formel » vient de la jurisprudence et de la doctrine ; l'art. 36 al. 1 dit seulement « prévues par une loi ».",
- "Passage 02 : « N01 » se dit « N zéro un » ; le public connaît ce tronçon sous le nom d'autoroute A1. À choisir par l'autrice.",
+ "Audit achevé le 6 décembre 2026 contre le texte intégral de l'arrêt 1C_122/2025 du 4 mars 2026 (copie entscheidsuche.ch indiquée par l'autrice ; le site du Tribunal fédéral reste fermé à l'agent par un contrôle de sécurité). Lecture faite par extraction ciblée, considérant par considérant, et recoupée avec le relevé de l'autrice.",
+ "Passage 31 : deux phrases ajoutées à la demande de l'autrice. Le tronçon est nettement moins fréquenté que d'autres tronçons de routes nationales de la région, et des itinéraires de report existaient (consid. 5.4.4.2).",
  "Passages 26, 27 et 44 : phrases longues scindées pour la voix, sens inchangé. À valider.",
+ "Passages 02 à 04 : état de fait A. Demande du 18 juillet 2023 ; de la jonction de la Bourdonnette au giratoire de la Maladière compris ; samedi 20 avril 2024, de 7 h à minuit, activités ouvertes au public jusqu'à 22 h ; environ 1000 personnes.",
+ "Passage 05 : refus de l'Office fédéral des routes du 28 septembre 2023 ; arrêt du Tribunal administratif fédéral du 21 janvier 2025 (état de fait B).",
+ "Passages 06, 07 et 33 : consid. 5.4.5 et dispositif, chiffre 1. Recours admis, arrêt du Tribunal administratif fédéral annulé, violation des libertés de réunion, d'opinion et d'information constatée ; pas de renvoi, la date étant passée.",
+ "Passage 10 : droit conditionnel à l'usage accru du domaine public (consid. 3.2).",
+ "Passages 16 et 17 : consid. 5.2 (art. 2 LRN, art. 43 al. 3 LCR, art. 35 al. 1 OCR). L'accès des piétons est en principe interdit ; une autorisation reste concevable après pesée des intérêts. Base légale admise.",
+ "Passages 19 et 20 : consid. 5.3. Passage 24 : aptitude non contestée (consid. 5.4.2).",
+ "Passage 26 : consid. 5.4.3. Une voie ouverte au trafic à côté des participants serait trop dangereuse, vu les activités prévues et la présence d'enfants.",
+ "Passage 27 : consid. 5.4.4.3 et 5.4.4.4. Cortège seul, fermeture d'une demi-journée ou de quelques heures, activités limitées, dimanche, giratoire laissé ouvert.",
+ "Passage 28 : Tour de France du 9 juillet 2022, fermeture de midi à dix-huit heures, giratoire compris (consid. 5.4.4.4).",
+ "Passage 30 : consid. 5.4.4.1. Symbolique du lieu, votation du 24 novembre 2024, effet d'appel et résonance médiatique. L'arrêt relève aussi le 60e anniversaire de l'autoroute, non repris dans le script.",
+ "Passage 37 : l'arrêt statue sur la proportionnalité (art. 36 al. 3 Cst.) et n'examine pas l'essence du droit (al. 4).",
+ "Passages 09, 12, 14, 15, 18, 22, 35 : art. 16, 22 et 36 Cst. Passage 36 : art. 10 al. 3 Cst. Textes ouverts sur Fedlex le 6 décembre 2026 : Constitution (état le 3 mars 2024), loi sur la circulation routière (état le 1er juillet 2026). La loi sur les routes nationales et l'ordonnance sur les règles de la circulation routière n'ont pas été ouvertes sur Fedlex : elles sont citées d'après l'arrêt.",
+ "Passage 14 : « au sens formel » vient de la jurisprudence et de la doctrine ; l'art. 36 al. 1 dit seulement « prévues par une loi ».",
+ "Passage 02 : « N01 » (terme de l'arrêt) se dit « N zéro un » ; le public connaît ce tronçon sous le nom d'autoroute A1. À choisir par l'autrice.",
  "Passages 08, 28, 30, 39 à 44 : les lignes non numérotées du texte remis sont rattachées au passage qui les précède ; la numérotation est conservée.",
 ]
 DIRECTION_GENERALE = "Direction générale : ton clair et calme, phrases détachées, une respiration entre deux passages. Les numéros d'articles et les dates se disent en toutes lettres (voir tts.txt)."
