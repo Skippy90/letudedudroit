@@ -19,4 +19,4 @@ Les corrections juridiques sont les contributions les plus précieuses. Ouvrez u
 
 ## Licence
 
-Scripts, textes, schémas et exercices : Creative Commons Attribution – Partage dans les mêmes conditions 4.0 (CC BY-SA 4.0). Code de production : MIT. Voir `LICENSE.md`.
+Scripts, textes, schémas et exercices : Creative Commons Attribution – Partage dans les mêmes conditions 4.0 (CC BY-SA 4.0). Code de production : MIT. Le nom, le logo et l'identité visuelle (`docs/marque/`) ne sont pas couverts par ces licences. Voir `LICENSE.md`.

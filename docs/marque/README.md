@@ -2,6 +2,8 @@
 
 La marque est en blanc sur rouge suisse : le nom « L'étude du droit » et le symbole, le bâtiment à trois étages des vidéos réduit à un toit et trois étages (blanc, de plus en plus transparent vers le bas). Les schémas des vidéos et les miniatures sont sur fond noir ; depuis le 31 octobre 2026, le rouge de la marque y sert aussi d'accent (mots-clés en blanc sur pastille rouge).
 
+Ces éléments ne sont pas sous licence libre : voir la section « Nom, logo et identité visuelle » de `LICENSE.md`.
+
 ## Fichiers
 
 | Fichier | Usage | Taille |
