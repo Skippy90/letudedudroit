@@ -34,7 +34,7 @@ Sources : [Math Academy — How it works](https://mathacademy.com/how-it-works),
 
 1. Fiche vivante (prototype prêt) → branchée sur la liste d'e-mails.
 2. « À vous d'abord » dans les scripts 7 à 12 (lors des corrections ChatGPT).
-3. Trouve l'erreur + mélange : simples, et vendables dans le pack de révision.
+3. Trouve l'erreur + mélange : simples.
 4. Machine à variantes pour la vidéo 4 (le meilleur candidat).
 5. Graphe des notions quand il y aura une vingtaine de vidéos.
 
