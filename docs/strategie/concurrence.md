@@ -25,7 +25,7 @@ Recherche web rapide (2 novembre 2026). Les prix, chiffres d'utilisateurs et pro
 
 ## Conséquences
 
-- **Positionnement à afficher partout** : « Le droit suisse, une notion à la fois. Chaque article vérifié. »
+- **Positionnement à afficher partout** : « Le droit suisse démocratisé. Chaque article vérifié. »
 - **Pack de révision** : prix d'ancrage = une heure de cours particulier (~40–50 CHF). Avant les sessions d'examens.
 - **À surveiller** : Silex (s'il ajoute des cours ou de la révision) et AideauxTD / JurisLogic (s'ils ouvrent une offre suisse).
 - **Partenariats possibles** : associations d'étudiants en droit (Genève, Lausanne, Neuchâtel, Fribourg) ; écoles professionnelles pour la culture générale.
