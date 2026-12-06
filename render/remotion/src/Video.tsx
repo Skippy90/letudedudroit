@@ -152,7 +152,7 @@ export const Fin: React.FC<VideoProps> = ({ narrationSynthetique, suivante }) =>
       <div style={{ fontSize: 72, fontWeight: 800 }}>L’étude du droit</div>
     </Apparition>
     <Apparition retard={1.0}>
-      <div style={{ fontSize: 44, fontWeight: 500, opacity: 0.9 }}>Le droit suisse démocratisé, une notion à la fois</div>
+      <div style={{ fontSize: 44, fontWeight: 500, opacity: 0.9 }}>Le droit suisse démocratisé, notion par notion</div>
     </Apparition>
     <Apparition retard={1.5}>
       <BoutonAbonner />

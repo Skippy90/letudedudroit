@@ -55,7 +55,7 @@ def main(slug: str, sortie: str | None = None) -> None:
 {f'<h2>À vous</h2><div class="question"><p>{e(question)}</p><p><b>Réponse :</b> {e(s["reponse"])}</p></div>' if question else ""}
 <h2>Articles et arrêts cités</h2>
 <ul>{"".join(f'<li>{e(t)}<br><span class="lien">{e(u)}</span></li>' for t, u in sources)}</ul>
-<p class="pied">Lois vérifiées sur Fedlex, arrêts sur le site du Tribunal fédéral. Introduction pédagogique, qui ne remplace pas un conseil juridique. Contenu sous licence CC BY-SA 4.0 · L’étude du droit · Le droit suisse démocratisé, une notion à la fois.</p>
+<p class="pied">Lois vérifiées sur Fedlex, arrêts sur le site du Tribunal fédéral. Introduction pédagogique, qui ne remplace pas un conseil juridique. Contenu sous licence CC BY-SA 4.0 · L’étude du droit · Le droit suisse démocratisé, notion par notion.</p>
 </div>"""
     cible = Path(sortie) if sortie else RACINE / "out" / (slug.replace("/", "--") + "--fiche.pdf")
     cible.parent.mkdir(parents=True, exist_ok=True)
