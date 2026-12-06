@@ -20,7 +20,7 @@ Ouverture et fin des vidéos : le symbole s'y construit (étages de bas en haut,
 ## Nom et signature
 
 - Nom : **L'étude du droit** (apostrophe typographique ’ dans les visuels). Handle sans accent ni apostrophe : `letudedudroit`.
-- Signature : **Le droit suisse démocratisé, notion par notion.** (depuis le 6 décembre 2026 ; l'ancienne, « Le droit suisse, une notion à la fois », abandonnée parce qu'elle ressemblait trop à celle d'une autre chaîne, « Le droit suisse, une question à la fois ».)
+- Signature : **Le droit suisse démocratisé, notion par notion.** (depuis le 6 décembre 2026)
 
 ## Couleurs
 
