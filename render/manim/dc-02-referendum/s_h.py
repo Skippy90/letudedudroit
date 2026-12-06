@@ -123,6 +123,18 @@ class I1(Ini):
         self.at(W(87, 1, "soumise") - 0.3, GrowArrow(f3), entre(u3, LEFT), rt=0.35); self.son("plop")
         self.at(W(87, 1, "référendum") - 0.4, FadeIn(lu, shift=0.15 * UP), FadeIn(ar87), rt=0.35); self.son("ding")
         self.at(W(87, 1, "sans") - 0.3, glisser_bulletins(u3, [u3.get_top() + [-1.3, 1.0, 0], u3.get_top() + [0.9, 1.2, 0]]), k3.animate(rate_func=there_and_back).shift(0.12 * UP), rt=0.9)
+        # 87.2 — une initiative aboutit, elle aussi, à un vote obligatoire du peuple et des cantons (phrase ajoutée le 6 décembre 2026)
+        c2a = SurroundingRectangle(VGroup(ci, li, lci), color=AMBRE, stroke_width=5, buff=0.14, corner_radius=0.15)
+        self.at(W(87, 2, "initiative") - 0.3, Create(c2a), *[b.animate(rate_func=there_and_back).shift(0.15 * UP) for b in ci], rt=0.45); self.son("plop")
+        self.at(W(87, 2, "aboutit") - 0.2, f2.animate(rate_func=there_and_back).set_stroke(width=12), k3.animate(rate_func=there_and_back).scale(1.08), rt=0.5)
+        self.at(W(87, 2, "vote") - 0.4, f3.animate(rate_func=there_and_back).set_stroke(width=12), u3.animate(rate_func=there_and_back).scale(1.1), rt=0.5); self.son("ding")
+        self.at(W(87, 2, "peuple") - 0.2, glisser_bulletins(u3, [u3.get_top() + [-1.2, 1.0, 0], u3.get_top() + [0.8, 1.2, 0], u3.get_top() + [-0.3, 1.4, 0]]), lu.animate(rate_func=there_and_back).shift(0.1 * UP), rt=0.9)
+        # 87.3 — la différence, c'est qui propose : les citoyens, ou le Parlement
+        tq2 = puce("La différence : qui propose", 32).move_to(tq)
+        c2b = SurroundingRectangle(VGroup(pa, lpa), color=AMBRE, stroke_width=5, buff=0.14, corner_radius=0.15)
+        self.at(S(87, 3) - 0.02, FadeOut(tq, shift=0.15 * UP), FadeIn(tq2, shift=0.15 * UP), FadeOut(c2a), rt=0.35); self.son("tic")
+        self.at(W(87, 3, "citoyens") - 0.3, FadeIn(c2a), *[b.animate(rate_func=there_and_back).shift(0.15 * UP) for b in ci], rt=0.35); self.son("plop")
+        self.at(W(87, 3, "parlement") - 0.3, Create(c2b), pa.animate(rate_func=there_and_back).scale(1.08), rt=0.4); self.son("plop")
         # 88.1 — ces mécanismes se complètent
         self.vider(S(88, 1) - 0.4, rt=0.3)
         ts = [carte_icone(ic, x, 4.3, 2.2, 22) for ic, x in ((vers(groupe(2, 0.7), constit(None, 0.32)), "Initiative populaire"), (vers(constit(None, 0.32), urne(0.6)), "Référendum obligatoire"), (vers(liste_sig(0.36, 5, 5), urne(0.6)), "Référendum facultatif"))]

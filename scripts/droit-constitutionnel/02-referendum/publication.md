@@ -22,8 +22,8 @@ Chapitres
 8:16 Un exemple réel : le mariage pour tous
 9:27 Les lois urgentes
 10:34 Initiative populaire ou référendum ?
-11:29 Cinq choses à retenir
-12:17 La question pour vous
+11:40 Cinq choses à retenir
+12:28 La question pour vous
 
 Correction du cas pratique
 Premier projet (loi fédérale) : oui, il peut être soumis au vote. Les 60 000 signatures valables récoltées dans les 100 jours dépassent les 50 000 exigées (art. 141 al. 1 let. a Cst.). C'est un référendum facultatif : la majorité du peuple suffit (art. 142 al. 1 Cst.).
@@ -41,7 +41,7 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Fichiers
 
-- Vidéo : `Referendum_v11.mp4` (1920 × 1080) ; version légère 1280 × 720.
+- Vidéo : `Referendum_v12.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Referendum_sous-titres.srt`.
 - Miniature : `miniature-referendum.png` (« Loi adoptée. Le peuple peut dire non. »).
 

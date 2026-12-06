@@ -138,7 +138,7 @@ La promotion des fiches de révision figure uniquement dans la conclusion (passa
 | 84 | **COMPARAISON** — net, comparatif.  | Avec un référendum facultatif fédéral, ils demandent notamment qu'une loi adoptée par le Parlement soit soumise au vote populaire. |
 | 85 | **COMPARAISON** — net, comparatif.  | Dans un cas, les citoyens prennent l'initiative d'une modification constitutionnelle. |
 | 86 | **COMPARAISON** — net, comparatif.  | Dans l'autre, ils interviennent après l'adoption d'un acte par les autorités, pour demander que le peuple se prononce. |
-| 87 | **COMPARAISON** — net, comparatif.  | Et lorsqu'une modification constitutionnelle doit obligatoirement être soumise au vote, le référendum obligatoire intervient sans récolte de signatures. |
+| 87 | **COMPARAISON** — net, comparatif.  | Et lorsqu'une modification constitutionnelle doit obligatoirement être soumise au vote, le référendum obligatoire intervient sans récolte de signatures. Une initiative populaire aboutit donc, elle aussi, à un vote obligatoire du peuple et des cantons. La différence, c'est qui propose : les citoyens, ou le Parlement. |
 | 88 | **COMPARAISON** — net, comparatif.  | Ces mécanismes se complètent. Ils permettent au peuple de participer à différentes étapes de l'élaboration du droit suisse. |
 
 ## 10 — Les cinq choses à retenir

@@ -1,7 +1,7 @@
 {
  "voix": "Enregistrement humain",
  "source": "humaine",
- "duree": 843.86,
+ "duree": 855.61,
  "lignes": [
   {
    "ligne": 1,
@@ -1187,7 +1187,7 @@
       },
       {
        "mot": "le",
-       "debut": 79.24,
+       "debut": 79.23,
        "fin": 79.445
       },
       {
@@ -9715,7 +9715,7 @@
   {
    "ligne": 87,
    "debut": 701.36,
-   "fin": 709.892,
+   "fin": 721.646,
    "phrases": [
     {
      "texte": "Et lorsqu'une modification constitutionnelle doit obligatoirement être soumise au vote, le référendum obligatoire intervient sans récolte de signatures.",
@@ -9818,120 +9818,269 @@
        "fin": 709.892
       }
      ]
+    },
+    {
+     "texte": "Une initiative populaire aboutit donc, elle aussi, à un vote obligatoire du peuple et des cantons.",
+     "debut": 711.13,
+     "fin": 716.718,
+     "mots": [
+      {
+       "mot": "une",
+       "debut": 711.13,
+       "fin": 711.363
+      },
+      {
+       "mot": "initiative",
+       "debut": 711.36,
+       "fin": 711.983
+      },
+      {
+       "mot": "populaire",
+       "debut": 711.98,
+       "fin": 712.547
+      },
+      {
+       "mot": "aboutit",
+       "debut": 712.54,
+       "fin": 712.998
+      },
+      {
+       "mot": "donc",
+       "debut": 712.99,
+       "fin": 713.336
+      },
+      {
+       "mot": "elle",
+       "debut": 713.33,
+       "fin": 713.618
+      },
+      {
+       "mot": "aussi",
+       "debut": 713.61,
+       "fin": 714.013
+      },
+      {
+       "mot": "à",
+       "debut": 714.01,
+       "fin": 714.125
+      },
+      {
+       "mot": "un",
+       "debut": 714.12,
+       "fin": 714.294
+      },
+      {
+       "mot": "vote",
+       "debut": 714.29,
+       "fin": 714.576
+      },
+      {
+       "mot": "obligatoire",
+       "debut": 714.57,
+       "fin": 715.253
+      },
+      {
+       "mot": "du",
+       "debut": 715.25,
+       "fin": 715.422
+      },
+      {
+       "mot": "peuple",
+       "debut": 715.42,
+       "fin": 715.816
+      },
+      {
+       "mot": "et",
+       "debut": 715.81,
+       "fin": 715.985
+      },
+      {
+       "mot": "des",
+       "debut": 715.98,
+       "fin": 716.211
+      },
+      {
+       "mot": "cantons",
+       "debut": 716.21,
+       "fin": 716.718
+      }
+     ]
+    },
+    {
+     "texte": "La différence, c'est qui propose : les citoyens, ou le Parlement.",
+     "debut": 717.5,
+     "fin": 721.646,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 717.5,
+       "fin": 717.674
+      },
+      {
+       "mot": "différence",
+       "debut": 717.67,
+       "fin": 718.344
+      },
+      {
+       "mot": "c",
+       "debut": 718.34,
+       "fin": 718.68
+      },
+      {
+       "mot": "est",
+       "debut": 718.34,
+       "fin": 718.68
+      },
+      {
+       "mot": "qui",
+       "debut": 718.68,
+       "fin": 718.903
+      },
+      {
+       "mot": "propose",
+       "debut": 718.9,
+       "fin": 719.406
+      },
+      {
+       "mot": "les",
+       "debut": 719.65,
+       "fin": 719.946
+      },
+      {
+       "mot": "citoyens",
+       "debut": 719.94,
+       "fin": 720.686
+      },
+      {
+       "mot": "ou",
+       "debut": 720.77,
+       "fin": 720.925
+      },
+      {
+       "mot": "le",
+       "debut": 720.92,
+       "fin": 721.079
+      },
+      {
+       "mot": "parlement",
+       "debut": 721.07,
+       "fin": 721.646
+      }
+     ]
     }
    ]
   },
   {
    "ligne": 88,
-   "debut": 711.44,
-   "fin": 717.5,
+   "debut": 723.19,
+   "fin": 729.25,
    "phrases": [
     {
      "texte": "Ces mécanismes se complètent.",
-     "debut": 711.44,
-     "fin": 712.988,
+     "debut": 723.19,
+     "fin": 724.738,
      "mots": [
       {
        "mot": "ces",
-       "debut": 711.44,
-       "fin": 711.654
+       "debut": 723.19,
+       "fin": 723.404
       },
       {
        "mot": "mécanismes",
-       "debut": 711.65,
-       "fin": 712.241
+       "debut": 723.4,
+       "fin": 723.991
       },
       {
        "mot": "se",
-       "debut": 712.24,
-       "fin": 712.401
+       "debut": 723.99,
+       "fin": 724.151
       },
       {
        "mot": "complètent",
-       "debut": 712.4,
-       "fin": 712.988
+       "debut": 724.15,
+       "fin": 724.738
       }
      ]
     },
     {
      "texte": "Ils permettent au peuple de participer à différentes étapes de l'élaboration du droit suisse.",
-     "debut": 713.39,
-     "fin": 717.5,
+     "debut": 725.14,
+     "fin": 729.25,
      "mots": [
       {
        "mot": "ils",
-       "debut": 713.39,
-       "fin": 713.567
+       "debut": 725.14,
+       "fin": 725.317
       },
       {
        "mot": "permettent",
-       "debut": 713.56,
-       "fin": 714.048
+       "debut": 725.31,
+       "fin": 725.798
       },
       {
        "mot": "au",
-       "debut": 714.04,
-       "fin": 714.179
+       "debut": 725.79,
+       "fin": 725.929
       },
       {
        "mot": "peuple",
-       "debut": 714.17,
-       "fin": 714.485
+       "debut": 725.92,
+       "fin": 726.235
       },
       {
        "mot": "de",
-       "debut": 714.48,
-       "fin": 714.616
+       "debut": 726.23,
+       "fin": 726.366
       },
       {
        "mot": "participer",
-       "debut": 714.61,
-       "fin": 715.096
+       "debut": 726.36,
+       "fin": 726.846
       },
       {
        "mot": "à",
-       "debut": 715.09,
-       "fin": 715.184
+       "debut": 726.84,
+       "fin": 726.934
       },
       {
        "mot": "différentes",
-       "debut": 715.18,
-       "fin": 715.708
+       "debut": 726.93,
+       "fin": 727.458
       },
       {
        "mot": "étapes",
-       "debut": 715.7,
-       "fin": 716.014
+       "debut": 727.45,
+       "fin": 727.764
       },
       {
        "mot": "de",
-       "debut": 716.01,
-       "fin": 716.145
+       "debut": 727.76,
+       "fin": 727.895
       },
       {
        "mot": "l",
-       "debut": 716.14,
-       "fin": 716.757
+       "debut": 727.89,
+       "fin": 728.507
       },
       {
        "mot": "élaboration",
-       "debut": 716.14,
-       "fin": 716.757
+       "debut": 727.89,
+       "fin": 728.507
       },
       {
        "mot": "du",
-       "debut": 716.75,
-       "fin": 716.888
+       "debut": 728.5,
+       "fin": 728.638
       },
       {
        "mot": "droit",
-       "debut": 716.88,
-       "fin": 717.15
+       "debut": 728.63,
+       "fin": 728.9
       },
       {
        "mot": "suisse",
-       "debut": 717.15,
-       "fin": 717.5
+       "debut": 728.9,
+       "fin": 729.25
       }
      ]
     }
@@ -9939,38 +10088,38 @@
   },
   {
    "ligne": 89,
-   "debut": 719.05,
-   "fin": 720.924,
+   "debut": 730.8,
+   "fin": 732.674,
    "phrases": [
     {
      "texte": "Pour résumer, retenez cinq éléments.",
-     "debut": 719.05,
-     "fin": 720.924,
+     "debut": 730.8,
+     "fin": 732.674,
      "mots": [
       {
        "mot": "pour",
-       "debut": 719.05,
-       "fin": 719.331
+       "debut": 730.8,
+       "fin": 731.081
       },
       {
        "mot": "résumer",
-       "debut": 719.33,
-       "fin": 719.825
+       "debut": 731.08,
+       "fin": 731.575
       },
       {
        "mot": "retenez",
-       "debut": 719.82,
-       "fin": 720.265
+       "debut": 731.57,
+       "fin": 732.015
       },
       {
        "mot": "cinq",
-       "debut": 720.26,
-       "fin": 720.375
+       "debut": 732.01,
+       "fin": 732.125
       },
       {
        "mot": "éléments",
-       "debut": 720.37,
-       "fin": 720.924
+       "debut": 732.12,
+       "fin": 732.674
       }
      ]
     }
@@ -9978,83 +10127,83 @@
   },
   {
    "ligne": 90,
-   "debut": 721.88,
-   "fin": 727.464,
+   "debut": 733.63,
+   "fin": 739.214,
    "phrases": [
     {
      "texte": "Premièrement, le référendum permet de soumettre certaines décisions des autorités à une votation populaire.",
-     "debut": 721.88,
-     "fin": 727.464,
+     "debut": 733.63,
+     "fin": 739.214,
      "mots": [
       {
        "mot": "premièrement",
-       "debut": 721.88,
-       "fin": 722.607
+       "debut": 733.63,
+       "fin": 734.357
       },
       {
        "mot": "le",
-       "debut": 722.6,
-       "fin": 722.762
+       "debut": 734.35,
+       "fin": 734.512
       },
       {
        "mot": "référendum",
-       "debut": 722.76,
-       "fin": 723.331
+       "debut": 734.51,
+       "fin": 735.081
       },
       {
        "mot": "permet",
-       "debut": 723.33,
-       "fin": 723.692
+       "debut": 735.08,
+       "fin": 735.442
       },
       {
        "mot": "de",
-       "debut": 723.69,
-       "fin": 723.847
+       "debut": 735.44,
+       "fin": 735.597
       },
       {
        "mot": "soumettre",
-       "debut": 723.84,
-       "fin": 724.364
+       "debut": 735.59,
+       "fin": 736.114
       },
       {
        "mot": "certaines",
-       "debut": 724.36,
-       "fin": 724.881
+       "debut": 736.11,
+       "fin": 736.631
       },
       {
        "mot": "décisions",
-       "debut": 724.88,
-       "fin": 725.397
+       "debut": 736.63,
+       "fin": 737.147
       },
       {
        "mot": "des",
-       "debut": 725.39,
-       "fin": 725.604
+       "debut": 737.14,
+       "fin": 737.354
       },
       {
        "mot": "autorités",
-       "debut": 725.6,
-       "fin": 726.121
+       "debut": 737.35,
+       "fin": 737.871
       },
       {
        "mot": "à",
-       "debut": 726.12,
-       "fin": 726.224
+       "debut": 737.87,
+       "fin": 737.974
       },
       {
        "mot": "une",
-       "debut": 726.22,
-       "fin": 726.431
+       "debut": 737.97,
+       "fin": 738.181
       },
       {
        "mot": "votation",
-       "debut": 726.43,
-       "fin": 726.896
+       "debut": 738.18,
+       "fin": 738.646
       },
       {
        "mot": "populaire",
-       "debut": 726.89,
-       "fin": 727.464
+       "debut": 738.64,
+       "fin": 739.214
       }
      ]
     }
@@ -10062,108 +10211,108 @@
   },
   {
    "ligne": 91,
-   "debut": 729.01,
-   "fin": 738.114,
+   "debut": 740.76,
+   "fin": 749.864,
    "phrases": [
     {
      "texte": "Deuxièmement, le référendum obligatoire intervient automatiquement dans les cas prévus par la Constitution, notamment lors d'une révision constitutionnelle.",
-     "debut": 729.01,
-     "fin": 738.114,
+     "debut": 740.76,
+     "fin": 749.864,
      "mots": [
       {
        "mot": "deuxièmement",
-       "debut": 729.01,
-       "fin": 729.808
+       "debut": 740.76,
+       "fin": 741.558
       },
       {
        "mot": "le",
-       "debut": 729.8,
-       "fin": 729.978
+       "debut": 741.55,
+       "fin": 741.728
       },
       {
        "mot": "référendum",
-       "debut": 729.97,
-       "fin": 730.602
+       "debut": 741.72,
+       "fin": 742.352
       },
       {
        "mot": "obligatoire",
-       "debut": 730.6,
-       "fin": 731.282
+       "debut": 742.35,
+       "fin": 743.032
       },
       {
        "mot": "intervient",
-       "debut": 731.28,
-       "fin": 731.906
+       "debut": 743.03,
+       "fin": 743.656
       },
       {
        "mot": "automatiquement",
-       "debut": 731.9,
-       "fin": 732.813
+       "debut": 743.65,
+       "fin": 744.563
       },
       {
        "mot": "dans",
-       "debut": 732.81,
-       "fin": 733.097
+       "debut": 744.56,
+       "fin": 744.847
       },
       {
        "mot": "les",
-       "debut": 733.09,
-       "fin": 733.323
+       "debut": 744.84,
+       "fin": 745.073
       },
       {
        "mot": "cas",
-       "debut": 733.32,
-       "fin": 733.55
+       "debut": 745.07,
+       "fin": 745.3
       },
       {
        "mot": "prévus",
-       "debut": 733.55,
-       "fin": 733.947
+       "debut": 745.3,
+       "fin": 745.697
       },
       {
        "mot": "par",
-       "debut": 733.94,
-       "fin": 734.174
+       "debut": 745.69,
+       "fin": 745.924
       },
       {
        "mot": "la",
-       "debut": 734.17,
-       "fin": 734.344
+       "debut": 745.92,
+       "fin": 746.094
       },
       {
        "mot": "constitution",
-       "debut": 734.34,
-       "fin": 735.138
+       "debut": 746.09,
+       "fin": 746.888
       },
       {
        "mot": "notamment",
-       "debut": 735.22,
-       "fin": 735.812
+       "debut": 746.97,
+       "fin": 747.562
       },
       {
        "mot": "lors",
-       "debut": 735.81,
-       "fin": 736.107
+       "debut": 747.56,
+       "fin": 747.857
       },
       {
        "mot": "d",
-       "debut": 736.1,
-       "fin": 736.461
+       "debut": 747.85,
+       "fin": 748.211
       },
       {
        "mot": "une",
-       "debut": 736.1,
-       "fin": 736.461
+       "debut": 747.85,
+       "fin": 748.211
       },
       {
        "mot": "révision",
-       "debut": 736.46,
-       "fin": 736.993
+       "debut": 748.21,
+       "fin": 748.743
       },
       {
        "mot": "constitutionnelle",
-       "debut": 736.99,
-       "fin": 738.114
+       "debut": 748.74,
+       "fin": 749.864
       }
      ]
     }
@@ -10171,148 +10320,148 @@
   },
   {
    "ligne": 92,
-   "debut": 739.06,
-   "fin": 748.486,
+   "debut": 750.81,
+   "fin": 760.236,
    "phrases": [
     {
      "texte": "Troisièmement, le référendum facultatif fédéral peut être demandé par cinquante mille citoyens ayant le droit de vote ou par huit cantons, dans un délai de cent jours.",
-     "debut": 739.06,
-     "fin": 748.486,
+     "debut": 750.81,
+     "fin": 760.236,
      "mots": [
       {
        "mot": "troisièmement",
-       "debut": 739.06,
-       "fin": 739.984
+       "debut": 750.81,
+       "fin": 751.734
       },
       {
        "mot": "le",
-       "debut": 739.98,
-       "fin": 740.167
+       "debut": 751.73,
+       "fin": 751.917
       },
       {
        "mot": "référendum",
-       "debut": 740.16,
-       "fin": 740.84
+       "debut": 751.91,
+       "fin": 752.59
       },
       {
        "mot": "facultatif",
-       "debut": 740.84,
-       "fin": 741.513
+       "debut": 752.59,
+       "fin": 753.263
       },
       {
        "mot": "fédéral",
-       "debut": 741.51,
-       "fin": 742.002
+       "debut": 753.26,
+       "fin": 753.752
       },
       {
        "mot": "peut",
-       "debut": 742.0,
-       "fin": 742.308
+       "debut": 753.75,
+       "fin": 754.058
       },
       {
        "mot": "être",
-       "debut": 742.3,
-       "fin": 742.614
+       "debut": 754.05,
+       "fin": 754.364
       },
       {
        "mot": "demandé",
-       "debut": 742.61,
-       "fin": 743.103
+       "debut": 754.36,
+       "fin": 754.853
       },
       {
        "mot": "par",
-       "debut": 743.1,
-       "fin": 743.348
+       "debut": 754.85,
+       "fin": 755.098
       },
       {
        "mot": "cinquante",
-       "debut": 743.34,
-       "fin": 743.531
+       "debut": 755.09,
+       "fin": 755.281
       },
       {
        "mot": "zéro",
-       "debut": 743.53,
-       "fin": 743.776
+       "debut": 755.28,
+       "fin": 755.526
       },
       {
        "mot": "citoyens",
-       "debut": 743.77,
-       "fin": 744.327
+       "debut": 755.52,
+       "fin": 756.077
       },
       {
        "mot": "ayant",
-       "debut": 744.32,
-       "fin": 744.694
+       "debut": 756.07,
+       "fin": 756.444
       },
       {
        "mot": "le",
-       "debut": 744.69,
-       "fin": 744.877
+       "debut": 756.44,
+       "fin": 756.627
       },
       {
        "mot": "droit",
-       "debut": 744.87,
-       "fin": 745.244
+       "debut": 756.62,
+       "fin": 756.994
       },
       {
        "mot": "de",
-       "debut": 745.24,
-       "fin": 745.428
+       "debut": 756.99,
+       "fin": 757.178
       },
       {
        "mot": "vote",
-       "debut": 745.42,
-       "fin": 745.733
+       "debut": 757.17,
+       "fin": 757.483
       },
       {
        "mot": "ou",
-       "debut": 745.73,
-       "fin": 745.917
+       "debut": 757.48,
+       "fin": 757.667
       },
       {
        "mot": "par",
-       "debut": 745.91,
-       "fin": 746.162
+       "debut": 757.66,
+       "fin": 757.912
       },
       {
        "mot": "huit",
-       "debut": 746.16,
-       "fin": 746.284
+       "debut": 757.91,
+       "fin": 758.034
       },
       {
        "mot": "cantons",
-       "debut": 746.28,
-       "fin": 746.773
+       "debut": 758.03,
+       "fin": 758.523
       },
       {
        "mot": "dans",
-       "debut": 746.77,
-       "fin": 747.079
+       "debut": 758.52,
+       "fin": 758.829
       },
       {
        "mot": "un",
-       "debut": 747.07,
-       "fin": 747.263
+       "debut": 758.82,
+       "fin": 759.013
       },
       {
        "mot": "délai",
-       "debut": 747.26,
-       "fin": 747.63
+       "debut": 759.01,
+       "fin": 759.38
       },
       {
        "mot": "de",
-       "debut": 747.63,
-       "fin": 747.813
+       "debut": 759.38,
+       "fin": 759.563
       },
       {
        "mot": "cent",
-       "debut": 747.81,
-       "fin": 748.058
+       "debut": 759.56,
+       "fin": 759.808
       },
       {
        "mot": "jours",
-       "debut": 748.05,
-       "fin": 748.486
+       "debut": 759.8,
+       "fin": 760.236
       }
      ]
     }
@@ -10320,130 +10469,130 @@
   },
   {
    "ligne": 93,
-   "debut": 749.51,
-   "fin": 760.106,
+   "debut": 761.26,
+   "fin": 771.856,
    "phrases": [
     {
      "texte": "Quatrièmement, le référendum facultatif fédéral est tranché à la majorité du peuple.",
-     "debut": 749.51,
-     "fin": 754.488,
+     "debut": 761.26,
+     "fin": 766.238,
      "mots": [
       {
        "mot": "quatrièmement",
-       "debut": 749.51,
-       "fin": 750.393
+       "debut": 761.26,
+       "fin": 762.143
       },
       {
        "mot": "le",
-       "debut": 750.39,
-       "fin": 750.569
+       "debut": 762.14,
+       "fin": 762.319
       },
       {
        "mot": "référendum",
-       "debut": 750.56,
-       "fin": 751.212
+       "debut": 762.31,
+       "fin": 762.962
       },
       {
        "mot": "facultatif",
-       "debut": 751.21,
-       "fin": 751.856
+       "debut": 762.96,
+       "fin": 763.606
       },
       {
        "mot": "fédéral",
-       "debut": 751.85,
-       "fin": 752.324
+       "debut": 763.6,
+       "fin": 764.074
       },
       {
        "mot": "est",
-       "debut": 752.32,
-       "fin": 752.558
+       "debut": 764.07,
+       "fin": 764.308
       },
       {
        "mot": "tranché",
-       "debut": 752.55,
-       "fin": 753.026
+       "debut": 764.3,
+       "fin": 764.776
       },
       {
        "mot": "à",
-       "debut": 753.02,
-       "fin": 753.143
+       "debut": 764.77,
+       "fin": 764.893
       },
       {
        "mot": "la",
-       "debut": 753.14,
-       "fin": 753.318
+       "debut": 764.89,
+       "fin": 765.068
       },
       {
        "mot": "majorité",
-       "debut": 753.31,
-       "fin": 753.845
+       "debut": 765.06,
+       "fin": 765.595
       },
       {
        "mot": "du",
-       "debut": 753.84,
-       "fin": 754.02
+       "debut": 765.59,
+       "fin": 765.77
       },
       {
        "mot": "peuple",
-       "debut": 754.02,
-       "fin": 754.488
+       "debut": 765.77,
+       "fin": 766.238
       }
      ]
     },
     {
      "texte": "Plusieurs référendums obligatoires exigent en plus la majorité des cantons.",
-     "debut": 755.51,
-     "fin": 760.106,
+     "debut": 767.26,
+     "fin": 771.856,
      "mots": [
       {
        "mot": "plusieurs",
-       "debut": 755.51,
-       "fin": 756.046
+       "debut": 767.26,
+       "fin": 767.796
       },
       {
        "mot": "référendums",
-       "debut": 756.04,
-       "fin": 756.679
+       "debut": 767.79,
+       "fin": 768.429
       },
       {
        "mot": "obligatoires",
-       "debut": 756.67,
-       "fin": 757.418
+       "debut": 768.42,
+       "fin": 769.168
       },
       {
        "mot": "exige",
-       "debut": 757.5,
-       "fin": 757.903
+       "debut": 769.25,
+       "fin": 769.653
       },
       {
        "mot": "en",
-       "debut": 757.9,
-       "fin": 758.103
+       "debut": 769.65,
+       "fin": 769.853
       },
       {
        "mot": "plus",
-       "debut": 758.1,
-       "fin": 758.437
+       "debut": 769.85,
+       "fin": 770.187
       },
       {
        "mot": "la",
-       "debut": 758.43,
-       "fin": 758.637
+       "debut": 770.18,
+       "fin": 770.387
       },
       {
        "mot": "majorité",
-       "debut": 758.63,
-       "fin": 759.238
+       "debut": 770.38,
+       "fin": 770.988
       },
       {
        "mot": "des",
-       "debut": 759.23,
-       "fin": 759.505
+       "debut": 770.98,
+       "fin": 771.255
       },
       {
        "mot": "cantons",
-       "debut": 759.5,
-       "fin": 760.106
+       "debut": 771.25,
+       "fin": 771.856
       }
      ]
     }
@@ -10451,93 +10600,93 @@
   },
   {
    "ligne": 94,
-   "debut": 761.53,
-   "fin": 767.754,
+   "debut": 773.28,
+   "fin": 779.504,
    "phrases": [
     {
      "texte": "Et cinquièmement, lorsqu'un référendum facultatif aboutit, le peuple décide du sort de l'acte contesté.",
-     "debut": 761.53,
-     "fin": 767.754,
+     "debut": 773.28,
+     "fin": 779.504,
      "mots": [
       {
        "mot": "et",
-       "debut": 761.53,
-       "fin": 761.712
+       "debut": 773.28,
+       "fin": 773.462
       },
       {
        "mot": "cinquièmement",
-       "debut": 761.71,
-       "fin": 762.602
+       "debut": 773.46,
+       "fin": 774.352
       },
       {
        "mot": "lorsqu",
-       "debut": 762.6,
-       "fin": 763.195
+       "debut": 774.35,
+       "fin": 774.945
       },
       {
        "mot": "un",
-       "debut": 762.6,
-       "fin": 763.195
+       "debut": 774.35,
+       "fin": 774.945
       },
       {
        "mot": "référendum",
-       "debut": 763.19,
-       "fin": 763.848
+       "debut": 774.94,
+       "fin": 775.598
       },
       {
        "mot": "facultatif",
-       "debut": 763.84,
-       "fin": 764.5
+       "debut": 775.59,
+       "fin": 776.25
       },
       {
        "mot": "aboutit",
-       "debut": 764.5,
-       "fin": 765.034
+       "debut": 776.25,
+       "fin": 776.784
       },
       {
        "mot": "le",
-       "debut": 765.27,
-       "fin": 765.443
+       "debut": 777.02,
+       "fin": 777.193
       },
       {
        "mot": "peuple",
-       "debut": 765.44,
-       "fin": 765.828
+       "debut": 777.19,
+       "fin": 777.578
       },
       {
        "mot": "décide",
-       "debut": 765.82,
-       "fin": 766.213
+       "debut": 777.57,
+       "fin": 777.963
       },
       {
        "mot": "du",
-       "debut": 766.21,
-       "fin": 766.378
+       "debut": 777.96,
+       "fin": 778.128
       },
       {
        "mot": "sort",
-       "debut": 766.37,
-       "fin": 766.654
+       "debut": 778.12,
+       "fin": 778.404
       },
       {
        "mot": "de",
-       "debut": 766.65,
-       "fin": 766.819
+       "debut": 778.4,
+       "fin": 778.569
       },
       {
        "mot": "l",
-       "debut": 766.81,
-       "fin": 767.204
+       "debut": 778.56,
+       "fin": 778.954
       },
       {
        "mot": "acte",
-       "debut": 766.81,
-       "fin": 767.204
+       "debut": 778.56,
+       "fin": 778.954
       },
       {
        "mot": "contesté",
-       "debut": 767.2,
-       "fin": 767.754
+       "debut": 778.95,
+       "fin": 779.504
       }
      ]
     }
@@ -10545,43 +10694,43 @@
   },
   {
    "ligne": 95,
-   "debut": 769.3,
-   "fin": 771.02,
+   "debut": 781.05,
+   "fin": 782.77,
    "phrases": [
     {
      "texte": "Terminons par un petit cas pratique.",
-     "debut": 769.3,
-     "fin": 771.02,
+     "debut": 781.05,
+     "fin": 782.77,
      "mots": [
       {
        "mot": "terminons",
-       "debut": 769.3,
-       "fin": 769.766
+       "debut": 781.05,
+       "fin": 781.516
       },
       {
        "mot": "par",
-       "debut": 769.76,
-       "fin": 769.95
+       "debut": 781.51,
+       "fin": 781.7
       },
       {
        "mot": "un",
-       "debut": 769.95,
-       "fin": 770.089
+       "debut": 781.7,
+       "fin": 781.839
       },
       {
        "mot": "petit",
-       "debut": 770.08,
-       "fin": 770.366
+       "debut": 781.83,
+       "fin": 782.116
       },
       {
        "mot": "cas",
-       "debut": 770.36,
-       "fin": 770.55
+       "debut": 782.11,
+       "fin": 782.3
       },
       {
        "mot": "pratique",
-       "debut": 770.55,
-       "fin": 771.02
+       "debut": 782.3,
+       "fin": 782.77
       }
      ]
     }
@@ -10589,43 +10738,43 @@
   },
   {
    "ligne": 96,
-   "debut": 772.58,
-   "fin": 775.254,
+   "debut": 784.33,
+   "fin": 787.004,
    "phrases": [
     {
      "texte": "Le Parlement adopte deux projets différents.",
-     "debut": 772.58,
-     "fin": 775.254,
+     "debut": 784.33,
+     "fin": 787.004,
      "mots": [
       {
        "mot": "le",
-       "debut": 772.58,
-       "fin": 772.764
+       "debut": 784.33,
+       "fin": 784.514
       },
       {
        "mot": "parlement",
-       "debut": 772.76,
-       "fin": 773.357
+       "debut": 784.51,
+       "fin": 785.107
       },
       {
        "mot": "adopte",
-       "debut": 773.35,
-       "fin": 773.772
+       "debut": 785.1,
+       "fin": 785.522
       },
       {
        "mot": "deux",
-       "debut": 773.77,
-       "fin": 774.068
+       "debut": 785.52,
+       "fin": 785.818
       },
       {
        "mot": "projets",
-       "debut": 774.06,
-       "fin": 774.543
+       "debut": 785.81,
+       "fin": 786.293
       },
       {
        "mot": "différents",
-       "debut": 774.54,
-       "fin": 775.254
+       "debut": 786.29,
+       "fin": 787.004
       }
      ]
     }
@@ -10633,80 +10782,80 @@
   },
   {
    "ligne": 97,
-   "debut": 776.1,
-   "fin": 780.982,
+   "debut": 787.85,
+   "fin": 792.732,
    "phrases": [
     {
      "texte": "Le premier modifie une loi fédérale.",
-     "debut": 776.1,
-     "fin": 778.358,
+     "debut": 787.85,
+     "fin": 790.108,
      "mots": [
       {
        "mot": "le",
-       "debut": 776.1,
-       "fin": 776.289
+       "debut": 787.85,
+       "fin": 788.039
       },
       {
        "mot": "premier",
-       "debut": 776.28,
-       "fin": 776.776
+       "debut": 788.03,
+       "fin": 788.526
       },
       {
        "mot": "modifie",
-       "debut": 776.77,
-       "fin": 777.262
+       "debut": 788.52,
+       "fin": 789.012
       },
       {
        "mot": "une",
-       "debut": 777.26,
-       "fin": 777.506
+       "debut": 789.01,
+       "fin": 789.256
       },
       {
        "mot": "loi",
-       "debut": 777.5,
-       "fin": 777.749
+       "debut": 789.25,
+       "fin": 789.499
       },
       {
        "mot": "fédérale",
-       "debut": 777.74,
-       "fin": 778.358
+       "debut": 789.49,
+       "fin": 790.108
       }
      ]
     },
     {
      "texte": "Le deuxième modifie la Constitution fédérale.",
-     "debut": 778.44,
-     "fin": 780.982,
+     "debut": 790.19,
+     "fin": 792.732,
      "mots": [
       {
        "mot": "le",
-       "debut": 778.44,
-       "fin": 778.608
+       "debut": 790.19,
+       "fin": 790.358
       },
       {
        "mot": "deuxième",
-       "debut": 778.6,
-       "fin": 779.105
+       "debut": 790.35,
+       "fin": 790.855
       },
       {
        "mot": "modifie",
-       "debut": 779.1,
-       "fin": 779.546
+       "debut": 790.85,
+       "fin": 791.296
       },
       {
        "mot": "la",
-       "debut": 779.54,
-       "fin": 779.712
+       "debut": 791.29,
+       "fin": 791.462
       },
       {
        "mot": "constitution",
-       "debut": 779.71,
-       "fin": 780.43
+       "debut": 791.46,
+       "fin": 792.18
       },
       {
        "mot": "fédérale",
-       "debut": 780.43,
-       "fin": 780.982
+       "debut": 792.18,
+       "fin": 792.732
       }
      ]
     }
@@ -10714,78 +10863,78 @@
   },
   {
    "ligne": 98,
-   "debut": 781.93,
-   "fin": 785.408,
+   "debut": 793.68,
+   "fin": 797.158,
    "phrases": [
     {
      "texte": "Un groupe de citoyens souhaite que les deux projets soient soumis au vote.",
-     "debut": 781.93,
-     "fin": 785.408,
+     "debut": 793.68,
+     "fin": 797.158,
      "mots": [
       {
        "mot": "une",
-       "debut": 781.93,
-       "fin": 782.304
+       "debut": 793.68,
+       "fin": 794.054
       },
       {
        "mot": "groupe",
-       "debut": 782.3,
-       "fin": 782.606
+       "debut": 794.05,
+       "fin": 794.356
       },
       {
        "mot": "de",
-       "debut": 782.6,
-       "fin": 782.735
+       "debut": 794.35,
+       "fin": 794.485
       },
       {
        "mot": "citoyens",
-       "debut": 782.73,
-       "fin": 783.123
+       "debut": 794.48,
+       "fin": 794.873
       },
       {
        "mot": "souhaite",
-       "debut": 783.12,
-       "fin": 783.511
+       "debut": 794.87,
+       "fin": 795.261
       },
       {
        "mot": "que",
-       "debut": 783.51,
-       "fin": 783.684
+       "debut": 795.26,
+       "fin": 795.434
       },
       {
        "mot": "les",
-       "debut": 783.68,
-       "fin": 783.856
+       "debut": 795.43,
+       "fin": 795.606
       },
       {
        "mot": "deux",
-       "debut": 783.85,
-       "fin": 784.072
+       "debut": 795.6,
+       "fin": 795.822
       },
       {
        "mot": "projets",
-       "debut": 784.07,
-       "fin": 784.417
+       "debut": 795.82,
+       "fin": 796.167
       },
       {
        "mot": "soient",
-       "debut": 784.41,
-       "fin": 784.718
+       "debut": 796.16,
+       "fin": 796.468
       },
       {
        "mot": "soumis",
-       "debut": 784.71,
-       "fin": 785.02
+       "debut": 796.46,
+       "fin": 796.77
       },
       {
        "mot": "au",
-       "debut": 785.02,
-       "fin": 785.149
+       "debut": 796.77,
+       "fin": 796.899
       },
       {
        "mot": "vote",
-       "debut": 785.14,
-       "fin": 785.408
+       "debut": 796.89,
+       "fin": 797.158
       }
      ]
     }
@@ -10793,93 +10942,93 @@
   },
   {
    "ligne": 99,
-   "debut": 786.96,
-   "fin": 793.02,
+   "debut": 798.71,
+   "fin": 804.77,
    "phrases": [
     {
      "texte": "Pour le premier projet, il dispose de soixante mille signatures valables, récoltées dans le délai légal.",
-     "debut": 786.96,
-     "fin": 793.02,
+     "debut": 798.71,
+     "fin": 804.77,
      "mots": [
       {
        "mot": "pour",
-       "debut": 786.96,
-       "fin": 787.242
+       "debut": 798.71,
+       "fin": 798.992
       },
       {
        "mot": "le",
-       "debut": 787.24,
-       "fin": 787.412
+       "debut": 798.99,
+       "fin": 799.162
       },
       {
        "mot": "premier",
-       "debut": 787.41,
-       "fin": 787.864
+       "debut": 799.16,
+       "fin": 799.614
       },
       {
        "mot": "projet",
-       "debut": 787.86,
-       "fin": 788.316
+       "debut": 799.61,
+       "fin": 800.066
       },
       {
        "mot": "il",
-       "debut": 788.43,
-       "fin": 788.611
+       "debut": 800.18,
+       "fin": 800.361
       },
       {
        "mot": "dispose",
-       "debut": 788.61,
-       "fin": 789.089
+       "debut": 800.36,
+       "fin": 800.839
       },
       {
        "mot": "de",
-       "debut": 789.08,
-       "fin": 789.268
+       "debut": 800.83,
+       "fin": 801.018
       },
       {
        "mot": "soixante",
-       "debut": 789.26,
-       "fin": 789.447
+       "debut": 801.01,
+       "fin": 801.197
       },
       {
        "mot": "zéro",
-       "debut": 789.44,
-       "fin": 789.686
+       "debut": 801.19,
+       "fin": 801.436
       },
       {
        "mot": "signatures",
-       "debut": 789.68,
-       "fin": 790.343
+       "debut": 801.43,
+       "fin": 802.093
       },
       {
        "mot": "valables",
-       "debut": 790.34,
-       "fin": 790.94
+       "debut": 802.09,
+       "fin": 802.69
       },
       {
        "mot": "récoltés",
-       "debut": 791.05,
-       "fin": 791.666
+       "debut": 802.8,
+       "fin": 803.416
       },
       {
        "mot": "dans",
-       "debut": 791.66,
-       "fin": 792.004
+       "debut": 803.41,
+       "fin": 803.754
       },
       {
        "mot": "le",
-       "debut": 792.0,
-       "fin": 792.207
+       "debut": 803.75,
+       "fin": 803.957
       },
       {
        "mot": "délai",
-       "debut": 792.2,
-       "fin": 792.614
+       "debut": 803.95,
+       "fin": 804.364
       },
       {
        "mot": "légal",
-       "debut": 792.61,
-       "fin": 793.02
+       "debut": 804.36,
+       "fin": 804.77
       }
      ]
     }
@@ -10887,58 +11036,58 @@
   },
   {
    "ligne": 100,
-   "debut": 794.41,
-   "fin": 797.596,
+   "debut": 806.16,
+   "fin": 809.346,
    "phrases": [
     {
      "texte": "Pour le deuxième, aucune signature n'a été récoltée.",
-     "debut": 794.41,
-     "fin": 797.596,
+     "debut": 806.16,
+     "fin": 809.346,
      "mots": [
       {
        "mot": "pour",
-       "debut": 794.41,
-       "fin": 794.748
+       "debut": 806.16,
+       "fin": 806.498
       },
       {
        "mot": "le",
-       "debut": 794.74,
-       "fin": 794.948
+       "debut": 806.49,
+       "fin": 806.698
       },
       {
        "mot": "deuxième",
-       "debut": 794.94,
-       "fin": 795.612
+       "debut": 806.69,
+       "fin": 807.362
       },
       {
        "mot": "aucune",
-       "debut": 795.72,
-       "fin": 796.137
+       "debut": 807.47,
+       "fin": 807.887
       },
       {
        "mot": "signature",
-       "debut": 796.13,
-       "fin": 796.72
+       "debut": 807.88,
+       "fin": 808.47
       },
       {
        "mot": "n",
-       "debut": 796.72,
-       "fin": 796.954
+       "debut": 808.47,
+       "fin": 808.704
       },
       {
        "mot": "a",
-       "debut": 796.72,
-       "fin": 796.954
+       "debut": 808.47,
+       "fin": 808.704
       },
       {
        "mot": "été",
-       "debut": 796.95,
-       "fin": 797.187
+       "debut": 808.7,
+       "fin": 808.937
       },
       {
        "mot": "récolt",
-       "debut": 797.18,
-       "fin": 797.596
+       "debut": 808.93,
+       "fin": 809.346
       }
      ]
     }
@@ -10946,130 +11095,130 @@
   },
   {
    "ligne": 101,
-   "debut": 799.08,
-   "fin": 807.15,
+   "debut": 810.83,
+   "fin": 818.9,
    "phrases": [
     {
      "texte": "Question : les deux projets peuvent-ils être soumis au vote ?",
-     "debut": 799.08,
-     "fin": 802.37,
+     "debut": 810.83,
+     "fin": 814.12,
      "mots": [
       {
        "mot": "question",
-       "debut": 799.08,
-       "fin": 799.868
+       "debut": 810.83,
+       "fin": 811.618
       },
       {
        "mot": "les",
-       "debut": 800.17,
-       "fin": 800.355
+       "debut": 811.92,
+       "fin": 812.105
       },
       {
        "mot": "deux",
-       "debut": 800.35,
-       "fin": 800.579
+       "debut": 812.1,
+       "fin": 812.329
       },
       {
        "mot": "projets",
-       "debut": 800.57,
-       "fin": 800.937
+       "debut": 812.32,
+       "fin": 812.687
       },
       {
        "mot": "peuvent",
-       "debut": 800.93,
-       "fin": 801.475
+       "debut": 812.68,
+       "fin": 813.225
       },
       {
        "mot": "ils",
-       "debut": 800.93,
-       "fin": 801.475
+       "debut": 812.68,
+       "fin": 813.225
       },
       {
        "mot": "être",
-       "debut": 801.47,
-       "fin": 801.699
+       "debut": 813.22,
+       "fin": 813.449
       },
       {
        "mot": "soumis",
-       "debut": 801.69,
-       "fin": 802.012
+       "debut": 813.44,
+       "fin": 813.762
       },
       {
        "mot": "au",
-       "debut": 802.01,
-       "fin": 802.147
+       "debut": 813.76,
+       "fin": 813.897
       },
       {
        "mot": "vote",
-       "debut": 802.14,
-       "fin": 802.37
+       "debut": 813.89,
+       "fin": 814.12
       }
      ]
     },
     {
      "texte": "Et quelle majorité faudra-t-il obtenir pour que chacun soit accepté ?",
-     "debut": 803.62,
-     "fin": 807.15,
+     "debut": 815.37,
+     "fin": 818.9,
      "mots": [
       {
        "mot": "et",
-       "debut": 803.62,
-       "fin": 803.781
+       "debut": 815.37,
+       "fin": 815.531
       },
       {
        "mot": "quelle",
-       "debut": 803.78,
-       "fin": 804.144
+       "debut": 815.53,
+       "fin": 815.894
       },
       {
        "mot": "majorité",
-       "debut": 804.14,
-       "fin": 804.611
+       "debut": 815.89,
+       "fin": 816.361
       },
       {
        "mot": "faudra",
-       "debut": 804.61,
-       "fin": 805.233
+       "debut": 816.36,
+       "fin": 816.983
       },
       {
        "mot": "t",
-       "debut": 804.61,
-       "fin": 805.233
+       "debut": 816.36,
+       "fin": 816.983
       },
       {
        "mot": "il",
-       "debut": 804.61,
-       "fin": 805.233
+       "debut": 816.36,
+       "fin": 816.983
       },
       {
        "mot": "obtenir",
-       "debut": 805.23,
-       "fin": 805.647
+       "debut": 816.98,
+       "fin": 817.397
       },
       {
        "mot": "pour",
-       "debut": 805.64,
-       "fin": 805.906
+       "debut": 817.39,
+       "fin": 817.656
       },
       {
        "mot": "que",
-       "debut": 805.9,
-       "fin": 806.114
+       "debut": 817.65,
+       "fin": 817.864
       },
       {
        "mot": "chacun",
-       "debut": 806.11,
-       "fin": 806.477
+       "debut": 817.86,
+       "fin": 818.227
       },
       {
        "mot": "soit",
-       "debut": 806.47,
-       "fin": 806.736
+       "debut": 818.22,
+       "fin": 818.486
       },
       {
        "mot": "accepté",
-       "debut": 806.73,
-       "fin": 807.15
+       "debut": 818.48,
+       "fin": 818.9
       }
      ]
     }
@@ -11077,100 +11226,100 @@
   },
   {
    "ligne": 102,
-   "debut": 808.71,
-   "fin": 815.542,
+   "debut": 820.46,
+   "fin": 827.292,
    "phrases": [
     {
      "texte": "Écrivez votre réponse en commentaire.",
-     "debut": 808.71,
-     "fin": 810.646,
+     "debut": 820.46,
+     "fin": 822.396,
      "mots": [
       {
        "mot": "écrivez",
-       "debut": 808.71,
-       "fin": 809.121
+       "debut": 820.46,
+       "fin": 820.871
       },
       {
        "mot": "votre",
-       "debut": 809.12,
-       "fin": 809.426
+       "debut": 820.87,
+       "fin": 821.176
       },
       {
        "mot": "réponse",
-       "debut": 809.42,
-       "fin": 809.833
+       "debut": 821.17,
+       "fin": 821.583
       },
       {
        "mot": "en",
-       "debut": 809.83,
-       "fin": 809.985
+       "debut": 821.58,
+       "fin": 821.735
       },
       {
        "mot": "commentaire",
-       "debut": 809.98,
-       "fin": 810.646
+       "debut": 821.73,
+       "fin": 822.396
       }
      ]
     },
     {
      "texte": "Vous trouverez la correction et les références juridiques dans la description.",
-     "debut": 811.75,
-     "fin": 815.542,
+     "debut": 823.5,
+     "fin": 827.292,
      "mots": [
       {
        "mot": "vous",
-       "debut": 811.75,
-       "fin": 811.98
+       "debut": 823.5,
+       "fin": 823.73
       },
       {
        "mot": "trouverez",
-       "debut": 811.98,
-       "fin": 812.432
+       "debut": 823.73,
+       "fin": 824.182
       },
       {
        "mot": "la",
-       "debut": 812.43,
-       "fin": 812.568
+       "debut": 824.18,
+       "fin": 824.318
       },
       {
        "mot": "correction",
-       "debut": 812.56,
-       "fin": 813.11
+       "debut": 824.31,
+       "fin": 824.86
       },
       {
        "mot": "et",
-       "debut": 813.29,
-       "fin": 813.425
+       "debut": 825.04,
+       "fin": 825.175
       },
       {
        "mot": "les",
-       "debut": 813.42,
-       "fin": 813.605
+       "debut": 825.17,
+       "fin": 825.355
       },
       {
        "mot": "références",
-       "debut": 813.6,
-       "fin": 814.101
+       "debut": 825.35,
+       "fin": 825.851
       },
       {
        "mot": "juridiques",
-       "debut": 814.1,
-       "fin": 814.596
+       "debut": 825.85,
+       "fin": 826.346
       },
       {
        "mot": "dans",
-       "debut": 814.59,
-       "fin": 814.821
+       "debut": 826.34,
+       "fin": 826.571
       },
       {
        "mot": "la",
-       "debut": 814.82,
-       "fin": 814.956
+       "debut": 826.57,
+       "fin": 826.706
       },
       {
        "mot": "description",
-       "debut": 814.95,
-       "fin": 815.542
+       "debut": 826.7,
+       "fin": 827.292
       }
      ]
     }
@@ -11178,198 +11327,198 @@
   },
   {
    "ligne": 103,
-   "debut": 817.0,
-   "fin": 826.038,
+   "debut": 828.75,
+   "fin": 837.788,
    "phrases": [
     {
      "texte": "Si cette vidéo vous a aidé à mieux comprendre le référendum en Suisse, pensez à mettre un pouce bleu, à vous abonner à la chaîne et à activer la cloche pour ne pas manquer les prochaines vidéos.",
-     "debut": 817.0,
-     "fin": 826.038,
+     "debut": 828.75,
+     "fin": 837.788,
      "mots": [
       {
        "mot": "si",
-       "debut": 817.0,
-       "fin": 817.141
+       "debut": 828.75,
+       "fin": 828.891
       },
       {
        "mot": "cette",
-       "debut": 817.14,
-       "fin": 817.419
+       "debut": 828.89,
+       "fin": 829.169
       },
       {
        "mot": "vidéo",
-       "debut": 817.41,
-       "fin": 817.697
+       "debut": 829.16,
+       "fin": 829.447
       },
       {
        "mot": "vous",
-       "debut": 817.69,
-       "fin": 817.929
+       "debut": 829.44,
+       "fin": 829.679
       },
       {
        "mot": "a",
-       "debut": 817.92,
-       "fin": 818.021
+       "debut": 829.67,
+       "fin": 829.771
       },
       {
        "mot": "aidé",
-       "debut": 818.02,
-       "fin": 818.253
+       "debut": 829.77,
+       "fin": 830.003
       },
       {
        "mot": "à",
-       "debut": 818.25,
-       "fin": 818.346
+       "debut": 830.0,
+       "fin": 830.096
       },
       {
        "mot": "mieux",
-       "debut": 818.34,
-       "fin": 818.624
+       "debut": 830.09,
+       "fin": 830.374
       },
       {
        "mot": "comprendre",
-       "debut": 818.62,
-       "fin": 819.134
+       "debut": 830.37,
+       "fin": 830.884
       },
       {
        "mot": "le",
-       "debut": 819.13,
-       "fin": 819.273
+       "debut": 830.88,
+       "fin": 831.023
       },
       {
        "mot": "référendum",
-       "debut": 819.27,
-       "fin": 819.782
+       "debut": 831.02,
+       "fin": 831.532
       },
       {
        "mot": "en",
-       "debut": 819.78,
-       "fin": 819.921
+       "debut": 831.53,
+       "fin": 831.671
       },
       {
        "mot": "suisse",
-       "debut": 819.92,
-       "fin": 820.292
+       "debut": 831.67,
+       "fin": 832.042
       },
       {
        "mot": "pensez",
-       "debut": 820.29,
-       "fin": 820.616
+       "debut": 832.04,
+       "fin": 832.366
       },
       {
        "mot": "à",
-       "debut": 820.61,
-       "fin": 820.709
+       "debut": 832.36,
+       "fin": 832.459
       },
       {
        "mot": "mettre",
-       "debut": 820.7,
-       "fin": 821.033
+       "debut": 832.45,
+       "fin": 832.783
       },
       {
        "mot": "un",
-       "debut": 821.03,
-       "fin": 821.172
+       "debut": 832.78,
+       "fin": 832.922
       },
       {
        "mot": "pouce",
-       "debut": 821.17,
-       "fin": 821.45
+       "debut": 832.92,
+       "fin": 833.2
       },
       {
        "mot": "bleu",
-       "debut": 821.45,
-       "fin": 821.729
+       "debut": 833.2,
+       "fin": 833.479
       },
       {
        "mot": "à",
-       "debut": 821.72,
-       "fin": 821.821
+       "debut": 833.47,
+       "fin": 833.571
       },
       {
        "mot": "vous",
-       "debut": 821.82,
-       "fin": 822.053
+       "debut": 833.57,
+       "fin": 833.803
       },
       {
        "mot": "abonner",
-       "debut": 822.05,
-       "fin": 822.424
+       "debut": 833.8,
+       "fin": 834.174
       },
       {
        "mot": "à",
-       "debut": 822.42,
-       "fin": 822.516
+       "debut": 834.17,
+       "fin": 834.266
       },
       {
        "mot": "la",
-       "debut": 822.51,
-       "fin": 822.655
+       "debut": 834.26,
+       "fin": 834.405
       },
       {
        "mot": "chaîne",
-       "debut": 822.65,
-       "fin": 822.98
+       "debut": 834.4,
+       "fin": 834.73
       },
       {
        "mot": "et",
-       "debut": 822.98,
-       "fin": 823.119
+       "debut": 834.73,
+       "fin": 834.869
       },
       {
        "mot": "à",
-       "debut": 823.11,
-       "fin": 823.211
+       "debut": 834.86,
+       "fin": 834.961
       },
       {
        "mot": "activer",
-       "debut": 823.21,
-       "fin": 823.582
+       "debut": 834.96,
+       "fin": 835.332
       },
       {
        "mot": "la",
-       "debut": 823.58,
-       "fin": 823.721
+       "debut": 835.33,
+       "fin": 835.471
       },
       {
        "mot": "cloche",
-       "debut": 823.72,
-       "fin": 824.045
+       "debut": 835.47,
+       "fin": 835.795
       },
       {
        "mot": "pour",
-       "debut": 824.04,
-       "fin": 824.277
+       "debut": 835.79,
+       "fin": 836.027
       },
       {
        "mot": "ne",
-       "debut": 824.27,
-       "fin": 824.416
+       "debut": 836.02,
+       "fin": 836.166
       },
       {
        "mot": "pas",
-       "debut": 824.41,
-       "fin": 824.602
+       "debut": 836.16,
+       "fin": 836.352
       },
       {
        "mot": "manquer",
-       "debut": 824.6,
-       "fin": 824.972
+       "debut": 836.35,
+       "fin": 836.722
       },
       {
        "mot": "les",
-       "debut": 824.97,
-       "fin": 825.158
+       "debut": 836.72,
+       "fin": 836.908
       },
       {
        "mot": "prochaines",
-       "debut": 825.15,
-       "fin": 825.667
+       "debut": 836.9,
+       "fin": 837.417
       },
       {
        "mot": "vidéos",
-       "debut": 825.66,
-       "fin": 826.038
+       "debut": 837.41,
+       "fin": 837.788
       }
      ]
     }
@@ -11377,175 +11526,175 @@
   },
   {
    "ligne": 104,
-   "debut": 827.17,
-   "fin": 837.078,
+   "debut": 838.92,
+   "fin": 848.828,
    "phrases": [
     {
      "texte": "Et si vous étudiez le droit suisse, vous retrouverez également nos fiches de révision, avec les articles essentiels, les schémas et les cas pratiques corrigés.",
-     "debut": 827.17,
-     "fin": 834.774,
+     "debut": 838.92,
+     "fin": 846.524,
      "mots": [
       {
        "mot": "et",
-       "debut": 827.17,
-       "fin": 827.321
+       "debut": 838.92,
+       "fin": 839.071
       },
       {
        "mot": "si",
-       "debut": 827.32,
-       "fin": 827.465
+       "debut": 839.07,
+       "fin": 839.215
       },
       {
        "mot": "vous",
-       "debut": 827.46,
-       "fin": 827.704
+       "debut": 839.21,
+       "fin": 839.454
       },
       {
        "mot": "étudiez",
-       "debut": 827.7,
-       "fin": 828.086
+       "debut": 839.45,
+       "fin": 839.836
       },
       {
        "mot": "le",
-       "debut": 828.08,
-       "fin": 828.229
+       "debut": 839.83,
+       "fin": 839.979
       },
       {
        "mot": "droit",
-       "debut": 828.22,
-       "fin": 828.516
+       "debut": 839.97,
+       "fin": 840.266
       },
       {
        "mot": "suisse",
-       "debut": 828.51,
-       "fin": 828.898
+       "debut": 840.26,
+       "fin": 840.648
       },
       {
        "mot": "vous",
-       "debut": 828.89,
-       "fin": 829.137
+       "debut": 840.64,
+       "fin": 840.887
       },
       {
        "mot": "retrouverez",
-       "debut": 829.13,
-       "fin": 829.71
+       "debut": 840.88,
+       "fin": 841.46
       },
       {
        "mot": "également",
-       "debut": 829.71,
-       "fin": 830.188
+       "debut": 841.46,
+       "fin": 841.938
       },
       {
        "mot": "nos",
-       "debut": 830.18,
-       "fin": 830.379
+       "debut": 841.93,
+       "fin": 842.129
       },
       {
        "mot": "fiches",
-       "debut": 830.37,
-       "fin": 830.713
+       "debut": 842.12,
+       "fin": 842.463
       },
       {
        "mot": "de",
-       "debut": 830.71,
-       "fin": 830.857
+       "debut": 842.46,
+       "fin": 842.607
       },
       {
        "mot": "révision",
-       "debut": 830.85,
-       "fin": 831.287
+       "debut": 842.6,
+       "fin": 843.037
       },
       {
        "mot": "avec",
-       "debut": 831.28,
-       "fin": 831.525
+       "debut": 843.03,
+       "fin": 843.275
       },
       {
        "mot": "les",
-       "debut": 831.52,
-       "fin": 831.716
+       "debut": 843.27,
+       "fin": 843.466
       },
       {
        "mot": "articles",
-       "debut": 831.71,
-       "fin": 832.146
+       "debut": 843.46,
+       "fin": 843.896
       },
       {
        "mot": "essentiels",
-       "debut": 832.14,
-       "fin": 832.72
+       "debut": 843.89,
+       "fin": 844.47
       },
       {
        "mot": "les",
-       "debut": 832.72,
-       "fin": 832.911
+       "debut": 844.47,
+       "fin": 844.661
       },
       {
        "mot": "schémas",
-       "debut": 832.91,
-       "fin": 833.293
+       "debut": 844.66,
+       "fin": 845.043
       },
       {
        "mot": "et",
-       "debut": 833.29,
-       "fin": 833.436
+       "debut": 845.04,
+       "fin": 845.186
       },
       {
        "mot": "les",
-       "debut": 833.43,
-       "fin": 833.627
+       "debut": 845.18,
+       "fin": 845.377
       },
       {
        "mot": "cas",
-       "debut": 833.62,
-       "fin": 833.819
+       "debut": 845.37,
+       "fin": 845.569
       },
       {
        "mot": "pratiques",
-       "debut": 833.81,
-       "fin": 834.296
+       "debut": 845.56,
+       "fin": 846.046
       },
       {
        "mot": "corrigés",
-       "debut": 834.29,
-       "fin": 834.774
+       "debut": 846.04,
+       "fin": 846.524
       }
      ]
     },
     {
      "texte": "Le lien est dans la description.",
-     "debut": 835.56,
-     "fin": 837.078,
+     "debut": 847.31,
+     "fin": 848.828,
      "mots": [
       {
        "mot": "le",
-       "debut": 835.56,
-       "fin": 835.7
+       "debut": 847.31,
+       "fin": 847.45
       },
       {
        "mot": "lien",
-       "debut": 835.7,
-       "fin": 835.93
+       "debut": 847.45,
+       "fin": 847.68
       },
       {
        "mot": "est",
-       "debut": 835.93,
-       "fin": 836.113
+       "debut": 847.68,
+       "fin": 847.863
       },
       {
        "mot": "dans",
-       "debut": 836.11,
-       "fin": 836.343
+       "debut": 847.86,
+       "fin": 848.093
       },
       {
        "mot": "la",
-       "debut": 836.34,
-       "fin": 836.481
+       "debut": 848.09,
+       "fin": 848.231
       },
       {
        "mot": "description",
-       "debut": 836.48,
-       "fin": 837.078
+       "debut": 848.23,
+       "fin": 848.828
       }
      ]
     }
@@ -11553,83 +11702,83 @@
   },
   {
    "ligne": 105,
-   "debut": 838.33,
-   "fin": 841.482,
+   "debut": 850.08,
+   "fin": 853.232,
    "phrases": [
     {
      "texte": "N'hésitez pas à partager cette vidéo avec quelqu'un qu'elle pourrait intéresser.",
-     "debut": 838.33,
-     "fin": 841.482,
+     "debut": 850.08,
+     "fin": 853.232,
      "mots": [
       {
        "mot": "n",
-       "debut": 838.33,
-       "fin": 838.771
+       "debut": 850.08,
+       "fin": 850.521
       },
       {
        "mot": "hésitez",
-       "debut": 838.33,
-       "fin": 838.771
+       "debut": 850.08,
+       "fin": 850.521
       },
       {
        "mot": "pas",
-       "debut": 838.77,
-       "fin": 838.946
+       "debut": 850.52,
+       "fin": 850.696
       },
       {
        "mot": "à",
-       "debut": 838.94,
-       "fin": 839.034
+       "debut": 850.69,
+       "fin": 850.784
       },
       {
        "mot": "partager",
-       "debut": 839.03,
-       "fin": 839.427
+       "debut": 850.78,
+       "fin": 851.177
       },
       {
        "mot": "cette",
-       "debut": 839.42,
-       "fin": 839.689
+       "debut": 851.17,
+       "fin": 851.439
       },
       {
        "mot": "vidéo",
-       "debut": 839.68,
-       "fin": 839.952
+       "debut": 851.43,
+       "fin": 851.702
       },
       {
        "mot": "avec",
-       "debut": 839.95,
-       "fin": 840.17
+       "debut": 851.7,
+       "fin": 851.92
       },
       {
        "mot": "quelqu",
-       "debut": 840.17,
-       "fin": 840.608
+       "debut": 851.92,
+       "fin": 852.358
       },
       {
        "mot": "un",
-       "debut": 840.17,
-       "fin": 840.608
+       "debut": 851.92,
+       "fin": 852.358
       },
       {
        "mot": "qu",
-       "debut": 840.6,
-       "fin": 840.957
+       "debut": 852.35,
+       "fin": 852.707
       },
       {
        "mot": "elle",
-       "debut": 840.6,
-       "fin": 840.957
+       "debut": 852.35,
+       "fin": 852.707
       },
       {
        "mot": "pourrait",
-       "debut": 840.95,
-       "fin": 841.351
+       "debut": 852.7,
+       "fin": 853.101
       },
       {
        "mot": "t",
-       "debut": 841.35,
-       "fin": 841.482
+       "debut": 853.1,
+       "fin": 853.232
       }
      ]
     }
@@ -11637,38 +11786,38 @@
   },
   {
    "ligne": 106,
-   "debut": 842.33,
-   "fin": 843.658,
+   "debut": 854.08,
+   "fin": 855.408,
    "phrases": [
     {
      "texte": "À bientôt sur L'étude du droit !",
-     "debut": 842.33,
-     "fin": 843.658,
+     "debut": 854.08,
+     "fin": 855.408,
      "mots": [
       {
        "mot": "à",
-       "debut": 842.33,
-       "fin": 842.454
+       "debut": 854.08,
+       "fin": 854.204
       },
       {
        "mot": "bientôt",
-       "debut": 842.45,
-       "fin": 842.936
+       "debut": 854.2,
+       "fin": 854.686
       },
       {
        "mot": "sur",
-       "debut": 842.93,
-       "fin": 843.177
+       "debut": 854.68,
+       "fin": 854.927
       },
       {
        "mot": "l",
-       "debut": 843.17,
-       "fin": 843.658
+       "debut": 854.92,
+       "fin": 855.408
       },
       {
        "mot": "étude",
-       "debut": 843.17,
-       "fin": 843.658
+       "debut": 854.92,
+       "fin": 855.408
       }
      ]
     }
