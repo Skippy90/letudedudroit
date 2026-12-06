@@ -64,7 +64,7 @@ def _e(n):
     return _E[max(k for k in _E if k <= n)]
 S = [(n, _e(n)[0], _e(n)[1], "", T[n]) for n in range(1, 50)]
 # Relectures partielles du 6 décembre 2026 : le texte de voix est coupé à la ponctuation pour que le montage garde la dernière prise de chaque partie
-VOIX = [('Quatrième exigence : l\'essence', 'Quatrième exigence. L\'essence'), ('Et dans la proportionnalité : aptitude', 'Et dans la proportionnalité. Aptitude'),
+VOIX = [('Quatrième exigence : l\'essence', 'Quatrième exigence. L\'essence'), ('Deuxième piège : « Il y a', 'Deuxième piège. « Il y a'), ('Et dans la proportionnalité : aptitude', 'Et dans la proportionnalité. Aptitude'),
         ('juillet 2023', 'juillet deux mille vingt-trois'), ("l'autoroute, à l'entrée de Lausanne", "l'autoroute. À l'entrée de Lausanne"), ('20 avril 2024', 'vingt avril deux mille vingt-quatre'), ('4 mars 2026', 'quatre mars deux mille vingt-six'),
         ('24 novembre 2024', 'vingt-quatre novembre deux mille vingt-quatre'), ("qu'en 2022", "qu'en deux mille vingt-deux"),
         ('article 36, alinéa 3', 'article trente-six, alinéa trois'), ('article 36', 'article trente-six'), ('article 16', 'article seize'), ('article 22', 'article vingt-deux')]
@@ -88,5 +88,6 @@ NOTES = [
  "Passage 02 : « N01 » retiré du texte. L'autrice ne l'a pas lu à l'enregistrement du 6 décembre 2026 (« sur un tronçon de l'autoroute, à l'entrée de Lausanne »). L'arrêt parle de la N01.",
  "Passage 30 : à l'enregistrement, la dernière prise dit « 24 octobre 2024 » ; la prise précédente, complète, dit bien « 24 novembre 2024 » : c'est elle qui est montée.",
  "Passages 08, 28, 30, 39 à 44 : les lignes non numérotées du texte remis sont rattachées au passage qui les précède ; la numérotation est conservée.",
+ "Passage 39 : à l'enregistrement, « Deuxième piège » est dit une fois, puis la citation est relue seule ; le texte de voix est coupé après « Deuxième piège. » pour que le montage garde l'annonce et la relecture complète (table VOIX).",
 ]
 DIRECTION_GENERALE = "Direction générale : ton clair et calme, phrases détachées, une respiration entre deux passages. Les numéros d'articles et les dates se disent en toutes lettres (voir tts.txt)."
