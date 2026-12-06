@@ -38,12 +38,12 @@ corps = f"""<div class="bandeau">{symbole}<div><p>L’étude du droit · Les arr
 <h2>Le raisonnement</h2>{para(L(18, [2]) + " " + L(19), L(20, [1]) + " " + L(21), L(23, [1]))}
 <h2>Ce que le droit garantit, et ce qu’il ne garantit pas</h2>{para(L(24) + " " + L(25), L(26), L(28, [2]) + " " + L(29))}
 <h2>L’application à l’affaire</h2>{para(L(30), L(32) + " " + L(33) + " " + L(35, [1]), L(36) + " " + L(37), L(38))}
-<h2>Le piège</h2>{para(L(39, [1]) + " " + L(42))}
+<h2>Le piège</h2>{para(L(39, [1, 2]) + " " + L(42))}
 <h2>À retenir</h2>{para(L(40) + " " + L(41), L(43, [2, 3]))}
 <h2>À vous</h2><div class="question"><p>{e(L(44, [1]))}</p><p><b>Réponse :</b> {e(reponse)}</p></div>
 <h2>Arrêt et article cités</h2>
 <ul>{"".join(f'<li>{e(t)}<br><span class="lien">{e(u)}</span></li>' for t, u in SOURCES)}</ul>
-<p class="pied">Article 12 vérifié sur Fedlex le 25 novembre 2026 (état le 3 mars 2024). L’arrêt est en allemand : les passages sont rapportés en substance. La procédure, la Constitution bernoise de 1993 et la loi bernoise de 1961 sur l’assistance relèvent du droit bernois de l’époque. Introduction pédagogique, qui ne remplace pas un conseil juridique. Contenu sous licence CC BY-SA 4.0 · L’étude du droit · Le droit suisse, une notion à la fois.</p>
+<p class="pied">Article 12 vérifié sur Fedlex le 25 novembre 2026 (état le 3 mars 2024). L’arrêt est en allemand : les passages sont rapportés en substance. La procédure, la Constitution bernoise de 1993 et la loi bernoise de 1961 sur l’assistance relèvent du droit bernois de l’époque. Introduction pédagogique, qui ne remplace pas un conseil juridique. Contenu sous licence CC BY-SA 4.0 · L’étude du droit · Le droit suisse démocratisé, notion par notion.</p>
 </div>"""
 cible = Path(sys.argv[1]) if len(sys.argv) > 1 else RACINE / "out" / "arrets--atf-121-i-367-minimum-vital--fiche.pdf"
 with tempfile.TemporaryDirectory() as tmp:
