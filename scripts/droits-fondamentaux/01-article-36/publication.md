@@ -44,7 +44,7 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Fichiers
 
-- Vidéo : `Article_36_v1.mp4` (1920 × 1080) ; version légère 1280 × 720.
+- Vidéo : `Article_36_v2.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Article_36_sous-titres.srt`.
 - Miniature : `miniature-article-36.png` (« Manifester sur l'autoroute ? »).
 
@@ -52,22 +52,23 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 - **La manifestation** : des bonhommes derrière une banderole sans slogan ni sigle ; l'organisation requérante n'est ni nommée ni montrée par un logo. La chaîne ne prend position ni sur l'élargissement des autoroutes ni sur la votation du 24 novembre 2024 (montrée par une urne neutre et la date). À l'écran dès 0:00, puis à chaque retour sur l'affaire.
 - **Le Tour de France 2022** (5:27) : quatre cyclistes sans marque ni dossard, le nom de la course en toutes lettres.
-- **L'interdiction de la torture** (7:28) : le texte de l'article 10 alinéa 3 et un cadenas ; aucune représentation.
+- **L'interdiction de la torture** (7:27) : le texte de l'article 10 alinéa 3 et un cadenas ; aucune représentation.
 - **« La ville » du cas pratique** (8:58) : un hôtel de ville sans drapeau ni armoiries ; aucune ville réelle n'est visée.
 - **Les lois sur les routes nationales et la circulation routière** (3:02) : deux cahiers « Loi fédérale » portant ces noms, sans sigle ni numéro (seule la loi sur la circulation routière a été ouverte sur Fedlex).
-- **Le fil de l'analyse** : les quatre conditions restent en haut de l'écran dès 2:28. Résultats inscrits : base légale et intérêt public cochés en vert, proportionnalité barrée (6:55), essence marquée d'un trait ambre (7:44 : le Tribunal fédéral ne constate pas de violation distincte). Sous la proportionnalité, l'aptitude est cochée (4:42) ; la nécessité et la pesée ne portent aucune marque, l'arrêt concluant globalement que des mesures moins incisives n'ont pas été suffisamment examinées.
+- **Le fil de l'analyse** : les quatre conditions restent en haut de l'écran dès 2:28. Résultats inscrits : base légale et intérêt public cochés en vert, proportionnalité barrée (6:54), essence marquée d'un trait ambre (7:44 : le Tribunal fédéral ne constate pas de violation distincte). Sous la proportionnalité, l'aptitude est cochée (4:42) ; la nécessité et la pesée ne portent aucune marque, l'arrêt concluant globalement que des mesures moins incisives n'ont pas été suffisamment examinées.
 
 ## À vérifier avant de publier
 
 L'agent n'entend pas : ce sont les endroits que les mesures et la retranscription ne tranchent pas. Minutage dans la vidéo.
 
-- **0:11, passage 2** : un faux départ (« En juill… ») précédait « En juillet 2023 » ; il est coupé. Vérifier que la phrase démarre proprement.
-- **3:55, passage 20** : la machine entend « ne le nie pas » au lieu de « ne les nie pas ».
+- **0:04, passage 1** : la phrase « Et si l'interdiction est prévue par la loi… » vient de la prise 2, choisie par l'autrice (dans la prise 3, le « s » de « constitutionnelle » était plus sourd) ; les deux modèles y entendent « à la ronde » pour « à la rendre ».
+- **0:10, passage 2** : un faux départ (« En juill… ») précédait « En juillet 2023 » ; il est coupé. Vérifier que la phrase démarre proprement.
+- **3:54, passage 20** : la machine entend « ne le nie pas » au lieu de « ne les nie pas ».
 - **5:14, passage 27** : « le giratoire de la Maladière », mal reconnu par les deux modèles ; texte du sous-titre repris du script.
 - **5:45, passage 29** : la machine entend « la pesée d'intérêt » au lieu de « la pesée des intérêts ».
-- **6:03, passage 30** : la dernière prise disait « 24 octobre 2024 » ; c'est la prise précédente, qui dit « 24 novembre 2024 », qui est montée. Vérifier le raccord.
+- **6:02, passage 30** : la dernière prise disait « 24 octobre 2024 » ; c'est la prise précédente, qui dit « 24 novembre 2024 », qui est montée. Vérifier le raccord.
 - **7:15, passage 35** et **8:36, passage 42** : « Quatrième exigence. » et « Et dans la proportionnalité. » viennent d'une prise, la suite d'une relecture. À 8:37, un son faible (−39 dB) subsiste dans le silence entre les deux.
-- **8:01, passage 39** : « Deuxième piège. » n'est dit qu'une fois, dans la première prise ; la citation qui suit vient de la relecture. Vérifier le raccord.
+- **8:00, passage 39** : « Deuxième piège. » n'est dit qu'une fois, dans la première prise ; la citation qui suit vient de la relecture. Vérifier le raccord.
 - **Le lien des fiches de révision** et le lien du script (branche `main` seulement après fusion).
 - **L'écran de fin** annonce le script, les fiches et la licence CC BY-SA 4.0 : à confirmer si les fiches ne sont pas libres.
-- **Niveau sonore** : −15,6 LUFS, crête −0,6 dB ; voix à vitesse réelle, sans nettoyage ni égalisation (standards, section 10).
+- **Niveau sonore** : −15,5 LUFS, crête −0,7 dB ; voix à vitesse réelle, sans nettoyage ni égalisation (standards, section 10).
