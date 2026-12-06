@@ -14,7 +14,7 @@ Voici la fiche du cours que vous avez demandée : [lien vers le PDF].
 
 Une page, l'essentiel de la vidéo : le cas, la règle, les articles, le piège classique et la réponse à la question de fin.
 
-L'étude du droit, c'est une idée simple : le droit suisse démocratisé. Chaque vidéo part d'un cas concret. Chaque article cité est vérifié dans le texte en vigueur, et le script complet est en accès libre.
+L'étude du droit, c'est une idée simple : le droit suisse démocratisé, une notion à la fois. Chaque vidéo part d'un cas concret. Chaque article cité est vérifié dans le texte en vigueur, et le script complet est en accès libre.
 
 Dans trois jours, je vous envoie le schéma qui sert dans presque toutes les vidéos : les trois étages de l'infraction.
 
