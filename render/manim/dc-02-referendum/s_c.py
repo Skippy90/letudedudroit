@@ -52,7 +52,7 @@ class C1(Ini):
         # 22.1 — révisions constitutionnelles, et d'autres décisions importantes
         self.vider(S(22, 1) - 0.4, rt=0.3)
         tq = puce("Quand le vote est-il obligatoire ?", 34).move_to([0, 2.75, 0])
-        c1 = VGroup(constit(None, 0.8), bandeau("Révisions de la Constitution", 22)).arrange(DOWN, buff=0.2).move_to([-4.7, -0.1, 0])
+        c1 = VGroup(constit(None, 0.8), bandeau("Révisions de la Constitution", 22), T("projet du Parlement ou initiative populaire", 16, CREME, False)).arrange(DOWN, buff=0.14).move_to([-4.5, -0.25, 0])
         self.at(S(22, 1) - 0.02, FadeIn(tq, scale=0.85), rt=0.35)
         self.ap(W(22, 1, "révisions") - 0.4, c1, rt=0.3, son="plop")
         # 23.1 — adhésion à une organisation de sécurité collective ou à une communauté supranationale

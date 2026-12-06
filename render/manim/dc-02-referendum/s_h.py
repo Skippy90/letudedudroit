@@ -107,12 +107,22 @@ class I1(Ini):
         self.at(W(86, 1, "peuple") - 0.3, glisser_bulletins(u2, list(c2), 0.7), rt=0.8)
         # 87.1 — révision constitutionnelle : référendum obligatoire, sans signatures
         self.vider(S(87, 1) - 0.4, rt=0.3)
-        k3 = constit(None, 0.8).move_to([-4.6, 0.2, 0]); u3 = urne(1.4).move_to([0.2, 0.4, 0]); lu = sous(u3, "Référendum obligatoire", 22)
-        f3 = fleche(k3.get_right() + [0.25, 0, 0], u3.get_left() + [-0.35, 0, 0])
-        ls = liste_sig(0.7, 5, 5).move_to([4.8, 0.4, 0]); bx = barre_x(ls, 8); ss = bandeau("Sans récolte de signatures", 22).next_to(ls, DOWN, buff=0.25)
-        self.ap(W(87, 1, "modification") - 0.4, k3, rt=0.3, son="plop")
-        self.at(W(87, 1, "obligatoire") - 0.4, GrowArrow(f3), entre(u3, LEFT), FadeIn(lu), rt=0.35); self.son("hop")
-        self.at(W(87, 1, "sans") - 0.4, entre(ls, LEFT), rt=0.25); self.play(Create(bx), ls.animate.set_opacity(0.5), FadeIn(ss), run_time=0.3); self.son("tic")
+        # Entonnoir (demande de l'autrice, 6 décembre 2026) : deux façons de proposer, un seul vote, automatique.
+        tq = puce("Qui propose ? Qui décide ?", 32).move_to([0, 2.8, 0])
+        pa = ic_parlement(0.95).move_to([-4.9, 1.45, 0]); lpa = T("Le Parlement propose", 20).next_to(pa, DOWN, buff=0.15)
+        ci = groupe(3, 0.95, "content", 1).move_to([-5.5, -1.25, 0]); li = liste_sig(0.4, 5, 5).next_to(ci, RIGHT, buff=0.2)
+        lci = VGroup(T("Des citoyens proposent", 20), T("Initiative populaire · 100 000 signatures", 16, CREME, False)).arrange(DOWN, buff=0.08).next_to(VGroup(ci, li), DOWN, buff=0.15)
+        k3 = constit(None, 0.62).move_to([0.5, 0.1, 0]); lk = bandeau("Modification de la Constitution", 18).next_to(k3, DOWN, buff=0.15)
+        f1 = fleche(pa.get_right() + [0.25, -0.1, 0], k3.get_left() + [-0.25, 0.5, 0]); f2 = fleche(li.get_right() + [0.25, 0.1, 0], k3.get_left() + [-0.25, -0.5, 0])
+        u3 = urne(1.25).move_to([5.2, 0.75, 0]); f3 = fleche(k3.get_right() + [0.25, 0.2, 0], u3.get_left() + [-0.3, 0, 0])
+        lu = VGroup(puce("Référendum obligatoire", 22), T("Vote automatique", 20), T("du peuple et des cantons", 18, CREME, False)).arrange(DOWN, buff=0.1).next_to(u3, DOWN, buff=0.2)
+        ar87 = article("Art. 140 al. 1 de la Constitution", 18).move_to([1.4, -2.55, 0])
+        self.at(S(87, 1) - 0.02, FadeIn(tq, scale=0.85), entre(k3), FadeIn(lk), rt=0.35); self.son("plop")
+        self.at(W(87, 1, "modification") - 0.2, entre(pa, RIGHT), FadeIn(lpa), GrowArrow(f1), rt=0.4); self.son("hop", 0.6)
+        self.at(W(87, 1, "doit") - 0.4, entre(ci, RIGHT), entre(li, RIGHT), FadeIn(lci), GrowArrow(f2), rt=0.4); self.son("hop", 0.6)
+        self.at(W(87, 1, "soumise") - 0.3, GrowArrow(f3), entre(u3, LEFT), rt=0.35); self.son("plop")
+        self.at(W(87, 1, "référendum") - 0.4, FadeIn(lu, shift=0.15 * UP), FadeIn(ar87), rt=0.35); self.son("ding")
+        self.at(W(87, 1, "sans") - 0.3, glisser_bulletins(u3, [u3.get_top() + [-1.3, 1.0, 0], u3.get_top() + [0.9, 1.2, 0]]), k3.animate(rate_func=there_and_back).shift(0.12 * UP), rt=0.9)
         # 88.1 — ces mécanismes se complètent
         self.vider(S(88, 1) - 0.4, rt=0.3)
         ts = [carte_icone(ic, x, 4.3, 2.2, 22) for ic, x in ((vers(groupe(2, 0.7), constit(None, 0.32)), "Initiative populaire"), (vers(constit(None, 0.32), urne(0.6)), "Référendum obligatoire"), (vers(liste_sig(0.36, 5, 5), urne(0.6)), "Référendum facultatif"))]

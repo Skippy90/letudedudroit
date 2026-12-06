@@ -41,7 +41,7 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Fichiers
 
-- Vidéo : `Referendum_v10.mp4` (1920 × 1080) ; version légère 1280 × 720.
+- Vidéo : `Referendum_v11.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Referendum_sous-titres.srt`.
 - Miniature : `miniature-referendum.png` (« Loi adoptée. Le peuple peut dire non. »).
 
