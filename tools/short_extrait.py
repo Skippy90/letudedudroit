@@ -52,10 +52,10 @@ def faire(e, dossier):
                    .replace("MARGE", str(Y_SCENE + hs + 70))
                    + "".join(f"Dialogue: 0,{h(s)},{h(f)},S,,0,0,0,,{tx}\n" for s, f, tx in lignes), encoding="utf-8")
     n = len(segs)
-    v = "".join(f"[{k}:a]afade=t=in:d=0.04,afade=t=out:st={b_ - a_ - 0.06:.3f}:d=0.06[a{k}];" for k, (a_, b_) in enumerate(segs))
+    v = "".join(f"[{k}:v]setpts=PTS-STARTPTS[v{k}];[{k}:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={b_ - a_ - 0.06:.3f}:d=0.06[a{k}];" for k, (a_, b_) in enumerate(segs))
     fige = e.get("fige"); a_f, b_f = segs[-1]
-    if fige: v += f"[{n - 1}:v]trim=end={fige - a_f:.3f},tpad=stop_mode=clone:stop_duration={b_f - fige + 0.5:.3f}[vf];"
-    c = "".join((f"[vf][a{k}]" if fige and k == n - 1 else f"[{k}:v][a{k}]") for k in range(n)) + f"concat=n={n}:v=1:a=1[vv][ax];[ax]volume={e.get('gain', 0)}dB[aa];"
+    if fige: v += f"[{n - 1}:v]setpts=PTS-STARTPTS,trim=end={fige - a_f:.3f},tpad=stop_mode=clone:stop_duration={b_f - fige + 0.5:.3f}[vf];"
+    c = "".join((f"[vf][a{k}]" if fige and k == n - 1 else f"[v{k}][a{k}]") for k in range(n)) + f"concat=n={n}:v=1:a=1[vv][ax];[ax]volume={e.get('gain', 0)}dB[aa];"
     fc = (v + c + f"[vv]crop=iw:ih*{haut}:0:0,scale={L}:{hs},setsar=1[sc];[{n}:v][sc]overlay=0:{Y_SCENE}[x1];color=c=0xFBF3E4:s={L}x10:r={FPS}[bar];"
           f"[x1][bar]overlay=x='-{L}+{L}*t/{D:.3f}':y={Y_SCENE + hs + 14}:shortest=1[x2];[x2]subtitles={ass}:fontsdir={POL}[o]")
     entrees = []

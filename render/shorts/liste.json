@@ -210,5 +210,222 @@
    "trois pièges classiques"
   ],
   "note": "Non livré le 7 décembre 2026 : trop dense hors contexte pour un premier test (vocabulaire d'examen sans le cas)."
+ },
+ {
+  "id": "13-emmen-le-peuple-souverain",
+  "video": "/mnt/user-data/outputs/arret-15-emmen-v7.mp4",
+  "srt": "/mnt/user-data/outputs/arret-15-sous-titres.srt",
+  "segments": [
+   [
+    605.63,
+    635.04
+   ],
+   [
+    648.28,
+    653.01
+   ]
+  ],
+  "accroche": [
+   "Le peuple est souverain.",
+   "Sa décision doit-elle",
+   "être justifiée ?"
+  ],
+  "haut": 0.91
+ },
+ {
+  "id": "14-ainees-le-piege",
+  "video": "/mnt/user-data/outputs/arret-25-ainees-v7.mp4",
+  "srt": "/mnt/user-data/outputs/arret-25-sous-titres.srt",
+  "segments": [
+   [
+    592.58,
+    616.86
+   ]
+  ],
+  "accroche": [
+   "Le Tribunal fédéral a-t-il",
+   "validé la politique",
+   "climatique suisse ?"
+  ]
+ },
+ {
+  "id": "15-initiative-double-majorite",
+  "video": "/mnt/user-data/outputs/Initiative_populaire_v13.mp4",
+  "srt": "/mnt/user-data/outputs/Initiative_populaire_sous-titres.srt",
+  "segments": [
+   [
+    521.11,
+    564.87
+   ]
+  ],
+  "accroche": [
+   "Une initiative peut gagner",
+   "le vote du peuple",
+   "et être rejetée"
+  ]
+ },
+ {
+  "id": "16-cas-pratique-initiative",
+  "video": "/mnt/user-data/outputs/Initiative_populaire_v13.mp4",
+  "srt": "/mnt/user-data/outputs/Initiative_populaire_sous-titres.srt",
+  "segments": [
+   [
+    750.54,
+    779.58
+   ]
+  ],
+  "accroche": [
+   "Cas pratique :",
+   "120 000 signatures",
+   "suffisent-elles ?"
+  ]
+ },
+ {
+  "id": "17-referendum-50000-signatures",
+  "video": "/mnt/user-data/outputs/Referendum_v12.mp4",
+  "srt": "/mnt/user-data/outputs/Referendum_sous-titres.srt",
+  "segments": [
+   [
+    276.76,
+    316.82
+   ]
+  ],
+  "accroche": [
+   "Référendum : 50 000 signatures.",
+   "Initiative : 100 000.",
+   "Pourquoi ?"
+  ]
+ },
+ {
+  "id": "18-cas-pratique-referendum",
+  "video": "/mnt/user-data/outputs/Referendum_v12.mp4",
+  "srt": "/mnt/user-data/outputs/Referendum_sous-titres.srt",
+  "segments": [
+   [
+    751.61,
+    787.72
+   ]
+  ],
+  "accroche": [
+   "Cas pratique :",
+   "ces deux projets",
+   "iront-ils au vote ?"
+  ]
+ },
+ {
+  "id": "19-article-36-tour-de-france",
+  "video": "/tmp/a36v/a36-v2.mp4",
+  "srt": "/tmp/a36v/a36.srt",
+  "segments": [
+   [
+    10.66,
+    21.59
+   ],
+   [
+    45.79,
+    52.79
+   ],
+   [
+    306.8,
+    344.28
+   ]
+  ],
+  "accroche": [
+   "Manifester sur l'autoroute :",
+   "fallait-il tout refuser ?"
+  ]
+ },
+ {
+  "id": "20-cas-pratique-article-36",
+  "video": "/tmp/a36v/a36-v2.mp4",
+  "srt": "/tmp/a36v/a36.srt",
+  "segments": [
+   [
+    538.05,
+    554.71
+   ]
+  ],
+  "accroche": [
+   "Cas pratique :",
+   "manifestations interdites",
+   "pendant six mois"
+  ]
+ },
+ {
+  "id": "21-conseil-federal-perdre-son-siege",
+  "video": "/tmp/shorts/cf-source.mp4",
+  "srt": "/tmp/shorts/cf.srt",
+  "segments": [
+   [
+    579.32,
+    619.96
+   ]
+  ],
+  "accroche": [
+   "Un conseiller fédéral",
+   "peut-il perdre son siège ?"
+  ]
+ },
+ {
+  "id": "22-conseil-federal-qui-est-eligible",
+  "video": "/tmp/shorts/cf-source.mp4",
+  "srt": "/tmp/shorts/cf.srt",
+  "segments": [
+   [
+    150.35,
+    189.83
+   ]
+  ],
+  "accroche": [
+   "Qui peut être élu",
+   "au Conseil fédéral ?"
+  ]
+ },
+ {
+  "id": "23-cas-pratique-conseil-federal",
+  "video": "/tmp/shorts/cf-source.mp4",
+  "srt": "/tmp/shorts/cf.srt",
+  "segments": [
+   [
+    830.52,
+    862.73
+   ]
+  ],
+  "accroche": [
+   "Cas pratique :",
+   "116 voix sur 230.",
+   "Élue ?"
+  ]
+ },
+ {
+  "id": "24-minimum-vital-qui-peut-l-invoquer",
+  "video": "/mnt/user-data/outputs/atf-121-i-367-minimum-vital-v7.mp4",
+  "srt": "/mnt/user-data/outputs/minimum-vital-sous-titres.srt",
+  "segments": [
+   [
+    329.27,
+    351.34
+   ]
+  ],
+  "accroche": [
+   "Droit au minimum vital :",
+   "qui peut l'invoquer ?"
+  ]
+ },
+ {
+  "id": "25-zurich-initiative-invalide",
+  "video": "/mnt/user-data/outputs/zurich-atf-129-i-232-v5.mp4",
+  "srt": "/mnt/user-data/outputs/zurich-sous-titres.srt",
+  "segments": [
+   [
+    0.0,
+    22.94
+   ]
+  ],
+  "accroche": [
+   "Une initiative populaire",
+   "déclarée invalide",
+   "avant le vote"
+  ]
  }
 ]
