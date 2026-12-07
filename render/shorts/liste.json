@@ -82,6 +82,11 @@
    "100 000 signatures",
    "pour faire voter",
    "tout le pays"
+  ],
+  "geant": "100 000",
+  "accroche_reseaux": [
+   "signatures pour faire voter",
+   "tout le pays"
   ]
  },
  {
@@ -230,7 +235,12 @@
    "Sa décision doit-elle",
    "être justifiée ?"
   ],
-  "haut": 0.91
+  "haut": 0.91,
+  "geant": "Souverain,",
+  "accroche_reseaux": [
+   "le peuple doit-il quand même",
+   "justifier sa décision ?"
+  ]
  },
  {
   "id": "14-ainees-le-piege",
@@ -293,6 +303,12 @@
   "accroche": [
    "Référendum : 50 000 signatures.",
    "Initiative : 100 000.",
+   "Pourquoi ?"
+  ],
+  "geant": "50 000",
+  "accroche_reseaux": [
+   "signatures pour un référendum,",
+   "100 000 pour une initiative.",
    "Pourquoi ?"
   ]
  },
