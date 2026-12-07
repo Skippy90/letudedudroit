@@ -5,27 +5,46 @@ import json, re, subprocess, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 L, H, FPS = 1080, 1920, 30
-Y_SCENE, H_SCENE = 640, 510
+Y_SCENE, H_SCENE = 680, 510
+BLANC = (255, 255, 255)
 ROUGE, ROUGE_2, CREME, AMBRE, ENCRE = (218, 41, 28), (160, 24, 16), (251, 243, 228), (255, 201, 74), (59, 9, 6)
 POL = "/usr/share/fonts/opentype/inter/"
 def police(nom, t): return ImageFont.truetype(POL + nom, t)
+
+def symbole(h):
+    """Le symbole de la marque (docs/marque/symbole.svg) en blanc sur fond transparent, hauteur h : un toit et trois étages."""
+    k = 4; e = h * k / 310; im = Image.new("RGBA", (int(308 * e) + 2, int(310 * e) + 2), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    P = lambda x, y: ((x - 102) * e, (y - 94) * e)
+    d.line([P(112, 200), P(256, 104), P(400, 200)], fill=(255, 255, 255, 255), width=int(20 * e), joint="curve")
+    for x, y in ((112, 200), (256, 104), (400, 200)):
+        cx, cy = P(x, y); r = 10 * e; d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, 255))
+    for y, a in ((216, 255), (284, 217), (352, 178)):
+        d.rounded_rectangle([*P(150, y), *P(362, y + 52)], radius=10 * e, fill=(255, 255, 255, a))
+    return im.resize((im.width // k, im.height // k), Image.LANCZOS)
+
+def marque(im, d, yc, hsym=86, taille=48, ecart=22):
+    """Le symbole à côté du nom, centrés ensemble sur la largeur, à la hauteur yc."""
+    f = police("Inter-ExtraBold.otf", taille); nom = "L’étude du droit"; w = d.textlength(nom, font=f); sy = symbole(hsym)
+    x0 = (L - (sy.width + ecart + w)) / 2
+    im.paste(sy, (int(x0), int(yc - sy.height / 2)), sy)
+    d.text((x0 + sy.width + ecart, yc + 4), nom, font=f, fill=BLANC, anchor="lm")
 
 def fond(accroche, sortie, hs=H_SCENE):
     im = Image.new("RGB", (L, H)); d = ImageDraw.Draw(im)
     for y in range(H):
         k = y / H; d.line([(0, y), (L, y)], fill=tuple(int(ROUGE[i] + (ROUGE_2[i] - ROUGE[i]) * k) for i in range(3)))
-    f0 = police("Inter-Bold.otf", 40); d.text((L / 2, 250), "L’étude du droit", font=f0, fill=CREME, anchor="mm")
-    t = 92
+    marque(im, d, 200)
+    t = 92 if len(accroche) <= 2 else 80
     while True:
         f = police("Inter-Black.otf", t)
-        if max(d.textlength(x, font=f) for x in accroche) <= L - 110 or t <= 60: break
+        if max(d.textlength(x, font=f) for x in accroche) <= L - 110 or t <= 48: break
         t -= 4
-    y = Y_SCENE - 60 - len(accroche) * (t + 14)
+    y = Y_SCENE - 70 - len(accroche) * (t + 14)
     for k, x in enumerate(accroche):
         d.text((L / 2, y + k * (t + 14) + t / 2), x, font=f, fill=AMBRE if k == len(accroche) - 1 and len(accroche) > 1 else CREME, anchor="mm")
     d.rounded_rectangle([0, Y_SCENE - 14, L, Y_SCENE + hs + 14], radius=0, fill=(116, 17, 11))
     f1 = police("Inter-SemiBold.otf", 36); tx = "La vidéo complète est sur la chaîne"; w = d.textlength(tx, font=f1)
-    d.rounded_rectangle([(L - w) / 2 - 34, 1452, (L + w) / 2 + 34, 1528], radius=22, fill=CREME); d.text((L / 2, 1490), tx, font=f1, fill=ROUGE, anchor="mm")
+    d.rounded_rectangle([(L - w) / 2 - 34, Y_SCENE + 812, (L + w) / 2 + 34, Y_SCENE + 888], radius=22, fill=CREME); d.text((L / 2, Y_SCENE + 850), tx, font=f1, fill=ROUGE, anchor="mm")
     im.save(sortie)
 
 def lire_srt(f):
@@ -52,8 +71,9 @@ def faire(e, dossier):
                    .replace("MARGE", str(Y_SCENE + hs + 70))
                    + "".join(f"Dialogue: 0,{h(s)},{h(f)},S,,0,0,0,,{tx}\n" for s, f, tx in lignes), encoding="utf-8")
     n = len(segs)
-    v = "".join(f"[{k}:v]setpts=PTS-STARTPTS[v{k}];[{k}:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={b_ - a_ - 0.06:.3f}:d=0.06[a{k}];" for k, (a_, b_) in enumerate(segs))
-    fige = e.get("fige"); a_f, b_f = segs[-1]
+    fige = e.get("fige")
+    v = "".join(("" if fige and k == n - 1 else f"[{k}:v]setpts=PTS-STARTPTS[v{k}];") + f"[{k}:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={b_ - a_ - 0.06:.3f}:d=0.06[a{k}];" for k, (a_, b_) in enumerate(segs))
+    a_f, b_f = segs[-1]
     if fige: v += f"[{n - 1}:v]setpts=PTS-STARTPTS,trim=end={fige - a_f:.3f},tpad=stop_mode=clone:stop_duration={b_f - fige + 0.5:.3f}[vf];"
     c = "".join((f"[vf][a{k}]" if fige and k == n - 1 else f"[v{k}][a{k}]") for k in range(n)) + f"concat=n={n}:v=1:a=1[vv][ax];[ax]volume={e.get('gain', 0)}dB[aa];"
     fc = (v + c + f"[vv]crop=iw:ih*{haut}:0:0,scale={L}:{hs},setsar=1[sc];[{n}:v][sc]overlay=0:{Y_SCENE}[x1];color=c=0xFBF3E4:s={L}x10:r={FPS}[bar];"
