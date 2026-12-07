@@ -29,7 +29,7 @@ def marque(im, d, yc, hsym=86, taille=48, ecart=22):
     im.paste(sy, (int(x0), int(yc - sy.height / 2)), sy)
     d.text((x0 + sy.width + ecart, yc + 4), nom, font=f, fill=BLANC, anchor="lm")
 
-def fond(accroche, sortie, hs=H_SCENE):
+def fond(accroche, sortie, hs=H_SCENE, reseaux=False):
     im = Image.new("RGB", (L, H)); d = ImageDraw.Draw(im)
     for y in range(H):
         k = y / H; d.line([(0, y), (L, y)], fill=tuple(int(ROUGE[i] + (ROUGE_2[i] - ROUGE[i]) * k) for i in range(3)))
@@ -43,8 +43,8 @@ def fond(accroche, sortie, hs=H_SCENE):
     for k, x in enumerate(accroche):
         d.text((L / 2, y + k * (t + 14) + t / 2), x, font=f, fill=AMBRE if k == len(accroche) - 1 and len(accroche) > 1 else CREME, anchor="mm")
     d.rounded_rectangle([0, Y_SCENE - 14, L, Y_SCENE + hs + 14], radius=0, fill=(116, 17, 11))
-    f1 = police("Inter-SemiBold.otf", 36); tx = "La vidéo complète est sur la chaîne"; w = d.textlength(tx, font=f1)
-    d.rounded_rectangle([(L - w) / 2 - 34, Y_SCENE + 812, (L + w) / 2 + 34, Y_SCENE + 888], radius=22, fill=CREME); d.text((L / 2, Y_SCENE + 850), tx, font=f1, fill=ROUGE, anchor="mm")
+    f1 = police("Inter-SemiBold.otf", 36); tx = "Vidéo complète sur YouTube : L’étude du droit" if reseaux else "La vidéo complète est sur la chaîne"; w = d.textlength(tx, font=f1); yp = Y_SCENE + hs + 240 if reseaux else Y_SCENE + 812
+    d.rounded_rectangle([(L - w) / 2 - 34, yp, (L + w) / 2 + 34, yp + 76], radius=22, fill=CREME); d.text((L / 2, yp + 38), tx, font=f1, fill=ROUGE, anchor="mm")
     im.save(sortie)
 
 def lire_srt(f):
@@ -58,8 +58,8 @@ def lire_srt(f):
 
 def h(t): return f"{int(t // 3600)}:{int(t // 60 % 60):02d}:{t % 60:05.2f}"
 
-def faire(e, dossier):
-    tmp = Path("/tmp/shorts"); fd = tmp / f"{e['id']}.png"; haut = e.get("haut", 0.84); hs = int(round(L * 1080 * haut / 1920 / 2)) * 2; fond(e["accroche"], fd, hs)
+def faire(e, dossier, reseaux=False):
+    tmp = Path("/tmp/shorts"); fd = tmp / f"{e['id']}.png"; haut = e.get("haut", 0.84); hs = int(round(L * 1080 * haut / 1920 / 2)) * 2; fond(e["accroche"], fd, hs, reseaux)
     segs = e["segments"]; D = sum(b - a for a, b in segs); srt = lire_srt(e["srt"]); lignes = []; t0 = 0.0
     for a, b in segs:
         for s, f, tx in srt:
@@ -67,8 +67,8 @@ def faire(e, dossier):
         t0 += b - a
     ass = tmp / f"{e['id']}.ass"
     ass.write_text("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
-                   "Style: S,Inter,62,&H00E4F3FB,&H00E4F3FB,&H00060B3B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,70,70,MARGE,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
-                   .replace("MARGE", str(Y_SCENE + hs + 70))
+                   "Style: S,Inter,TAILLE,&H00E4F3FB,&H00E4F3FB,&H00060B3B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,MG,MG,MARGE,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
+                   .replace("MARGE", str(Y_SCENE + hs + 70)).replace("TAILLE", "56" if reseaux else "62").replace("MG", "130" if reseaux else "70")
                    + "".join(f"Dialogue: 0,{h(s)},{h(f)},S,,0,0,0,,{tx}\n" for s, f, tx in lignes), encoding="utf-8")
     n = len(segs)
     fige = e.get("fige")
@@ -86,6 +86,6 @@ def faire(e, dossier):
     print(e["id"], round(D, 1), "s →", sortie)
 
 if __name__ == "__main__":
-    liste = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")); dossier = Path("/tmp/shorts/out"); dossier.mkdir(parents=True, exist_ok=True)
+    liste = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")); reseaux = len(sys.argv) > 3 and sys.argv[3] == "reseaux"; dossier = Path("/tmp/shorts/out-reseaux" if reseaux else "/tmp/shorts/out"); dossier.mkdir(parents=True, exist_ok=True)
     for e in liste:
-        if len(sys.argv) < 3 or e["id"] == sys.argv[2]: faire(e, dossier)
+        if len(sys.argv) < 3 or e["id"] == sys.argv[2]: faire(e, dossier, reseaux)
