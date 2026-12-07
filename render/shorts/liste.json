@@ -1,0 +1,214 @@
+[
+ {
+  "id": "01-emmen-le-peuple-a-vote",
+  "video": "/mnt/user-data/outputs/arret-15-emmen-v7.mp4",
+  "srt": "/mnt/user-data/outputs/arret-15-sous-titres.srt",
+  "haut": 0.91,
+  "segments": [
+   [
+    0.0,
+    28.85
+   ]
+  ],
+  "accroche": [
+   "Le peuple a voté.",
+   "Est-ce conforme",
+   "à la Constitution ?"
+  ]
+ },
+ {
+  "id": "02-appenzell-1990",
+  "video": "/mnt/user-data/outputs/arret-12-appenzell-v10.mp4",
+  "srt": "/mnt/user-data/outputs/arret-12-sous-titres.srt",
+  "haut": 0.91,
+  "segments": [
+   [
+    0.0,
+    6.7
+   ],
+   [
+    16.9,
+    54.75
+   ]
+  ],
+  "accroche": [
+   "1990 : le dernier canton",
+   "à refuser le droit de vote",
+   "aux femmes"
+  ]
+ },
+ {
+  "id": "03-minimum-vital",
+  "video": "/mnt/user-data/outputs/atf-121-i-367-minimum-vital-v7.mp4",
+  "srt": "/mnt/user-data/outputs/minimum-vital-sous-titres.srt",
+  "segments": [
+   [
+    0.0,
+    21.5
+   ]
+  ],
+  "accroche": [
+   "L'État peut-il",
+   "laisser quelqu'un",
+   "sans aucune ressource ?"
+  ]
+ },
+ {
+  "id": "04-ainees-pour-le-climat",
+  "video": "/mnt/user-data/outputs/arret-25-ainees-v7.mp4",
+  "srt": "/mnt/user-data/outputs/arret-25-sous-titres.srt",
+  "segments": [
+   [
+    0.0,
+    26.45
+   ]
+  ],
+  "accroche": [
+   "Climat : deux juges,",
+   "deux réponses"
+  ]
+ },
+ {
+  "id": "05-initiative-populaire",
+  "video": "/mnt/user-data/outputs/Initiative_populaire_v13.mp4",
+  "srt": "/mnt/user-data/outputs/Initiative_populaire_sous-titres.srt",
+  "segments": [
+   [
+    0.0,
+    28.1
+   ]
+  ],
+  "accroche": [
+   "100 000 signatures",
+   "pour faire voter",
+   "tout le pays"
+  ]
+ },
+ {
+  "id": "06-referendum",
+  "video": "/mnt/user-data/outputs/Referendum_v12.mp4",
+  "srt": "/mnt/user-data/outputs/Referendum_sous-titres.srt",
+  "segments": [
+   [
+    0.0,
+    47.1
+   ]
+  ],
+  "accroche": [
+   "Une loi adoptée",
+   "n'est pas encore",
+   "définitive"
+  ]
+ },
+ {
+  "id": "07-morsang-dignite",
+  "video": "/mnt/user-data/outputs/FR-01_Morsang-sur-Orge_v6.mp4",
+  "srt": "/mnt/user-data/outputs/FR-01_Morsang-sur-Orge_sous-titres.srt",
+  "segments": [
+   [
+    0.0,
+    28.55
+   ]
+  ],
+  "accroche": [
+   "France, 1995 :",
+   "protéger quelqu'un",
+   "contre son propre choix ?"
+  ]
+ },
+ {
+  "id": "08-conseil-federal-qui-elit",
+  "video": "/tmp/shorts/cf-source.mp4",
+  "srt": "/tmp/shorts/cf.srt",
+  "segments": [
+   [
+    0.0,
+    27.9
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ]
+ },
+ {
+  "id": "09-formule-magique",
+  "video": "/tmp/shorts/cf-source.mp4",
+  "srt": "/tmp/shorts/cf.srt",
+  "segments": [
+   [
+    504.45,
+    515.45
+   ],
+   [
+    519.7,
+    546.85
+   ]
+  ],
+  "accroche": [
+   "La formule magique :",
+   "une pratique, pas une règle"
+  ]
+ },
+ {
+  "id": "10-president-de-la-confederation",
+  "video": "/tmp/shorts/cf-source.mp4",
+  "srt": "/tmp/shorts/cf.srt",
+  "segments": [
+   [
+    652.6,
+    659.2
+   ],
+   [
+    664.2,
+    678.25
+   ],
+   [
+    691.8,
+    701.15
+   ]
+  ],
+  "accroche": [
+   "Le président de la Confédération",
+   "n'est pas un chef",
+   "de gouvernement"
+  ]
+ },
+ {
+  "id": "11-article-36-quatre-conditions",
+  "video": "/tmp/a36v/a36-v2.mp4",
+  "srt": "/tmp/a36v/a36.srt",
+  "segments": [
+   [
+    0.0,
+    10.6
+   ],
+   [
+    126.9,
+    148.4
+   ]
+  ],
+  "accroche": [
+   "L'État peut-il limiter",
+   "un droit fondamental ?",
+   "Quatre conditions"
+  ],
+  "fige": 147.6
+ },
+ {
+  "id": "12-article-36-trois-pieges",
+  "video": "/tmp/a36v/a36-v2.mp4",
+  "srt": "/tmp/a36v/a36.srt",
+  "segments": [
+   [
+    471.0,
+    503.9
+   ]
+  ],
+  "accroche": [
+   "Droits fondamentaux :",
+   "trois pièges classiques"
+  ],
+  "note": "Non livré le 7 décembre 2026 : trop dense hors contexte pour un premier test (vocabulaire d'examen sans le cas)."
+ }
+]

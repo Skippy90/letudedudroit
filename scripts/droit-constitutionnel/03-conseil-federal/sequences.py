@@ -48,7 +48,7 @@ T = {
 37: "Une fois la date fixée, les parlementaires se réunissent dans la salle du Conseil national, à Berne.",
 38: "Et c'est là que commence véritablement le scrutin.",
 39: "Première particularité : les sept conseillers fédéraux ne sont pas‿élus sur une liste unique.",
-40: "Les sièges sont pourvus un par un. Lors du renouvellement intégral, les membres sortants qui se représentent passent d'abord, par ordre d'ancienneté.",
+40: "Les sièges sont pourvus un par un. Lors d'un renouvellement intégral, les membres sortants qui se représentent passent d'abord, par ordre d'ancienneté.",
 41: "Pour chaque siège, les parlementaires votent à bulletin secret.",
 42: "Les bulletins sont distribués, remplis puis déposés dans des‿urnes. Les voix sont‿ensuite comptées.",
 43: "Pour être élue, une personne doit obtenir la majorité absolue des suffrages valables exprimés.",
@@ -149,5 +149,6 @@ NOTES = [
  "Passages 95 à 97 : art. 177 al. 1 et 178 al. 2 Cst. ; art. 35 al. 2 et 3 LOGA.",
  "Passages 105 à 107 : 230 bulletins valables, majorité absolue 116 (art. 130 al. 2 et 3 LParl) ; la candidate est élue.",
  "Textes ouverts sur Fedlex le 6 décembre 2026 : Constitution (état le 3 mars 2024), loi sur le Parlement (état le 2 mars 2026), loi sur l'organisation du gouvernement et de l'administration (état le 1er mai 2025).",
+ "Passage 40 : texte aligné sur la lecture de l'autrice à l'enregistrement du 6 décembre 2026 (« Lors d'un renouvellement intégral » au lieu de « Lors du renouvellement intégral ») ; sens inchangé.",
 ]
 DIRECTION_GENERALE = "Direction générale : ton clair et calme, phrases détachées, une respiration entre deux passages. Les numéros d'articles et les nombres se disent en toutes lettres (voir tts.txt)."

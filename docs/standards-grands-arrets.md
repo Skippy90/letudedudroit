@@ -274,3 +274,13 @@ Socle à reprendre : `render/manim/dc-01-initiative-populaire/` (`briques.py`, `
 - **Faux départ au début d'une phrase** : `tools/controle_departs.py` l'a trouvé (« En juill… En juillet 2023 ») alors que la retranscription de la phrase entière le lissait ; le faux départ va dans une zone à part de `transcription.json` (numéro 100000 + zone), avec une ligne dans `corrections_a_la_main`, puis `alignement.py` est relancé avant tout rendu.
 - **Un seul rendu à la fois, sans exception** : `tout.sh` rend désormais les sections l'une après l'autre.
 
+
+### Ajouts du 7 décembre 2026 (droit constitutionnel, épisode 03 : le Conseil fédéral ; premiers shorts)
+
+- **Partis politiques** : jamais de logo ni de couleur de parti. Sièges et bonhommes de couleurs neutres, qui ne sont celles d'aucun parti, nom en toutes lettres ; un parti que le script ne nomme pas n'est pas nommé à l'écran (`rang`, `sieges`, `conseil`).
+- **Personnalités politiques nommées par le script** : un bonhomme de la série, sans ressemblance ni photo, une étiquette de nom, aucune mention de parti (`membre`).
+- **Une procédure par étapes garde sa carte en haut de l'écran** (`poser_parcours`, `etapes`) : l'étape en cours est encadrée, les étapes faites sont cochées.
+- **Un exemple chiffré se joue sur des barres avec le seuil tracé** (`barre_voix`, `seuil`) : les totaux sont contrôlés dans l'audit avant le rendu, et les nombres à l'écran sont ceux du script, jamais des nombres ajoutés.
+- **`vider` garde un élément par mot-clé** : `self.vider(t, garder=(titre,))`. Passé en position, l'élément disparaît ; avant tout rendu en haute définition, `grep -n "self.vider(.*, [a-z0-9]*, rt" s_*.py` ne doit rien trouver.
+- **Un dessin ajouté tard se contrôle comme les autres** : relire le journal du rendu (`HORS CADRE`) après chaque retouche, même pour un seul objet.
+- **Shorts tirés des vidéos livrées** (`tools/short_extrait.py`, liste dans `render/shorts/liste.json`) : l'extrait est repris tel quel, image et voix déjà validées ; seule l'accroche est propre au short et elle ne dit rien de plus que le script, avec ses mots. Un short commence sur une phrase entière et finit sur une phrase entière ou sur la question de l'ouverture ; il ne finit jamais sur un écran vide (option `fige`). Le droit étranger est annoncé dans l'accroche (« France, 1995 »). Un montage de plusieurs passages n'est gardé que si chaque raccord tombe entre deux phrases et que le sens reste exact sans les phrases retirées. Niveau sonore mesuré sur chaque fichier. Rien n'est mis en ligne par l'agent.

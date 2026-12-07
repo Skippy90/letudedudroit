@@ -71,7 +71,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
 | 39 | **LE SCRUTIN** — pas à pas.  | Première particularité : les sept conseillers fédéraux ne sont pas élus sur une liste unique. |
-| 40 | **LE SCRUTIN** — pas à pas.  | Les sièges sont pourvus un par un. Lors du renouvellement intégral, les membres sortants qui se représentent passent d'abord, par ordre d'ancienneté. |
+| 40 | **LE SCRUTIN** — pas à pas.  | Les sièges sont pourvus un par un. Lors d'un renouvellement intégral, les membres sortants qui se représentent passent d'abord, par ordre d'ancienneté. |
 | 41 | **LE SCRUTIN** — pas à pas.  | Pour chaque siège, les parlementaires votent à bulletin secret. |
 | 42 | **LE SCRUTIN** — pas à pas.  | Les bulletins sont distribués, remplis puis déposés dans des urnes. Les voix sont ensuite comptées. |
 | 43 | **LE SCRUTIN** — pas à pas.  | Pour être élue, une personne doit obtenir la majorité absolue des suffrages valables exprimés. |
