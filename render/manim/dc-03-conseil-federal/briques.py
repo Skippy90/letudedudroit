@@ -300,8 +300,33 @@ def _chevauchements(self):
             print(f"CHEVAUCHEMENT {type(self).__name__} à {int(tv // 60)}:{tv % 60:04.1f} : « {ta[0].text[:28]} » / « {tb[0].text[:28]} »")
 
 
+def _textes_dans_cadre(self):
+    """Contrôle des textes posés dans un cadre (bulletin, feuille, bulle, case) : un groupe dont le premier élément est un rectangle plein
+    est un cadre ; tout texte du groupe doit y tenir avec une marge de 0,1. Écrit « TEXTE DEBORDE » dans le journal."""
+    import os
+    if os.environ.get("INI_CADRE", "1") == "0" or not hasattr(self, "filc"): return
+    exclus = {id(m) for m in (self.fond, self.filc, self.deco, self.camera.frame)}
+    vus = self.__dict__.setdefault("_td", set())
+    for top in self.mobjects:
+        if id(top) in exclus or not isinstance(top, VMobject): continue
+        for g in top.get_family():
+            if isinstance(g, Text) or len(g.submobjects) < 2: continue
+            c = g.submobjects[0]
+            if not isinstance(c, (Rectangle, RoundedRectangle)) or c.get_fill_opacity() < 0.5 or c.width > 13.5: continue
+            l, r = c.get_left()[0], c.get_right()[0]
+            for s_ in g.submobjects[1:]:
+                for x in _textes(s_):
+                    if not (l < x.get_center()[0] < r and c.get_bottom()[1] < x.get_center()[1] < c.get_top()[1]): continue
+                    if x.get_left()[0] < l + 0.1 or x.get_right()[0] > r - 0.1:
+                        if x.text in vus: continue
+                        vus.add(x.text)
+                        from temps import M
+                        tv = self.renderer.time + M(self.T0)
+                        print(f"TEXTE DEBORDE {type(self).__name__} à {int(tv // 60)}:{tv % 60:04.1f} : « {x.text[:40]} » large de {x.width:.2f} dans un cadre de {c.width:.2f}")
+
+
 def _play2(self, *a, **k):
-    _play0(self, *a, **k); _cadre_controle(self); _chevauchements(self)
+    _play0(self, *a, **k); _cadre_controle(self); _chevauchements(self); _textes_dans_cadre(self)
 Ini.play = _play2
 
 

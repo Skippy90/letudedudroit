@@ -72,6 +72,7 @@ class A(CF):
         self.at(S(4, 1) - 0.02, entre(pe), FadeIn(lpe), FadeIn(sg, shift=0.2 * UP), FadeIn(c6), FadeIn(lsg), rt=0.35); self.son("plop")
         self.at(W(4, 1, "conditions") - 0.5, entre(cs), rt=0.3); self.son("plop")
         self.at(W(4, 1, "constitutionnelles") + 0.2, FadeIn(ck, scale=2.5), FadeIn(lcs), rt=0.3); self.son("ding")
+        self.bring_to_front(pe)   # la personne passe devant le siège : sans cela elle disparaît derrière le dossier
         self.at(W(4, 1, "élu") - 0.5, FadeOut(lpe), pe.animate(path_arc=-0.5).scale(0.5).move_to(sg[6].get_center() + 0.12 * UP), rt=0.8); self.son("hop")
         self.play(sg[6].animate(rate_func=there_and_back).scale(1.12), run_time=0.3); self.son("joie", 0.6)
         # 4.2 — même sans avoir fait campagne pour cette fonction

@@ -47,7 +47,7 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Fichiers
 
-- Vidéo : `Conseil_federal_v1.mp4` (1920 × 1080) ; version légère 1280 × 720.
+- Vidéo : `Conseil_federal_v2.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Conseil_federal_sous-titres.srt`.
 - Miniature : `miniature-conseil-federal.png` (« 7 sièges. Qui les attribue ? »).
 
