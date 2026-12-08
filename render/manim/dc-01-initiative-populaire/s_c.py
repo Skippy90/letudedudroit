@@ -117,7 +117,7 @@ class C2(Ini):
         # 21.3 — après le dépôt, la Chancellerie fédérale fait le décompte final
         ch = batiment("Chancellerie fédérale", 1.2, 22).move_to([5.0, 0.9, 0])
         self.ap(S(21, 3) - 0.05, ch, d=LEFT, rt=0.35)
-        self.at(W(21, 3, "Chancellerie") - 0.2, VGroup(l2, ta).animate(path_arc=-0.5).scale(0.6).move_to(ch.b.get_left() + [-0.85, 0.0, 0]), rt=0.6); self.son("hop")
+        self.at(W(21, 3, "Chancellerie") - 0.2, VGroup(l2, ta).animate(path_arc=-0.5).scale(0.6).move_to([5.0, -1.7, 0]), rt=0.6); self.son("hop")
         dc = puce("Le décompte final", 28).next_to(ch, UP, buff=0.3)
         self.at(W(21, 3, "décompte") - 0.3, FadeIn(dc, scale=0.85), rt=0.3)
         # 22.1 — 100 000 signatures valables dans le délai : l'initiative a abouti

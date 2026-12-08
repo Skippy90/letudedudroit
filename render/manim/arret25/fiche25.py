@@ -49,7 +49,7 @@ corps = f"""<div class="bandeau">{symbole}<div><p>L’étude du droit · Les arr
 <h2>À vous</h2><div class="question"><p>{e(L(49, [2, 3]))}</p><p><b>Réponse :</b> {e(reponse)}</p></div>
 <h2>Arrêts et articles cités</h2>
 <ul>{"".join(f'<li>{e(t)}<br><span class="lien">{e(u)}</span></li>' for t, u in SOURCES)}</ul>
-<p class="pied">Lois vérifiées sur Fedlex, arrêt du Tribunal fédéral sur son site, arrêt de Strasbourg d’après les documents du greffe de la Cour. L’arrêt du Tribunal fédéral est en allemand : les passages sont rapportés en substance. Introduction pédagogique, qui ne remplace pas un conseil juridique. Contenu sous licence CC BY-SA 4.0 · L’étude du droit · Le droit suisse, une notion à la fois.</p>
+<p class="pied">Lois vérifiées sur Fedlex, arrêt du Tribunal fédéral sur son site, arrêt de Strasbourg d’après les documents du greffe de la Cour. L’arrêt du Tribunal fédéral est en allemand : les passages sont rapportés en substance. Introduction pédagogique, qui ne remplace pas un conseil juridique. Contenu sous licence CC BY-SA 4.0 · L’étude du droit · Le droit suisse démocratisé, notion par notion.</p>
 </div>"""
 cible = Path(sys.argv[1]) if len(sys.argv) > 1 else RACINE / "out" / "arrets--25-atf-146-i-145--fiche.pdf"
 with tempfile.TemporaryDirectory() as tmp:
