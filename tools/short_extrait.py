@@ -29,13 +29,13 @@ def marque(im, d, yc, hsym=86, taille=48, ecart=22):
     im.paste(sy, (int(x0), int(yc - sy.height / 2)), sy)
     d.text((x0 + sy.width + ecart, yc + 4), nom, font=f, fill=BLANC, anchor="lm")
 
-def fond(accroche, sortie, hs=H_SCENE, reseaux=False, geant=None, ys=Y_SCENE):
+def fond(accroche, sortie, hs=H_SCENE, reseaux=False, geant=None, ys=Y_SCENE, ym=None):
     """Fond 1080 × 1920. Version YouTube : accroche et bandeau « sur la chaîne ». Version réseaux (TikTok, Instagram) :
     pas de bandeau ; si « geant » est donné, un mot ou un nombre très grand ouvre l'accroche, pour que chaque couverture se distingue."""
     im = Image.new("RGB", (L, H)); d = ImageDraw.Draw(im)
     for y in range(H):
         k = y / H; d.line([(0, y), (L, y)], fill=tuple(int(ROUGE[i] + (ROUGE_2[i] - ROUGE[i]) * k) for i in range(3)))
-    marque(im, d, 190 if reseaux else 200)
+    marque(im, d, ym or (190 if reseaux else 200))
     bas = ys - 70
     if reseaux and geant:
         n = len(accroche); t = 64 if n <= 2 else 56
@@ -46,7 +46,7 @@ def fond(accroche, sortie, hs=H_SCENE, reseaux=False, geant=None, ys=Y_SCENE):
         d.text((L / 2, y0 + g / 2), geant, font=fg, fill=AMBRE, anchor="mm")
         for k, x in enumerate(accroche):
             d.text((L / 2, y0 + g + 18 + k * (t + 12) + t / 2), x, font=f, fill=CREME, anchor="mm")
-    else:
+    elif accroche:
         t = 92 if len(accroche) <= 2 else 80
         while True:
             f = police("Inter-Black.otf", t)
@@ -73,7 +73,9 @@ def lire_srt(f):
 def h(t): return f"{int(t // 3600)}:{int(t // 60 % 60):02d}:{t % 60:05.2f}"
 
 def faire(e, dossier, reseaux=False):
-    tmp = Path("/tmp/shorts"); fd = tmp / f"{e['id']}.png"; haut = e.get("haut", 0.84); hs = int(round(L * 1080 * haut / 1920 / 2)) * 2; ys = Y_SCENE + 60 if reseaux else Y_SCENE; fond(e.get("accroche_reseaux", e["accroche"]) if reseaux else e["accroche"], fd, hs, reseaux, e.get("geant"), ys)
+    tmp = Path("/tmp/shorts"); fd = tmp / f"{e['id']}.png"; haut = e.get("haut", 0.84); hs = int(round(L * 1080 * haut / 1920 / 2)) * 2; ys = Y_SCENE + 60 if reseaux else Y_SCENE; nat = e.get("natif")
+    if nat: hs, ys = e.get("hauteur_natif", 1000), 250; fond([], fd, hs, True, None, ys, 160)
+    else: fond(e.get("accroche_reseaux", e["accroche"]) if reseaux else e["accroche"], fd, hs, reseaux, e.get("geant"), ys)
     segs = e["segments"]; D = sum(b - a for a, b in segs); srt = lire_srt(e["srt"]); lignes = []; t0 = 0.0
     for a, b in segs:
         for s, f, tx in srt:
@@ -90,12 +92,13 @@ def faire(e, dossier, reseaux=False):
     a_f, b_f = segs[-1]
     if fige: v += f"[{n - 1}:v]setpts=PTS-STARTPTS,trim=end={fige - a_f:.3f},tpad=stop_mode=clone:stop_duration={b_f - fige + 0.5:.3f}[vf];"
     c = "".join((f"[vf][a{k}]" if fige and k == n - 1 else f"[v{k}][a{k}]") for k in range(n)) + f"concat=n={n}:v=1:a=1[vv][ax];[ax]volume={e.get('gain', 0)}dB[aa];"
-    fc = (v + c + f"[vv]crop=iw:ih*{haut}:0:0,scale={L}:{hs},setsar=1[sc];[{n}:v][sc]overlay=0:{ys}[x1];color=c=0xFBF3E4:s={L}x10:r={FPS}[bar];"
+    scene = f"[vv]nullsink;[{n + 1}:v]scale={L}:{hs},setsar=1[sc];" if nat else f"[vv]crop=iw:ih*{haut}:0:0,scale={L}:{hs},setsar=1[sc];"
+    fc = (v + c + scene + f"[{n}:v][sc]overlay=0:{ys}[x1];color=c=0xFBF3E4:s={L}x10:r={FPS}[bar];"
           f"[x1][bar]overlay=x='-{L}+{L}*t/{D:.3f}':y={ys + hs + 14}:shortest=1[x2];[x2]subtitles={ass}:fontsdir={POL}[o]")
     entrees = []
     for a_, b_ in segs: entrees += ["-ss", f"{a_:.3f}", "-t", f"{b_ - a_:.3f}", "-i", e["video"]]
     sortie = dossier / f"{e['id']}.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", *entrees, "-loop", "1", "-framerate", str(FPS), "-i", str(fd), "-filter_complex", fc, "-map", "[o]", "-map", "[aa]", "-t", f"{D:.3f}",
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *entrees, "-loop", "1", "-framerate", str(FPS), "-i", str(fd), *(["-i", nat] if nat else []), "-filter_complex", fc, "-map", "[o]", "-map", "[aa]", "-t", f"{D:.3f}",
                     "-r", str(FPS), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(sortie)], check=True)
     print(e["id"], round(D, 1), "s →", sortie)
 
