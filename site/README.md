@@ -21,6 +21,19 @@ Aucun texte juridique n'est écrit pour le site : les pages et les fiches repren
 
 Dans `site/site.json`, mettre `"en_ligne": true` et son identifiant YouTube (la partie après `watch?v=`), puis `make site` et mettre en ligne `site/public/`.
 
+## Mettre le site à jour depuis un environnement incomplet (8 décembre 2026)
+
+Le site en ligne est la branche `gh-pages`. Trois choses ne sont pas dans le dépôt et manquent donc dans un environnement neuf : `site/identite.json` (mentions légales), les schémas rendus (`render/manim/media`, `out/schemas` : image des pages et dernière page des fiches) et les dates de mise en ligne. Reconstruire tout le site sans elles abîme les pages existantes.
+
+Dans ce cas, ne publier que ce qui change :
+
+1. relever les identifiants des nouvelles vidéos sur la page publique de la chaîne et les inscrire dans `site/site.json` (avec `date` si le jour de mise en ligne est certain) ;
+2. `python tools/construire_site.py /tmp/site-essai`, puis comparer à `gh-pages` (`diff -rq`) ;
+3. copier dans `gh-pages` la page d'accueil et les seuls dossiers des nouvelles vidéos ; laisser les autres pages, les fiches existantes, `mentions/` et `confidentialite/` comme elles sont ;
+4. vérifier le site en ligne (accueil, une nouvelle page, sa fiche, une ancienne page).
+
+Les vidéos généralistes (droit constitutionnel) ont leur propre gabarit de fiche : plan, points à retenir, cas pratique corrigé, sources (`tools/fiche.py`).
+
 ## À décider avant la mise en ligne
 
 1. **Le nom de domaine** (par exemple `letudedudroit.ch`), à réserver chez un registraire suisse.
