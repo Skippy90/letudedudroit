@@ -40,6 +40,14 @@ def numero_atf(slug: str) -> str:
 e = html.escape
 
 
+def typo(texte: str) -> str:
+    """Titre échappé, avec une espace insécable devant « : », « ? », « ! » et dans les guillemets : la ponctuation ne passe jamais seule à la ligne."""
+    t = e(texte)
+    for avant, apres in ((" :", "&nbsp;:"), (" ?", "&nbsp;?"), (" !", "&nbsp;!"), ("« ", "«&nbsp;"), (" »", "&nbsp;»")):
+        t = t.replace(avant, apres)
+    return t
+
+
 # ----- lecture du dépôt -----
 
 def lire_script(slug: str) -> dict:
@@ -47,6 +55,7 @@ def lire_script(slug: str) -> dict:
     texte = (RACINE / "scripts" / slug / "script.md").read_text(encoding="utf-8")
     # « # Vidéo 3 — … », « # ATF 123 I 296 — … », « # FR-01 — … » : seul le titre est gardé
     titre = re.sub(r"^#\s*(?:(?:Vidéo\s+\d+|ATF\s+\d+\s+[IVXa]+\s+\d+|FR-\d+)\s*[—-]\s*)?", "", texte.splitlines()[0]).strip()
+    titre = re.sub(r"\s*\|\s*Droit suisse\s*$", "", titre)   # vidéos généralistes : le titre YouTube porte ce suffixe, pas la page
     # Scripts des grands arrêts : numéro, direction de voix, texte. La page reprend le texte, jamais la direction.
     col_texte = 3 if re.search(r"^\|\s*N°\s*\|\s*Direction de voix", texte, re.M) else 2
     sections, courante = [], None
@@ -58,8 +67,14 @@ def lire_script(slug: str) -> dict:
         if courante and len(cases) >= col_texte and cases[0].isdigit():
             courante[1].append((int(cases[0]), cases[col_texte - 1].replace("‿", " ")))
     reponse = re.search(r"\*\*Réponse attendue à la question finale\*\*[^:]*:\s*(.+)", texte)
-    return {"titre": titre, "sections": [s for s in sections if s[1]],
-            "reponse": reponse[1].strip() if reponse else ""}
+    rep = reponse[1].strip() if reponse else ""
+    if not rep:   # vidéos généralistes : la correction du cas pratique, telle qu'elle figure dans le script audité
+        corr = re.search(r"^## Correction du cas pratique[^\n]*\n+(.+?)(?=\n## |\Z)", texte, re.S | re.M)
+        if corr:
+            rep = " ".join(l.strip() for l in corr[1].splitlines() if l.strip()).replace("**", "")
+    # Vidéos généralistes : « 01 — Introduction : … » ; le numéro de partie ne s'affiche pas sur la page.
+    sections = [(re.sub(r"^\d+\s*[—-]\s*", "", nom), lignes) for nom, lignes in sections]
+    return {"titre": titre, "sections": [s for s in sections if s[1]], "reponse": rep}
 
 
 def lire_sources(slug: str) -> list[tuple[str, str]]:
@@ -69,7 +84,10 @@ def lire_sources(slug: str) -> list[tuple[str, str]]:
         return []
     texte = pub.read_text(encoding="utf-8")
     bloc = re.search(r"```text\n(.*?)```", texte, re.S)     # kits récents : la description est dans un bloc ; plus anciens : dans le corps
-    return re.findall(r"• (.+)\n  (\S+)", bloc[1] if bloc else texte)
+    trouve = re.findall(r"• (.+)\n  (\S+)", bloc[1] if bloc else texte)
+    if not trouve:   # kits des vidéos généralistes : « - Constitution fédérale (RS 101), art. 136 : https://… »
+        trouve = [(t.replace(", art. ", " : art. ", 1), u) for t, u in re.findall(r"^- (.+?) : (https?://\S+)\s*$", texte, re.M)]
+    return trouve
 
 
 def lire_curriculum() -> list[dict]:
@@ -183,7 +201,7 @@ def carte(slug: str, info: dict, prof: int, numero: str) -> str:
     etat = "" if info.get("en_ligne") else '<span class="etat">Bientôt</span>'
     lien = f'{r}{slug}/index.html' if info.get("en_ligne") else None
     image = f'<img src="{r}{slug}/miniature.png" alt="" width="1280" height="720" loading="lazy">'
-    corps = f'{image}<span class="num">{e(numero_atf(slug) or "Vidéo " + numero)}</span><h3>{e(s["titre"])}</h3>{etat}'
+    corps = f'{image}<span class="num">{e(numero_atf(slug) or "Vidéo " + numero)}</span><h3>{typo(s["titre"])}</h3>{etat}'
     return f'<a class="carte" href="{lien}">{corps}</a>' if lien else f'<div class="carte inactive">{corps}</div>'
 
 
@@ -228,17 +246,17 @@ def page_video(slug: str, info: dict, reglages: dict) -> str:
     # « branche » : tant que le script n'est pas fusionné dans main, le lien pointe sur sa branche.
     depot = f'{reglages["github"]}/tree/{info.get("branche", "main")}/scripts/{slug}'
     corps = f"""<section class="video"><div class="cadre">
-<p class="sur">{e(matiere)} · {e(atf or "Vidéo " + numero)}</p><h1>{e(titre_page)}</h1>
+<p class="sur">{e(matiere)} · {e(atf or "Vidéo " + numero)}</p><h1>{typo(titre_page)}</h1>
 {lecteur(info.get("youtube", ""), "scene.jpg" if (RACINE / "render/manim/media" / slug / "schemas.mp4").exists() else "miniature.png", s["titre"], reglages.get("youtube", ""))}
 </div></section>
 <section class="contenu"><div class="cadre colonnes">
 <article>
-<h2>{e(cas[0])}</h2>{"".join(f"<p>{e(t)}</p>" for _, t in cas[1])}
+<h2>{typo(cas[0])}</h2>{"".join(f"<p>{e(t)}</p>" for _, t in cas[1])}
 <details><summary>Lire le script complet</summary>{script}</details>
 {f'<details class="reponse"><summary>Voir la réponse à la question finale</summary><p>{e(s["reponse"])}</p></details>' if s["reponse"] else ''}
 </article>
 <aside>
-<div class="fiche"><p class="sur">Fiche de cours</p><p>Le cas, la règle, le piège et les sources sur une page.</p>
+<div class="fiche"><p class="sur">Fiche de cours</p><p>{"Le plan, les points à retenir, le cas pratique corrigé et les sources." if any("choses à retenir" in n.lower() for n, _ in s["sections"]) else "Le cas, la règle, le piège et les sources sur une page."}</p>
 <a class="bouton" href="fiche.pdf">Télécharger la fiche (PDF)</a></div>
 <h2>Articles et arrêts cités</h2><ul class="sources">{liste}</ul>
 <p class="petit">{"Arrêt vérifié sur le site du Conseil d’État ; textes à relire sur Légifrance." if slug.startswith("arrets-francais") else "Lois vérifiées sur Fedlex, arrêts sur le site du Tribunal fédéral."} <a href="{e(depot)}" rel="noopener">Script, audit des sources et code</a>.</p>
@@ -259,7 +277,8 @@ def donnees_video(slug: str, info: dict, reglages: dict, titre: str, description
         return ""
     prog_f = RACINE / "docs/strategie/programmation.json"
     prog = json.loads(prog_f.read_text(encoding="utf-8")) if prog_f.exists() else {}
-    date = prog.get("videos", {}).get(slug) or prog.get("publiees", {}).get(slug, "")
+    # « date » dans site.json : jour de mise en ligne sur YouTube, quand il est connu avec certitude.
+    date = info.get("date") or prog.get("videos", {}).get(slug) or prog.get("publiees", {}).get(slug, "")
     domaine = reglages.get("domaine", "letudedudroit.ch")
     objet = {"@context": "https://schema.org", "@type": "VideoObject", "name": titre, "description": description,
              "thumbnailUrl": f"https://{domaine}/{slug}/miniature.png", "inLanguage": "fr-CH",
