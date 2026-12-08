@@ -88,7 +88,7 @@ class C(CF):
         self.vider(S(26, 2) - 0.4, rt=0.3)
         t1 = puce("1er tour", 26).move_to([-5.2, 1.6, 0]); t2 = puce("2e tour", 26).move_to([-5.2, 0.5, 0])
         bl = VGroup(RoundedRectangle(corner_radius=0.08, width=4.4, height=2.8, fill_color=CREME, fill_opacity=1, stroke_color=ENCRE, stroke_width=3), T("Bulletin de vote", 18, ENCRE, False).shift(1.0 * UP),
-                    Line([-1.5, -0.2, 0], [1.5, -0.2, 0], color=ENCRE, stroke_width=3), T("le nom de toute personne éligible", 20, ROUGE).shift(0.65 * DOWN)).move_to([0.6, 0.6, 0])
+                    Line([-1.5, -0.2, 0], [1.5, -0.2, 0], color=ENCRE, stroke_width=3), VGroup(T("le nom de toute", 22, ROUGE), T("personne éligible", 22, ROUGE)).arrange(DOWN, buff=0.1).shift(0.72 * DOWN)).move_to([0.6, 0.6, 0])
         pl = au_pied(groupe(5, 1.0, "content", 0), 0.6, -2.7)
         self.at(S(26, 2) - 0.02, FadeIn(t1, shift=0.3 * RIGHT), rt=0.3); self.son("plop")
         self.at(W(26, 2, "premiers") - 0.2, FadeIn(t2, shift=0.3 * RIGHT), rt=0.3); self.son("plop")

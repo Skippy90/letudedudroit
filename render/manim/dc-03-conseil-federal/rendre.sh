@@ -7,5 +7,5 @@ Q=$1; shift
 for x in "$@"; do
   set -- $x
   nice -n 19 $PY -m manim render $Q --fps 30 --disable_caching --progress_bar none --media_dir /tmp/cfv -o $3 $1.py $2 > /tmp/cfv-$3.log 2>&1
-  echo "$3 $(ls /tmp/cfv/videos/$1/*/$3.mp4 2>&1 | tail -1) $(grep -c 'DEPASSEMENT\|INTROUVABLE' /tmp/cfv-$3.log) $(grep -h 'Error\|DEPASSEMENT\|INTROUVABLE' /tmp/cfv-$3.log | head -3 | cut -c1-200)"
+  echo "$3 $(ls /tmp/cfv/videos/$1/*/$3.mp4 2>&1 | tail -1) $(grep -c 'DEPASSEMENT\|INTROUVABLE\|TEXTE DEBORDE' /tmp/cfv-$3.log) $(grep -h 'Error\|DEPASSEMENT\|INTROUVABLE\|TEXTE DEBORDE' /tmp/cfv-$3.log | head -3 | cut -c1-200)"
 done
