@@ -451,7 +451,7 @@
   "segments": [
    [
     0.0,
-    27.9
+    36.75
    ]
   ],
   "accroche": [
@@ -460,6 +460,10 @@
   ],
   "natif": "/tmp/natif/videos/qui_elit/1000p30/qui_elit.mp4",
   "hauteur_natif": 1000,
-  "note": "Scène redessinée pour le format vertical (render/shorts/natif/qui_elit.py) ; voix de la vidéo validée."
+  "note": "Scène redessinée pour le format vertical (render/shorts/natif/qui_elit.py) ; voix de la vidéo validée.",
+  "avant": 0.6,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
  }
 ]

@@ -76,7 +76,8 @@ def faire(e, dossier, reseaux=False):
     tmp = Path("/tmp/shorts"); fd = tmp / f"{e['id']}.png"; haut = e.get("haut", 0.84); hs = int(round(L * 1080 * haut / 1920 / 2)) * 2; ys = Y_SCENE + 60 if reseaux else Y_SCENE; nat = e.get("natif")
     if nat: hs, ys = e.get("hauteur_natif", 1000), 250; fond([], fd, hs, True, None, ys, 160)
     else: fond(e.get("accroche_reseaux", e["accroche"]) if reseaux else e["accroche"], fd, hs, reseaux, e.get("geant"), ys)
-    segs = e["segments"]; D = sum(b - a for a, b in segs); srt = lire_srt(e["srt"]); lignes = []; t0 = 0.0
+    segs = e["segments"]; D = sum(b - a for a, b in segs); srt = lire_srt(e["srt"]); lignes = []
+    av, ap = (e.get("avant", 0.0), e.get("apres", 0.0)) if nat else (0.0, 0.0); Dt = av + D + ap; t0 = av
     for a, b in segs:
         for s, f, tx in srt:
             if s >= a - 0.05 and s < b - 0.2: lignes.append((t0 + max(0, s - a), t0 + min(b, f) - a, tx))
@@ -91,16 +92,22 @@ def faire(e, dossier, reseaux=False):
     v = "".join(("" if fige and k == n - 1 else f"[{k}:v]setpts=PTS-STARTPTS[v{k}];") + f"[{k}:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={b_ - a_ - 0.06:.3f}:d=0.06[a{k}];" for k, (a_, b_) in enumerate(segs))
     a_f, b_f = segs[-1]
     if fige: v += f"[{n - 1}:v]setpts=PTS-STARTPTS,trim=end={fige - a_f:.3f},tpad=stop_mode=clone:stop_duration={b_f - fige + 0.5:.3f}[vf];"
-    c = "".join((f"[vf][a{k}]" if fige and k == n - 1 else f"[v{k}][a{k}]") for k in range(n)) + f"concat=n={n}:v=1:a=1[vv][ax];[ax]volume={e.get('gain', 0)}dB[aa];"
+    c = "".join((f"[vf][a{k}]" if fige and k == n - 1 else f"[v{k}][a{k}]") for k in range(n)) + f"concat=n={n}:v=1:a=1[vv][ax];[ax]volume={e.get('gain', 0)}dB[ay];"
+    sons = [x for x in (e.get("son_debut"), e.get("son_fin")) if x] if nat else []
+    c += f"[ay]adelay={int(av * 1000)}:all=1,apad=pad_dur={ap + 0.5:.2f}[az];" if (av or ap) else "[ay]anull[az];"
+    if sons:
+        k0 = n + 2; c += "".join(f"[{k0 + i}:a]adelay={int((0.08 if x == e.get('son_debut') else av + D + 0.05) * 1000)}:all=1[sx{i}];" for i, x in enumerate(sons))
+        c += "[az]" + "".join(f"[sx{i}]" for i in range(len(sons))) + f"amix=inputs={len(sons) + 1}:normalize=0:duration=longest[aa];"
+    else: c += "[az]anull[aa];"
     scene = f"[vv]nullsink;[{n + 1}:v]scale={L}:{hs},setsar=1[sc];" if nat else f"[vv]crop=iw:ih*{haut}:0:0,scale={L}:{hs},setsar=1[sc];"
     fc = (v + c + scene + f"[{n}:v][sc]overlay=0:{ys}[x1];color=c=0xFBF3E4:s={L}x10:r={FPS}[bar];"
-          f"[x1][bar]overlay=x='-{L}+{L}*t/{D:.3f}':y={ys + hs + 14}:shortest=1[x2];[x2]subtitles={ass}:fontsdir={POL}[o]")
+          f"[x1][bar]overlay=x='-{L}+{L}*t/{Dt:.3f}':y={ys + hs + 14}:shortest=1[x2];[x2]subtitles={ass}:fontsdir={POL}[o]")
     entrees = []
     for a_, b_ in segs: entrees += ["-ss", f"{a_:.3f}", "-t", f"{b_ - a_:.3f}", "-i", e["video"]]
     sortie = dossier / f"{e['id']}.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", *entrees, "-loop", "1", "-framerate", str(FPS), "-i", str(fd), *(["-i", nat] if nat else []), "-filter_complex", fc, "-map", "[o]", "-map", "[aa]", "-t", f"{D:.3f}",
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *entrees, "-loop", "1", "-framerate", str(FPS), "-i", str(fd), *(["-i", nat] if nat else []), *sum((["-i", x] for x in sons), []), "-filter_complex", fc, "-map", "[o]", "-map", "[aa]", "-t", f"{Dt:.3f}",
                     "-r", str(FPS), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(sortie)], check=True)
-    print(e["id"], round(D, 1), "s →", sortie)
+    print(e["id"], round(Dt, 1), "s →", sortie)
 
 if __name__ == "__main__":
     liste = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")); reseaux = len(sys.argv) > 3 and sys.argv[3] == "reseaux"; dossier = Path("/tmp/shorts/out-reseaux" if reseaux else "/tmp/shorts/out"); dossier.mkdir(parents=True, exist_ok=True)
