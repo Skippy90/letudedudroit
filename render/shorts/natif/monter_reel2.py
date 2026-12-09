@@ -3,10 +3,11 @@ Accroche « Le matin du 9 décembre 2026… », puis ses deux premières phrases
 n'a élu aucune d'entre elles. », faux départ retiré), puis la voix de la vidéo validée à partir de « Ce sont 246 parlementaires… », puis
 « Le nouvel élu s'appelle Marco Chiesa. » et l'appel. Une seule bascule entre le nouvel enregistrement et la voix de la vidéo, à une fin de phrase.
 Traitement des nouvelles prises : coupe-bas, mise à niveau sur la vidéo, porte légère, limiteur de sécurité ; avec « net », une réduction légère du bruit de fond.
-Usage : python3 monter2.py brut|net"""
+Avec « propre », les pauses de l'enregistrement 40 où une voix de fond s'entend sont remplacées par le bruit de la pièce (nettoyer_pauses.py) ; les mots ne sont pas touchés.
+Usage : python3 monter2.py brut|net|propre"""
 import json, re, subprocess, sys
 V = sys.argv[1]; O = "/tmp/reel/out2"
-R40, R41, R38, VIDEO, SRT = "/tmp/reel2/brut.wav", "/tmp/reel3/brut.wav", "/tmp/reel/brut.wav", "/tmp/shorts/cf-source-v2.mp4", "/tmp/shorts/cf.srt"
+R40, R41, R38, VIDEO, SRT = ("/tmp/reel2/propre.wav" if V == "propre" else "/tmp/reel2/brut.wav"), "/tmp/reel3/brut.wav", "/tmp/reel/brut.wav", "/tmp/shorts/cf-source-v2.mp4", "/tmp/shorts/cf.srt"
 CIBLE, LUFS_VIDEO, COUPE, FIN = -18.7, -15.5, 8.30, 36.75
 NET = "afftdn=nr=10:nf=-42:tn=0," if V == "net" else ""
 

@@ -641,5 +641,27 @@
   "apres": 2.3,
   "son_debut": "/home/claude/natif/sons/pop.wav",
   "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N09-reel-qui-elit-pauses-nettoyees",
+  "video": "/tmp/reel/out2/voix-propre.wav",
+  "srt": "/tmp/reel/out2/sous-titres-propre.srt",
+  "segments": [
+   [
+    0.0,
+    47.44
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu2/1000p30/actu2.mp4",
+  "hauteur_natif": 1000,
+  "note": "Comme N08, mais les pauses de l'enregistrement 40 où une voix de fond s'entendait sont remplacées par le bruit de la pièce (render/shorts/natif/nettoyer_pauses.py, monter_reel2.py propre). Les mots ne sont pas touchés ; durées et repères identiques, même scène.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
  }
 ]
