@@ -1,0 +1,28 @@
+# Reel d'actualité : qui élit le Conseil fédéral ?
+
+Feuille d'enregistrement pour le reel du 9 décembre 2026. Trois passages courts, proposés par l'agent. Ils entourent l'extrait de la vidéo validée sur le Conseil fédéral (passages 1 à 4), qui n'est pas réenregistré.
+
+**En attente de validation.** Sources et tableau d'audit : `audit.md`. `tts.txt` reprend exactement ce texte, une phrase par ligne.
+
+Plan du reel, 50 secondes environ :
+
+1. **Accroche** (5 secondes) : une image, puis le manque. Elle ne dit ni qui a choisi, ni comment.
+2. **L'extrait** (37 secondes) : la voix de la vidéo validée. « Et le plus surprenant ? » relance l'attention au milieu.
+3. **Chute** (3 secondes) : la règle vaudra encore la prochaine fois.
+4. **Appel** (2 secondes) : une question simple, pour faire commenter.
+
+<!-- SEQUENCES -->
+
+## A — L'accroche : avant l'extrait
+
+| N° | Direction de voix | Texte à enregistrer |
+| --- | --- | --- |
+| 1 | **ACCROCHE** — bas, presque une confidence ; la seconde phrase tombe net. Laisser un vrai silence après « preneur ». « Lui » se détache. | Ce matin, un fauteuil très convoité a trouvé preneur. Le peuple, lui, n'a pas voté. |
+
+## B — La chute et l'appel : après l'extrait
+
+| N° | Direction de voix | Texte à enregistrer |
+| --- | --- | --- |
+| 2 | **CHUTE** — posé, regard droit ; on ne sourit pas encore. Juste après « même sans avoir fait campagne pour cette fonction ». | Le prochain siège vacant se jouera exactement de la même façon. |
+| 3 | **APPEL** — complice, souriant. Dernière phrase du reel. | Vous le saviez ? Dites-le en commentaire. |
+<!-- FIN SEQUENCES -->
