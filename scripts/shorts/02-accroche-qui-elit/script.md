@@ -17,7 +17,7 @@ Plan du reel, 50 secondes environ :
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 1 | **ACCROCHE** — bas, presque une confidence ; la seconde phrase tombe net. Laisser un vrai silence après « preneur ». « Lui » se détache. | Ce matin, en Suisse, un fauteuil très convoité a trouvé preneur. Le peuple, lui, n'a pas voté. |
+| 1 | **ACCROCHE** — bas, presque une confidence ; la seconde phrase tombe net. Laisser un vrai silence après « preneur ». « Lui » se détache. | Le matin du 9 décembre 2026, un fauteuil très convoité a trouvé preneur. Le peuple, lui, n'a pas voté. |
 
 ## B — La chute et l'appel : après l'extrait
 
