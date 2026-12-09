@@ -663,5 +663,27 @@
   "apres": 2.3,
   "son_debut": "/home/claude/natif/sons/pop.wav",
   "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N10-reel-qui-elit-nom-au-debut",
+  "video": "/tmp/reel/out3/voix-brut.wav",
+  "srt": "/tmp/reel/out3/sous-titres-brut.srt",
+  "segments": [
+   [
+    0.0,
+    49.29
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu3/1000p30/actu3.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026, enregistrement 42 (refait au calme : une voix de fond s'entendait dans le 40). « Le nouvel élu s'appelle Marco Chiesa » dans l'accroche, après « a trouvé preneur » (demande de l'autrice) ; phrase redite : « les citoyens suisses n'ont directement élu aucune d'entre elles » ; voix de la vidéo validée à partir du passage 2 ; appel. Scène qui_elit_actu3.py, voix monter_reel3.py. Source du fait : admin.ch. Aucun parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
  }
 ]

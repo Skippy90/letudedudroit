@@ -30,11 +30,11 @@ Plan du reel, 50 secondes environ :
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 4 | **EXTRAIT** — posé, comme dans la vidéo ; même débit, même distance au téléphone. Dire les trois phrases d'une traite. Seule celle du milieu sera gardée : elle remplace « vous n'avez élu directement aucune d'entre elles ». | Sept personnes dirigent le gouvernement suisse. Mais voici une particularité : le peuple suisse n'a élu aucune d'entre elles. Ce sont 246 parlementaires qui choisissent les membres du Conseil fédéral, lors d'un scrutin secret organisé à Berne. |
+| 4 | **EXTRAIT** — posé, comme dans la vidéo ; même débit, même distance au téléphone. Dire les trois phrases d'une traite. Seule celle du milieu sera gardée : elle remplace « vous n'avez élu directement aucune d'entre elles ». | Sept personnes dirigent le gouvernement suisse. Mais voici une particularité : les citoyens suisses n'ont directement élu aucune d'entre elles. Ce sont 246 parlementaires qui choisissent les membres du Conseil fédéral, lors d'un scrutin secret organisé à Berne. |
 
 ## D — Le nom de l'élu : ajouté par l'autrice
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 5 | **CHUTE** — posé, souriant ; le nom tombe net. Phrase ajoutée et enregistrée par l'autrice. Montée après « même sans avoir fait campagne pour cette fonction », avant l'appel. | Le nouvel élu s'appelle Marco Chiesa. |
+| 5 | **ACCROCHE** — posé, souriant ; le nom tombe net. Phrase ajoutée et enregistrée par l'autrice. Montée dans l'accroche, juste après « a trouvé preneur » (demande de l'autrice). | Le nouvel élu s'appelle Marco Chiesa. |
 <!-- FIN SEQUENCES -->
