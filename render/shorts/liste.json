@@ -619,5 +619,27 @@
   "apres": 2.3,
   "son_debut": "/home/claude/natif/sons/pop.wav",
   "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N08-reel-qui-elit-final",
+  "video": "/tmp/reel/out2/voix-brut.wav",
+  "srt": "/tmp/reel/out2/sous-titres-brut.srt",
+  "segments": [
+   [
+    0.0,
+    47.44
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu2/1000p30/actu2.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026, version finale : accroche datée, deux premières phrases redites par l'autrice, voix de la vidéo validée à partir du passage 2, nom de l'élu dit par l'autrice (admin.ch), appel. Scène qui_elit_actu2.py, voix monter_reel2.py. Aucun parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
  }
 ]
