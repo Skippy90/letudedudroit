@@ -10,7 +10,7 @@ TEXTE_MODIFIE = {1, 2, 3}
 DIRECTION_MODIFIEE = set()
 
 S = [
- (1, "ACCROCHE", "bas, presque une confidence ; la seconde phrase tombe net", "Laisser un vrai silence après « preneur ». « Lui » se détache.", "Ce matin, un fauteuil très convoité a trouvé preneur. Le peuple, lui, n'a pas voté."),
+ (1, "ACCROCHE", "bas, presque une confidence ; la seconde phrase tombe net", "Laisser un vrai silence après « preneur ». « Lui » se détache.", "Ce matin, en Suisse, un fauteuil très convoité a trouvé preneur. Le peuple, lui, n'a pas voté."),
  (2, "CHUTE", "posé, regard droit ; on ne sourit pas encore", "Juste après « même sans avoir fait campagne pour cette fonction ».", "Le prochain siège vacant se jouera exactement de la même façon."),
  (3, "APPEL", "complice, souriant", "Dernière phrase du reel.", "Vous le saviez ? Dites-le en commentaire."),
 ]
@@ -22,6 +22,7 @@ NOTES = [
  "Passage 01 : l'Assemblée fédérale a élu un membre du Conseil fédéral le 9 décembre 2026 (admin.ch, « Élection au Conseil fédéral : 9 décembre 2026 », consultée le 9 décembre 2026). « Le peuple n'a pas voté » : art. 168 al. 1 et 175 al. 2 Cst., le Conseil fédéral est élu par l'Assemblée fédérale (script validé de la vidéo, passages 1 et 2). « Ce matin » n'est juste que le 9 décembre : dire « Hier » pour une publication le 10.",
  "Passage 02 : art. 133 LParl (siège vacant) et art. 130 LParl (élection par l'Assemblée fédérale, à bulletin secret). Loi sur le Parlement ouverte sur Fedlex le 9 décembre 2026, état le 2 mars 2026.",
  "Aucun nom, aucun parti : ni dans le texte, ni à l'image.",
+ "Enregistré le 9 décembre 2026. L'autrice a dit « Ce matin, en Suisse, … » : c'est son texte, la feuille est mise à jour. Elle a aussi enregistré « Ce matin 9 décembre 2026, … » (dernière prise) : montée à part, car la transcription y entend « couvoité » au lieu de « convoité » ; à trancher à l'oreille.",
  "Enregistrement : même téléphone, même pièce et même distance que pour la vidéo ; deux secondes de silence entre deux passages ; chaque passage peut être dit deux fois, la meilleure prise est gardée.",
 ]
 DIRECTION_GENERALE = "Direction générale : trois phrases autour d'un extrait de ta vidéo, enregistré sur un ton posé. Même débit que lui, même distance au téléphone. L'accroche se dit plus bas que le reste, comme une confidence : c'est le silence après « preneur » qui crée la tension."

@@ -509,5 +509,49 @@
   "apres": 2.3,
   "son_debut": "/home/claude/natif/sons/pop.wav",
   "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N03-conseil-federal-qui-elit-actu",
+  "video": "/tmp/reel/out/voix-b.wav",
+  "srt": "/tmp/reel/out/sous-titres-b.srt",
+  "segments": [
+   [
+    0.0,
+    50.99
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu/1000p30/actu-b.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026 : accroche, chute et appel enregistrés par l'autrice, autour des passages 1 à 4 de la vidéo validée (render/shorts/natif/qui_elit_actu.py, voix montée par monter_reel.py). Aucun nom ni parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N04-conseil-federal-qui-elit-actu-date",
+  "video": "/tmp/reel/out/voix-g.wav",
+  "srt": "/tmp/reel/out/sous-titres-g.srt",
+  "segments": [
+   [
+    0.0,
+    50.84
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu/1000p30/actu-g.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026 : accroche, chute et appel enregistrés par l'autrice, autour des passages 1 à 4 de la vidéo validée (render/shorts/natif/qui_elit_actu.py, voix montée par monter_reel.py). Aucun nom ni parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
  }
 ]
