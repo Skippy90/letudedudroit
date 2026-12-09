@@ -137,20 +137,21 @@ class QuiElitActu(Scene):
         self.at(W(4, 2, "campagne") - 0.45, FadeIn(pn, scale=0.4), FadeIn(lm, shift=0.15 * UP), rt=0.3)
 
 
-        # Chute — « Le prochain siège vacant se jouera exactement de la même façon. »
-        self.vider(C0 - 0.25, rt=0.22, video=True)
-        sg = sieges(7, 1.0, 0.28); c6 = conseil(1.32, "content", 0.3, n=6)
-        for k in range(6): c6[k].move_to(sg[k].get_center() + 0.19 * UP)
-        rg = VGroup(sg, c6); rg.set(width=9.7); rg.move_to([0, 2.6, 0])
-        vide = sg[6]; pq2 = T("?", 70, AMBRE).move_to(vide.get_center() + [0, 0.25, 0])
-        self.at(C0 + 0.05, FadeIn(rg, shift=0.2 * DOWN), rt=0.3, video=True)
-        self.at(C0 + 0.75, FadeIn(pq2, scale=0.5), vide.animate(rate_func=there_and_back).scale(1.15), rt=0.4, video=True)
-        hm = hemicycle(1.0); hm.set(width=6.0); hm.move_to([-0.6, -2.2, 0]); lh = bandeau("246 parlementaires", 40).next_to(hm, DOWN, buff=0.25)
-        fz = fleche(hm.get_top() + [2.6, 0.2, 0], vide.get_bottom() + [-0.1, -0.25, 0])
-        self.at(C0 + 1.45, FadeIn(hm, scale=0.9), FadeIn(lh), rt=0.3, video=True)
-        self.at(C0 + 2.25, GrowArrow(fz), rt=0.35, video=True)
-        mr = puce("Même règle", 46).move_to([-2.3, 0.35, 0])
-        self.play(FadeIn(mr, scale=0.8), run_time=0.25)
+        if C0 is not None:
+            # Chute — « Le prochain siège vacant se jouera exactement de la même façon. »
+            self.vider(C0 - 0.25, rt=0.22, video=True)
+            sg = sieges(7, 1.0, 0.28); c6 = conseil(1.32, "content", 0.3, n=6)
+            for k in range(6): c6[k].move_to(sg[k].get_center() + 0.19 * UP)
+            rg = VGroup(sg, c6); rg.set(width=9.7); rg.move_to([0, 2.6, 0])
+            vide = sg[6]; pq2 = T("?", 70, AMBRE).move_to(vide.get_center() + [0, 0.25, 0])
+            self.at(C0 + 0.05, FadeIn(rg, shift=0.2 * DOWN), rt=0.3, video=True)
+            self.at(C0 + 0.75, FadeIn(pq2, scale=0.5), vide.animate(rate_func=there_and_back).scale(1.15), rt=0.4, video=True)
+            hm = hemicycle(1.0); hm.set(width=6.0); hm.move_to([-0.6, -2.2, 0]); lh = bandeau("246 parlementaires", 40).next_to(hm, DOWN, buff=0.25)
+            fz = fleche(hm.get_top() + [2.6, 0.2, 0], vide.get_bottom() + [-0.1, -0.25, 0])
+            self.at(C0 + 1.45, FadeIn(hm, scale=0.9), FadeIn(lh), rt=0.3, video=True)
+            self.at(C0 + 2.25, GrowArrow(fz), rt=0.35, video=True)
+            mr = puce("Même règle", 46).move_to([-2.3, 0.35, 0])
+            self.play(FadeIn(mr, scale=0.8), run_time=0.25)
 
         # Appel — « Vous le saviez ? Dites-le en commentaire. »
         self.vider(A0 - 0.22, rt=0.2, video=True)

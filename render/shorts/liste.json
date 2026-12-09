@@ -553,5 +553,71 @@
   "apres": 2.3,
   "son_debut": "/home/claude/natif/sons/pop.wav",
   "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N05-conseil-federal-qui-elit-actu-sans-chute",
+  "video": "/tmp/reel/out/voix-c.wav",
+  "srt": "/tmp/reel/out/sous-titres-c.srt",
+  "segments": [
+   [
+    0.0,
+    47.52
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu/1000p30/actu-c.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026 : accroche, chute et appel enregistrés par l'autrice, autour des passages 1 à 4 de la vidéo validée (render/shorts/natif/qui_elit_actu.py, voix montée par monter_reel.py). Aucun nom ni parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N06-conseil-federal-qui-elit-actu-date-sans-chute",
+  "video": "/tmp/reel/out/voix-d.wav",
+  "srt": "/tmp/reel/out/sous-titres-d.srt",
+  "segments": [
+   [
+    0.0,
+    47.37
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu/1000p30/actu-d.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026 : accroche, chute et appel enregistrés par l'autrice, autour des passages 1 à 4 de la vidéo validée (render/shorts/natif/qui_elit_actu.py, voix montée par monter_reel.py). Aucun nom ni parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N07-conseil-federal-qui-elit-actu-date-greffe",
+  "video": "/tmp/reel/out/voix-e.wav",
+  "srt": "/tmp/reel/out/sous-titres-e.srt",
+  "segments": [
+   [
+    0.0,
+    47.51
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu/1000p30/actu-e.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026, accroche datée avec une greffe demandée par l'autrice : « un fauteuil très convoité » vient de la prise précédente (monter_reel.py, version e). Sans la chute. Aucun nom ni parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
  }
 ]
