@@ -8,12 +8,13 @@ Ordre demandé par l'autrice : « Le nouvel élu s'appelle Marco Chiesa » va au
   vidéo validée : de « Ce sont 246 parlementaires… » à « même sans avoir fait campagne pour cette fonction »
   appel (38)    : « Vous le saviez ? Dites-le en commentaire. »
 Traitement des prises : coupe-bas, mise à niveau sur la vidéo, porte légère, limiteur de sécurité. Aucune réduction de bruit.
-Usage : python3 monter3.py brut"""
+Avec « net », le bruit de pièce est atténué sur la seule phrase « les citoyens suisses… » (attenuer_bruit.py), à faire juger par l'autrice.
+Usage : python3 monter3.py brut|net"""
 import json, re, subprocess, sys
 V = sys.argv[1]; O = "/tmp/reel/out3"
 R40, R41, R38, VIDEO, SRT = "/tmp/reel4/brut.wav", "/tmp/reel3/brut.wav", "/tmp/reel/brut.wav", "/tmp/shorts/cf-source-v2.mp4", "/tmp/shorts/cf.srt"
 CIBLE, LUFS_VIDEO, COUPE, FIN = -18.7, -15.5, 8.30, 36.75
-NET = "afftdn=nr=10:nf=-42:tn=0," if V == "net" else ""
+NET = ""
 
 def mes(f, filtre, motif, a=None, d=None):
     c = ["ffmpeg", "-hide_banner", "-nostats"] + (["-ss", str(a), "-t", str(d)] if a is not None else []) + ["-i", f, "-af", filtre, "-f", "null", "-"]
@@ -55,7 +56,7 @@ p0 = n0 + dn + P2; rep.update(peuple=p0 + 36.08 - A2[0], vote=p0 + 37.50 - A2[0]
 pose(f, p0 + d2); rep["H"] = t; pose(silence(0.35), 0.35); rep["X0"] = t
 # 2. Les deux premières phrases, redites (42, dernières prises) ; coupes au milieu des silences
 B1, B2 = (53.92, 58.16), (87.94, 91.28); PAUSE = 0.25
-a1, e1, _ = prise("p1", R40, *B1, (54.06, 58.04)); a2, e2, _ = prise("p3", R40, *B2, (88.06, 91.16))
+a1, e1, _ = prise("p1", R40, *B1, (54.06, 58.04)); a2, e2, _ = prise("p3", "/tmp/reel4/b2-net.wav" if V == "net" else R40, *B2, (88.06, 91.16))
 f = niveler("debut", [a1, silence(PAUSE), a2]); p3 = t + e1 + PAUSE
 rep.update(dirige=t + 54.66 - B1[0], s12=t + 56.70 - B1[0], particularite=t + 57.36 - B1[0], citoyens=p3 + 88.06 - B2[0], elu=p3 + 89.96 - B2[0], aucune=p3 + 90.08 - B2[0])
 sous += [(t + 54.04 - B1[0], t + 56.02 - B1[0], "Sept personnes dirigent le gouvernement suisse."), (t + 56.68 - B1[0], t + 58.08 - B1[0], "Mais voici une particularité :"),

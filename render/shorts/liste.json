@@ -685,5 +685,27 @@
   "apres": 2.3,
   "son_debut": "/home/claude/natif/sons/pop.wav",
   "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N11-reel-qui-elit-bruit-attenue",
+  "video": "/tmp/reel/out3/voix-net.wav",
+  "srt": "/tmp/reel/out3/sous-titres-net.srt",
+  "segments": [
+   [
+    0.0,
+    49.29
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu3/1000p30/actu3.mp4",
+  "hauteur_natif": 1000,
+  "note": "Comme N10, avec le bruit de pièce atténué sur la seule phrase « les citoyens suisses n'ont directement élu aucune d'entre elles » (render/shorts/natif/attenuer_bruit.py, monter_reel3.py net) : l'autrice entendait un bruit de fond vers 0:15. Traitement à juger par son oreille ; sinon la phrase est à redire au calme. Même scène, mêmes repères.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
  }
 ]
