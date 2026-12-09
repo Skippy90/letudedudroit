@@ -39,10 +39,14 @@ class QuiElitActu(Scene):
 
         # Accroche — la couverture : un fauteuil vide, la date, la question. Tout est là dès la première image.
         dt = bandeau("9 décembre 2026", 40).move_to([0, 4.4, 0])
+        # Le drapeau suisse dès la première image (demande du 9 décembre 2026) : on sait tout de suite de quel pays on parle. Un carré, pas d'écusson.
+        cd = 1.3; dr = VGroup(Square(cd, fill_color="#DA291C", fill_opacity=1, stroke_color=CREME, stroke_width=9),
+                              Rectangle(width=cd * 0.625, height=cd * 0.1875, fill_color=WHITE, fill_opacity=1, stroke_width=0),
+                              Rectangle(width=cd * 0.1875, height=cd * 0.625, fill_color=WHITE, fill_opacity=1, stroke_width=0)).move_to([4.25, 3.95, 0])
         fa = siege(1.9).move_to([0, 2.0, 0]); pq = T("?", 120, AMBRE).move_to(fa.get_center() + [0, 0.55, 0])
         l1 = T("Un fauteuil très convoité", 50, WHITE).move_to([0, -0.75, 0])
         q0 = question(["Qui l'a attribué ?"], 58).move_to([0, -2.6, 0])
-        self.add(dt, fa, pq, l1, q0)
+        self.add(dt, dr, fa, pq, l1, q0)
         self.wait(0.1)
         self.play(pq.animate(rate_func=there_and_back).scale(1.25), q0.animate(rate_func=there_and_back).scale(1.06), run_time=0.35)
         # « un fauteuil très convoité » : le fauteuil s'éclaire
@@ -58,7 +62,7 @@ class QuiElitActu(Scene):
         vous = au_pied(trio(1.9, "content"), -2.7, -4.35); lv = bandeau("Vous", 38).next_to(vous, RIGHT, buff=0.3).shift(0.55 * DOWN)
         ur = urne(1.7).move_to([2.2, -3.4, 0])
         self.at(R["peuple"] - 0.25, FadeOut(q0), FadeOut(l1), entre(vous), FadeIn(lv), FadeIn(ur, scale=0.7), rt=0.35, video=True)
-        pn = pastille_non(ur, 0.5); la = puce("Le peuple n'a pas voté", 46).move_to([0, -0.8, 0])
+        pn = pastille_non(ur, 0.5); la = puce("Le peuple suisse n'a pas voté", 46).move_to([0, -0.8, 0])
         self.at(R["vote"] - 0.2, FadeIn(pn, scale=0.4), FadeIn(la, shift=0.15 * UP), rt=0.3, video=True)
         humeur(vous, "perplexe")
 
@@ -80,7 +84,7 @@ class QuiElitActu(Scene):
         self.at(W(1, 2, "particularité") - 0.5, entre(vous), FadeIn(lv), rt=0.3)
         self.at(W(1, 2, "élu") - 0.5, FadeIn(ur, scale=0.7), glisser_bulletins(ur, list(vous)), rt=0.8)
         lc = lien_casse(ur.get_top() + [0, 0.35, 0], co.get_bottom() + [1.3, -0.3, 0])
-        la = puce("Pas d'élection directe", 40).move_to([-2.1, 0.9, 0])
+        la = cartouche(["Le peuple suisse", "n'a élu aucune", "d'entre elles"], 38).move_to([-2.55, 0.55, 0])   # formule demandée par l'autrice le 9 décembre 2026
         self.at(W(1, 2, "aucune") - 0.4, Create(lc), FadeIn(la, shift=0.15 * UP), rt=0.4)
         humeur(vous, "perplexe")
 
