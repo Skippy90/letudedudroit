@@ -39,6 +39,8 @@ Sources
 - Confédération, partis représentés au Conseil fédéral : https://www.admin.ch/fr/partis-conseil-federal
 
 Script et sources : https://letudedudroit.ch/droit-constitutionnel/03-conseil-federal/
+
+Miniature : photo du Palais fédéral par Manuellopez.ch, « Nordfassade Bundeshaus – früh morgens », Wikimedia Commons, licence CC BY-SA 4.0 (recadrée, texte ajouté). https://commons.wikimedia.org/wiki/File:Nordfassade_Bundeshaus_-_fr%C3%BCh_morgens.jpg
 Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Commentaire à épingler
