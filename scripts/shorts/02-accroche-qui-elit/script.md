@@ -25,4 +25,10 @@ Plan du reel, 50 secondes environ :
 | --- | --- | --- |
 | 2 | **CHUTE** — posé, regard droit ; on ne sourit pas encore. Juste après « même sans avoir fait campagne pour cette fonction ». | Le prochain siège vacant se jouera exactement de la même façon. |
 | 3 | **APPEL** — complice, souriant. Dernière phrase du reel. | Vous le saviez ? Dites-le en commentaire. |
+
+## C — Phrase à remplacer dans l'extrait
+
+| N° | Direction de voix | Texte à enregistrer |
+| --- | --- | --- |
+| 4 | **EXTRAIT** — posé, comme dans la vidéo ; même débit, même distance au téléphone. Dire les trois phrases d'une traite. Seule celle du milieu sera gardée : elle remplace « vous n'avez élu directement aucune d'entre elles ». | Sept personnes dirigent le gouvernement suisse. Mais voici une particularité : le peuple suisse n'a élu aucune d'entre elles. Ce sont 246 parlementaires qui choisissent les membres du Conseil fédéral, lors d'un scrutin secret organisé à Berne. |
 <!-- FIN SEQUENCES -->
