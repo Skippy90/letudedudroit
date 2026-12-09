@@ -34,7 +34,7 @@ Articles cités
 - Résultat de la votation du 3 mars 2024 : Feuille fédérale, FF 2024 996
 Textes consultés le 4 décembre 2026.
 
-Script et sources : https://github.com/Skippy90/letudedudroit/tree/main/scripts/droit-constitutionnel/01-initiative-populaire
+Script et sources : https://letudedudroit.ch/droit-constitutionnel/01-initiative-populaire/
 Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Fichiers

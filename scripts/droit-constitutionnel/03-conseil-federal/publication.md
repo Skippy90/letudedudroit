@@ -38,7 +38,7 @@ Sources
 - Services du Parlement, fiche d'information « Élection du Conseil fédéral » : https://www.parlament.ch/centers/documents/fr/Faktenblatt%20Bundesratswahlen-f.pdf
 - Confédération, partis représentés au Conseil fédéral : https://www.admin.ch/fr/partis-conseil-federal
 
-Script et sources : https://github.com/Skippy90/letudedudroit/tree/main/scripts/droit-constitutionnel/03-conseil-federal
+Script et sources : https://letudedudroit.ch/droit-constitutionnel/03-conseil-federal/
 Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Commentaire à épingler

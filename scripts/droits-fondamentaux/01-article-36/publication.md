@@ -35,7 +35,7 @@ Sources
 - Tribunal fédéral, arrêt 1C_122/2025 du 4 mars 2026 : https://search.bger.ch/ext/eurospider/live/fr/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F04-03-2026-1C_122-2025&lang=fr&type=show_document
 Textes de loi consultés sur Fedlex le 6 décembre 2026 (Constitution : état le 3 mars 2024 ; loi sur la circulation routière : état le 1er juillet 2026).
 
-Script et sources : https://github.com/Skippy90/letudedudroit/tree/main/scripts/droits-fondamentaux/01-article-36
+Script et sources : https://github.com/Skippy90/letudedudroit/tree/df-01-article-36-video/scripts/droits-fondamentaux/01-article-36
 Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Commentaire à épingler

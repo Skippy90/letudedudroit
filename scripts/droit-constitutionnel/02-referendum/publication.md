@@ -36,7 +36,7 @@ Articles cités
 - Résultat de la votation et entrée en vigueur : Recueil officiel, RO 2021 747
 Textes consultés les 4 et 5 décembre 2026.
 
-Script et sources : https://github.com/Skippy90/letudedudroit/tree/main/scripts/droit-constitutionnel/02-referendum
+Script et sources : https://letudedudroit.ch/droit-constitutionnel/02-referendum/
 Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Fichiers
