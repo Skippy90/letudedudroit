@@ -92,18 +92,27 @@ def faire(e, dossier, reseaux=False):
     v = "".join(("" if fige and k == n - 1 else f"[{k}:v]setpts=PTS-STARTPTS[v{k}];") + f"[{k}:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={b_ - a_ - 0.06:.3f}:d=0.06[a{k}];" for k, (a_, b_) in enumerate(segs))
     a_f, b_f = segs[-1]
     if fige: v += f"[{n - 1}:v]setpts=PTS-STARTPTS,trim=end={fige - a_f:.3f},tpad=stop_mode=clone:stop_duration={b_f - fige + 0.5:.3f}[vf];"
-    c = "".join((f"[vf][a{k}]" if fige and k == n - 1 else f"[v{k}][a{k}]") for k in range(n)) + f"concat=n={n}:v=1:a=1[vv][ax];[ax]volume={e.get('gain', 0)}dB[ay];"
+    if nat:   # scène redessinée : seule la voix de l'extrait sert. L'image de la vidéo n'entre pas dans le graphe (jetée dans « nullsink », elle affamait le son quand l'extrait ne part pas du début).
+        v = "".join(f"[{k}:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={b_ - a_ - 0.06:.3f}:d=0.06[a{k}];" for k, (a_, b_) in enumerate(segs))
+        c = "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1[ax];[ax]volume={e.get('gain', 0)}dB[ay];"
+    else:
+        c = "".join((f"[vf][a{k}]" if fige and k == n - 1 else f"[v{k}][a{k}]") for k in range(n)) + f"concat=n={n}:v=1:a=1[vv][ax];[ax]volume={e.get('gain', 0)}dB[ay];"
     sons = [x for x in (e.get("son_debut"), e.get("son_fin")) if x] if nat else []
     c += f"[ay]adelay={int(av * 1000)}:all=1,apad=pad_dur={ap + 0.5:.2f}[az];" if (av or ap) else "[ay]anull[az];"
     if sons:
         k0 = n + 2; c += "".join(f"[{k0 + i}:a]adelay={int((0.08 if x == e.get('son_debut') else av + D + 0.05) * 1000)}:all=1[sx{i}];" for i, x in enumerate(sons))
         c += "[az]" + "".join(f"[sx{i}]" for i in range(len(sons))) + f"amix=inputs={len(sons) + 1}:normalize=0:duration=longest[aa];"
     else: c += "[az]anull[aa];"
-    scene = f"[vv]nullsink;[{n + 1}:v]scale={L}:{hs},setsar=1[sc];" if nat else f"[vv]crop=iw:ih*{haut}:0:0,scale={L}:{hs},setsar=1[sc];"
+    scene = f"[{n + 1}:v]scale={L}:{hs},setsar=1[sc];" if nat else f"[vv]crop=iw:ih*{haut}:0:0,scale={L}:{hs},setsar=1[sc];"
     fc = (v + c + scene + f"[{n}:v][sc]overlay=0:{ys}[x1];color=c=0xFBF3E4:s={L}x10:r={FPS}[bar];"
           f"[x1][bar]overlay=x='-{L}+{L}*t/{Dt:.3f}':y={ys + hs + 14}:shortest=1[x2];[x2]subtitles={ass}:fontsdir={POL}[o]")
     entrees = []
-    for a_, b_ in segs: entrees += ["-ss", f"{a_:.3f}", "-t", f"{b_ - a_:.3f}", "-i", e["video"]]
+    for k, (a_, b_) in enumerate(segs):
+        if nat:   # scène redessinée : la voix de l'extrait est d'abord découpée dans un fichier à part (lue directement dans la vidéo avec un départ différé, elle s'arrêtait au bout d'une demi-seconde)
+            w = tmp / f"{e['id']}-voix{k}.wav"
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a_:.3f}", "-t", f"{b_ - a_:.3f}", "-i", e["video"], "-vn", "-c:a", "pcm_s16le", str(w)], check=True)
+            entrees += ["-i", str(w)]
+        else: entrees += ["-ss", f"{a_:.3f}", "-t", f"{b_ - a_:.3f}", "-i", e["video"]]
     sortie = dossier / f"{e['id']}.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", *entrees, "-loop", "1", "-framerate", str(FPS), "-i", str(fd), *(["-i", nat] if nat else []), *sum((["-i", x] for x in sons), []), "-filter_complex", fc, "-map", "[o]", "-map", "[aa]", "-t", f"{Dt:.3f}",
                     "-r", str(FPS), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(sortie)], check=True)

@@ -465,5 +465,49 @@
   "apres": 2.3,
   "son_debut": "/home/claude/natif/sons/pop.wav",
   "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "26-conseil-federal-trois-tours",
+  "video": "/tmp/shorts/cf-source-v2.mp4",
+  "srt": "/tmp/shorts/cf.srt",
+  "segments": [
+   [
+    365.75,
+    408.6
+   ]
+  ],
+  "accroche": [
+   "Conseil fédéral :",
+   "pourquoi plusieurs tours",
+   "de scrutin ?"
+  ],
+  "geant": "3 tours",
+  "accroche_reseaux": [
+   "pour élire un conseiller fédéral,",
+   "le 9 décembre 2026. Pourquoi ?"
+  ],
+  "note": "Actualité du 9 décembre 2026 : élection au troisième tour (admin.ch ; RTS). Aucun nom ni parti à l'image."
+ },
+ {
+  "id": "N02-conseil-federal-trois-tours",
+  "video": "/tmp/shorts/cf-source-v2.mp4",
+  "srt": "/tmp/shorts/cf.srt",
+  "segments": [
+   [
+    365.75,
+    408.6
+   ]
+  ],
+  "accroche": [
+   "Conseil fédéral :",
+   "pourquoi plusieurs tours ?"
+  ],
+  "natif": "/tmp/natif/videos/tours/1000p30/tours.mp4",
+  "hauteur_natif": 1000,
+  "note": "Scène redessinée pour le format vertical (render/shorts/natif/tours.py) ; voix de la vidéo validée. Actualité du 9 décembre 2026 : élection au troisième tour (admin.ch ; RTS). Aucun nom ni parti à l'image.",
+  "avant": 0.6,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
  }
 ]
