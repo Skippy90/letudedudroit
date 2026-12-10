@@ -85,7 +85,7 @@ def faire(e, dossier, reseaux=False):
     ass = tmp / f"{e['id']}.ass"
     ass.write_text("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
                    "Style: S,Inter,TAILLE,&H00E4F3FB,&H00E4F3FB,&H00060B3B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,MG,MG,MARGE,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
-                   .replace("MARGE", str(ys + hs + 70)).replace("TAILLE", "60" if reseaux else "62").replace("MG", "130" if reseaux else "70")
+                   .replace("MARGE", str(ys + hs + 70)).replace("TAILLE", str(e.get("taille_sous_titres", 60 if reseaux else 62)))   # « taille_sous_titres » : réglage par short (70 demandé le 10 décembre 2026).replace("MG", "130" if reseaux else "70")
                    + "".join(f"Dialogue: 0,{h(s)},{h(f)},S,,0,0,0,,{tx}\n" for s, f, tx in lignes), encoding="utf-8")
     n = len(segs)
     fige = e.get("fige")
