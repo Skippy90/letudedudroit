@@ -31,7 +31,7 @@ Plan du short, 80 secondes environ :
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 4 | **LE TICKET** — pas à pas. Détacher les deux noms. | Le groupe parlementaire de ce parti propose deux noms : Thomas Aeschi et le Valaisan Michael Graber. On appelle cela un ticket. |
+| 4 | **LE TICKET** — pas à pas. Détacher les deux noms. | Le groupe parlementaire de ce parti propose deux noms : le Zougois Thomas Aeschi et le Valaisan Michael Graber. On appelle cela un ticket. |
 | 5 | **LE RETRAIT** — récit ; « se retire » tombe net. Un temps après « se retire ». | Mais trois jours avant l'élection, Michael Graber se retire. Le lundi, Marco Chiesa prend sa place. |
 | 6 | **LA LIBERTÉ DE VOTE** — clair, pédagogique. Pause avant « aux deux premiers tours ». | Ces deux noms ne lient personne : aux deux premiers tours, chaque parlementaire peut voter pour toute personne éligible. |
 

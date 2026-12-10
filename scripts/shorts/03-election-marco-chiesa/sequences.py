@@ -2,11 +2,11 @@
 Lu par tools/script_arret_annote.py. Texte proposé par l'agent le 10 décembre 2026, à la demande de l'autrice
 (« les tours, les candidats du ticket, expliquer la formule magique et pourquoi ce parti ») ; tout est à valider par elle avant l'enregistrement."""
 TITRE = "Short d'actualité : comment Marco Chiesa a été élu"
-SOUS_TITRE = "Feuille d'enregistrement · 10 passages · 230 mots environ, 80 secondes · proposition du 10 décembre 2026, deuxième version"
+SOUS_TITRE = "Feuille d'enregistrement · 10 passages · enregistrée le 10 décembre 2026 (enregistrement 43) · 88 secondes de voix"
 REF = "Short election Chiesa"
 ENTETE = "L’ÉTUDE DU DROIT / SHORTS · FEUILLE D’ENREGISTREMENT · À VALIDER"
 PARTIES = [(1, "A — L'accroche"), (2, "B — Pourquoi ce parti : la formule magique"), (4, "C — Le ticket, et celui qui s'en retire"), (7, "D — Les trois tours"), (10, "E — La question")]
-TEXTE_MODIFIE = {4, 5, 6}
+TEXTE_MODIFIE = {4}
 DIRECTION_MODIFIEE = set()
 
 S = [
@@ -17,7 +17,7 @@ S = [
  (3, "FORMULE MAGIQUE", "clair, pédagogique ; « Mais attention » plus lent", "Pause avant « Mais attention ».",
   "C'est la formule magique. Depuis 1959, les principaux partis se répartissent les sept sièges du gouvernement. Mais attention : ce n'est pas une règle de droit. C'est une pratique politique, et aucun article ne l'impose."),
  (4, "LE TICKET", "pas à pas", "Détacher les deux noms.",
-  "Le groupe parlementaire de ce parti propose deux noms : Thomas Aeschi et le Valaisan Michael Graber. On appelle cela un ticket."),
+  "Le groupe parlementaire de ce parti propose deux noms : le Zougois Thomas Aeschi et le Valaisan Michael Graber. On appelle cela un ticket."),
  (5, "LE RETRAIT", "récit ; « se retire » tombe net", "Un temps après « se retire ».",
   "Mais trois jours avant l'élection, Michael Graber se retire. Le lundi, Marco Chiesa prend sa place."),
  (6, "LA LIBERTÉ DE VOTE", "clair, pédagogique", "Pause avant « aux deux premiers tours ».",
@@ -36,6 +36,7 @@ VOIX = [("Le 9 décembre 2026", "Le neuf décembre deux mille vingt-six"), ("Dep
         ("Il en faut 123", "Il en faut cent vingt-trois"), ("des 244 bulletins", "des deux cent quarante-quatre bulletins"),
         ("monte à 114", "monte à cent quatorze"), ("réunit 132 voix", "réunit cent trente-deux voix")]
 NOTES = [
+ "Enregistré par l'autrice le 10 décembre 2026 (enregistrement 43). Elle a ajouté « le Zougois » devant Thomas Aeschi au passage 04 : c'est son texte, la feuille est mise à jour (Thomas Aeschi est élu du canton de Zoug : dépêche Keystone-ATS, RTS). Montage : pour chaque phrase, la dernière bonne prise ; au passage 04, la première phrase n'a été dite qu'une fois et la suite vient de la dernière prise.",
  "Passages 04 et 05 : le parti a proposé Thomas Aeschi (Zoug) et Michael Graber (Valais) en novembre (dépêche Keystone-ATS). Michael Graber a annoncé son retrait le dimanche 6 décembre 2026, dans une vidéo, en invoquant la protection de sa sphère privée (Keystone-ATS ; Swissinfo). Le short dit le fait, pas le motif : il touche à sa vie privée. Le groupe parlementaire a désigné Marco Chiesa le lundi 7 décembre (communiqué du parti). « Trois jours avant l'élection » : du dimanche 6 au mercredi 9.",
  "Tout ce texte est une proposition de l'agent. Rien n'est à enregistrer avant ta validation. Tu peux changer chaque phrase : dis-moi laquelle, ou redis-la à ta façon, c'est ton texte qui sera monté.",
  "Le fil du short : l'accroche pose une énigme (dimanche pas sur le ticket, mercredi élu) ; la partie B dit pourquoi le siège reste au même parti (une pratique, pas une règle de droit) ; la partie C explique le ticket et résout l'énigme (le Valaisan Michael Graber se retire, Marco Chiesa le remplace) ; la partie D raconte les trois tours avec les vrais chiffres ; la question finale fait réfléchir à la différence entre la pratique et le droit.",

@@ -707,5 +707,27 @@
   "apres": 2.3,
   "son_debut": "/home/claude/natif/sons/pop.wav",
   "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N12-election-marco-chiesa",
+  "video": "/tmp/chiesa/out/voix.wav",
+  "srt": "/tmp/chiesa/out/sous-titres.srt",
+  "segments": [
+   [
+    0.0,
+    88.36
+   ]
+  ],
+  "accroche": [
+   "Comment Marco Chiesa",
+   "a été élu ?"
+  ],
+  "natif": "/tmp/natif/videos/chiesa/1000p30/chiesa.mp4",
+  "hauteur_natif": 1000,
+  "note": "Short d'actualité du 10 décembre 2026 : l'élection de Marco Chiesa au Conseil fédéral (9 décembre 2026), la formule magique, le ticket, le retrait de Michael Graber, les trois tours. Texte et audit : scripts/shorts/03-election-marco-chiesa. Voix : enregistrement 43 de l'autrice (voice/shorts/03-election-marco-chiesa), montage render/shorts/natif/monter_chiesa.py, scène render/shorts/natif/chiesa.py. Chiffres : tableau du Parlement (parlament.ch), consulté le 10 décembre 2026. Aucun logo ni couleur de parti ; rien n'est mis en ligne par l'agent.",
+  "avant": 0.75,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
  }
 ]
