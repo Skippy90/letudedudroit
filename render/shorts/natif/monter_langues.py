@@ -3,6 +3,7 @@ Texte : scripts/shorts/04-repartition-linguistique (8 passages ; le passage 03, 
 Pour chaque phrase, la dernière bonne prise ; chaque coupe est posée dans un silence de l'enregistrement brut.
 Aucun traitement de la voix au-delà du coupe-bas (80 Hz) et de la mise à niveau : ni nettoyage, ni égalisation.
 Sorties : voix.wav, sous-titres.srt, sous-titres-a-livrer.srt, reperes.json.
+Passage 07 : la zone retranscrite commençait par un raclement de gorge (179,76 à 179,95 s), séparé des mots par un silence ; la prise commence après lui.
 Usage : python3 monter_langues.py [dossier de sortie]"""
 import json, re, subprocess, sys, wave
 import numpy as np
@@ -26,7 +27,7 @@ P = [("01a", 11.27, 13.49, .30, ""), ("01b", 13.83, 16.12, .45, ""), ("01c", 25.
      ("04a", 46.99, 48.50, .40, ""), ("04b", 49.00, 51.83, .35, ""), ("04c", 52.46, 58.68, .60, ""),
      ("05a", 65.74, 66.65, .35, ""), ("05b", 67.05, 67.96, .30, ""), ("05c", 68.39, 71.32, .60, ""),
      ("06a", 77.55, 79.09, .35, ""), ("06b", 79.56, 80.18, .45, ""), ("06c", 82.95, 86.61, .50, ""), ("06d", 167.91, 173.01, .60, ""),
-     ("07a", 179.63, 180.98, .35, ""), ("07b", 181.55, 183.61, .65, ""),
+     ("07a", 180.28, 180.98, .35, ""), ("07b", 181.55, 183.61, .65, ""),
      ("08a", 190.12, 194.26, .40, ""), ("08c", 194.67, 195.77, 0.0, "")]
 w = wave.open(BRUT); sr, nc = w.getframerate(), w.getnchannels()
 x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float64).reshape(-1, nc) / 32768

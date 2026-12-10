@@ -48,6 +48,16 @@ def vignette(titre, ok):
     g = VGroup(f, t, b, c); g.b, g.f = b, f; return g
 
 
+def carte_article(entete, lignes, l=9.6, taille=40):
+    """Une carte d'article pour l'écran vertical : la référence dans un bandeau sombre, le contenu dessous. g.f : le fond."""
+    tx = VGroup(*[T(x, taille, ENCRE) for x in lignes]).arrange(DOWN, buff=0.24)
+    h = 0.85 + tx.height + 0.7
+    f = RoundedRectangle(corner_radius=0.2, width=l, height=h, fill_color=CREME, fill_opacity=1, stroke_width=0)
+    b = Rectangle(width=l, height=0.85, fill_color=ENCRE, fill_opacity=1, stroke_width=0).align_to(f, UP)
+    e = T(entete, 38, CREME).move_to(b); tx.move_to(f.get_center() + [0, -0.42, 0])
+    g = VGroup(f, b, e, tx); g.f = f; return g
+
+
 class Langues(Scene):
     def at(self, t, *anims, rt=0.3):
         d = t + AVANT - self.renderer.time
@@ -168,15 +178,24 @@ class Langues(Scene):
         itd = bandeau("Interdit", 42).next_to(vp.f, DOWN, buff=0.22).shift(0.3 * LEFT); non = coche(False, 0.38).next_to(itd, RIGHT, buff=0.18)
         self.at(W("06c", "jusqu") - 0.35, VGroup(va, ok, okc).animate.shift(2.6 * RIGHT), rt=0.35)
         self.play(FadeIn(vp, shift=0.2 * RIGHT), run_time=0.3)
+        # « la Constitution l'interdisait » : l'ancien article, demandé par l'autrice. La règle est résumée, pas citée : l'ancienne rédaction
+        # n'est plus en ligne sur Fedlex ; la référence (Constitution de 1874, art. 96) et le contenu viennent de la Feuille fédérale et des
+        # explications officielles de la votation du 7 février 1999 (voir audit.md).
+        anc = carte_article("Constitution de 1874 · art. 96", ["Pas plus d'un membre", "du Conseil fédéral", "dans le même canton"]).move_to([0, -2.85, 0])
+        self.at(W("06c", "constitution") - 0.3, FadeIn(anc, shift=0.2 * UP), rt=0.35)
         self.at(W("06c", "interdi") - 0.3, FadeIn(non, scale=0.4), FadeIn(itd, scale=1.4), rt=0.3)
         # Le peuple et les cantons ont supprimé cette règle, pour la remplacer par l'équilibre des régions et des langues.
-        ur = urne(1.4).move_to([-4.0, -2.05, 0]); lpc = puce("Le peuple et les cantons", 38); lpc.move_to([-2.85 + lpc.width / 2, -2.05, 0])
-        self.at(S("06d") - 0.05, FadeIn(ur, scale=0.8), FadeIn(lpc, shift=0.15 * LEFT), rt=0.35)
-        barre = Line(vp.f.get_corner(DL) + [0.3, 0.3, 0], vp.f.get_corner(UR) + [-0.3, -0.3, 0], color=CREME, stroke_width=12)
-        self.at(W("06d", "supprime") - 0.25, Create(barre), vp.animate.set_opacity(0.45), rt=0.35)
-        eqr = cartouche(["L'équilibre des régions", "et des langues"], 40).move_to([0.6, -3.95, 0])
-        fl = fleche([-4.0, -2.95, 0], [-3.2, -3.85, 0])
-        self.at(W("06d", "equilibre") - 0.4, GrowArrow(fl), FadeIn(eqr, shift=0.15 * UP), rt=0.4)
+        self.at(S("06d") - 0.3, FadeOut(VGroup(va, ok, okc, vp, itd, non)), anc.animate.move_to([0, 3.05, 0]), rt=0.4)
+        ur = urne(1.4).move_to([-4.0, 0.2, 0]); lpc = puce("Le peuple et les cantons", 38); lpc.move_to([-2.85 + lpc.width / 2, 0.2, 0])
+        self.at(W("06d", "peuple") - 0.2, FadeIn(ur, scale=0.8), FadeIn(lpc, shift=0.15 * LEFT), rt=0.3)
+        barre = Line(anc.f.get_corner(DL) + [0.35, 0.3, 0], anc.f.get_corner(UR) + [-0.35, -1.1, 0], color=ROUGE, stroke_width=14)   # sous le bandeau de référence, qui reste lisible
+        sup = bandeau("Supprimée en 1999", 40).move_to(anc.f.get_center() + [0, -0.42, 0]).rotate(-0.05)
+        self.at(W("06d", "supprime") - 0.25, Create(barre), anc[3].animate.set_opacity(0.35), rt=0.35)
+        self.play(FadeIn(sup, scale=1.3), run_time=0.25)
+        nouv = carte_article("Constitution actuelle · art. 175 al. 4", ["L'équilibre des régions", "et des langues"]).move_to([0, -2.95, 0])
+        fl = fleche([0, -0.65, 0], [0, -1.4, 0])
+        self.at(W("06d", "remplacer") - 0.3, GrowArrow(fl), rt=0.25)
+        self.at(W("06d", "equilibre") - 0.35, FadeIn(nouv, shift=0.2 * UP), rt=0.4)
 
         # ---------- 07 — Qui y veille ? L'Assemblée fédérale, à chaque élection.
         self.vider(S("07a") - 0.32, rt=0.25)
