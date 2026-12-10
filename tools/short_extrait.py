@@ -74,7 +74,7 @@ def h(t): return f"{int(t // 3600)}:{int(t // 60 % 60):02d}:{t % 60:05.2f}"
 
 def faire(e, dossier, reseaux=False):
     tmp = Path("/tmp/shorts"); fd = tmp / f"{e['id']}.png"; haut = e.get("haut", 0.84); hs = int(round(L * 1080 * haut / 1920 / 2)) * 2; ys = Y_SCENE + 60 if reseaux else Y_SCENE; nat = e.get("natif")
-    if nat: hs, ys = e.get("hauteur_natif", 1000), 250; fond([], fd, hs, True, None, ys, 160)
+    if nat: hs, ys = e.get("hauteur_natif", 1000), e.get("y_natif", 250); fond([], fd, hs, True, None, ys, e.get("y_marque", 160))   # « y_natif », « y_marque » : scène plus haute et plus grande (demande du 10 décembre 2026)
     else: fond(e.get("accroche_reseaux", e["accroche"]) if reseaux else e["accroche"], fd, hs, reseaux, e.get("geant"), ys)
     segs = e["segments"]; D = sum(b - a for a, b in segs); srt = lire_srt(e["srt"]); lignes = []
     av, ap = (e.get("avant", 0.0), e.get("apres", 0.0)) if nat else (0.0, 0.0); Dt = av + D + ap; t0 = av

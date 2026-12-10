@@ -13,6 +13,8 @@ Reel vertical de 1 min 03, voix de l'autrice (enregistrement 47, 10 décembre 20
 
 ## À vérifier avant de publier
 
+- **Mise en page** (demande de l'autrice, « tout est trop serré ») : scène plus haute (1080 × 1150), écrans peu remplis composés au centre, sous-titres à 70 points. La bande du bas reste libre pour la légende et les boutons des applications : à contrôler sur un brouillon dans chaque application.
+
 - **0:06** : « Est-ce conforme à la Constitution ? », dernière des quatre prises.
 - **0:37** : « ni à un canton » ; isolée, la fin de phrase n'est pas reconnue par la machine (elle l'est dans la phrase entière). Une autre prise existe (première prise du passage 05).
 - **0:46** : « Le peuple et les cantons… » vient d'une prise enregistrée plus tard que la phrase d'avant.
