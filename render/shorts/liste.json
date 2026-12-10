@@ -729,5 +729,27 @@
   "apres": 2.3,
   "son_debut": "/home/claude/natif/sons/pop.wav",
   "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N13-langues-conseil-federal",
+  "video": "/tmp/langues/out/voix.wav",
+  "srt": "/tmp/langues/out/sous-titres.srt",
+  "segments": [
+   [
+    0.0,
+    60.54
+   ]
+  ],
+  "accroche": [
+   "Deux Tessinois",
+   "au Conseil fédéral"
+  ],
+  "natif": "/tmp/natif/videos/langues/1000p30/langues.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 10 décembre 2026 : la répartition linguistique du Conseil fédéral après l'élection du 9 décembre 2026 (art. 175 al. 4 Cst., pas de quota, clause cantonale supprimée en 1999). Texte et audit : scripts/shorts/04-repartition-linguistique. Voix : enregistrement 47 de l'autrice, montage render/shorts/natif/monter_langues.py, scène render/shorts/natif/langues.py. Question finale voulue par l'autrice. Aucun parti, aucun drapeau cantonal ; rien n'est mis en ligne par l'agent.",
+  "avant": 0.75,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
  }
 ]

@@ -1,6 +1,6 @@
 # Audit — Reel d'actualité : les langues au Conseil fédéral
 
-Texte proposé par l'agent le 10 décembre 2026, à la demande de l'autrice. À valider par la relectrice avant tout enregistrement. Rien n'est publié par l'agent.
+Texte proposé par l'agent le 10 décembre 2026, à la demande de l'autrice. Enregistré par l'autrice le jour même (enregistrement 47). Tableau à cocher par la relectrice avant toute mise en ligne. Rien n'est publié par l'agent.
 
 ## Sources consultées
 
