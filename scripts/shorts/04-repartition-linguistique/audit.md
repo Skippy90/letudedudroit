@@ -23,6 +23,19 @@ Texte proposé par l'agent le 10 décembre 2026, à la demande de l'autrice. Enr
 | 07 | Art. 168 al. 1 et 175 al. 2 Cst. | C'est l'Assemblée fédérale qui veille à l'équilibre, à chaque élection | L'Assemblée fédérale élit ; le texte ne dit rien d'un contrôle par un tribunal (non vérifié, volontairement absent) | [ ] |
 | 08 | — | Question d'opinion aux spectateurs sur le critère d'équité et sur la répartition actuelle | Question voulue par l'autrice. Aucune affirmation juridique ; la chaîne ne répond pas et ne laisse entendre aucune réponse. Pas de « correction » dans la description pour cette question | [ ] |
 
+## Relecture externe du 10 décembre 2026
+
+L'autrice a fait relire le script par un autre assistant et a transmis son rapport. Chaque remarque a été vérifiée avant d'être appliquée.
+
+| Remarque | Vérification | Suite |
+| --- | --- | --- |
+| Marco Chiesa entre en fonction le 1er janvier 2027 ; au jour du reel, les deux Tessinois ne siègent pas encore ensemble | Fiche d'information des Services du Parlement, « Élection du Conseil fédéral », ch. I.7 : les nouveaux membres entrent en fonction le 1er janvier de l'année suivant leur élection (règle générale, extrait lu). La page du Parlement sur cette élection ne donne pas la date | Appliqué à l'image : « Dès le 1er janvier 2027 » au passage 02. Date à confirmer par la relectrice |
+| Les Services du Parlement confirmeraient « une première depuis 1848 » et la répartition par région | La page du Parlement sur l'élection ne dit ni l'un ni l'autre | Non retenu : ces deux faits restent tirés de la presse |
+| OFS : le graphique donnerait 24,4 % pour le français | Publication relue (*Pratiques linguistiques en Suisse*, OFS, 2025, graphique « Langues principales, de 1970 à 2023 ») : français 22,6 %, italien 7,7 %, allemand 61,4 %, romanche 0,5 % ; 24,4 % est la part des autres langues | Remarque inexacte. Les 23 % et 8 % dits par la voix sont les arrondis du texte de l'OFS. Appliqué : la source s'affiche (« Langue principale · OFS, 2023 ») |
+| Écrire « Suppression votée en 1999 · effective en 2000 » | Fedlex, Constitution de 1874, version du 7 février 1999 (état le 20 avril 1999), p. 49, lue le 10 décembre 2026 : l'art. 96 al. 1 ne contient plus la clause et l'al. 1bis reprend déjà la représentation équitable des régions et des langues (notes 144 et 145 : accepté en votation populaire du 7 février 1999). Le 1er janvier 2000 est l'entrée en vigueur de la nouvelle Constitution | Non retenu : « Supprimée en 1999 » est exact |
+| Passage 08 : « répartition actuelle » est inexact avant le 1er janvier 2027 | Exact si le reel sort en décembre 2026 | À décider par l'autrice : publier à partir du 1er janvier 2027, ou redire la phrase (« et de cette nouvelle répartition ? ») |
+| L'ancien art. 96 al. 1 aurait été retrouvé, et le résumé affiché lui serait fidèle | Source non officielle, non vérifiée par l'agent | L'écran reste un résumé sans guillemets |
+
 ## Points laissés à la relectrice
 
 - Garder ou non le passage 03 (les langues dans la population).

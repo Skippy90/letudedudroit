@@ -13,6 +13,9 @@ Reel vertical de 1 min 03, voix de l'autrice (enregistrement 47, 10 décembre 20
 
 ## À vérifier avant de publier
 
+- **Passage 08, « la répartition actuelle »** : exact seulement à partir du 1er janvier 2027, date d'entrée en fonction de Marco Chiesa. Pour une mise en ligne en décembre 2026, redire la phrase (« et de cette nouvelle répartition ? ») ou attendre janvier. Décision de l'autrice.
+- **À l'image depuis la relecture externe du 10 décembre 2026** : « Dès le 1er janvier 2027 » au passage 02 ; « Langue principale · OFS, 2023 » au passage 03. Deux remarques de cette relecture n'ont pas été retenues après vérification (voir `audit.md`).
+
 - **Mise en page** (demande de l'autrice, « tout est trop serré ») : scène plus haute (1080 × 1150), écrans peu remplis composés au centre, sous-titres à 70 points. La bande du bas reste libre pour la légende et les boutons des applications : à contrôler sur un brouillon dans chaque application.
 
 - **0:06** : « Est-ce conforme à la Constitution ? », dernière des quatre prises.

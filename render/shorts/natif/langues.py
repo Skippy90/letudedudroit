@@ -120,6 +120,9 @@ class Langues(Scene):
         self.at(S("02a") - 0.05, entre(mc), rt=0.3)
         self.at(W("02a", "marco") - 0.3, FadeIn(lmc, shift=0.12 * UP), mc.animate(rate_func=there_and_back).shift(0.15 * UP), rt=0.3)
         self.at(W("02a", "gouvernement") - 0.3, FadeOut(lmc), mc.animate.scale(1 / 2.1).move_to(place), FadeIn(gti[0], shift=0.2 * RIGHT), rt=0.4)
+        # « comptera » : la date d'entrée en fonction s'affiche (relecture du 10 décembre 2026 : au jour du reel, les deux Tessinois ne siègent pas encore ensemble)
+        des = bandeau("Dès le 1er janvier 2027", 40).move_to([0, K * 4.55, 0])
+        self.at(W("02a", "comptera") - 0.25, FadeIn(des, shift=0.12 * DOWN), rt=0.25)
         self.at(W("02a", "4") - 0.3, LaggedStart(*[entre(b) for b in gal], lag_ratio=0.1), FadeIn(lal, shift=0.15 * LEFT), rt=0.45)
         self.play(FadeIn(bal, scale=0.6), run_time=0.2)
         self.at(W("02a", "2") - 0.25, FadeIn(lti, shift=0.15 * LEFT), FadeIn(bti, scale=0.6), gti.animate(rate_func=there_and_back).shift(0.15 * UP), rt=0.35)
@@ -127,7 +130,7 @@ class Langues(Scene):
         self.play(FadeIn(bro, scale=0.6), run_time=0.2)
 
         # ---------- 03 — Pour comparer : le français est la langue principale de 23 % de la population, l'italien de 8 %.
-        titre3 = bandeau("Langue principale, dans la population", 38).move_to([0, K * -4.35, 0])
+        titre3 = bandeau("Langue principale · OFS, 2023", 38).move_to([0, K * -4.35, 0])
         p_fr = T("23 %", 60, RO).next_to(lro, DOWN, buff=0.2, aligned_edge=RIGHT); p_it = T("8 %", 60, TI).next_to(lti, DOWN, buff=0.2, aligned_edge=RIGHT)
         self.at(S("03a") + 0.2, FadeIn(titre3, shift=0.12 * UP), rt=0.3)
         self.at(W("03a", "23") - 0.3, FadeIn(p_fr, scale=1.4), gro.animate(rate_func=there_and_back).shift(0.12 * UP), rt=0.35)
