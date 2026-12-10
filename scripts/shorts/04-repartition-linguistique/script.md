@@ -10,7 +10,7 @@ Plan du reel, une minute environ :
 2. **Les faits** : quatre Alémaniques, deux Tessinois, une Romande. Passage facultatif : les langues dans la population.
 3. **La règle** : l'article 175 alinéa 4, une représentation équitable, sans quota.
 4. **Avant 1999** : deux élus du même canton, c'était interdit ; la règle a été remplacée par l'équilibre des régions et des langues.
-5. **Qui y veille** : l'Assemblée fédérale, à chaque élection. Puis l'appel.
+5. **Qui y veille** : l'Assemblée fédérale, à chaque élection. Puis la question aux spectateurs, voulue par l'autrice : que pensent-ils du critère d'équité et de la répartition actuelle ?
 
 <!-- SEQUENCES -->
 
@@ -41,11 +41,11 @@ Plan du reel, une minute environ :
 | 6 | **AVANT 1999** — comme une anecdote, puis posé. La question monte ; « C'est permis » tombe net. | Et deux élus du même canton ? C'est permis. Mais jusqu'en 1999, la Constitution l'interdisait. Le peuple et les cantons ont supprimé cette règle, pour la remplacer par l'équilibre des régions et des langues. |
 | 7 | **QUI Y VEILLE** — direct. Court. | Qui y veille ? L'Assemblée fédérale, à chaque élection. |
 
-## E — L'appel
+## E — La question
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 8 | **APPEL** — souriant. Dernière phrase du reel. | Vous le saviez ? Dites-le en commentaire. |
+| 8 | **QUESTION** — direct, ouvert, sans donner d'avis. Un temps après « Et vous ». Dernière phrase du reel. | Et vous : que pensez-vous de ce critère d'équité, et de la répartition actuelle ? Dites-le en commentaire. |
 <!-- FIN SEQUENCES -->
 
 ## Image
