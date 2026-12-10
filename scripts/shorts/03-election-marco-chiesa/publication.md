@@ -29,8 +29,8 @@ Contenu sous licence CC BY-SA 4.0. Voix humaine.
 
 ## Fichiers
 
-- `N12-election-marco-chiesa-insta-tiktok.mp4` : Instagram et TikTok.
-- `N12-election-marco-chiesa-youtube.mp4` : YouTube. Miniature : la première image (0:00) est la couverture.
+- `N12-election-marco-chiesa-insta-tiktok-v2.mp4` : Instagram et TikTok.
+- `N12-election-marco-chiesa-youtube-v2.mp4` : YouTube. Miniature : la première image (0:00) est la couverture.
 - `N12-election-marco-chiesa.srt` : sous-titres (`sous-titres.srt` dans ce dossier).
 
 ## Choix d'image (politique), à confirmer
@@ -38,7 +38,7 @@ Contenu sous licence CC BY-SA 4.0. Voix humaine.
 - Le parti est écrit en toutes lettres, sans logo ni couleur de parti ; les sept sièges ont des teintes de la série, sans rapport avec les partis, et aucun nombre de sièges par parti n'est affiché (la voix ne le dit pas).
 - Guy Parmelin, Thomas Aeschi, Michael Graber et Marco Chiesa : bonshommes de la série, sans ressemblance, avec une étiquette de nom. « Zoug » et « Valais » en texte, sans drapeau.
 - Michael Graber sort du ticket ; le motif de son retrait n'est ni dit ni montré.
-- Les deux autres personnes du premier tour : « Autre personne », sans nom.
+- Les deux autres personnes du premier tour portent leur nom à l'image, à la demande de l'autrice (10 décembre 2026) : Delphine Klopfenstein Broggini (35 voix) et Céline Amaudruz (34 voix), d'après le tableau du Parlement. La voix ne les nomme pas ; aucun parti n'est écrit à côté d'elles.
 - Les nombres à l'écran sont ceux que dit la voix : 82, 79, 35, 34, 123, 244, 114, 132.
 
 ## À vérifier avant de publier

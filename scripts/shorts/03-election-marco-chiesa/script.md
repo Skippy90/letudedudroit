@@ -52,4 +52,4 @@ Plan du short, 80 secondes environ :
 
 ## Image
 
-Rien n'est rendu avant la validation des choix d'image (politique) : parti en toutes lettres, sans logo ni couleur de parti ; quatre bonshommes de la série avec leur étiquette de nom (Guy Parmelin, Thomas Aeschi, Michael Graber, Marco Chiesa), sans ressemblance ; deux silhouettes sans nom ; barres de voix et seuil de 123 ; sept sièges de couleurs neutres pour la formule magique.
+Rien n'est rendu avant la validation des choix d'image (politique) : parti en toutes lettres, sans logo ni couleur de parti ; quatre bonshommes de la série avec leur étiquette de nom (Guy Parmelin, Thomas Aeschi, Michael Graber, Marco Chiesa), sans ressemblance ; les deux autres personnes du premier tour avec leur nom (demande de l'autrice) ; barres de voix et seuil de 123 ; sept sièges de couleurs neutres pour la formule magique.

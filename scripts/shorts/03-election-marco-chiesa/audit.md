@@ -31,4 +31,4 @@ Texte proposé par l'agent le 10 décembre 2026, à la demande de l'autrice, qui
 - Relire la page du Parlement et le Bulletin officiel pour les chiffres des trois tours.
 - Passage 06 : confirmer que les règles de l'article 132 al. 3 et 4 LParl s'appliquent à l'élection de remplacement (communication du Bureau pour l'élection du 9 décembre 2026, non lue).
 - Passages 04 et 05 : Michael Graber est nommé, son retrait est dit sans le motif. Dire si cela convient.
-- Dire si les deux autres personnes du premier tour doivent être nommées. Par défaut : non.
+- Les deux autres personnes du premier tour sont nommées à l'image, à la demande de l'autrice (10 décembre 2026) : Delphine Klopfenstein Broggini, 35 voix, et Céline Amaudruz, 34 voix (tableau du Parlement). Céline Amaudruz a encore 34 voix au troisième tour : c'est le troisième nom de l'écran « il ne reste que 3 noms ». À relire sur la page du Parlement.

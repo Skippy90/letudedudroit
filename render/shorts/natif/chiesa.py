@@ -2,7 +2,8 @@
 Voix : enregistrement 43 de l'autrice (texte : scripts/shorts/03-election-marco-chiesa ; montage : render/shorts/natif/monter_chiesa.py).
 Choix d'image (politique), annoncés à l'autrice le 10 décembre 2026 : le parti est écrit en toutes lettres, sans logo ni couleur de parti ;
 Guy Parmelin, Thomas Aeschi, Michael Graber et Marco Chiesa sont des bonshommes de la série, sans ressemblance, avec une étiquette de nom ;
-les deux autres personnes du premier tour ne sont pas nommées ; aucune image de la vie privée de Michael Graber, qui sort simplement du ticket.
+les deux autres personnes du premier tour, que la voix ne nomme pas, portent leur nom à l'image à la demande de l'autrice (10 décembre 2026,
+« indiquer qui étaient les autres personnes ») : Delphine Klopfenstein Broggini (35 voix) et Céline Amaudruz (34 voix), d'après le tableau du Parlement ; aucun parti ; aucune image de la vie privée de Michael Graber, qui sort simplement du ticket.
 Les nombres à l'écran sont ceux que dit la voix (82, 79, 35, 34, 123, 244, 114, 132) ; les barres des deuxième et troisième tours ne montrent
 que le score dit par la voix. Scène de 1080 × 1000 points, aucun texte sous 38 points, la première image est la couverture.
 Rendu : manim render -r 1080,1000 --fps 30 chiesa.py Chiesa"""
@@ -210,7 +211,7 @@ class Chiesa(Scene):
         self.vider(S("07a") - 0.32, rt=0.25)
         tt1 = bandeau("1er tour", 46); tt1.move_to([X0 + tt1.width / 2 - 0.1, 4.35, 0])
         ys = [2.85, 1.4, -0.05, -1.5]
-        l1, l2, l3, l4 = ligne("Marco Chiesa", ys[0], CIEL), ligne("Thomas Aeschi", ys[1], CREME), ligne("Autre personne", ys[2], LILAS), ligne("Autre personne", ys[3], LILAS)
+        l1, l2, l3, l4 = ligne("Marco Chiesa", ys[0], CIEL), ligne("Thomas Aeschi", ys[1], CREME), ligne("Delphine Klopfenstein Broggini", ys[2], "#F6A5A5"), ligne("Céline Amaudruz", ys[3], LILAS)
         self.at(S("07a") - 0.02, FadeIn(tt1, shift=0.15 * DOWN), rt=0.3)
         b1, n1 = barre(l1, 82); b2, n2 = barre(l2, 79); b3, n3_ = barre(l3, 35); b4, n4 = barre(l4, 34)
         self.at(S("07b") - 0.1, FadeIn(l1), pousse(b1), rt=0.5); self.play(FadeIn(n1, scale=1.3), run_time=0.2)
@@ -240,7 +241,7 @@ class Chiesa(Scene):
         self.at(S("09a") - 0.2, FadeOut(pa2), FadeIn(r3_), rt=0.25)
         def chip(k, nom, y):
             b = cit(k, 0.95, "content"); b.move_to([-4.3, y, 0]); t = T(nom, 38, WHITE); t.move_to([-3.55 + t.width / 2, y, 0]); return VGroup(b, t)
-        ch = [chip(4, "Marco Chiesa", -2.0), chip(0, "Thomas Aeschi", -3.1), chip(7, "Autre personne", -4.2)]
+        ch = [chip(4, "Marco Chiesa", -2.0), chip(0, "Thomas Aeschi", -3.1), chip(3, "Céline Amaudruz", -4.2)]
         self.at(W("09a", "reste") - 0.3, LaggedStart(*[FadeIn(c, shift=0.15 * RIGHT) for c in ch], lag_ratio=0.2), rt=0.6)
         self.at(W("09b", "reunit") - 0.3, pousse(c3), rt=0.75); self.play(FadeIn(m3, scale=1.3), run_time=0.2)
         fa9 = siege(1.7).move_to([3.3, -3.2, 0]); mc9 = cit(4, 1.9, "content").move_to(fa9.get_center() + [0, 0.2, 0])
