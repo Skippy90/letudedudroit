@@ -1,7 +1,7 @@
 """Source unique de la feuille d'enregistrement du reel « Deux Tessinois, une Romande : la répartition linguistique du Conseil fédéral ».
 Lu par tools/script_arret_annote.py. Texte proposé par l'agent le 10 décembre 2026, à la demande de l'autrice ; tout est à valider par elle avant l'enregistrement."""
 TITRE = "Reel d'actualité : les langues au Conseil fédéral"
-SOUS_TITRE = "Feuille d'enregistrement · 8 passages · enregistrée le 10 décembre 2026 (enregistrement 47) · 61 secondes de voix"
+SOUS_TITRE = "Feuille d'enregistrement · 8 passages · enregistrée le 10 décembre 2026 (enregistrements 47 et 48) · 60 secondes de voix"
 REF = "Reel langues Conseil federal"
 ENTETE = "L’ÉTUDE DU DROIT / SHORTS · FEUILLE D’ENREGISTREMENT · À VALIDER"
 PARTIES = [(1, "A — L'accroche"), (2, "B — Les faits"), (4, "C — Ce que dit la Constitution"), (6, "D — Avant 1999"), (8, "E — La question")]
@@ -24,13 +24,13 @@ S = [
  (7, "QUI Y VEILLE", "direct", "Court.",
   "Qui y veille ? L'Assemblée fédérale, à chaque élection."),
  (8, "QUESTION", "direct, ouvert, sans donner d'avis", "Un temps après « Et vous ». Dernière phrase du reel.",
-  "Et vous : que pensez-vous de ce critère d'équité, et de la répartition actuelle ? Dites-le en commentaire."),
+  "Et vous : que pensez-vous de ce critère d'équité, et de la nouvelle répartition du gouvernement ? Dites-le en commentaire."),
 ]
 VOIX = [("depuis 1848", "depuis mille huit cent quarante-huit"), ("de 23 % de", "de vingt-trois pour cent de"), ("de 8 %", "de huit pour cent"),
         ("L'article 175, alinéa 4,", "L'article cent septante-cinq, alinéa quatre,"), ("jusqu'en 1999", "jusqu'en mille neuf cent nonante-neuf")]
 NOTES = [
- "Enregistré par l'autrice le 10 décembre 2026 (enregistrement 47), passage 03 compris : il est monté. Montage : pour chaque phrase, la dernière bonne prise.",
- "Passage 08 : question finale demandée par l'autrice le 10 décembre 2026 (« Que pensez-vous du critère qui veut que la répartition soit équitable et de la répartition courante créée par l'Assemblée ? », « on peut écrire ça à la fin »). Elle est resserrée pour l'oral et garde ses deux idées, le critère et la répartition actuelle ; « créée par l'Assemblée » est retiré, parce que la répartition résulte d'élections successives, siège par siège. Variante plus courte, qui reprend le mot de la Constitution : « Et vous : est-ce équitable ? Dites-le en commentaire. » La question s'affiche aussi à l'écran. La chaîne demande l'avis des spectateurs sans donner le sien.",
+ "Enregistré par l'autrice le 10 décembre 2026 (enregistrement 47), passage 03 compris : il est monté. Montage : pour chaque phrase, la dernière bonne prise. La question du passage 08 a été redite le même soir (enregistrement 48) ; sa dernière prise complète est montée.",
+ "Passage 08 : question finale demandée par l'autrice le 10 décembre 2026 (« Que pensez-vous du critère qui veut que la répartition soit équitable et de la répartition courante créée par l'Assemblée ? », « on peut écrire ça à la fin »). Elle est resserrée pour l'oral et garde ses deux idées, le critère et la répartition actuelle ; « créée par l'Assemblée » est retiré, parce que la répartition résulte d'élections successives, siège par siège. Variante plus courte, qui reprend le mot de la Constitution : « Et vous : est-ce équitable ? Dites-le en commentaire. » La question s'affiche aussi à l'écran. La chaîne demande l'avis des spectateurs sans donner le sien. Le 10 décembre 2026 au soir, l'autrice a redit la question (enregistrement 48) : « la répartition actuelle » était inexact avant l'entrée en fonction du 1er janvier 2027 ; le texte monté est « la nouvelle répartition du gouvernement ».",
  "Tout ce texte est une proposition de l'agent. Rien n'est à enregistrer avant ta validation. Tu peux changer chaque phrase : c'est ton texte qui sera monté.",
  "Le fil du reel : l'accroche part du fait du jour et pose une question de droit ; la réponse tient en deux temps (la Constitution demande un équilibre sans fixer de chiffres ; deux élus du même canton sont permis depuis la suppression de la clause cantonale). La chaîne ne dit pas si la nouvelle répartition est équitable : elle dit ce que le texte exige et qui en décide.",
  "Passage 01 : « du jamais-vu depuis 1848 » vise deux Tessinois en même temps, pas le fait qu'il n'y ait qu'une Romande (c'était déjà le cas en 1966, selon la RTS et Watson). Sources : Keystone-ATS (Bluewin), 20 minutes, Watson, consultés le 10 décembre 2026.",

@@ -1,13 +1,15 @@
-"""Voix du reel « Les langues au Conseil fédéral » (enregistrement 47 de l'autrice, 10 décembre 2026).
+"""Voix du reel « Les langues au Conseil fédéral » (enregistrements 47 et 48 de l'autrice, 10 décembre 2026).
 Texte : scripts/shorts/04-repartition-linguistique (8 passages ; le passage 03, facultatif, a été enregistré et il est monté).
 Pour chaque phrase, la dernière bonne prise ; chaque coupe est posée dans un silence de l'enregistrement brut.
 Aucun traitement de la voix au-delà du coupe-bas (80 Hz) et de la mise à niveau : ni nettoyage, ni égalisation.
 Sorties : voix.wav, sous-titres.srt, sous-titres-a-livrer.srt, reperes.json.
 Passage 07 : la zone retranscrite commençait par un raclement de gorge (179,76 à 179,95 s), séparé des mots par un silence ; la prise commence après lui.
+Passage 08 : « la répartition actuelle » était inexact avant le 1er janvier 2027. L'autrice a redit la question dans l'enregistrement 48 (« la nouvelle répartition du gouvernement ») ; sa dernière prise complète est montée. « Dites-le en commentaire. » reste celui de l'enregistrement 47.
+Les deux enregistrements sont mis bout à bout : les temps du 48 sont décalés de la durée du 47 (DEC). Le niveau du morceau venu du 48 est réglé à part.
 Usage : python3 monter_langues.py [dossier de sortie]"""
 import json, re, subprocess, sys, wave
 import numpy as np
-BRUT, TR = "/tmp/r47/brut.wav", "/tmp/r47/transcription.json"
+BRUTS, TRS = ["/tmp/r47/brut.wav", "/tmp/r48/brut.wav"], ["/tmp/r47/transcription.json", "/tmp/r48/transcription.json"]
 O = sys.argv[1] if len(sys.argv) > 1 else "/tmp/langues/out"; subprocess.run(["mkdir", "-p", O])
 # Sous-titres : cartons de deux lignes au plus (« | » = retour à la ligne), coupes choisies à la main ; un carton qui n'ouvre pas le morceau commence au mot indiqué.
 ST = {
@@ -20,7 +22,7 @@ ST = {
  "06a": [("Et deux élus|du même canton ?", None)], "06b": [("C'est permis.", None)], "06c": [("Mais jusqu'en 1999,", None), ("la Constitution|l'interdisait.", "constitution")],
  "06d": [("Le peuple et les cantons|ont supprimé cette règle,", None), ("pour la remplacer|par l'équilibre", "pour"), ("des régions et des langues.", "regions")],
  "07a": [("Qui y veille ?", None)], "07b": [("L'Assemblée fédérale,|à chaque élection.", None)],
- "08a": [("Et vous :", None), ("que pensez-vous|de ce critère d'équité,", "que"), ("et de la répartition|actuelle ?", "et")], "08c": [("Dites-le en commentaire.", None)]}
+ "08a": [("Et vous : que pensez-vous|de ce critère d'équité,", None), ("et de la nouvelle|répartition du gouvernement ?", "et")], "08c": [("Dites-le en commentaire.", None)]}
 # (identifiant, début et fin de la zone retranscrite, silence après, texte)
 P = [("01a", 11.27, 13.49, .30, ""), ("01b", 13.83, 16.12, .45, ""), ("01c", 25.80, 27.99, .60, ""),
      ("02a", 29.10, 35.35, .50, ""), ("03a", 36.49, 42.55, .60, ""),
@@ -28,9 +30,13 @@ P = [("01a", 11.27, 13.49, .30, ""), ("01b", 13.83, 16.12, .45, ""), ("01c", 25.
      ("05a", 65.74, 66.65, .35, ""), ("05b", 67.05, 67.96, .30, ""), ("05c", 68.39, 71.32, .60, ""),
      ("06a", 77.55, 79.09, .35, ""), ("06b", 79.56, 80.18, .45, ""), ("06c", 82.95, 86.61, .50, ""), ("06d", 167.91, 173.01, .60, ""),
      ("07a", 180.28, 180.98, .35, ""), ("07b", 181.55, 183.61, .65, ""),
-     ("08a", 190.12, 194.26, .40, ""), ("08c", 194.67, 195.77, 0.0, "")]
-w = wave.open(BRUT); sr, nc = w.getframerate(), w.getnchannels()
-x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float64).reshape(-1, nc) / 32768
+     ("08a", 70.03, 74.23, .40, ""), ("08c", 194.67, 195.77, 0.0, "")]
+def lire(f):
+    w = wave.open(f); return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float64).reshape(-1, w.getnchannels()) / 32768, w.getframerate(), w.getnchannels()
+(x47, sr, nc), (x48, sr8, nc8) = lire(BRUTS[0]), lire(BRUTS[1]); assert (sr, nc) == (sr8, nc8), "les deux enregistrements doivent avoir le même format"
+DEC = len(x47) / sr; x = np.concatenate([x47, x48]); BRUT = f"{O}/_brut.wav"
+o = wave.open(BRUT, "w"); o.setnchannels(nc); o.setsampwidth(2); o.setframerate(sr); o.writeframes(np.clip(x * 32768, -32768, 32767).astype(np.int16).tobytes()); o.close()
+P = [(i, a + DEC, b + DEC, p, tx) if i == "08a" else (i, a, b, p, tx) for i, a, b, p, tx in P]        # 08a : temps lus dans l'enregistrement 48
 # Niveau par tranche de 10 ms, mesuré au-dessus de 250 Hz : en dessous de 70 Hz, l'enregistrement porte un grondement (-55 dB) qui masquerait les silences.
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", BRUT, "-af", "highpass=f=250", "-ac", "1", "-c:a", "pcm_s16le", f"{O}/_bande.wav"], check=True)
 wb = wave.open(f"{O}/_bande.wav"); mono = np.frombuffer(wb.readframes(wb.getnframes()), dtype=np.int16).astype(np.float64) / 32768
@@ -52,14 +58,17 @@ def bord(t, sens):
     i += 1; j = i
     while j < K and not voix[j]: j += 1
     return (i + min(12, (j - i) // 2)) / 100, (j - i) / 100
-mots = json.load(open(TR)); mots = mots["reponse"]["words"] if "reponse" in mots else mots["words"]
+mots = []
+for q, f in enumerate(TRS):
+    m = json.load(open(f)); m = m["reponse"]["words"] if "reponse" in m else m["words"]
+    mots += [dict(w, start=w["start"] + q * DEC, end=w["end"] + q * DEC) for w in m]
 segs, rep, sous, t = [], {}, [], 0.0
 for k, (i, a, b, pause, texte) in enumerate(P):
     (a2, sa), (b2, sb) = bord(a + 0.05, -1), bord(b - 0.05, +1)
     if sa < 0.08 or sb < 0.08: print(f"ATTENTION {i} : silence court au bord ({sa:.2f} s avant, {sb:.2f} s après)")
     s = x[int(a2 * sr):int(b2 * sr)].copy(); f = int(0.015 * sr); r = np.linspace(0, 1, f)[:, None]; s[:f] *= r; s[-f:] *= r[::-1]
     v = niv[int(a2 * 100):int(b2 * 100)]; rms = np.sqrt(np.mean(10 ** (v[v > -45] / 10)))
-    segs.append([s, rms, i[:2]]); d = len(s) / sr
+    segs.append([s, rms, i[:2] + (" (48)" if a >= DEC else "")]); d = len(s) / sr
     rep[i] = {"t": round(t, 3), "fin": round(t + d, 3), "mots": [[m["text"], round(t + m["start"] - a2, 3)] for m in mots if a - 0.05 <= m["start"] < b + 0.05]}
     d0, d1 = max(t + (a - a2) - 0.03, 0.0), t + d - (b2 - b) + 0.05
     import unicodedata as _u

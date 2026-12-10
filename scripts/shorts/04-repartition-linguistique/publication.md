@@ -9,11 +9,11 @@ Reel vertical de 1 min 03, voix de l'autrice (enregistrement 47, 10 décembre 20
 - Seul Marco Chiesa porte une étiquette de nom, parce que la voix le nomme. Aucun parti.
 - Les nombres à l'écran sont ceux que dit la voix (2, 1848, 4, 2, 1, 23 %, 8 %, 175 al. 4, 1999), plus la référence de l'ancien article (Constitution de 1874, art. 96), demandée par l'autrice.
 - **L'ancien article** (demande de l'autrice, « tu peux mettre l'article de l'ancienne Constitution ? ») : une carte « Constitution de 1874 · art. 96 », avec la règle résumée en trois lignes (« Pas plus d'un membre du Conseil fédéral dans le même canton »), barrée et tamponnée « Supprimée en 1999 » quand la voix dit que la règle est supprimée, puis remplacée par la carte « Constitution actuelle · art. 175 al. 4 ». La règle est résumée et non citée : voir `audit.md`.
-- « Permis » et « Interdit » décrivent la règle sur deux élus du même canton (aujourd'hui et jusqu'en 1999), pas la répartition actuelle.
+- « Permis » et « Interdit » décrivent la règle sur deux élus du même canton (aujourd'hui et jusqu'en 1999), pas la nouvelle répartition.
 
 ## À vérifier avant de publier
 
-- **Passage 08, « la répartition actuelle »** : exact seulement à partir du 1er janvier 2027, date d'entrée en fonction de Marco Chiesa. Pour une mise en ligne en décembre 2026, redire la phrase (« et de cette nouvelle répartition ? ») ou attendre janvier. Décision de l'autrice.
+- **Passage 08** : l'autrice a redit la question le 10 décembre 2026 (enregistrement 48) : « la nouvelle répartition du gouvernement » remplace « la répartition actuelle », inexact avant le 1er janvier 2027. La réserve sur la date de mise en ligne est levée. À son oreille : le raccord entre les deux enregistrements, de 0:54 à 1:01.
 - **À l'image depuis la relecture externe du 10 décembre 2026** : « Dès le 1er janvier 2027 » au passage 02 ; « Langue principale · OFS, 2023 » au passage 03. Deux remarques de cette relecture n'ont pas été retenues après vérification (voir `audit.md`).
 
 - **Mise en page** (demande de l'autrice, « tout est trop serré ») : scène plus haute (1080 × 1150), écrans peu remplis composés au centre, sous-titres à 70 points. La bande du bas reste libre pour la légende et les boutons des applications : à contrôler sur un brouillon dans chaque application.

@@ -218,15 +218,15 @@ class Langues(Scene):
         ur7 = urne(1.4).move_to([-3.1, K * -3.3, 0]); ce = puce("À chaque élection", 42); ce.move_to([-1.9 + ce.width / 2, K * -3.3, 0])
         self.at(W("07b", "chaque") - 0.3, FadeIn(ur7, scale=0.8), FadeIn(ce, shift=0.15 * LEFT), rt=0.35)
 
-        # ---------- 08 — Et vous : que pensez-vous de ce critère d'équité, et de la répartition actuelle ? Dites-le en commentaire.
+        # ---------- 08 — Et vous : que pensez-vous de ce critère d'équité, et de la nouvelle répartition du gouvernement ? Dites-le en commentaire.
         self.vider(S("08a") - 0.32, rt=0.25)
         ev = T("Et vous ?", 84, AMBRE).move_to([0, K * 4.0, 0])
         mini = VGroup(alemaniques(1.05), tessinois(1.05), romande(1.05)).arrange(RIGHT, buff=0.7).move_to([0, K * 2.2, 0])
-        ev.save_state(); ev.scale(1.25).move_to([0, K * 0.9, 0])
-        self.at(S("08a") - 0.02, FadeIn(ev, scale=1.2), rt=0.3)
-        qf = question(["Que pensez-vous", "de ce critère d'équité", "et de la répartition", "actuelle ?"], 50).move_to([0, K * -1.15, 0])
-        self.at(W("08a", "que") - 0.35, Restore(ev), FadeIn(qf, scale=0.92), rt=0.4)
-        self.at(W("08a", "repartition") - 0.4, LaggedStart(*[FadeIn(g, shift=0.15 * DOWN) for g in mini], lag_ratio=0.15), rt=0.45)
+        # question redite par l'autrice (enregistrement 48) : « Et vous » s'enchaîne sans pause, le titre et la question arrivent donc ensemble
+        qf = question(["Que pensez-vous", "de ce critère d'équité", "et de la nouvelle répartition", "du gouvernement ?"], 46).move_to([0, K * -1.15, 0])
+        self.at(S("08a") - 0.02, FadeIn(ev, scale=1.2), rt=0.25)
+        self.at(W("08a", "que") - 0.05, FadeIn(qf, scale=0.92), rt=0.4)
+        self.at(W("08a", "nouvelle") - 0.4, LaggedStart(*[FadeIn(g, shift=0.15 * DOWN) for g in mini], lag_ratio=0.15), rt=0.45)
         lc = puce("Votre avis en commentaire", 40).move_to([0, K * -4.2, 0])
         self.at(S("08c") - 0.05, FadeIn(lc, shift=0.15 * UP), qf.animate(rate_func=there_and_back).scale(1.03), rt=0.4)
 
