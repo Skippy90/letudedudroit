@@ -5,14 +5,14 @@ Tout est à réécrire ou à valider par elle avant l'enregistrement ; c'est sa 
 import re
 
 TITRE = "Comment fonctionne le Conseil fédéral ? | Droit suisse"
-SOUS_TITRE = "Droit constitutionnel · Épisode 05 · 62 passages · proposition du 11 décembre 2026, version 3 (accroche d'actualité), à valider"
+SOUS_TITRE = "Droit constitutionnel · Épisode 05 · 62 passages · proposition du 11 décembre 2026, version 4 (après la relecture croisée des épisodes 05 et 06), à valider"
 REF = "Fonctionnement Conseil federal"
 ENTETE = "L’ÉTUDE DU DROIT / DROIT CONSTITUTIONNEL · SCRIPT DE VOIX OFF · PROPOSITION À VALIDER"
 PARTIES = [(1, "01 — Introduction : un nouvel élu, un département déjà attribué"), (6, "02 — Que fait le Conseil fédéral ?"),
            (11, "03 — Sept membres, sept départements"), (18, "04 — Qui reçoit quel département ?"),
            (30, "05 — Comment sept personnes prennent une décision"), (38, "06 — La collégialité : défendre une décision que l'on a combattue"),
            (44, "07 — Que fait le président de la Confédération ?"), (49, "08 — Les cinq choses à retenir"), (55, "09 — La question pour vous")]
-TEXTE_MODIFIE = {1, 2, 3, 8, 24, 27, 28, 29, 30, 32, 41, 48}   # 8, 24, 29, 30, 32, 41 : après la relecture externe ; 1 à 3, 27, 28, 48 : accroche d'actualité demandée par l'autrice et renvoi vers la vidéo sur le président (11 décembre 2026)
+TEXTE_MODIFIE = {1, 2, 3, 8, 24, 27, 28, 29, 30, 32, 41, 47, 48}   # 8, 24, 29, 30, 32, 41 : après la relecture externe ; 1 à 3, 27, 28, 48 : accroche d'actualité demandée par l'autrice et renvoi vers la vidéo sur le président (11 décembre 2026)
 DIRECTION_MODIFIEE = set()
 _E = {1: ("ACCROCHE", "intrigant, posé"), 6: ("LE RÔLE", "clair, pédagogique"), 11: ("LES DÉPARTEMENTS", "net, un élément à la fois"),
       18: ("LA RÉPARTITION", "pas à pas"), 30: ("LA DÉCISION", "précis, chiffres détachés"), 38: ("LA COLLÉGIALITÉ", "posé, nuancé"),
@@ -41,7 +41,7 @@ _T = {
 21: "Quand ? Après chaque renouvellement intégral, et après chaque élection d'un nouveau membre. C'est le Conseil fédéral, dans sa nouvelle composition, qui procède à la répartition.",
 22: "Comment ? Les membres s'expriment par ordre d'ancienneté. Celui qui siège depuis le plus longtemps dit en premier ce qu'il souhaite : garder son département, ou en changer. Le nouvel élu s'exprime en dernier.",
 23: "L'ancienneté ne dépend pas de l'âge. Elle dépend de la date de la première élection au Conseil fédéral.",
-24: "Attention : l'ancienneté donne un ordre de parole, pas un droit. La répartition reste une décision du collège. Faute d'accord, le collège vote.",
+24: "Attention : l'ancienneté donne un ordre de parole, pas un droit. La répartition reste une décision du collège. Faute d'accord, le collège peut voter.",
 25: "Autre règle, plus surprenante. Chaque membre est tenu d'accepter le département qui lui a été attribué. Il ne peut pas le refuser.",
 26: "Et rien n'est figé. Le Conseil fédéral peut modifier la répartition des départements en tout temps.",
 27: "Revenons à l'exemple du début. Le 9 décembre 2026, l'Assemblée fédérale élit Marco Chiesa au Conseil fédéral. Dès le lendemain, le gouvernement, dans sa nouvelle composition, répartit les départements.",
@@ -64,7 +64,7 @@ _T = {
 44: "Et le président de la Confédération ? Dans la vidéo sur l'élection du Conseil fédéral, nous avons vu qu'il est élu pour un an.",
 45: "Son rôle : il dirige le Conseil fédéral. Il prépare les délibérations. Il établit la liste des objets à examiner. Et il cherche à concilier les points de vue.",
 46: "Il représente aussi le Conseil fédéral, en Suisse et à l'étranger.",
-47: "En cas d'urgence, il peut ordonner des mesures provisionnelles, c'est-à-dire provisoires. Et si le gouvernement ne peut pas se réunir, il décide à sa place. Ses décisions doivent ensuite être ratifiées par le Conseil fédéral.",
+47: "Il dispose aussi de compétences exceptionnelles, notamment en cas d'urgence.",
 48: "Pour le reste, il demeure un membre du collège, et il continue de diriger son propre département. Il n'est pas un chef de gouvernement. La vidéo sur le président de la Confédération lui est consacrée.",
 49: "Retenons maintenant cinq éléments essentiels.",
 50: "Premièrement, le Conseil fédéral est l'autorité directoriale et exécutive suprême de la Confédération. Il compte sept membres.",
@@ -105,7 +105,7 @@ NOTES = [
  "Passages 16 et 17 : art. 179 Cst. ; art. 18 al. 2 LOGA (le chancelier prend part aux délibérations avec voix consultative).",
  "Passages 19 à 21 : art. 35 al. 3 LOGA ; art. 2 al. 1 Org CF (en vigueur depuis le 1er mars 2025). « Ce n'est pas le Parlement » : fiche des Services du Parlement, ch. I.8.",
  "Passages 22 et 23 : fiche des Services du Parlement (« ils s'expriment par ordre d'ancienneté ») ; art. 1 Org CF : l'ordre de préséance suit l'ordre chronologique de la première élection et s'applique à la prise de parole au sein du Conseil fédéral. « Le plus ancien en premier, le nouvel élu en dernier » : aucun texte de loi lu ne le dit mot pour mot ; la presse le décrit ainsi pour la répartition du 10 décembre 2026 (blue News).",
- "Passage 24 : « Faute d'accord, le collège vote » : rapporté par la presse (blue News, 10 décembre 2026 : « un vote a lieu ») et conforme aux règles générales (la répartition est une décision du Conseil fédéral, art. 35 al. 3 LOGA ; il décide à la majorité des voix, art. 19 al. 2). Aucun texte de loi lu ne règle expressément le désaccord sur la répartition : la phrase ne parle donc plus de majorité. À relire par la relectrice.",
+ "Passage 24 : « Faute d'accord, le collège peut voter » : rapporté par la presse (blue News, 10 décembre 2026 : « un vote a lieu ») et conforme aux règles générales (la répartition est une décision du Conseil fédéral, art. 35 al. 3 LOGA ; il décide à la majorité des voix, art. 19 al. 2). Aucun texte de loi lu ne règle expressément le désaccord sur la répartition : la phrase ne parle donc plus de majorité. À relire par la relectrice.",
  "Passages 25 et 26 : art. 35 al. 3 et 4 LOGA.",
  "Passages 27 et 28 : élection du 9 décembre 2026 (tableau des Services du Parlement, déjà vérifié pour le short sur l'élection) ; répartition décidée le jeudi 10 décembre 2026, valable dès le 1er janvier 2027 : Keystone-ATS reprise par Watson, Le Nouvelliste, La Liberté, Le Matin, et RTS, consultés le 11 décembre 2026. Communiqué officiel du 10 décembre 2026 (« Le Conseil fédéral a procédé à la répartition des départements ») : son titre et son chapeau ont été lus dans la liste des communiqués d'admin.ch (répartition des sept départements en vigueur dès le 1er janvier 2027, suppléances réglées) ; le texte complet n'a pas été ouvert par l'agent. Seul Marco Chiesa est nommé ; aucun parti.",
  "Passage 29 : art. 22 al. 1 LOGA (suppléant désigné au sein du Conseil fédéral) ; art. 2 al. 2 Org CF (confirmation formelle à la première séance ordinaire). Le passage ne dit plus quand les suppléants sont désignés : le 10 décembre 2026, les suppléances ont été réglées en même temps que la répartition, et la confirmation formelle est annoncée pour le 13 janvier 2027 (Keystone-ATS).",
@@ -114,7 +114,7 @@ NOTES = [
  "Passages 38 à 41 : art. 12 al. 2 et art. 4 LOGA. L'exemple du passage 40 est fictif. Passage 41 : « en règle générale » réserve les décisions présidentielles de l'art. 26 LOGA, dites au passage 47.",
  "Relecture externe du 11 décembre 2026 (rapport d'un autre assistant, transmis par l'autrice) : chaque remarque a été vérifiée ; passages 02, 08, 24, 29, 30, 32 et 41 retouchés, marqués d'un trait ambre. Détail dans audit.md.",
  "Passage 43 : art. 177 al. 3 Cst. ; art. 13 al. 1 et 2 LOGA. « Affaires courantes » est un raccourci pour les affaires dont le règlement est confié aux départements ou aux unités qui leur sont subordonnées.",
- "Passages 44 à 48 : art. 176 Cst. (élu pour un an, vu dans l'épisode 03) ; art. 25 al. 1 et al. 2 let. b, art. 26 al. 1 à 3, art. 28 et art. 35 al. 2 LOGA. « Il n'est pas un chef de gouvernement » reprend le passage 89 du script validé de l'épisode 03.",
+ "Passages 44 à 48 : art. 176 Cst. (élu pour un an, vu dans l'épisode 03) ; art. 25 al. 1 et al. 2 let. b, art. 26, art. 28 et art. 35 al. 2 LOGA. Passage 47 raccourci après la relecture croisée : le détail des décisions présidentielles est dans l'épisode 06. « Il n'est pas un chef de gouvernement » reprend le passage 89 du script validé de l'épisode 03.",
  "Passages 55 à 57 et correction : art. 35 al. 3 et 4 LOGA ; art. 2 Org CF. Cas fictif, aucune personne réelle.",
  "Liaisons marquées par règle (déterminant ou pronom sujet devant voyelle, « en », « dans », « sans », « très »). À compléter ou à retirer à ta guise.",
  "La promotion des fiches et l'appel à l'abonnement figurent uniquement à la fin (passages 59 et 60).",
