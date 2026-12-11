@@ -18,7 +18,7 @@ Aucune affirmation juridique sans texte ouvert, sauf deux points signalés ci-de
 
 ## Réserves
 
-- **Passage 24.** « Faute d'accord, le collège vote » : la presse le rapporte (blue News, 10 décembre 2026) et c'est conforme aux règles générales (art. 35 al. 3 et 19 al. 2 LOGA). Aucun texte de loi lu ne règle expressément le désaccord sur la répartition ; la phrase ne dit donc plus « à la majorité ». À relire par la relectrice.
+- **Passage 24.** « Faute d'accord, le collège peut voter » : la presse le rapporte (blue News, 10 décembre 2026) et c'est conforme aux règles générales (art. 35 al. 3 et 19 al. 2 LOGA). Aucun texte de loi lu ne règle expressément le désaccord sur la répartition ; la phrase ne dit donc ni « à la majorité » ni que le vote est obligatoire. À relire par la relectrice.
 - **Passage 22.** L'ordre d'ancienneté vient de la fiche des Services du Parlement et de l'art. 1 Org CF (ordre de préséance, applicable à la prise de parole). « Le plus ancien en premier, le nouvel élu en dernier » : aucun texte de loi lu ne le dit mot pour mot ; blue News décrit ainsi la répartition du 10 décembre 2026. La place du président de la Confédération dans cet ordre n'est pas dite et n'a pas été vérifiée.
 - **Passages 27 et 28.** Faits d'actualité : chapeau du communiqué officiel et presse. « Dès le lendemain » : jeudi 10 décembre 2026. La répartition est annoncée comme valable dès le 1er janvier 2027 et doit être confirmée formellement à la séance du 13 janvier 2027 (Watson, Keystone-ATS). Depuis la version 3, cet exemple ouvre aussi la vidéo (passages 01 à 03), à la demande de l'autrice : la règle de l'accroche sans date n'est pas appliquée à cet épisode.
 - **Passage 09.** « Il est chargé des affaires étrangères » : la Constitution ajoute « sous réserve des droits de participation de l'Assemblée fédérale » (art. 184 al. 1), non dit à l'oral.
@@ -27,7 +27,6 @@ Aucune affirmation juridique sans texte ouvert, sauf deux points signalés ci-de
 - **Passage 32.** Reformulé : « une affaire » que le Conseil fédéral doit trancher (art. 15 al. 1 LOGA). Seul le début de l'art. 5 OLOGA a été lu.
 - **Passage 29.** Le passage ne dit plus quand les suppléants sont désignés : la règle (art. 2 al. 2 Org CF) vise la première séance ordinaire, mais le 10 décembre 2026 les suppléances ont été réglées avec la répartition.
 - **Passage 43.** « Affaires courantes » est un raccourci de vulgarisation pour les affaires dont le règlement est confié aux départements ou à leurs unités (art. 177 al. 3 Cst.) et pour celles que le Conseil fédéral règle par procédure simplifiée (art. 13 al. 2 LOGA).
-- **Passage 47.** L'art. 26 al. 4 LOGA (affaires de nature essentiellement formelle que le président peut régler seul sur autorisation) n'est pas dit.
 - **Ce que le script ne dit pas, volontairement :** la pratique du consensus et la fréquence réelle des votes (aucune source ouverte) ; le poids politique des différents départements (appréciation, pas du droit) ; les partis des membres.
 
 ## Tableau d'audit
@@ -64,7 +63,7 @@ Aucune affirmation juridique sans texte ouvert, sauf deux points signalés ci-de
 | 44 | Art. 176 al. 2 Cst. | Président élu pour un an | Renvoi nommé à l'épisode 03 | ☐ |
 | 45 | Art. 25 al. 1 et al. 2 let. b LOGA | Dirige le Conseil fédéral ; prépare les délibérations, liste des objets, conciliation | — | ☐ |
 | 46 | Art. 28 LOGA | Représente le Conseil fédéral dans le pays et à l'étranger | — | ☐ |
-| 47 | Art. 26 al. 1 à 3 LOGA | Mesures provisionnelles en cas d'urgence ; décide à la place du Conseil fédéral s'il ne peut être réuni ; ratification après coup | — | ☐ |
+| 47 | Art. 26 LOGA | Compétences exceptionnelles, notamment en cas d'urgence | Détail dans l'épisode 06 | ☐ |
 | 48, 54 | Art. 35 al. 2 et 19 al. 3 LOGA ; épisode 03, passage 89 | Reste chef de son département ; pas un chef de gouvernement | Formule reprise d'un script validé | ☐ |
 | 55 à 57, correction | Art. 35 al. 3 et 4 LOGA ; art. 2 Org CF | Elle ne peut pas refuser ; le collège décide ; modification possible plus tard | Cas fictif | ☐ |
 
@@ -88,9 +87,21 @@ L'autrice a fait relire la proposition par un autre assistant et a transmis son 
 | Passages 58 et 60 : la description doit contenir la correction et le lien des fiches | Étape de publication | À faire dans le kit de publication ; la correction figure déjà dans `script.md` |
 | Durée : environ 1 544 mots | Compte de l'agent : 1 507 mots après retouches | Sans conséquence |
 
+## Relecture croisée du 11 décembre 2026 (épisodes 05 et 06)
+
+Second rapport du même assistant, transmis par l'autrice, sur les deux scripts réunis. Verdict pour cet épisode : aucune erreur de droit. Chaque remarque a été vérifiée.
+
+| Remarque | Vérification | Suite |
+| --- | --- | --- |
+| Passage 24 : préférer « peut recourir au vote, selon les règles ordinaires de décision » | Aucune règle expresse ; art. 35 al. 3 et 19 al. 2 LOGA ; presse | Appliqué en plus court : « Faute d'accord, le collège peut voter » |
+| Passage 47 : répète ce que l'épisode 06 développe (urgence, ratification) | Passages 28 à 30 de l'épisode 06 | Appliqué : le passage 47 ne dit plus que « compétences exceptionnelles, notamment en cas d'urgence » ; le renvoi reste au passage 48 |
+| Passages 27 à 29 confirmés par le communiqué officiel du 10 décembre 2026 (adresse fournie : admin.ch/fr/newnsb/qqeYrnTfgO5w) | L'agent n'a pas pu ouvrir cette adresse ; il n'a lu que le titre et le chapeau du communiqué | Adresse notée pour la relectrice ; rien à changer dans le texte |
+| Passages 22, 23 et 33 à 37 validés | Déjà vérifiés sur Fedlex | Rien à changer |
+| Prévoir les liens entre épisodes et un écran de fin vers l'épisode 06 | Étape de publication | À reprendre dans le kit de publication |
+
 ## Points laissés à l'autrice
 
 - C'est une proposition : le ton, l'accroche et les exemples sont à reprendre à sa main.
 - L'accroche d'actualité date la vidéo : à réécrire si la mise en ligne tarde.
-- La partie 07 (le président) fait double emploi avec la vidéo sur le président : à raccourcir si les deux sortent.
+- La partie 07 (le président) a été allégée au passage 47 ; elle peut l'être davantage si les deux vidéos sortent ensemble.
 - Tutoiement ou vouvoiement : le vouvoiement de l'épisode 04 est repris.

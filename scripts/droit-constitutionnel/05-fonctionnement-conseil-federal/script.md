@@ -1,6 +1,6 @@
 # Comment fonctionne le Conseil fédéral ? | Droit suisse
 
-Droit constitutionnel, épisode 05. Vidéo généraliste. **Texte proposé par l'agent le 11 décembre 2026**, à la demande de l'autrice (« une vidéo sur le fonctionnement du Conseil fédéral et la répartition des départements ») : 62 passages, environ 1 510 mots, durée visée de 9 à 10 minutes. Constitution, loi et ordonnances vérifiées sur Fedlex le même jour. Sept passages retouchés le même jour après une relecture externe transmise par l'autrice (02, 08, 24, 29, 30, 32, 41), chaque remarque ayant été vérifiée : voir `audit.md`. Version 3 : accroche d'actualité demandée par l'autrice (passages 01 à 03), exemple des passages 27 et 28 raccordé, renvoi vers la vidéo sur le président (passage 48).
+Droit constitutionnel, épisode 05. Vidéo généraliste. **Texte proposé par l'agent le 11 décembre 2026**, à la demande de l'autrice (« une vidéo sur le fonctionnement du Conseil fédéral et la répartition des départements ») : 62 passages, environ 1 510 mots, durée visée de 9 à 10 minutes. Constitution, loi et ordonnances vérifiées sur Fedlex le même jour. Sept passages retouchés le même jour après une relecture externe transmise par l'autrice (02, 08, 24, 29, 30, 32, 41), chaque remarque ayant été vérifiée : voir `audit.md`. Version 3 : accroche d'actualité demandée par l'autrice (passages 01 à 03), exemple des passages 27 et 28 raccordé, renvoi vers la vidéo sur le président (passage 48). Version 4 : passages 24 et 47 retouchés après la relecture croisée des épisodes 05 et 06.
 
 **Proposition, en attente de réécriture ou de validation par l'autrice.** Rien n'est enregistré. Sources et tableau d'audit : `audit.md`. `tts.txt` reprend exactement ce texte, une phrase par ligne, nombres en toutes lettres.
 
@@ -52,7 +52,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 21 | **LA RÉPARTITION** — pas à pas.  | Quand ? Après chaque renouvellement intégral, et après chaque élection d'un nouveau membre. C'est le Conseil fédéral, dans sa nouvelle composition, qui procède à la répartition. |
 | 22 | **LA RÉPARTITION** — pas à pas.  | Comment ? Les membres s'expriment par ordre d'ancienneté. Celui qui siège depuis le plus longtemps dit en premier ce qu'il souhaite : garder son département, ou en changer. Le nouvel élu s'exprime en dernier. |
 | 23 | **LA RÉPARTITION** — pas à pas.  | L'ancienneté ne dépend pas de l'âge. Elle dépend de la date de la première élection au Conseil fédéral. |
-| 24 | **LA RÉPARTITION** — pas à pas.  | Attention : l'ancienneté donne un ordre de parole, pas un droit. La répartition reste une décision du collège. Faute d'accord, le collège vote. |
+| 24 | **LA RÉPARTITION** — pas à pas.  | Attention : l'ancienneté donne un ordre de parole, pas un droit. La répartition reste une décision du collège. Faute d'accord, le collège peut voter. |
 | 25 | **LA RÉPARTITION** — pas à pas.  | Autre règle, plus surprenante. Chaque membre est tenu d'accepter le département qui lui a été attribué. Il ne peut pas le refuser. |
 | 26 | **LA RÉPARTITION** — pas à pas.  | Et rien n'est figé. Le Conseil fédéral peut modifier la répartition des départements en tout temps. |
 | 27 | **LA RÉPARTITION** — pas à pas.  | Revenons à l'exemple du début. Le 9 décembre 2026, l'Assemblée fédérale élit Marco Chiesa au Conseil fédéral. Dès le lendemain, le gouvernement, dans sa nouvelle composition, répartit les départements. |
@@ -90,7 +90,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 44 | **LA PRÉSIDENCE** — clair, comparatif.  | Et le président de la Confédération ? Dans la vidéo sur l'élection du Conseil fédéral, nous avons vu qu'il est élu pour un an. |
 | 45 | **LA PRÉSIDENCE** — clair, comparatif.  | Son rôle : il dirige le Conseil fédéral. Il prépare les délibérations. Il établit la liste des objets à examiner. Et il cherche à concilier les points de vue. |
 | 46 | **LA PRÉSIDENCE** — clair, comparatif.  | Il représente aussi le Conseil fédéral, en Suisse et à l'étranger. |
-| 47 | **LA PRÉSIDENCE** — clair, comparatif.  | En cas d'urgence, il peut ordonner des mesures provisionnelles, c'est-à-dire provisoires. Et si le gouvernement ne peut pas se réunir, il décide à sa place. Ses décisions doivent ensuite être ratifiées par le Conseil fédéral. |
+| 47 | **LA PRÉSIDENCE** — clair, comparatif.  | Il dispose aussi de compétences exceptionnelles, notamment en cas d'urgence. |
 | 48 | **LA PRÉSIDENCE** — clair, comparatif.  | Pour le reste, il demeure un membre du collège, et il continue de diriger son propre département. Il n'est pas un chef de gouvernement. La vidéo sur le président de la Confédération lui est consacrée. |
 
 ## 08 — Les cinq choses à retenir
