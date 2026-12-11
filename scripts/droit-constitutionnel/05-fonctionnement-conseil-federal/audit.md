@@ -20,7 +20,7 @@ Aucune affirmation juridique sans texte ouvert, sauf deux points signalés ci-de
 
 - **Passage 24.** « Faute d'accord, le collège vote » : la presse le rapporte (blue News, 10 décembre 2026) et c'est conforme aux règles générales (art. 35 al. 3 et 19 al. 2 LOGA). Aucun texte de loi lu ne règle expressément le désaccord sur la répartition ; la phrase ne dit donc plus « à la majorité ». À relire par la relectrice.
 - **Passage 22.** L'ordre d'ancienneté vient de la fiche des Services du Parlement et de l'art. 1 Org CF (ordre de préséance, applicable à la prise de parole). « Le plus ancien en premier, le nouvel élu en dernier » : aucun texte de loi lu ne le dit mot pour mot ; blue News décrit ainsi la répartition du 10 décembre 2026. La place du président de la Confédération dans cet ordre n'est pas dite et n'a pas été vérifiée.
-- **Passages 27 et 28.** Faits d'actualité : chapeau du communiqué officiel et presse. « Dès le lendemain » : jeudi 10 décembre 2026. La répartition est annoncée comme valable dès le 1er janvier 2027 et doit être confirmée formellement à la séance du 13 janvier 2027 (Watson, Keystone-ATS). L'exemple date la vidéo ; l'accroche, elle, reste sans date.
+- **Passages 27 et 28.** Faits d'actualité : chapeau du communiqué officiel et presse. « Dès le lendemain » : jeudi 10 décembre 2026. La répartition est annoncée comme valable dès le 1er janvier 2027 et doit être confirmée formellement à la séance du 13 janvier 2027 (Watson, Keystone-ATS). Depuis la version 3, cet exemple ouvre aussi la vidéo (passages 01 à 03), à la demande de l'autrice : la règle de l'accroche sans date n'est pas appliquée à cet épisode.
 - **Passage 09.** « Il est chargé des affaires étrangères » : la Constitution ajoute « sous réserve des droits de participation de l'Assemblée fédérale » (art. 184 al. 1), non dit à l'oral.
 - **Passage 12.** Les domaines sont dits, pas les noms officiels complets des départements (qui figurent dans l'annexe 1 OLOGA et peuvent s'afficher à l'écran).
 - **Passage 14.** « Souvent appelée ministre » décrit l'usage, sans source à vérifier ; la loi emploie « chef de département » (art. 22, 35 et 37 LOGA).
@@ -34,8 +34,9 @@ Aucune affirmation juridique sans texte ouvert, sauf deux points signalés ci-de
 
 | Passage | Article | Ce que le script lui fait dire | Point d'attention | Validé |
 | --- | --- | --- | --- | --- |
-| 01, 25, 39 | Art. 12 al. 2 et 35 al. 3 LOGA | Défendre une décision contre laquelle on a voté ; accepter le département attribué | « Ministère » : mot courant, expliqué au passage 14 | ☐ |
-| 02, 10 | Art. 177 al. 1 et 2 Cst. | Décision en collège ; affaires réparties par département | — | ☐ |
+| 01 à 03 | Chapeau du communiqué officiel et presse du 10 décembre 2026 ; art. 35 al. 3 et 12 al. 2 LOGA | Nouvel élu ; département connu dès le lendemain pour 2027 ; ni le Parlement ni le parti ne décident ; pas de refus possible ; défendre une décision contre laquelle on a voté | Accroche d'actualité voulue par l'autrice : la vidéo est datée | ☐ |
+| 25, 39 | Art. 35 al. 3 et 12 al. 2 LOGA | Accepter le département attribué ; défendre les décisions du collège | — | ☐ |
+| 03, 10 | Art. 177 al. 1 et 2 Cst. | Décision en collège ; affaires réparties par département | — | ☐ |
 | 06, 50 | Art. 174 Cst. | « Autorité directoriale et exécutive suprême de la Confédération » | Citation exacte | ☐ |
 | 07 | Art. 180 al. 1 Cst. | Détermine les buts de sa politique, planifie et coordonne les activités de l'État | Le texte dit « les buts et les moyens » | ☐ |
 | 08 | Art. 182 al. 2 et 178 al. 1 Cst. | Veille à la mise en œuvre de la législation ; dirige l'administration fédérale | « Législation » : mot de la Constitution | ☐ |
@@ -73,6 +74,7 @@ L'autrice a fait relire la proposition par un autre assistant et a transmis son 
 
 | Remarque | Vérification | Suite |
 | --- | --- | --- |
+| Passage 02 (version 2) : remarque devenue sans objet, le passage a été réécrit pour l'accroche d'actualité (version 3) | — | — |
 | Passage 30 : « tranchées par les sept membres » laisse croire que les sept doivent être présents | Art. 19 al. 1 LOGA : quatre membres suffisent | Appliqué : « tranchées par le collège » |
 | Passage 32 : « chaque affaire » est trop général | Art. 15 al. 1 LOGA : les affaires que le Conseil fédéral doit trancher | Appliqué : « une affaire », « tranchée par le Conseil fédéral » |
 | Passage 41 : « aucun de ses membres ne décide seul » oublie les décisions présidentielles | Art. 26 al. 1 à 3 LOGA | Appliqué : « En règle générale, aucun membre ne décide seul des affaires de grande importance » |
@@ -89,5 +91,6 @@ L'autrice a fait relire la proposition par un autre assistant et a transmis son 
 ## Points laissés à l'autrice
 
 - C'est une proposition : le ton, l'accroche et les exemples sont à reprendre à sa main.
-- Garder ou non l'exemple daté des passages 27 et 28 (il ancre la vidéo dans l'actualité, mais il la date).
+- L'accroche d'actualité date la vidéo : à réécrire si la mise en ligne tarde.
+- La partie 07 (le président) fait double emploi avec la vidéo sur le président : à raccourcir si les deux sortent.
 - Tutoiement ou vouvoiement : le vouvoiement de l'épisode 04 est repris.

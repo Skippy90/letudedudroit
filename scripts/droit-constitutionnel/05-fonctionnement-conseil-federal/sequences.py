@@ -5,22 +5,22 @@ Tout est à réécrire ou à valider par elle avant l'enregistrement ; c'est sa 
 import re
 
 TITRE = "Comment fonctionne le Conseil fédéral ? | Droit suisse"
-SOUS_TITRE = "Droit constitutionnel · Épisode 05 · 62 passages · proposition du 11 décembre 2026, revue après relecture externe, à valider"
+SOUS_TITRE = "Droit constitutionnel · Épisode 05 · 62 passages · proposition du 11 décembre 2026, version 3 (accroche d'actualité), à valider"
 REF = "Fonctionnement Conseil federal"
 ENTETE = "L’ÉTUDE DU DROIT / DROIT CONSTITUTIONNEL · SCRIPT DE VOIX OFF · PROPOSITION À VALIDER"
-PARTIES = [(1, "01 — Introduction : sept personnes, une seule voix"), (6, "02 — Que fait le Conseil fédéral ?"),
+PARTIES = [(1, "01 — Introduction : un nouvel élu, un département déjà attribué"), (6, "02 — Que fait le Conseil fédéral ?"),
            (11, "03 — Sept membres, sept départements"), (18, "04 — Qui reçoit quel département ?"),
            (30, "05 — Comment sept personnes prennent une décision"), (38, "06 — La collégialité : défendre une décision que l'on a combattue"),
            (44, "07 — Que fait le président de la Confédération ?"), (49, "08 — Les cinq choses à retenir"), (55, "09 — La question pour vous")]
-TEXTE_MODIFIE = {2, 8, 24, 29, 30, 32, 41}   # retouchés le 11 décembre 2026 après la relecture externe transmise par l'autrice (voir audit.md)
+TEXTE_MODIFIE = {1, 2, 3, 8, 24, 27, 28, 29, 30, 32, 41, 48}   # 8, 24, 29, 30, 32, 41 : après la relecture externe ; 1 à 3, 27, 28, 48 : accroche d'actualité demandée par l'autrice et renvoi vers la vidéo sur le président (11 décembre 2026)
 DIRECTION_MODIFIEE = set()
 _E = {1: ("ACCROCHE", "intrigant, posé"), 6: ("LE RÔLE", "clair, pédagogique"), 11: ("LES DÉPARTEMENTS", "net, un élément à la fois"),
       18: ("LA RÉPARTITION", "pas à pas"), 30: ("LA DÉCISION", "précis, chiffres détachés"), 38: ("LA COLLÉGIALITÉ", "posé, nuancé"),
       44: ("LA PRÉSIDENCE", "clair, comparatif"), 49: ("À RETENIR", "un point à la fois"), 55: ("CAS PRATIQUE", "posé, puis chaleureux")}
 _T = {
-1: "En Suisse, un membre du gouvernement peut devoir défendre en public une décision contre laquelle il a voté. Et une personne qui vient d'être élue au Conseil fédéral ne choisit pas son ministère. Elle doit accepter celui qu'on lui attribue.",
-2: "Ces deux règles surprennent. Elles découlent pourtant de l'organisation du gouvernement suisse, prévue par la Constitution et précisée par la loi. Sept personnes dirigent chacune un département. Mais elles décident ensemble.",
-3: "Alors, qui dirige quoi ? Comment les départements sont-ils répartis ? Comment sept personnes arrivent-elles à une décision ? Et que peut vraiment faire le président de la Confédération ?",
+1: "Marco Chiesa vient d'être élu au Conseil fédéral. Dès le lendemain, on sait déjà quel département il dirigera en 2027 : l'économie, la formation et la recherche.",
+2: "Ce n'est pas le Parlement qui l'a décidé. Ce n'est pas son parti non plus. Et lui-même n'avait pas le droit de refuser.",
+3: "Qui décide, alors ? Le Conseil fédéral lui-même. Sept personnes dirigent chacune un département, mais elles décident ensemble. Au point de devoir parfois défendre une décision contre laquelle elles ont voté. Comment est-ce possible ?",
 4: "Bienvenue sur L'étude du droit.",
 5: "Dans la vidéo sur l'élection du Conseil fédéral, nous avons vu comment ses membres sont choisis. Aujourd'hui, nous regardons la suite : comment le gouvernement travaille, une fois élu.",
 6: "La Constitution définit le Conseil fédéral en une phrase. Il est l'autorité directoriale et exécutive suprême de la Confédération.",
@@ -44,8 +44,8 @@ _T = {
 24: "Attention : l'ancienneté donne un ordre de parole, pas un droit. La répartition reste une décision du collège. Faute d'accord, le collège vote.",
 25: "Autre règle, plus surprenante. Chaque membre est tenu d'accepter le département qui lui a été attribué. Il ne peut pas le refuser.",
 26: "Et rien n'est figé. Le Conseil fédéral peut modifier la répartition des départements en tout temps.",
-27: "Prenons un exemple récent. Le 9 décembre 2026, l'Assemblée fédérale élit Marco Chiesa au Conseil fédéral. Dès le lendemain, le gouvernement, dans sa nouvelle composition, répartit les départements.",
-28: "Résultat : les six membres déjà en place gardent leur département. Le nouvel élu reprend celui qui se libère : l'économie, la formation et la recherche. Cette répartition vaut dès le premier janvier 2027.",
+27: "Revenons à l'exemple du début. Le 9 décembre 2026, l'Assemblée fédérale élit Marco Chiesa au Conseil fédéral. Dès le lendemain, le gouvernement, dans sa nouvelle composition, répartit les départements.",
+28: "Résultat : les six membres déjà en place gardent leur département. Le nouvel élu reprend celui qui se libère. Cette répartition vaut dès le premier janvier 2027.",
 29: "Chaque chef de département a aussi un suppléant, choisi parmi les autres membres. Et lors de sa première séance ordinaire, le Conseil fédéral confirme formellement la répartition.",
 30: "Passons au second principe : le Conseil fédéral décide en collège. Chaque département prépare ses dossiers. Mais les affaires importantes sont tranchées par le collège.",
 31: "Le gouvernement se réunit, en règle générale, une fois par semaine. Le président de la Confédération dirige la séance. Et les délibérations ne sont pas publiques.",
@@ -65,7 +65,7 @@ _T = {
 45: "Son rôle : il dirige le Conseil fédéral. Il prépare les délibérations. Il établit la liste des objets à examiner. Et il cherche à concilier les points de vue.",
 46: "Il représente aussi le Conseil fédéral, en Suisse et à l'étranger.",
 47: "En cas d'urgence, il peut ordonner des mesures provisionnelles, c'est-à-dire provisoires. Et si le gouvernement ne peut pas se réunir, il décide à sa place. Ses décisions doivent ensuite être ratifiées par le Conseil fédéral.",
-48: "Pour le reste, il demeure un membre du collège. Il continue de diriger son propre département. Il n'est pas un chef de gouvernement : les décisions restent celles du collège.",
+48: "Pour le reste, il demeure un membre du collège, et il continue de diriger son propre département. Il n'est pas un chef de gouvernement. La vidéo sur le président de la Confédération lui est consacrée.",
 49: "Retenons maintenant cinq éléments essentiels.",
 50: "Premièrement, le Conseil fédéral est l'autorité directoriale et exécutive suprême de la Confédération. Il compte sept membres.",
 51: "Deuxièmement, chaque membre dirige l'un des sept départements de l'administration fédérale.",
@@ -91,13 +91,13 @@ T = {n: _lier(t) for n, t in _T.items()}
 def _e(n):
     return _E[max(k for k in _E if k <= n)]
 S = [(n, _e(n)[0], _e(n)[1], "", T[n]) for n in range(1, 63)]
-VOIX = [("9 décembre 2026", "neuf décembre deux mille vingt-six"), ("janvier 2027", "janvier deux mille vingt-sept")]
+VOIX = [("9 décembre 2026", "neuf décembre deux mille vingt-six"), ("janvier 2027", "janvier deux mille vingt-sept"), ("en 2027", "en deux mille vingt-sept")]
 NOTES = [
  "PROPOSITION de l'agent, à la demande de l'autrice (11 décembre 2026). Rien n'est à enregistrer avant sa validation ; elle peut réécrire chaque passage, c'est son texte qui sera monté.",
  "Textes ouverts sur Fedlex le 11 décembre 2026 : Constitution fédérale (état le 3 mars 2024), art. 174 à 187 ; loi sur l'organisation du gouvernement et de l'administration, LOGA (état le 1er mai 2025), art. 1, 2, 4, 10, 12 à 30, 35 à 38, 43, 60 et 61 ; ordonnance sur l'organisation du gouvernement et de l'administration, OLOGA (état le 1er octobre 2026), art. 1, 4, début de l'art. 5 et annexe 1 ; ordonnance sur l'organisation du Conseil fédéral, Org CF (état le 1er mars 2025), art. 1 à 5.",
  "Fiche d'information des Services du Parlement « Élection du Conseil fédéral » (état le 1er avril 2025), ch. I.8, lue le 11 décembre 2026 : la répartition des départements revient à l'ensemble du Conseil fédéral ; ses membres s'expriment par ordre d'ancienneté.",
- "Sans répéter l'épisode 03 (l'élection) : ses passages 95 à 97 disaient en trois phrases que chaque membre dirige un département, que le Conseil fédéral les répartit lui-même et qu'il décide de manière collégiale. Cet épisode développe ces trois phrases.",
- "Passage 01 : accroche sans date. « Ministère » est le mot courant, repris exprès ; le passage 14 donne le mot de la loi. Art. 12 al. 2 et 35 al. 3 LOGA.",
+ "Passage 48 : renvoi nommé vers la vidéo sur le président de la Confédération (épisode 06, en préparation). Sans répéter l'épisode 03 (l'élection) : ses passages 95 à 97 disaient en trois phrases que chaque membre dirige un département, que le Conseil fédéral les répartit lui-même et qu'il décide de manière collégiale. Cet épisode développe ces trois phrases.",
+ "Passages 01 à 03 : accroche d'actualité demandée par l'autrice le 11 décembre 2026 (« accroche actu, la répartition a été faite déjà pour 2027 »). Elle déroge à la règle de l'accroche sans date des vidéos généralistes : la vidéo est datée dès sa première phrase. Faits : élection du 9 décembre 2026, répartition du 10 décembre (chapeau du communiqué officiel, presse) ; art. 35 al. 3 LOGA (le Conseil fédéral répartit, obligation d'accepter) ; art. 12 al. 2 LOGA (défendre les décisions du collège). « Ce n'est pas son parti » : la loi ne donne aucun rôle aux partis dans la répartition.",
  "Passages 06 à 09 : art. 174 Cst. (citation exacte au passage 06) ; art. 180 al. 1 (buts et moyens de la politique gouvernementale, planification, coordination) ; art. 182 al. 2 (mise en œuvre de la législation) ; art. 178 al. 1 (direction de l'administration) ; art. 181 (projets soumis à l'Assemblée fédérale) ; art. 183 al. 1 (projet du budget) ; art. 184 al. 1 (affaires étrangères, sous réserve des droits de participation de l'Assemblée fédérale, non dit à l'oral) ; art. 182 al. 1 (ordonnances).",
  "Passage 10 : art. 177 al. 1 et 2 Cst.",
  "Passages 11 à 13 : art. 178 al. 2 Cst. ; noms des sept départements et rattachement des deux offices cités : annexe 1 OLOGA (OFSP au DFI, OFROU au DETEC). Le passage 12 donne les domaines, pas les noms officiels complets.",

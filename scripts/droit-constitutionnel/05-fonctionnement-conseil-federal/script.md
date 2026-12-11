@@ -1,6 +1,6 @@
 # Comment fonctionne le Conseil fédéral ? | Droit suisse
 
-Droit constitutionnel, épisode 05. Vidéo généraliste. **Texte proposé par l'agent le 11 décembre 2026**, à la demande de l'autrice (« une vidéo sur le fonctionnement du Conseil fédéral et la répartition des départements ») : 62 passages, environ 1 510 mots, durée visée de 9 à 10 minutes. Constitution, loi et ordonnances vérifiées sur Fedlex le même jour. Sept passages retouchés le même jour après une relecture externe transmise par l'autrice (02, 08, 24, 29, 30, 32, 41), chaque remarque ayant été vérifiée : voir `audit.md`.
+Droit constitutionnel, épisode 05. Vidéo généraliste. **Texte proposé par l'agent le 11 décembre 2026**, à la demande de l'autrice (« une vidéo sur le fonctionnement du Conseil fédéral et la répartition des départements ») : 62 passages, environ 1 510 mots, durée visée de 9 à 10 minutes. Constitution, loi et ordonnances vérifiées sur Fedlex le même jour. Sept passages retouchés le même jour après une relecture externe transmise par l'autrice (02, 08, 24, 29, 30, 32, 41), chaque remarque ayant été vérifiée : voir `audit.md`. Version 3 : accroche d'actualité demandée par l'autrice (passages 01 à 03), exemple des passages 27 et 28 raccordé, renvoi vers la vidéo sur le président (passage 48).
 
 **Proposition, en attente de réécriture ou de validation par l'autrice.** Rien n'est enregistré. Sources et tableau d'audit : `audit.md`. `tts.txt` reprend exactement ce texte, une phrase par ligne, nombres en toutes lettres.
 
@@ -10,13 +10,13 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 
 <!-- SEQUENCES -->
 
-## 01 — Introduction : sept personnes, une seule voix
+## 01 — Introduction : un nouvel élu, un département déjà attribué
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 1 | **ACCROCHE** — intrigant, posé.  | En Suisse, un membre du gouvernement peut devoir défendre en public une décision contre laquelle il a voté. Et une personne qui vient d'être élue au Conseil fédéral ne choisit pas son ministère. Elle doit accepter celui qu'on lui attribue. |
-| 2 | **ACCROCHE** — intrigant, posé.  | Ces deux règles surprennent. Elles découlent pourtant de l'organisation du gouvernement suisse, prévue par la Constitution et précisée par la loi. Sept personnes dirigent chacune un département. Mais elles décident ensemble. |
-| 3 | **ACCROCHE** — intrigant, posé.  | Alors, qui dirige quoi ? Comment les départements sont-ils répartis ? Comment sept personnes arrivent-elles à une décision ? Et que peut vraiment faire le président de la Confédération ? |
+| 1 | **ACCROCHE** — intrigant, posé.  | Marco Chiesa vient d'être élu au Conseil fédéral. Dès le lendemain, on sait déjà quel département il dirigera en 2027 : l'économie, la formation et la recherche. |
+| 2 | **ACCROCHE** — intrigant, posé.  | Ce n'est pas le Parlement qui l'a décidé. Ce n'est pas son parti non plus. Et lui-même n'avait pas le droit de refuser. |
+| 3 | **ACCROCHE** — intrigant, posé.  | Qui décide, alors ? Le Conseil fédéral lui-même. Sept personnes dirigent chacune un département, mais elles décident ensemble. Au point de devoir parfois défendre une décision contre laquelle elles ont voté. Comment est-ce possible ? |
 | 4 | **ACCROCHE** — intrigant, posé.  | Bienvenue sur L'étude du droit. |
 | 5 | **ACCROCHE** — intrigant, posé.  | Dans la vidéo sur l'élection du Conseil fédéral, nous avons vu comment ses membres sont choisis. Aujourd'hui, nous regardons la suite : comment le gouvernement travaille, une fois élu. |
 
@@ -55,8 +55,8 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 24 | **LA RÉPARTITION** — pas à pas.  | Attention : l'ancienneté donne un ordre de parole, pas un droit. La répartition reste une décision du collège. Faute d'accord, le collège vote. |
 | 25 | **LA RÉPARTITION** — pas à pas.  | Autre règle, plus surprenante. Chaque membre est tenu d'accepter le département qui lui a été attribué. Il ne peut pas le refuser. |
 | 26 | **LA RÉPARTITION** — pas à pas.  | Et rien n'est figé. Le Conseil fédéral peut modifier la répartition des départements en tout temps. |
-| 27 | **LA RÉPARTITION** — pas à pas.  | Prenons un exemple récent. Le 9 décembre 2026, l'Assemblée fédérale élit Marco Chiesa au Conseil fédéral. Dès le lendemain, le gouvernement, dans sa nouvelle composition, répartit les départements. |
-| 28 | **LA RÉPARTITION** — pas à pas.  | Résultat : les six membres déjà en place gardent leur département. Le nouvel élu reprend celui qui se libère : l'économie, la formation et la recherche. Cette répartition vaut dès le premier janvier 2027. |
+| 27 | **LA RÉPARTITION** — pas à pas.  | Revenons à l'exemple du début. Le 9 décembre 2026, l'Assemblée fédérale élit Marco Chiesa au Conseil fédéral. Dès le lendemain, le gouvernement, dans sa nouvelle composition, répartit les départements. |
+| 28 | **LA RÉPARTITION** — pas à pas.  | Résultat : les six membres déjà en place gardent leur département. Le nouvel élu reprend celui qui se libère. Cette répartition vaut dès le premier janvier 2027. |
 | 29 | **LA RÉPARTITION** — pas à pas.  | Chaque chef de département a aussi un suppléant, choisi parmi les autres membres. Et lors de sa première séance ordinaire, le Conseil fédéral confirme formellement la répartition. |
 
 ## 05 — Comment sept personnes prennent une décision
@@ -91,7 +91,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 45 | **LA PRÉSIDENCE** — clair, comparatif.  | Son rôle : il dirige le Conseil fédéral. Il prépare les délibérations. Il établit la liste des objets à examiner. Et il cherche à concilier les points de vue. |
 | 46 | **LA PRÉSIDENCE** — clair, comparatif.  | Il représente aussi le Conseil fédéral, en Suisse et à l'étranger. |
 | 47 | **LA PRÉSIDENCE** — clair, comparatif.  | En cas d'urgence, il peut ordonner des mesures provisionnelles, c'est-à-dire provisoires. Et si le gouvernement ne peut pas se réunir, il décide à sa place. Ses décisions doivent ensuite être ratifiées par le Conseil fédéral. |
-| 48 | **LA PRÉSIDENCE** — clair, comparatif.  | Pour le reste, il demeure un membre du collège. Il continue de diriger son propre département. Il n'est pas un chef de gouvernement : les décisions restent celles du collège. |
+| 48 | **LA PRÉSIDENCE** — clair, comparatif.  | Pour le reste, il demeure un membre du collège, et il continue de diriger son propre département. Il n'est pas un chef de gouvernement. La vidéo sur le président de la Confédération lui est consacrée. |
 
 ## 08 — Les cinq choses à retenir
 
@@ -165,7 +165,7 @@ Références : art. 177 et 178 Cst. ; art. 35 al. 2 à 4 LOGA ; art. 1 et 2 Org 
 - Les deux principes restent à l'écran comme fil de la vidéo (deux cartes : « Départements », « Collège »), la carte en cours encadrée.
 - Sept départements : sept cartes illustrées, une par domaine, sans logo officiel. Chancellerie : un huitième personnage à côté de la table, étiquette « voix consultative ».
 - Répartition (passages 21 à 26) : les sept membres en file selon l'ancienneté, chacun prend la parole à son tour, les cartes des départements passent de main en main.
-- Exemple du 9 décembre 2026 (passages 27 et 28) : seul Marco Chiesa est nommé, bonhomme de la série sans ressemblance, aucun parti ; la date s'affiche.
+- Exemple du 9 décembre 2026 (passages 01 à 03, puis 27 et 28) : seul Marco Chiesa est nommé, bonhomme de la série sans ressemblance, aucun parti ; la date s'affiche.
 - Votes (passages 33 à 37) : barres avec le seuil de trois voix tracé ; les nombres à l'écran sont ceux du script. Les deux exemples sont fictifs : l'indiquer à l'écran.
 - Notions voisines à distinguer par un schéma : chef de département et membre du collège (passage 42) ; affaires réglées dans les départements et affaires du collège (passage 43) ; président de la Confédération et chef de gouvernement (passage 48).
 - Questions dites à voix haute, à montrer en cartes de question : passages 03, 18, 37, 44 et 57.
