@@ -29,6 +29,10 @@ Aucune affirmation juridique sans texte ouvert, sauf deux points signalés ci-de
 - **Passage 43.** « Affaires courantes » est un raccourci de vulgarisation pour les affaires dont le règlement est confié aux départements ou à leurs unités (art. 177 al. 3 Cst.) et pour celles que le Conseil fédéral règle par procédure simplifiée (art. 13 al. 2 LOGA).
 - **Ce que le script ne dit pas, volontairement :** la pratique du consensus et la fréquence réelle des votes (aucune source ouverte) ; le poids politique des différents départements (appréciation, pas du droit) ; les partis des membres.
 
+## Bases légales dans le script
+
+Demande de l'autrice du 11 décembre 2026 (« où sont les dispositions légales dans le texte ? ») : chaque passage qui énonce une règle porte sa base légale en marge de la feuille, reprise du tableau ci-dessous ; elle s'affichera à l'écran. Trois articles sont dits à voix haute : art. 174 Cst. (passage 06), art. 177 Cst. (passage 10), art. 35 LOGA (passage 20).
+
 ## Tableau d'audit
 
 | Passage | Article | Ce que le script lui fait dire | Point d'attention | Validé |
