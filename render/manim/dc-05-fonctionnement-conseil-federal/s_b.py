@@ -38,7 +38,7 @@ class Bb(CF):
         self.at(S(8, 2) + 0.05, FadeIn(lo, scale=0.8), FadeIn(ex, shift=0.15 * UP), rt=0.3)
         self.at(W(8, 2, "législation") - 0.2, FadeIn(co, scale=0.5), rt=0.25); self.son("ding")
         # 8.2 — et il dirige l'administration fédérale
-        of = office(0.6).move_to([2.6, -2.0, 0]); ad = tuile("Dirige l'administration", CREME, 3.9, 0.62, 20).move_to([5.0, -2.0, 0])
+        of = office(0.6).move_to([2.0, -2.0, 0]); ad = tuile("Dirige l'administration fédérale", CREME, 4.3, 0.62, 19).move_to([4.85, -2.0, 0])
         self.at(S(8, 3) + 0.1, FadeIn(of, scale=0.8), rt=0.3); self.son("plop")
         self.at(W(8, 3, "administration") - 0.3, FadeIn(ad, shift=0.15 * LEFT), rt=0.3)
         # 9.1 — il a encore d'autres tâches
@@ -47,7 +47,8 @@ class Bb(CF):
         self.at(S(9, 1) - 0.02, FadeIn(tt, scale=0.85), rt=0.3); self.son("plop")
         # 9.2 à 9.5 — projets de loi, budget, affaires étrangères, ordonnances
         self.at(S(9, 2) - 0.35, tt.animate.scale(0.7).move_to([0, 2.6, 0]), rt=0.3)
-        ics = [feuille("Projet de loi", ["Pour le Parlement"], 0.5), VGroup(piece(1.0), piece(1.0), piece(1.0)).arrange(RIGHT, buff=-0.15), passeport(0.8), feuille("Ordonnance", ["Règles"], 0.5)]
+        ord_ = ordonnance(0.55); ord_[5].scale(0.84)   # le mot « Ordonnance » un peu réduit : il touchait presque le bord du cahier à cette taille
+        ics = [loi_f("Projet", "de loi", 0.6), VGroup(piece(1.0), piece(1.0), piece(1.0)).arrange(RIGHT, buff=0.08), passeport(0.8), ord_]   # les modèles de la série pour la loi et l'ordonnance (demande de l'autrice, 11 décembre 2026)
         txt = [["Prépare", "les projets de loi"], ["Élabore", "le projet de budget"], ["Chargé des", "affaires étrangères"], ["Édicte", "des ordonnances"]]
         cs4 = [carte_icone(ics[k], "", 3.3, 3.0, 21, lignes=txt[k]).move_to([-5.25 + 3.5 * k, 0.1, 0]) for k in range(4)]
         mots = ((2, "projets"), (3, "budget"), (4, "étrangères"), (5, "ordonnances"))

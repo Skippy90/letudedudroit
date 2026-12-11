@@ -55,7 +55,8 @@ class C(CF):
         # 15.1 — le chef de département dirige son département sous sa propre responsabilité politique
         rp_ = bandeau("Sous sa responsabilité politique", 24).move_to([3.4, -2.5, 0])
         self.at(S(15, 1) - 0.3, FadeOut(VGroup(bm, lo)), cd.animate.move_to([3.4, 2.3, 0]), rt=0.3)
-        self.at(W(15, 1, "responsabilité") - 0.4, FadeIn(rp_, shift=0.15 * UP), ch.animate(rate_func=there_and_back).shift(0.12 * UP), rt=0.35); self.son("plop")
+        bj = bulle_mot("Je suis responsable", CREME, 22, cote=-1).move_to(ch.get_top() + [1.75, 0.45, 0])   # demande de l'autrice : la personne le dit elle-même
+        self.at(W(15, 1, "responsabilité") - 0.4, FadeIn(rp_, shift=0.15 * UP), FadeIn(bj, scale=0.7), ch.animate(rate_func=there_and_back).shift(0.12 * UP), rt=0.35); self.son("plop")
         # 15.2 — il peut donner des instructions, procéder à des contrôles et intervenir lui-même dans une affaire
         i3 = [megaphone(0.6), loupe(0.6), dossier(0.6)]; n3 = ["Donner des instructions", "Contrôler", "Intervenir lui-même"]
         l3 = VGroup(*[VGroup(i3[k].set(height=0.6), tuile(n3[k], CREME, 4.2, 0.66, 21)).arrange(RIGHT, buff=0.3) for k in range(3)]).arrange(DOWN, buff=0.32, aligned_edge=LEFT).move_to([3.4, 0.2, 0])
@@ -87,8 +88,8 @@ class C(CF):
         # 17.3 — sa voix est consultative : il donne son avis, il ne vote pas
         vc = puce("Voix consultative", 28).move_to([4.9, 1.2, 0])
         self.at(W(17, 3, "consultative") - 0.4, FadeOut(VGroup(h8, bx)), FadeIn(vc, scale=0.85), rt=0.3); self.son("ding")
-        av = VGroup(coche(True, 0.26), T("Il donne son avis", 22, CREME)).arrange(RIGHT, buff=0.2).move_to([5.3, -1.9, 0])
-        nv = VGroup(coche(False, 0.26), T("Il ne vote pas", 22, CREME)).arrange(RIGHT, buff=0.2).move_to([5.15, -2.6, 0])
+        av = VGroup(coche(True, 0.22), T("Il donne son avis", 22, CREME)).arrange(RIGHT, buff=0.2).move_to([5.3, -2.15, 0])
+        nv = VGroup(coche(False, 0.22), T("Il ne vote pas", 22, CREME)).arrange(RIGHT, buff=0.2).move_to([5.15, -2.72, 0])
         self.at(W(17, 3, "avis") - 0.4, FadeIn(av, shift=0.15 * UP), rt=0.25); self.son("tic")
         self.at(W(17, 3, "vote") - 0.4, FadeIn(nv, shift=0.15 * UP), rt=0.25); self.son("thud", 0.4)
         self.fin()

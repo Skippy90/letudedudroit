@@ -56,7 +56,7 @@ Conseil fédéral, droit suisse, droit constitutionnel, départements fédéraux
 
 ## Fichiers
 
-- Vidéo : `Conseil-federal-fonctionnement_v2.mp4` (1920 × 1080) ; version légère 1280 × 720.
+- Vidéo : `Conseil-federal-fonctionnement_v3.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Conseil-federal-fonctionnement_sous-titres.srt`.
 - Miniature : `miniature-conseil-federal-fonctionnement.png` (« Voter non. Défendre le oui. »).
 
@@ -70,6 +70,8 @@ Conseil fédéral, droit suisse, droit constitutionnel, départements fédéraux
 - **Les offices** (2:09 à 2:20) : l'étiquette du second office dit « Office fédéral des routes (OFROU) », parce que la voix dit le sigle.
 - **Les votes** : cartons « Oui » verts, « Non » rouges, « — » gris pour l'abstention ; les deux exemples chiffrés et la conseillère mise en minorité (« Oui × 4, Non × 3 », 6:33) portent l'étiquette « Exemple fictif ».
 - **Le cas pratique** : étiquette « Cas fictif » ; la nouvelle élue n'est personne de réel.
+- **Les actes** : la loi et le projet de loi (1:14, 6:33), l'ordonnance (1:23) et la décision du Conseil fédéral (6:17) reprennent les modèles d'illustration de la série.
+- **La responsabilité politique** (2:30) : la cheffe de département le dit elle-même dans une bulle, « Je suis responsable ».
 - **Les bases légales** s'affichent en bloc « Art. … » au moment où la règle est dite (art. 174 et 177 Cst. ; art. 4, 12, 15, 19, 25, 28 et 35 LOGA ; art. 1 Org CF).
 
 ## À vérifier avant de publier

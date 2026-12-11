@@ -14,7 +14,7 @@ class Ff(CF):
         xs = [-5.4 + 1.8 * k for k in range(7)]
         m7 = VGroup(*[au_pied(membre(k, 1.3, "content"), xs[k], -1.9) for k in range(7)])
         vs = VGroup(*[vote(m7[k].get_top() + [0, 0.45, 0], w) for k, w in enumerate(("Oui", "Oui", "Oui", "Oui", "Non", "Non", "Non"))])
-        de = feuille("Décision", ["du Conseil fédéral"], 0.62).move_to([0, 2.0, 0])
+        de = decision("Conseil fédéral", True, "DÉCISION", 1.0); de[4].set_stroke(ENCRE); de[5].set_color(ENCRE); de.scale(0.85).move_to([0, 2.0, 0])   # le modèle des décisions
         self.add(m7, vs); self.play(FadeIn(de, shift=0.3 * DOWN), run_time=0.4); self.son("plop")
         self.at(W(38, 1, "majorité") - 0.5, *[v.animate.set_opacity(0.35) for v in vs], rt=0.35); self.son("tic")
         # 38.2 — elle devient la décision du Conseil fédéral tout entier
@@ -32,7 +32,7 @@ class Ff(CF):
         # 40.1 — imaginons une conseillère fédérale opposée à un projet ; 40.2 — elle est mise en minorité
         self.vider(S(40, 1) - 0.4, rt=0.3)
         ef = puce("Exemple fictif", 24).move_to([-5.3, 2.6, 0])
-        cf_ = au_pied(membre(1, 2.1, "neutre"), -4.6, -2.4); pj = feuille("Projet", ["de loi"], 0.6).move_to([-0.7, 0.5, 0]); bn = bulle_mot("Non", CREME, 24).move_to([-3.4, 1.3, 0])
+        cf_ = au_pied(membre(1, 2.1, "neutre"), -4.6, -2.4); pj = loi_f("Projet", "de loi", 0.5).move_to([-0.7, 0.5, 0]); bn = bulle_mot("Non", CREME, 24).move_to([-3.4, 1.3, 0])
         self.at(S(40, 1) - 0.02, entre(cf_), FadeIn(ef), rt=0.3); self.son("plop")
         self.at(W(40, 1, "opposée") - 0.4, FadeIn(pj, scale=0.8), FadeIn(bn, scale=0.7), rt=0.3); self.son("tic")
         dc = VGroup(vote(ORIGIN, "Oui"), T("× 4", 24, CREME), vote(ORIGIN, "Non"), T("× 3", 24, CREME)).arrange(RIGHT, buff=0.2).move_to([-0.9, -1.3, 0])
