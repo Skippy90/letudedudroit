@@ -9,21 +9,23 @@ Droit constitutionnel, épisode 05. Texte proposé par l'agent le 11 décembre 2
 - **Ordonnance sur l'organisation du gouvernement et de l'administration (OLOGA)**, RS 172.010.1, ouverte sur Fedlex le 11 décembre 2026 (état le 1er octobre 2026) : art. 1, 4, début de l'art. 5, annexe 1 (noms des sept départements ; rattachement de l'OFSP, de l'OFS, de l'OFJ, de l'AFF, de l'OFAG et de l'OFROU).
 - **Ordonnance sur l'organisation du Conseil fédéral (Org CF)**, RS 172.111, ouverte sur Fedlex le 11 décembre 2026 (état le 1er mars 2025) : art. 1 à 5.
 - **Services du Parlement**, fiche d'information « Élection du Conseil fédéral » (état le 1er avril 2025), ch. I.7 et I.8, lue le 11 décembre 2026 par l'outil de lecture de pages.
-- **Presse du 10 décembre 2026**, consultée le 11 décembre 2026 : Keystone-ATS reprise par Watson (lu par l'outil de lecture de pages), Le Nouvelliste, La Liberté, Le Matin, 24 heures, RTS (extraits de recherche). Le communiqué officiel du Conseil fédéral n'a pas été retrouvé sur admin.ch : **à ouvrir par la relectrice**.
+- **Presse du 10 décembre 2026**, consultée le 11 décembre 2026 : Keystone-ATS reprise par Watson (lu par l'outil de lecture de pages), Le Nouvelliste, La Liberté, Le Matin, 24 heures, RTS (extraits de recherche). blue News (article du 10 décembre 2026 sur la procédure de répartition, lu par l'outil de lecture de pages).
+- **Communiqué officiel du 10 décembre 2026**, « Le Conseil fédéral a procédé à la répartition des départements » : titre et chapeau lus le 11 décembre 2026 dans la liste des communiqués d'admin.ch, telle que la recherche la restitue (répartition des sept départements en vigueur dès le 1er janvier 2027, suppléances réglées). Le texte complet n'a pas été ouvert par l'agent : **à ouvrir par la relectrice** pour l'attribution département par département.
 
 ## Résultat
 
-Aucune affirmation juridique sans texte ouvert, sauf deux points signalés ci-dessous (passages 22 et 24). Les deux exemples chiffrés et le cas pratique sont fictifs ; l'exemple daté (passages 27 et 28) repose sur la presse.
+Aucune affirmation juridique sans texte ouvert, sauf deux points signalés ci-dessous (passages 22 et 24), qui reposent sur la presse et sur une fiche du Parlement. Les deux exemples chiffrés et le cas pratique sont fictifs ; l'exemple daté (passages 27 et 28) repose sur le chapeau du communiqué officiel et sur la presse. Sept passages ont été retouchés le 11 décembre 2026 après une relecture externe (tableau plus bas).
 
 ## Réserves
 
-- **Passage 24, À VÉRIFIER.** « Faute d'accord, le collège tranche à la majorité, comme pour ses autres décisions » est une déduction : la répartition est une décision du Conseil fédéral (art. 35 al. 3 LOGA), et le Conseil fédéral décide à la majorité des voix (art. 19 al. 2). Aucun texte lu ne règle expressément le désaccord sur la répartition. Si la relectrice ne le confirme pas, la phrase se retire sans toucher au reste.
-- **Passage 22.** L'ordre d'ancienneté vient de la fiche des Services du Parlement et de l'art. 1 Org CF (ordre de préséance, applicable à la prise de parole). « Le plus ancien en premier, le nouvel élu en dernier » est le sens usuel ; aucun texte lu ne le dit mot pour mot. La place du président de la Confédération dans cet ordre n'est pas dite et n'a pas été vérifiée.
-- **Passages 27 et 28.** Faits d'actualité tirés de la presse. « Dès le lendemain » : jeudi 10 décembre 2026. La répartition est annoncée comme valable dès le 1er janvier 2027 et doit être confirmée formellement à la séance du 13 janvier 2027 (Watson, Keystone-ATS). L'exemple date la vidéo ; l'accroche, elle, reste sans date.
+- **Passage 24.** « Faute d'accord, le collège vote » : la presse le rapporte (blue News, 10 décembre 2026) et c'est conforme aux règles générales (art. 35 al. 3 et 19 al. 2 LOGA). Aucun texte de loi lu ne règle expressément le désaccord sur la répartition ; la phrase ne dit donc plus « à la majorité ». À relire par la relectrice.
+- **Passage 22.** L'ordre d'ancienneté vient de la fiche des Services du Parlement et de l'art. 1 Org CF (ordre de préséance, applicable à la prise de parole). « Le plus ancien en premier, le nouvel élu en dernier » : aucun texte de loi lu ne le dit mot pour mot ; blue News décrit ainsi la répartition du 10 décembre 2026. La place du président de la Confédération dans cet ordre n'est pas dite et n'a pas été vérifiée.
+- **Passages 27 et 28.** Faits d'actualité : chapeau du communiqué officiel et presse. « Dès le lendemain » : jeudi 10 décembre 2026. La répartition est annoncée comme valable dès le 1er janvier 2027 et doit être confirmée formellement à la séance du 13 janvier 2027 (Watson, Keystone-ATS). L'exemple date la vidéo ; l'accroche, elle, reste sans date.
 - **Passage 09.** « Il est chargé des affaires étrangères » : la Constitution ajoute « sous réserve des droits de participation de l'Assemblée fédérale » (art. 184 al. 1), non dit à l'oral.
 - **Passage 12.** Les domaines sont dits, pas les noms officiels complets des départements (qui figurent dans l'annexe 1 OLOGA et peuvent s'afficher à l'écran).
 - **Passage 14.** « Souvent appelée ministre » décrit l'usage, sans source à vérifier ; la loi emploie « chef de département » (art. 22, 35 et 37 LOGA).
-- **Passage 32.** « Chaque affaire est soumise aux autres membres » : l'art. 15 al. 1 LOGA vise les affaires que le Conseil fédéral doit trancher. Seul le début de l'art. 5 OLOGA a été lu.
+- **Passage 32.** Reformulé : « une affaire » que le Conseil fédéral doit trancher (art. 15 al. 1 LOGA). Seul le début de l'art. 5 OLOGA a été lu.
+- **Passage 29.** Le passage ne dit plus quand les suppléants sont désignés : la règle (art. 2 al. 2 Org CF) vise la première séance ordinaire, mais le 10 décembre 2026 les suppléances ont été réglées avec la répartition.
 - **Passage 43.** « Affaires courantes » est un raccourci de vulgarisation pour les affaires dont le règlement est confié aux départements ou à leurs unités (art. 177 al. 3 Cst.) et pour celles que le Conseil fédéral règle par procédure simplifiée (art. 13 al. 2 LOGA).
 - **Passage 47.** L'art. 26 al. 4 LOGA (affaires de nature essentiellement formelle que le président peut régler seul sur autorisation) n'est pas dit.
 - **Ce que le script ne dit pas, volontairement :** la pratique du consensus et la fréquence réelle des votes (aucune source ouverte) ; le poids politique des différents départements (appréciation, pas du droit) ; les partis des membres.
@@ -36,7 +38,7 @@ Aucune affirmation juridique sans texte ouvert, sauf deux points signalés ci-de
 | 02, 10 | Art. 177 al. 1 et 2 Cst. | Décision en collège ; affaires réparties par département | — | ☐ |
 | 06, 50 | Art. 174 Cst. | « Autorité directoriale et exécutive suprême de la Confédération » | Citation exacte | ☐ |
 | 07 | Art. 180 al. 1 Cst. | Détermine les buts de sa politique, planifie et coordonne les activités de l'État | Le texte dit « les buts et les moyens » | ☐ |
-| 08 | Art. 182 al. 2 et 178 al. 1 Cst. | Veille à la mise en œuvre de la législation ; dirige l'administration fédérale | — | ☐ |
+| 08 | Art. 182 al. 2 et 178 al. 1 Cst. | Veille à la mise en œuvre de la législation ; dirige l'administration fédérale | « Législation » : mot de la Constitution | ☐ |
 | 09 | Art. 181, 183 al. 1, 184 al. 1 et 182 al. 1 Cst. | Projets soumis au Parlement ; projet de budget ; affaires étrangères ; ordonnances si la Constitution ou la loi l'y autorisent | Réserve des droits de l'Assemblée fédérale non dite | ☐ |
 | 11, 51 | Art. 178 al. 2 Cst. ; art. 35 al. 2 LOGA | Administration divisée en départements, chacun dirigé par un membre | — | ☐ |
 | 12 | Annexe 1 OLOGA | Les sept départements | Domaines, pas noms officiels | ☐ |
@@ -47,17 +49,17 @@ Aucune affirmation juridique sans texte ouvert, sauf deux points signalés ci-de
 | 19, 20 | Art. 35 al. 3 LOGA ; fiche du Parlement, ch. I.8 | Le Conseil fédéral répartit lui-même les départements ; pas le Parlement | — | ☐ |
 | 21 | Art. 2 al. 1 Org CF | Après le renouvellement intégral ou l'élection d'un nouveau membre, par le Conseil fédéral nouvellement composé | En vigueur depuis le 1er mars 2025 | ☐ |
 | 22, 23, 52 | Fiche du Parlement, ch. I.8 ; art. 1 Org CF | Ordre d'ancienneté ; ancienneté = date de la première élection | Voir réserve | ☐ |
-| 24 | Art. 35 al. 3 et 19 al. 2 LOGA | Décision du collège ; majorité faute d'accord | **À VÉRIFIER** (déduction) | ☐ |
+| 24 | Art. 35 al. 3 et 19 al. 2 LOGA ; blue News | Décision du collège ; vote faute d'accord | Pas de règle expresse sur le désaccord | ☐ |
 | 26 | Art. 35 al. 4 LOGA | Modification possible en tout temps | — | ☐ |
-| 27, 28 | Tableau du Parlement (élection) ; presse du 10 décembre 2026 | Élection du 9 décembre 2026 ; répartition le lendemain ; six départements inchangés ; économie, formation et recherche au nouvel élu ; dès le 1er janvier 2027 | Communiqué officiel à ouvrir | ☐ |
-| 29 | Art. 2 al. 2 Org CF ; art. 22 al. 1 LOGA | Confirmation formelle à la première séance ordinaire ; suppléants désignés au sein du Conseil fédéral | — | ☐ |
-| 30, 43 | Art. 177 Cst. ; art. 13 al. 1 et 2 LOGA | Affaires de grande importance ou de portée politique tranchées en commun | Voir réserve sur « affaires courantes » | ☐ |
+| 27, 28 | Tableau du Parlement (élection) ; chapeau du communiqué officiel ; presse du 10 décembre 2026 | Élection du 9 décembre 2026 ; répartition le lendemain ; six départements inchangés ; économie, formation et recherche au nouvel élu ; dès le 1er janvier 2027 | Texte complet du communiqué à ouvrir | ☐ |
+| 29 | Art. 22 al. 1 LOGA ; art. 2 al. 2 Org CF | Un suppléant par chef de département, au sein du Conseil fédéral ; confirmation formelle à la première séance ordinaire | — | ☐ |
+| 30, 43 | Art. 177 Cst. ; art. 13 al. 1 et 2 LOGA | Affaires de grande importance ou de portée politique tranchées par le collège | Voir réserve sur « affaires courantes » | ☐ |
 | 31 | Art. 1 al. 1 OLOGA ; art. 18 al. 1 et 21 LOGA | Une séance par semaine en règle générale ; dirigée par le président ; délibérations non publiques | — | ☐ |
 | 32 | Art. 15 al. 1 LOGA ; art. 5 al. 1 OLOGA | Co-rapport ; sert à préparer la décision et à concentrer les délibérations sur l'essentiel | — | ☐ |
 | 33 | Art. 19 al. 1 LOGA | Quatre membres présents au moins | — | ☐ |
 | 34 à 36, 53 | Art. 19 al. 2 LOGA | Majorité des voix ; abstention autorisée ; trois voix au moins | Totaux des exemples contrôlés (7 et 4 présents) | ☐ |
 | 37 | Art. 19 al. 3 LOGA | Le président vote ; voix double en cas d'égalité, sauf nominations | — | ☐ |
-| 38 à 41 | Art. 12 et 4 LOGA | Les membres défendent les décisions du collège ; responsabilité collégiale | Exemple fictif | ☐ |
+| 38 à 41 | Art. 12, 4 et 26 LOGA | Les membres défendent les décisions du collège ; responsabilité collégiale ; « en règle générale », aucun membre ne décide seul | Exemple fictif ; réserve des décisions présidentielles | ☐ |
 | 44 | Art. 176 al. 2 Cst. | Président élu pour un an | Renvoi nommé à l'épisode 03 | ☐ |
 | 45 | Art. 25 al. 1 et al. 2 let. b LOGA | Dirige le Conseil fédéral ; prépare les délibérations, liste des objets, conciliation | — | ☐ |
 | 46 | Art. 28 LOGA | Représente le Conseil fédéral dans le pays et à l'étranger | — | ☐ |
@@ -65,9 +67,27 @@ Aucune affirmation juridique sans texte ouvert, sauf deux points signalés ci-de
 | 48, 54 | Art. 35 al. 2 et 19 al. 3 LOGA ; épisode 03, passage 89 | Reste chef de son département ; pas un chef de gouvernement | Formule reprise d'un script validé | ☐ |
 | 55 à 57, correction | Art. 35 al. 3 et 4 LOGA ; art. 2 Org CF | Elle ne peut pas refuser ; le collège décide ; modification possible plus tard | Cas fictif | ☐ |
 
+## Relecture externe du 11 décembre 2026
+
+L'autrice a fait relire la proposition par un autre assistant et a transmis son rapport. Chaque remarque a été vérifiée avant d'être appliquée.
+
+| Remarque | Vérification | Suite |
+| --- | --- | --- |
+| Passage 30 : « tranchées par les sept membres » laisse croire que les sept doivent être présents | Art. 19 al. 1 LOGA : quatre membres suffisent | Appliqué : « tranchées par le collège » |
+| Passage 32 : « chaque affaire » est trop général | Art. 15 al. 1 LOGA : les affaires que le Conseil fédéral doit trancher | Appliqué : « une affaire », « tranchée par le Conseil fédéral » |
+| Passage 41 : « aucun de ses membres ne décide seul » oublie les décisions présidentielles | Art. 26 al. 1 à 3 LOGA | Appliqué : « En règle générale, aucun membre ne décide seul des affaires de grande importance » |
+| Passage 02 : les deux règles de l'accroche sont dans la loi, pas dans la Constitution | Art. 12 al. 2 et 35 al. 3 LOGA | Appliqué : « prévue par la Constitution et précisée par la loi » |
+| Passage 08 : « lois votées par le Parlement » simplifie l'art. 182 al. 2 Cst. ; proposition : « droit fédéral » | Le texte dit « législation », arrêtés de l'Assemblée fédérale et jugements | Appliqué avec le mot de la Constitution : « la législation » |
+| Passage 09 : ajouter la réserve des compétences du Parlement ; « il conduit les affaires étrangères » | Art. 184 al. 1 Cst. : « est chargé des affaires étrangères sous réserve des droits de participation de l'Assemblée fédérale » | Non retenu : la formule du script reprend le mot de la Constitution ; la réserve reste signalée plus haut |
+| Passage 24 : ne pas affirmer la majorité ; proposition : « selon ses règles de vote » | Aucune règle expresse sur le désaccord ; blue News, 10 décembre 2026 : « un vote a lieu » | Appliqué autrement : « Faute d'accord, le collège vote » |
+| Passage 29 : les suppléances ont été annoncées dès le 10 décembre 2026 | Chapeau du communiqué officiel : suppléances réglées le 10 décembre ; Keystone-ATS : confirmation formelle le 13 janvier 2027 | Appliqué : le passage ne dit plus quand les suppléants sont désignés |
+| Passages 27 et 28 confirmés par le communiqué officiel | Titre et chapeau du communiqué lus sur admin.ch ; texte complet non ouvert par l'agent | Sources mises à jour ; le texte complet reste à ouvrir |
+| Passages 22 et 23 confirmés par un aide-mémoire de la Chancellerie fédérale (2025, p. 15) | Document non ouvert par l'agent | Non repris comme source ; la fiche du Parlement et l'art. 1 Org CF suffisent |
+| Passages 58 et 60 : la description doit contenir la correction et le lien des fiches | Étape de publication | À faire dans le kit de publication ; la correction figure déjà dans `script.md` |
+| Durée : environ 1 544 mots | Compte de l'agent : 1 507 mots après retouches | Sans conséquence |
+
 ## Points laissés à l'autrice
 
 - C'est une proposition : le ton, l'accroche et les exemples sont à reprendre à sa main.
 - Garder ou non l'exemple daté des passages 27 et 28 (il ancre la vidéo dans l'actualité, mais il la date).
-- Garder ou non la dernière phrase du passage 24 tant qu'elle n'est pas confirmée.
 - Tutoiement ou vouvoiement : le vouvoiement de l'épisode 04 est repris.

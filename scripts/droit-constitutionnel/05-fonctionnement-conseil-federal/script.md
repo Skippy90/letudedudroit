@@ -1,6 +1,6 @@
 # Comment fonctionne le Conseil fédéral ? | Droit suisse
 
-Droit constitutionnel, épisode 05. Vidéo généraliste. **Texte proposé par l'agent le 11 décembre 2026**, à la demande de l'autrice (« une vidéo sur le fonctionnement du Conseil fédéral et la répartition des départements ») : 62 passages, environ 1 510 mots, durée visée de 9 à 10 minutes. Constitution, loi et ordonnances vérifiées sur Fedlex le même jour.
+Droit constitutionnel, épisode 05. Vidéo généraliste. **Texte proposé par l'agent le 11 décembre 2026**, à la demande de l'autrice (« une vidéo sur le fonctionnement du Conseil fédéral et la répartition des départements ») : 62 passages, environ 1 510 mots, durée visée de 9 à 10 minutes. Constitution, loi et ordonnances vérifiées sur Fedlex le même jour. Sept passages retouchés le même jour après une relecture externe transmise par l'autrice (02, 08, 24, 29, 30, 32, 41), chaque remarque ayant été vérifiée : voir `audit.md`.
 
 **Proposition, en attente de réécriture ou de validation par l'autrice.** Rien n'est enregistré. Sources et tableau d'audit : `audit.md`. `tts.txt` reprend exactement ce texte, une phrase par ligne, nombres en toutes lettres.
 
@@ -15,7 +15,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
 | 1 | **ACCROCHE** — intrigant, posé.  | En Suisse, un membre du gouvernement peut devoir défendre en public une décision contre laquelle il a voté. Et une personne qui vient d'être élue au Conseil fédéral ne choisit pas son ministère. Elle doit accepter celui qu'on lui attribue. |
-| 2 | **ACCROCHE** — intrigant, posé.  | Ces deux règles surprennent. Elles découlent pourtant de la manière dont la Constitution organise le gouvernement suisse. Sept personnes dirigent chacune un département. Mais elles décident ensemble. |
+| 2 | **ACCROCHE** — intrigant, posé.  | Ces deux règles surprennent. Elles découlent pourtant de l'organisation du gouvernement suisse, prévue par la Constitution et précisée par la loi. Sept personnes dirigent chacune un département. Mais elles décident ensemble. |
 | 3 | **ACCROCHE** — intrigant, posé.  | Alors, qui dirige quoi ? Comment les départements sont-ils répartis ? Comment sept personnes arrivent-elles à une décision ? Et que peut vraiment faire le président de la Confédération ? |
 | 4 | **ACCROCHE** — intrigant, posé.  | Bienvenue sur L'étude du droit. |
 | 5 | **ACCROCHE** — intrigant, posé.  | Dans la vidéo sur l'élection du Conseil fédéral, nous avons vu comment ses membres sont choisis. Aujourd'hui, nous regardons la suite : comment le gouvernement travaille, une fois élu. |
@@ -26,7 +26,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | --- | --- | --- |
 | 6 | **LE RÔLE** — clair, pédagogique.  | La Constitution définit le Conseil fédéral en une phrase. Il est l'autorité directoriale et exécutive suprême de la Confédération. |
 | 7 | **LE RÔLE** — clair, pédagogique.  | Directoriale : il fixe le cap. Il détermine les buts de sa politique. Il planifie et il coordonne les activités de l'État. |
-| 8 | **LE RÔLE** — clair, pédagogique.  | Exécutive : il veille à la mise en œuvre des lois votées par le Parlement. Et il dirige l'administration fédérale. |
+| 8 | **LE RÔLE** — clair, pédagogique.  | Exécutive : il veille à la mise en œuvre de la législation. Et il dirige l'administration fédérale. |
 | 9 | **LE RÔLE** — clair, pédagogique.  | Il a encore d'autres tâches. Il prépare les projets de loi soumis au Parlement. Il élabore le projet de budget. Il est chargé des affaires étrangères. Et il édicte des ordonnances, quand la Constitution ou une loi l'y autorise. |
 | 10 | **LE RÔLE** — clair, pédagogique.  | Pour accomplir tout cela, la Constitution pose deux principes. Le Conseil fédéral décide en collège. Et ses affaires sont réparties entre ses membres, par département. |
 
@@ -52,20 +52,20 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 21 | **LA RÉPARTITION** — pas à pas.  | Quand ? Après chaque renouvellement intégral, et après chaque élection d'un nouveau membre. C'est le Conseil fédéral, dans sa nouvelle composition, qui procède à la répartition. |
 | 22 | **LA RÉPARTITION** — pas à pas.  | Comment ? Les membres s'expriment par ordre d'ancienneté. Celui qui siège depuis le plus longtemps dit en premier ce qu'il souhaite : garder son département, ou en changer. Le nouvel élu s'exprime en dernier. |
 | 23 | **LA RÉPARTITION** — pas à pas.  | L'ancienneté ne dépend pas de l'âge. Elle dépend de la date de la première élection au Conseil fédéral. |
-| 24 | **LA RÉPARTITION** — pas à pas.  | Attention : l'ancienneté donne un ordre de parole, pas un droit. La répartition reste une décision du collège. Faute d'accord, le collège tranche à la majorité, comme pour ses autres décisions. |
+| 24 | **LA RÉPARTITION** — pas à pas.  | Attention : l'ancienneté donne un ordre de parole, pas un droit. La répartition reste une décision du collège. Faute d'accord, le collège vote. |
 | 25 | **LA RÉPARTITION** — pas à pas.  | Autre règle, plus surprenante. Chaque membre est tenu d'accepter le département qui lui a été attribué. Il ne peut pas le refuser. |
 | 26 | **LA RÉPARTITION** — pas à pas.  | Et rien n'est figé. Le Conseil fédéral peut modifier la répartition des départements en tout temps. |
 | 27 | **LA RÉPARTITION** — pas à pas.  | Prenons un exemple récent. Le 9 décembre 2026, l'Assemblée fédérale élit Marco Chiesa au Conseil fédéral. Dès le lendemain, le gouvernement, dans sa nouvelle composition, répartit les départements. |
 | 28 | **LA RÉPARTITION** — pas à pas.  | Résultat : les six membres déjà en place gardent leur département. Le nouvel élu reprend celui qui se libère : l'économie, la formation et la recherche. Cette répartition vaut dès le premier janvier 2027. |
-| 29 | **LA RÉPARTITION** — pas à pas.  | Lors de sa première séance ordinaire, le Conseil fédéral confirme formellement la répartition. Il désigne aussi un suppléant pour chaque chef de département, choisi parmi ses membres. |
+| 29 | **LA RÉPARTITION** — pas à pas.  | Chaque chef de département a aussi un suppléant, choisi parmi les autres membres. Et lors de sa première séance ordinaire, le Conseil fédéral confirme formellement la répartition. |
 
 ## 05 — Comment sept personnes prennent une décision
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 30 | **LA DÉCISION** — précis, chiffres détachés.  | Passons au second principe : le Conseil fédéral décide en collège. Chaque département prépare ses dossiers. Mais les affaires importantes sont tranchées par les sept membres, ensemble. |
+| 30 | **LA DÉCISION** — précis, chiffres détachés.  | Passons au second principe : le Conseil fédéral décide en collège. Chaque département prépare ses dossiers. Mais les affaires importantes sont tranchées par le collège. |
 | 31 | **LA DÉCISION** — précis, chiffres détachés.  | Le gouvernement se réunit, en règle générale, une fois par semaine. Le président de la Confédération dirige la séance. Et les délibérations ne sont pas publiques. |
-| 32 | **LA DÉCISION** — précis, chiffres détachés.  | Avant d'être tranchée, chaque affaire est soumise aux autres membres du gouvernement. C'est la procédure de co-rapport. Elle prépare la décision : le collège peut ensuite se concentrer sur l'essentiel. |
+| 32 | **LA DÉCISION** — précis, chiffres détachés.  | Avant d'être tranchée par le Conseil fédéral, une affaire est soumise à ses membres. C'est la procédure de co-rapport. Elle prépare la décision : le collège peut ensuite se concentrer sur l'essentiel. |
 | 33 | **LA DÉCISION** — précis, chiffres détachés.  | Pour décider valablement, quatre membres au moins doivent être présents. |
 | 34 | **LA DÉCISION** — précis, chiffres détachés.  | La décision se prend à la majorité des voix. L'abstention est permise. Mais attention : toute décision doit réunir au moins trois voix. |
 | 35 | **LA DÉCISION** — précis, chiffres détachés.  | Un exemple. Les sept membres sont présents. Trois votent oui, deux votent non, deux s'abstiennent. La proposition est acceptée, par trois voix contre deux. |
@@ -79,7 +79,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 38 | **LA COLLÉGIALITÉ** — posé, nuancé.  | Une fois la décision prise, elle n'est plus celle d'une majorité. Elle devient la décision du Conseil fédéral tout entier. |
 | 39 | **LA COLLÉGIALITÉ** — posé, nuancé.  | La loi le dit expressément : les membres du Conseil fédéral défendent les décisions prises par le collège. Tous. Y compris ceux qui ont voté contre. |
 | 40 | **LA COLLÉGIALITÉ** — posé, nuancé.  | Imaginons une conseillère fédérale opposée à un projet. Elle est mise en minorité. Devant le Parlement, puis devant la presse, c'est pourtant ce projet qu'elle défend, au nom du gouvernement. |
-| 41 | **LA COLLÉGIALITÉ** — posé, nuancé.  | C'est le principe de collégialité. Le Conseil fédéral assume collégialement ses responsabilités gouvernementales. Aucun de ses membres ne décide seul des affaires importantes. |
+| 41 | **LA COLLÉGIALITÉ** — posé, nuancé.  | C'est le principe de collégialité. Le Conseil fédéral assume collégialement ses responsabilités gouvernementales. En règle générale, aucun membre ne décide seul des affaires de grande importance. |
 | 42 | **LA COLLÉGIALITÉ** — posé, nuancé.  | Voici le piège classique. On croit souvent qu'un conseiller fédéral décide seul dans son domaine. En réalité, il porte deux casquettes : chef de son département, et membre d'un collège de sept personnes. |
 | 43 | **LA COLLÉGIALITÉ** — posé, nuancé.  | Les affaires courantes peuvent être réglées dans les départements et dans leurs offices. Mais les affaires de grande importance, ou de portée politique, reviennent au collège. |
 
@@ -157,7 +157,7 @@ Références : art. 177 et 178 Cst. ; art. 35 al. 2 à 4 LOGA ; art. 1 et 2 Org 
 - [OLOGA (RS 172.010.1)](https://www.fedlex.admin.ch/eli/cc/1999/170/fr)
 - [Org CF (RS 172.111)](https://www.fedlex.admin.ch/eli/cc/2013/812/fr)
 - [Services du Parlement, fiche « Élection du Conseil fédéral »](https://www.parlament.ch/centers/documents/fr/Faktenblatt%20Bundesratswahlen-f.pdf)
-- Répartition du 10 décembre 2026 : [Watson (Keystone-ATS)](https://www.watson.ch/fr/suisse/conseil-federal/879180316-marco-chiesa-reprendra-le-departement-de-parmelin), [RTS](https://www.rts.ch/info/suisse/2026/article/conseil-federal-marco-chiesa-reprend-le-defr-de-guy-parmelin-29444538.html), [Le Nouvelliste](https://www.lenouvelliste.ch/suisse/conseil-federal-marco-chiesa-dirigera-le-departement-de-leconomie-1525082)
+- Répartition du 10 décembre 2026 : communiqué du Conseil fédéral « Le Conseil fédéral a procédé à la répartition des départements » (admin.ch, lien à ajouter par la relectrice), [blue News](https://www.bluewin.ch/fr/infos/suisse/le-bras-de-fer-pour-le-controle-des-departements-commence-desormais-au-conseil-federal-li.3706124), [Watson (Keystone-ATS)](https://www.watson.ch/fr/suisse/conseil-federal/879180316-marco-chiesa-reprendra-le-departement-de-parmelin), [RTS](https://www.rts.ch/info/suisse/2026/article/conseil-federal-marco-chiesa-reprend-le-defr-de-guy-parmelin-29444538.html), [Le Nouvelliste](https://www.lenouvelliste.ch/suisse/conseil-federal-marco-chiesa-dirigera-le-departement-de-leconomie-1525082)
 
 ## Pour la réalisation
 

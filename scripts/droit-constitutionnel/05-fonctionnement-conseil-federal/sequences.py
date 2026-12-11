@@ -5,27 +5,27 @@ Tout est à réécrire ou à valider par elle avant l'enregistrement ; c'est sa 
 import re
 
 TITRE = "Comment fonctionne le Conseil fédéral ? | Droit suisse"
-SOUS_TITRE = "Droit constitutionnel · Épisode 05 · 62 passages · proposition du 11 décembre 2026, à valider"
+SOUS_TITRE = "Droit constitutionnel · Épisode 05 · 62 passages · proposition du 11 décembre 2026, revue après relecture externe, à valider"
 REF = "Fonctionnement Conseil federal"
 ENTETE = "L’ÉTUDE DU DROIT / DROIT CONSTITUTIONNEL · SCRIPT DE VOIX OFF · PROPOSITION À VALIDER"
 PARTIES = [(1, "01 — Introduction : sept personnes, une seule voix"), (6, "02 — Que fait le Conseil fédéral ?"),
            (11, "03 — Sept membres, sept départements"), (18, "04 — Qui reçoit quel département ?"),
            (30, "05 — Comment sept personnes prennent une décision"), (38, "06 — La collégialité : défendre une décision que l'on a combattue"),
            (44, "07 — Que fait le président de la Confédération ?"), (49, "08 — Les cinq choses à retenir"), (55, "09 — La question pour vous")]
-TEXTE_MODIFIE = set()
+TEXTE_MODIFIE = {2, 8, 24, 29, 30, 32, 41}   # retouchés le 11 décembre 2026 après la relecture externe transmise par l'autrice (voir audit.md)
 DIRECTION_MODIFIEE = set()
 _E = {1: ("ACCROCHE", "intrigant, posé"), 6: ("LE RÔLE", "clair, pédagogique"), 11: ("LES DÉPARTEMENTS", "net, un élément à la fois"),
       18: ("LA RÉPARTITION", "pas à pas"), 30: ("LA DÉCISION", "précis, chiffres détachés"), 38: ("LA COLLÉGIALITÉ", "posé, nuancé"),
       44: ("LA PRÉSIDENCE", "clair, comparatif"), 49: ("À RETENIR", "un point à la fois"), 55: ("CAS PRATIQUE", "posé, puis chaleureux")}
 _T = {
 1: "En Suisse, un membre du gouvernement peut devoir défendre en public une décision contre laquelle il a voté. Et une personne qui vient d'être élue au Conseil fédéral ne choisit pas son ministère. Elle doit accepter celui qu'on lui attribue.",
-2: "Ces deux règles surprennent. Elles découlent pourtant de la manière dont la Constitution organise le gouvernement suisse. Sept personnes dirigent chacune un département. Mais elles décident ensemble.",
+2: "Ces deux règles surprennent. Elles découlent pourtant de l'organisation du gouvernement suisse, prévue par la Constitution et précisée par la loi. Sept personnes dirigent chacune un département. Mais elles décident ensemble.",
 3: "Alors, qui dirige quoi ? Comment les départements sont-ils répartis ? Comment sept personnes arrivent-elles à une décision ? Et que peut vraiment faire le président de la Confédération ?",
 4: "Bienvenue sur L'étude du droit.",
 5: "Dans la vidéo sur l'élection du Conseil fédéral, nous avons vu comment ses membres sont choisis. Aujourd'hui, nous regardons la suite : comment le gouvernement travaille, une fois élu.",
 6: "La Constitution définit le Conseil fédéral en une phrase. Il est l'autorité directoriale et exécutive suprême de la Confédération.",
 7: "Directoriale : il fixe le cap. Il détermine les buts de sa politique. Il planifie et il coordonne les activités de l'État.",
-8: "Exécutive : il veille à la mise en œuvre des lois votées par le Parlement. Et il dirige l'administration fédérale.",
+8: "Exécutive : il veille à la mise en œuvre de la législation. Et il dirige l'administration fédérale.",
 9: "Il a encore d'autres tâches. Il prépare les projets de loi soumis au Parlement. Il élabore le projet de budget. Il est chargé des affaires étrangères. Et il édicte des ordonnances, quand la Constitution ou une loi l'y autorise.",
 10: "Pour accomplir tout cela, la Constitution pose deux principes. Le Conseil fédéral décide en collège. Et ses affaires sont réparties entre ses membres, par département.",
 11: "Commençons par les départements. L'administration fédérale est divisée en départements. Chacun est dirigé par un membre du Conseil fédéral.",
@@ -41,15 +41,15 @@ _T = {
 21: "Quand ? Après chaque renouvellement intégral, et après chaque élection d'un nouveau membre. C'est le Conseil fédéral, dans sa nouvelle composition, qui procède à la répartition.",
 22: "Comment ? Les membres s'expriment par ordre d'ancienneté. Celui qui siège depuis le plus longtemps dit en premier ce qu'il souhaite : garder son département, ou en changer. Le nouvel élu s'exprime en dernier.",
 23: "L'ancienneté ne dépend pas de l'âge. Elle dépend de la date de la première élection au Conseil fédéral.",
-24: "Attention : l'ancienneté donne un ordre de parole, pas un droit. La répartition reste une décision du collège. Faute d'accord, le collège tranche à la majorité, comme pour ses autres décisions.",
+24: "Attention : l'ancienneté donne un ordre de parole, pas un droit. La répartition reste une décision du collège. Faute d'accord, le collège vote.",
 25: "Autre règle, plus surprenante. Chaque membre est tenu d'accepter le département qui lui a été attribué. Il ne peut pas le refuser.",
 26: "Et rien n'est figé. Le Conseil fédéral peut modifier la répartition des départements en tout temps.",
 27: "Prenons un exemple récent. Le 9 décembre 2026, l'Assemblée fédérale élit Marco Chiesa au Conseil fédéral. Dès le lendemain, le gouvernement, dans sa nouvelle composition, répartit les départements.",
 28: "Résultat : les six membres déjà en place gardent leur département. Le nouvel élu reprend celui qui se libère : l'économie, la formation et la recherche. Cette répartition vaut dès le premier janvier 2027.",
-29: "Lors de sa première séance ordinaire, le Conseil fédéral confirme formellement la répartition. Il désigne aussi un suppléant pour chaque chef de département, choisi parmi ses membres.",
-30: "Passons au second principe : le Conseil fédéral décide en collège. Chaque département prépare ses dossiers. Mais les affaires importantes sont tranchées par les sept membres, ensemble.",
+29: "Chaque chef de département a aussi un suppléant, choisi parmi les autres membres. Et lors de sa première séance ordinaire, le Conseil fédéral confirme formellement la répartition.",
+30: "Passons au second principe : le Conseil fédéral décide en collège. Chaque département prépare ses dossiers. Mais les affaires importantes sont tranchées par le collège.",
 31: "Le gouvernement se réunit, en règle générale, une fois par semaine. Le président de la Confédération dirige la séance. Et les délibérations ne sont pas publiques.",
-32: "Avant d'être tranchée, chaque affaire est soumise aux autres membres du gouvernement. C'est la procédure de co-rapport. Elle prépare la décision : le collège peut ensuite se concentrer sur l'essentiel.",
+32: "Avant d'être tranchée par le Conseil fédéral, une affaire est soumise à ses membres. C'est la procédure de co-rapport. Elle prépare la décision : le collège peut ensuite se concentrer sur l'essentiel.",
 33: "Pour décider valablement, quatre membres au moins doivent être présents.",
 34: "La décision se prend à la majorité des voix. L'abstention est permise. Mais attention : toute décision doit réunir au moins trois voix.",
 35: "Un exemple. Les sept membres sont présents. Trois votent oui, deux votent non, deux s'abstiennent. La proposition est acceptée, par trois voix contre deux.",
@@ -58,7 +58,7 @@ _T = {
 38: "Une fois la décision prise, elle n'est plus celle d'une majorité. Elle devient la décision du Conseil fédéral tout entier.",
 39: "La loi le dit expressément : les membres du Conseil fédéral défendent les décisions prises par le collège. Tous. Y compris ceux qui ont voté contre.",
 40: "Imaginons une conseillère fédérale opposée à un projet. Elle est mise en minorité. Devant le Parlement, puis devant la presse, c'est pourtant ce projet qu'elle défend, au nom du gouvernement.",
-41: "C'est le principe de collégialité. Le Conseil fédéral assume collégialement ses responsabilités gouvernementales. Aucun de ses membres ne décide seul des affaires importantes.",
+41: "C'est le principe de collégialité. Le Conseil fédéral assume collégialement ses responsabilités gouvernementales. En règle générale, aucun membre ne décide seul des affaires de grande importance.",
 42: "Voici le piège classique. On croit souvent qu'un conseiller fédéral décide seul dans son domaine. En réalité, il porte deux casquettes : chef de son département, et membre d'un collège de sept personnes.",
 43: "Les affaires courantes peuvent être réglées dans les départements et dans leurs offices. Mais les affaires de grande importance, ou de portée politique, reviennent au collège.",
 44: "Et le président de la Confédération ? Dans la vidéo sur l'élection du Conseil fédéral, nous avons vu qu'il est élu pour un an.",
@@ -104,14 +104,15 @@ NOTES = [
  "Passages 14 et 15 : art. 35 al. 2, 37 al. 1 et 38 LOGA.",
  "Passages 16 et 17 : art. 179 Cst. ; art. 18 al. 2 LOGA (le chancelier prend part aux délibérations avec voix consultative).",
  "Passages 19 à 21 : art. 35 al. 3 LOGA ; art. 2 al. 1 Org CF (en vigueur depuis le 1er mars 2025). « Ce n'est pas le Parlement » : fiche des Services du Parlement, ch. I.8.",
- "Passages 22 et 23 : fiche des Services du Parlement (« ils s'expriment par ordre d'ancienneté ») ; art. 1 Org CF : l'ordre de préséance suit l'ordre chronologique de la première élection et s'applique à la prise de parole au sein du Conseil fédéral. « Le plus ancien en premier, le nouvel élu en dernier » est le sens usuel de cet ordre ; aucun texte lu ne le dit mot pour mot. À confirmer par la relectrice.",
- "Passage 24 : À VÉRIFIER par la relectrice. « Faute d'accord, le collège tranche à la majorité » est une déduction de l'agent : la répartition est une décision du Conseil fédéral (art. 35 al. 3 LOGA), et ses décisions se prennent à la majorité des voix (art. 19 al. 2). Aucun texte lu ne règle expressément le désaccord sur la répartition. Si le doute subsiste, supprimer la dernière phrase du passage.",
+ "Passages 22 et 23 : fiche des Services du Parlement (« ils s'expriment par ordre d'ancienneté ») ; art. 1 Org CF : l'ordre de préséance suit l'ordre chronologique de la première élection et s'applique à la prise de parole au sein du Conseil fédéral. « Le plus ancien en premier, le nouvel élu en dernier » : aucun texte de loi lu ne le dit mot pour mot ; la presse le décrit ainsi pour la répartition du 10 décembre 2026 (blue News).",
+ "Passage 24 : « Faute d'accord, le collège vote » : rapporté par la presse (blue News, 10 décembre 2026 : « un vote a lieu ») et conforme aux règles générales (la répartition est une décision du Conseil fédéral, art. 35 al. 3 LOGA ; il décide à la majorité des voix, art. 19 al. 2). Aucun texte de loi lu ne règle expressément le désaccord sur la répartition : la phrase ne parle donc plus de majorité. À relire par la relectrice.",
  "Passages 25 et 26 : art. 35 al. 3 et 4 LOGA.",
- "Passages 27 et 28 : élection du 9 décembre 2026 (tableau des Services du Parlement, déjà vérifié pour le short sur l'élection) ; répartition décidée le jeudi 10 décembre 2026, valable dès le 1er janvier 2027 : Keystone-ATS reprise par Watson, Le Nouvelliste, La Liberté, Le Matin, et RTS, consultés le 11 décembre 2026. Le communiqué officiel du Conseil fédéral n'a pas été retrouvé sur admin.ch par la recherche : à ouvrir par la relectrice. Seul Marco Chiesa est nommé ; aucun parti.",
- "Passage 29 : art. 2 al. 2 Org CF ; art. 22 al. 1 LOGA. Selon la presse, la confirmation formelle est prévue à la séance du 13 janvier 2027 (non dit à l'oral).",
+ "Passages 27 et 28 : élection du 9 décembre 2026 (tableau des Services du Parlement, déjà vérifié pour le short sur l'élection) ; répartition décidée le jeudi 10 décembre 2026, valable dès le 1er janvier 2027 : Keystone-ATS reprise par Watson, Le Nouvelliste, La Liberté, Le Matin, et RTS, consultés le 11 décembre 2026. Communiqué officiel du 10 décembre 2026 (« Le Conseil fédéral a procédé à la répartition des départements ») : son titre et son chapeau ont été lus dans la liste des communiqués d'admin.ch (répartition des sept départements en vigueur dès le 1er janvier 2027, suppléances réglées) ; le texte complet n'a pas été ouvert par l'agent. Seul Marco Chiesa est nommé ; aucun parti.",
+ "Passage 29 : art. 22 al. 1 LOGA (suppléant désigné au sein du Conseil fédéral) ; art. 2 al. 2 Org CF (confirmation formelle à la première séance ordinaire). Le passage ne dit plus quand les suppléants sont désignés : le 10 décembre 2026, les suppléances ont été réglées en même temps que la répartition, et la confirmation formelle est annoncée pour le 13 janvier 2027 (Keystone-ATS).",
  "Passages 30 à 32 : art. 177 al. 1 et 2 Cst. ; art. 13 al. 1 LOGA (affaires de grande importance ou de portée politique) ; art. 1 al. 1 OLOGA (une séance par semaine en règle générale) ; art. 18 al. 1 et 21 LOGA ; art. 15 LOGA et art. 5 al. 1 OLOGA (co-rapport).",
  "Passages 33 à 37 : art. 19 LOGA. Exemples chiffrés contrôlés : 3 oui, 2 non, 2 abstentions = 7 présents, majorité des voix et trois voix réunies, décision prise ; 2 oui, 1 non, 1 abstention = 4 présents (quorum atteint), majorité des voix mais deux voix seulement, pas de décision. Les deux exemples sont fictifs.",
- "Passages 38 à 41 : art. 12 al. 2 et art. 4 LOGA. L'exemple du passage 40 est fictif.",
+ "Passages 38 à 41 : art. 12 al. 2 et art. 4 LOGA. L'exemple du passage 40 est fictif. Passage 41 : « en règle générale » réserve les décisions présidentielles de l'art. 26 LOGA, dites au passage 47.",
+ "Relecture externe du 11 décembre 2026 (rapport d'un autre assistant, transmis par l'autrice) : chaque remarque a été vérifiée ; passages 02, 08, 24, 29, 30, 32 et 41 retouchés, marqués d'un trait ambre. Détail dans audit.md.",
  "Passage 43 : art. 177 al. 3 Cst. ; art. 13 al. 1 et 2 LOGA. « Affaires courantes » est un raccourci pour les affaires dont le règlement est confié aux départements ou aux unités qui leur sont subordonnées.",
  "Passages 44 à 48 : art. 176 Cst. (élu pour un an, vu dans l'épisode 03) ; art. 25 al. 1 et al. 2 let. b, art. 26 al. 1 à 3, art. 28 et art. 35 al. 2 LOGA. « Il n'est pas un chef de gouvernement » reprend le passage 89 du script validé de l'épisode 03.",
  "Passages 55 à 57 et correction : art. 35 al. 3 et 4 LOGA ; art. 2 Org CF. Cas fictif, aucune personne réelle.",
