@@ -5,14 +5,14 @@ Tout est à réécrire ou à valider par elle avant l'enregistrement ; c'est sa 
 import re
 
 TITRE = "Comment fonctionne le Conseil fédéral ? | Droit suisse"
-SOUS_TITRE = "Droit constitutionnel · Épisode 05 · 62 passages · proposition du 11 décembre 2026, version 4 (après la relecture croisée des épisodes 05 et 06), à valider"
+SOUS_TITRE = "Droit constitutionnel · Épisode 05 · 62 passages · proposition du 11 décembre 2026, version 5 (bases légales en marge, trois articles dits), à valider"
 REF = "Fonctionnement Conseil federal"
 ENTETE = "L’ÉTUDE DU DROIT / DROIT CONSTITUTIONNEL · SCRIPT DE VOIX OFF · PROPOSITION À VALIDER"
 PARTIES = [(1, "01 — Introduction : un nouvel élu, un département déjà attribué"), (6, "02 — Que fait le Conseil fédéral ?"),
            (11, "03 — Sept membres, sept départements"), (18, "04 — Qui reçoit quel département ?"),
            (30, "05 — Comment sept personnes prennent une décision"), (38, "06 — La collégialité : défendre une décision que l'on a combattue"),
            (44, "07 — Que fait le président de la Confédération ?"), (49, "08 — Les cinq choses à retenir"), (55, "09 — La question pour vous")]
-TEXTE_MODIFIE = {1, 2, 3, 8, 24, 27, 28, 29, 30, 32, 41, 47, 48}   # 8, 24, 29, 30, 32, 41 : après la relecture externe ; 1 à 3, 27, 28, 48 : accroche d'actualité demandée par l'autrice et renvoi vers la vidéo sur le président (11 décembre 2026)
+TEXTE_MODIFIE = {1, 2, 3, 6, 8, 10, 20, 24, 27, 28, 29, 30, 32, 41, 47, 48}   # 8, 24, 29, 30, 32, 41 : après la relecture externe ; 1 à 3, 27, 28, 48 : accroche d'actualité demandée par l'autrice et renvoi vers la vidéo sur le président (11 décembre 2026)
 DIRECTION_MODIFIEE = set()
 _E = {1: ("ACCROCHE", "intrigant, posé"), 6: ("LE RÔLE", "clair, pédagogique"), 11: ("LES DÉPARTEMENTS", "net, un élément à la fois"),
       18: ("LA RÉPARTITION", "pas à pas"), 30: ("LA DÉCISION", "précis, chiffres détachés"), 38: ("LA COLLÉGIALITÉ", "posé, nuancé"),
@@ -23,11 +23,11 @@ _T = {
 3: "Qui décide, alors ? Le Conseil fédéral lui-même. Sept personnes dirigent chacune un département, mais elles décident ensemble. Au point de devoir parfois défendre une décision contre laquelle elles ont voté. Comment est-ce possible ?",
 4: "Bienvenue sur L'étude du droit.",
 5: "Dans la vidéo sur l'élection du Conseil fédéral, nous avons vu comment ses membres sont choisis. Aujourd'hui, nous regardons la suite : comment le gouvernement travaille, une fois élu.",
-6: "La Constitution définit le Conseil fédéral en une phrase. Il est l'autorité directoriale et exécutive suprême de la Confédération.",
+6: "La Constitution définit le Conseil fédéral en une phrase, à l'article 174. Il est l'autorité directoriale et exécutive suprême de la Confédération.",
 7: "Directoriale : il fixe le cap. Il détermine les buts de sa politique. Il planifie et il coordonne les activités de l'État.",
 8: "Exécutive : il veille à la mise en œuvre de la législation. Et il dirige l'administration fédérale.",
 9: "Il a encore d'autres tâches. Il prépare les projets de loi soumis au Parlement. Il élabore le projet de budget. Il est chargé des affaires étrangères. Et il édicte des ordonnances, quand la Constitution ou une loi l'y autorise.",
-10: "Pour accomplir tout cela, la Constitution pose deux principes. Le Conseil fédéral décide en collège. Et ses affaires sont réparties entre ses membres, par département.",
+10: "Pour accomplir tout cela, la Constitution pose deux principes, à l'article 177. Le Conseil fédéral décide en collège. Et ses affaires sont réparties entre ses membres, par département.",
 11: "Commençons par les départements. L'administration fédérale est divisée en départements. Chacun est dirigé par un membre du Conseil fédéral.",
 12: "Sept membres, donc sept départements. Les affaires étrangères. L'intérieur. La justice et la police. La défense, la protection de la population et les sports. Les finances. L'économie, la formation et la recherche. Et l'environnement, les transports, l'énergie et la communication.",
 13: "Chaque département regroupe des offices. L'Office fédéral de la santé publique, par exemple, est rattaché au Département de l'intérieur. L'Office fédéral des routes est rattaché au département chargé des transports.",
@@ -37,7 +37,7 @@ _T = {
 17: "Le chancelier prend part aux séances du gouvernement. Mais il n'est pas un huitième conseiller fédéral. Sa voix est consultative : il donne son avis, il ne vote pas.",
 18: "Reste une question : qui reçoit quel département ?",
 19: "Ce n'est pas le Parlement qui décide. Le Parlement élit les membres du gouvernement. Il n'élit pas un chef des finances, ni une cheffe de la justice.",
-20: "Ce ne sont pas non plus les partis politiques. La loi est claire : le Conseil fédéral répartit lui-même les départements entre ses membres.",
+20: "Ce ne sont pas non plus les partis politiques. L'article 35 de la loi sur l'organisation du gouvernement est clair : le Conseil fédéral répartit lui-même les départements entre ses membres.",
 21: "Quand ? Après chaque renouvellement intégral, et après chaque élection d'un nouveau membre. C'est le Conseil fédéral, dans sa nouvelle composition, qui procède à la répartition.",
 22: "Comment ? Les membres s'expriment par ordre d'ancienneté. Celui qui siège depuis le plus longtemps dit en premier ce qu'il souhaite : garder son département, ou en changer. Le nouvel élu s'exprime en dernier.",
 23: "L'ancienneté ne dépend pas de l'âge. Elle dépend de la date de la première élection au Conseil fédéral.",
@@ -90,8 +90,20 @@ def _lier(t):
 T = {n: _lier(t) for n, t in _T.items()}
 def _e(n):
     return _E[max(k for k in _E if k <= n)]
-S = [(n, _e(n)[0], _e(n)[1], "", T[n]) for n in range(1, 63)]
-VOIX = [("9 décembre 2026", "neuf décembre deux mille vingt-six"), ("janvier 2027", "janvier deux mille vingt-sept"), ("en 2027", "en deux mille vingt-sept")]
+# Base légale de chaque passage, affichée en marge de la feuille (demande de l'autrice : « où sont les dispositions légales dans le texte ? »).
+# À l'image, elle s'affiche en bloc « Art. … » en bas de l'écran, comme le prévoit la charte.
+_LOI = {1: "art. 35 al. 3 LOGA", 2: "art. 35 al. 3 LOGA", 3: "art. 177 al. 1 et 2 Cst. ; art. 12 al. 2 LOGA", 6: "art. 174 Cst.", 7: "art. 180 al. 1 Cst.",
+        8: "art. 182 al. 2 et 178 al. 1 Cst.", 9: "art. 181, 183 al. 1, 184 al. 1 et 182 al. 1 Cst.", 10: "art. 177 al. 1 et 2 Cst.", 11: "art. 178 al. 2 Cst.",
+        12: "annexe 1 OLOGA", 13: "art. 2 al. 2 LOGA ; annexe 1 OLOGA", 14: "art. 37 LOGA", 15: "art. 37 al. 1 et 38 LOGA", 16: "art. 179 Cst.", 17: "art. 18 al. 2 LOGA",
+        19: "art. 35 al. 3 LOGA", 20: "art. 35 al. 3 LOGA", 21: "art. 2 al. 1 Org CF", 22: "art. 1 Org CF", 23: "art. 1 al. 1 Org CF", 24: "art. 35 al. 3 et 19 al. 2 LOGA",
+        25: "art. 35 al. 3 LOGA", 26: "art. 35 al. 4 LOGA", 29: "art. 22 al. 1 LOGA ; art. 2 al. 2 Org CF", 30: "art. 177 al. 1 Cst. ; art. 13 al. 1 LOGA",
+        31: "art. 1 al. 1 OLOGA ; art. 18 al. 1 et 21 LOGA", 32: "art. 15 al. 1 LOGA", 33: "art. 19 al. 1 LOGA", 34: "art. 19 al. 2 LOGA", 35: "art. 19 al. 2 LOGA",
+        36: "art. 19 al. 1 et 2 LOGA", 37: "art. 19 al. 3 LOGA", 38: "art. 12 LOGA", 39: "art. 12 al. 2 LOGA", 41: "art. 4 et 12 LOGA", 43: "art. 177 al. 3 Cst. ; art. 13 LOGA",
+        44: "art. 176 al. 2 Cst.", 45: "art. 25 al. 1 et 2 LOGA", 46: "art. 28 LOGA", 47: "art. 26 LOGA", 48: "art. 35 al. 2 LOGA", 50: "art. 174 et 175 al. 1 Cst.",
+        51: "art. 178 al. 2 Cst.", 52: "art. 35 al. 3 LOGA ; art. 1 Org CF", 53: "art. 12 et 19 LOGA", 54: "art. 25 et 28 LOGA", 57: "art. 35 al. 3 et 4 LOGA"}
+S = [(n, _e(n)[0], _e(n)[1], ("Base légale : " + _LOI[n].rstrip(".") + ".") if n in _LOI else "", T[n]) for n in range(1, 63)]
+VOIX = [("9 décembre 2026", "neuf décembre deux mille vingt-six"), ("janvier 2027", "janvier deux mille vingt-sept"), ("en 2027", "en deux mille vingt-sept"),
+        ("article 174", "article cent septante-quatre"), ("article 177", "article cent septante-sept"), ("article 35", "article trente-cinq")]
 NOTES = [
  "PROPOSITION de l'agent, à la demande de l'autrice (11 décembre 2026). Rien n'est à enregistrer avant sa validation ; elle peut réécrire chaque passage, c'est son texte qui sera monté.",
  "Textes ouverts sur Fedlex le 11 décembre 2026 : Constitution fédérale (état le 3 mars 2024), art. 174 à 187 ; loi sur l'organisation du gouvernement et de l'administration, LOGA (état le 1er mai 2025), art. 1, 2, 4, 10, 12 à 30, 35 à 38, 43, 60 et 61 ; ordonnance sur l'organisation du gouvernement et de l'administration, OLOGA (état le 1er octobre 2026), art. 1, 4, début de l'art. 5 et annexe 1 ; ordonnance sur l'organisation du Conseil fédéral, Org CF (état le 1er mars 2025), art. 1 à 5.",
@@ -116,6 +128,7 @@ NOTES = [
  "Passage 43 : art. 177 al. 3 Cst. ; art. 13 al. 1 et 2 LOGA. « Affaires courantes » est un raccourci pour les affaires dont le règlement est confié aux départements ou aux unités qui leur sont subordonnées.",
  "Passages 44 à 48 : art. 176 Cst. (élu pour un an, vu dans l'épisode 03) ; art. 25 al. 1 et al. 2 let. b, art. 26, art. 28 et art. 35 al. 2 LOGA. Passage 47 raccourci après la relecture croisée : le détail des décisions présidentielles est dans l'épisode 06. « Il n'est pas un chef de gouvernement » reprend le passage 89 du script validé de l'épisode 03.",
  "Passages 55 à 57 et correction : art. 35 al. 3 et 4 LOGA ; art. 2 Org CF. Cas fictif, aucune personne réelle.",
+ "Bases légales : chaque passage qui énonce une règle porte sa base légale en marge (« Base légale : … ») ; elle s'affichera à l'écran, en bloc « Art. … ». Trois articles sont dits à voix haute (passages 06, 10 et 20), comme dans les épisodes 03 et 04 ; les autres ne se lisent pas. Abréviations : Cst. = Constitution fédérale ; LOGA = loi sur l'organisation du gouvernement et de l'administration ; OLOGA = son ordonnance ; Org CF = ordonnance sur l'organisation du Conseil fédéral.",
  "Liaisons marquées par règle (déterminant ou pronom sujet devant voyelle, « en », « dans », « sans », « très »). À compléter ou à retirer à ta guise.",
  "La promotion des fiches et l'appel à l'abonnement figurent uniquement à la fin (passages 59 et 60).",
 ]
