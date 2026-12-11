@@ -1,0 +1,73 @@
+# Audit — À quoi sert le président de la Confédération ?
+
+Droit constitutionnel, épisode 06. Texte proposé par l'agent le 11 décembre 2026, à la demande de l'autrice, 63 passages. À réécrire ou à valider par l'autrice, puis à valider par la relectrice.
+
+## Sources consultées
+
+- **Constitution fédérale**, RS 101, ouverte sur Fedlex le 11 décembre 2026 (état le 3 mars 2024) : art. 175 et 176 (et art. 174 à 187 pour l'épisode 05).
+- **Loi sur le Parlement (LParl)**, RS 171.10, ouverte sur Fedlex le 11 décembre 2026 (état le 2 mars 2026) : art. 130, 133 et 134.
+- **Loi sur l'organisation du gouvernement et de l'administration (LOGA)**, RS 172.010, ouverte sur Fedlex le 11 décembre 2026 (état le 1er mai 2025) : art. 16, 18, 19, 25 à 29 et 35.
+- **Ordonnance sur l'organisation du Conseil fédéral (Org CF)**, RS 172.111, ouverte sur Fedlex le 11 décembre 2026 (état le 1er mars 2025) : art. 1, 9, 10 et 11.
+- **Loi fédérale concernant les traitements et la prévoyance professionnelle des magistrats**, RS 172.121, ouverte sur Fedlex le 11 décembre 2026 (état le 1er janvier 2007) : art. 1. **Ordonnance de l'Assemblée fédérale** du même nom, RS 172.121.1 (état le 1er janvier 2002) : art. 1 (traitement de 404 791 francs, adapté au renchérissement).
+- **Pages officielles**, lues le 11 décembre 2026 par l'outil de lecture de pages, deux fois chacune (lecture, puis contrôle fait par fait) : Confédération, « La fonction de la présidence de la Confédération », « Histoire de la présidence de la Confédération », « Année présidentielle 2026 », « Élection au Conseil fédéral : 9 décembre 2026 », « Revenu, voiture, voyages » (extraits de recherche pour les deux dernières) ; DFAE, « Présidence 2027 » ; Services du Parlement, page et fiche « Élection du président ou de la présidente de la Confédération ».
+- **Presse du 9 décembre 2026** (Keystone-ATS reprise par Le Courrier, LFM, La Télé ; RTS) : score de l'élection à la présidence.
+- **Dictionnaire historique de la Suisse**, articles « Président de la Confédération » et « Conseil fédéral » (extraits de recherche).
+
+## Résultat
+
+Le droit cité a été ouvert sur Fedlex. Les usages, la rémunération actuelle et l'histoire viennent de pages officielles que l'agent n'a lues qu'à travers l'outil de lecture de pages : **la relectrice doit les rouvrir** (liens dans `script.md`). Le cas pratique est fictif.
+
+## Réserves
+
+- **Passages 01 à 03.** Accroche d'actualité : la vidéo est datée dès sa première phrase (présidence 2027). C'est le choix fait par l'autrice pour l'épisode 05 ; à confirmer pour celui-ci. « Il ne peut pas les renvoyer » : aucun texte lu ne donne ce pouvoir au président ; c'est une absence de règle, pas une règle citée.
+- **Passage 08.** « En décembre, pendant la session d'hiver » : pratique décrite par les Services du Parlement (le mercredi de la deuxième semaine), pas par la loi.
+- **Passages 13 à 16.** Le tour de rôle selon l'ancienneté est une règle non écrite ; « vers 1890 » et « dernière exception en 1918 » viennent de la Confédération et du Parlement. L'élection contestée de 1858 n'est pas racontée : les deux récits officiels diffèrent (pour la Confédération, Frey-Herosé l'emporte aux urnes puis Stämpfli est proclamé ; pour le Parlement, l'élection est annulée et Stämpfli élu une semaine plus tard).
+- **Passage 17.** Deux noms et deux scores. Le plus faible résultat depuis 1979 (106 voix, présidence 2011) vient de la fiche du Parlement. Aucun record de voix n'est dit : la page d'histoire donne 213 voix (1970 et 1978), la presse parle d'un « score historique » de 203 voix pour la présidence 2026 ; les périodes et la taille de l'Assemblée diffèrent. **À l'autrice de dire si elle garde le nom de la présidente la moins bien élue** ; la phrase se retire sans toucher au reste.
+- **Passages 27 et 53.** « Presque rien » et « par exception » réservent l'art. 26 al. 4 LOGA (affaires de nature essentiellement formelle réglées seul sur autorisation du Conseil fédéral), qui n'est pas dit.
+- **Passage 30.** La loi ne dit pas ce qui arrive si le Conseil fédéral refuse de ratifier ; le script ne le dit pas non plus.
+- **Passages 35 à 38.** « Le chef de l'État, c'est le Conseil fédéral tout entier » : formule de la Confédération, pas d'un texte de loi. « Primus inter pares » : usage.
+- **Passage 39.** « Restée dans les mémoires » est une formule de l'agent ; le fait (Domodossola, 1906) vient de la Confédération.
+- **Passage 40.** Le traitement est adapté au renchérissement : le montant change en principe au 1er janvier 2027. D'où « environ » et « en 2026 » ; à mettre à jour si la vidéo sort après la publication du nouveau chiffre.
+- **Passage 47.** Dix présidences féminines jusqu'en 2025 ; 2026 et 2027 n'en ajoutent pas.
+- **Ce que le script ne dit pas, volontairement :** les partis des personnes nommées ; toute appréciation sur un score ; la comparaison avec des pays étrangers nommés (aucun droit étranger n'a été ouvert).
+
+## Tableau d'audit
+
+| Passage | Article ou source | Ce que le script lui fait dire | Point d'attention | Validé |
+| --- | --- | --- | --- | --- |
+| 01 | Confédération (élection du 9 décembre 2026) ; DFAE ; presse | Ignazio Cassis président en 2027, après Guy Parmelin | Accroche datée | ☐ |
+| 02, 09, 51 | Art. 176 al. 2 et 3 Cst. ; Confédération (élection du 9 décembre 2026) | Élu par le Parlement le 9 décembre 2026, pour un an ; pas de réélection pour l'année suivante | — | ☐ |
+| 03, 36 | Art. 175 al. 2 Cst. ; art. 37 al. 1 LOGA | Il ne choisit pas ses collègues ; il ne dirige pas leurs départements | « Ne peut pas les renvoyer » : absence de règle | ☐ |
+| 06, 07, 50 | Art. 176 al. 2 Cst. ; art. 134 LParl ; art. 157 al. 1 let. a Cst. | Élu par l'Assemblée fédérale (Chambres réunies), parmi les membres du Conseil fédéral | Art. 157 non rouvert aujourd'hui | ☐ |
+| 08 | Art. 130 al. 1 à 3 LParl ; Services du Parlement | Scrutin secret ; plus de la moitié des bulletins valables ; en décembre | Date : pratique | ☐ |
+| 10 | Art. 176 al. 2 et 3 Cst. ; art. 134 LParl | Vice-président élu pour un an ; le président sortant ne peut pas l'être | — | ☐ |
+| 11 | Épisode 03, partie 09 | Renvoi nommé | — | ☐ |
+| 12 | Art. 176 al. 2 et 3 Cst. | Libre choix parmi les sept, sauf le sortant | — | ☐ |
+| 13 à 16 | Services du Parlement ; Confédération (histoire) | Tour de rôle selon l'ancienneté, règle non écrite ; vers 1890 ; Ador, 1918 pour 1919 | Usage, pas du droit | ☐ |
+| 17 | Confédération, DFAE, presse ; fiche du Parlement | 155 voix pour 2027 ; 106 voix pour 2011, plus faible résultat depuis 1979 | Nom à confirmer par l'autrice | ☐ |
+| 18, 19 | Art. 25 al. 1 et al. 2 let. b et bbis, art. 18 al. 1 LOGA | Dirige le Conseil fédéral et ses séances ; prépare, liste des objets, concilie ; peut charger un membre de soumettre un objet dans un délai | — | ☐ |
+| 20 | Art. 19 al. 3 LOGA | Vote ; voix double en cas d'égalité, sauf nominations | — | ☐ |
+| 21, 52 | Art. 28 LOGA | Représente le Conseil fédéral dans le pays et à l'étranger | — | ☐ |
+| 22 | Art. 9 Org CF | Représente le Conseil fédéral au Parlement pour le programme de la législature et les objectifs annuels | Rapport de gestion non dit | ☐ |
+| 23 | Art. 29 LOGA | Relations avec les cantons, questions générales d'intérêt commun | — | ☐ |
+| 24 | Confédération (fonction) ; DFAE | Allocutions du Nouvel An et du 1er août ; réception du corps diplomatique | Traditions | ☐ |
+| 25 | Art. 35 al. 2 LOGA ; répartition du 10 décembre 2026 | Garde son département ; Ignazio Cassis aux affaires étrangères | — | ☐ |
+| 26 | Confédération (année présidentielle 2026) | Service présidentiel depuis 2015, rattaché à la Chancellerie fédérale | — | ☐ |
+| 27 à 30, 53 | Art. 26 al. 1 à 3 LOGA ; art. 177 al. 1 Cst. | Mesures provisionnelles en cas d'urgence ; décide à la place du Conseil fédéral s'il ne peut être réuni ; ratification après coup | Al. 4 non dit | ☐ |
+| 31 | Art. 10 al. 1 et al. 2 let. a Org CF | Affaire importante d'un autre département confiée au président, au plus jusqu'au terme de son mandat | — | ☐ |
+| 32 | Art. 11 let. a Org CF | Situation extraordinaire : direction des délibérations confiée au vice-président | Let. b non dite | ☐ |
+| 33 | Art. 27 al. 1 LOGA | Le vice-président supplée le président empêché et assume toutes ses obligations | — | ☐ |
+| 34, 35, 37, 54 | Confédération (fonction) | Pas le chef de l'État ; le Conseil fédéral dans son ensemble ; primus inter pares | Formules officielles, pas la loi | ☐ |
+| 38, 39 | Confédération (fonction) | Pas de visite d'État ; visites présidentielles depuis les années 1990 ; Domodossola, 1906 | — | ☐ |
+| 40 | Confédération (revenu) ; ordonnance sur les traitements, art. 1 | Environ 478 000 francs brut par an en 2026, comme les six autres | 478 166 francs au 1er janvier 2026 | ☐ |
+| 41, 42 | Loi sur les traitements des magistrats, art. 1 al. 3 ; Confédération (revenu) | Indemnité présidentielle de 12 000 francs, fixée dans le budget | — | ☐ |
+| 43 à 47 | Confédération (histoire) | Furrer, 1848 ; Schenk et Welti, six fois ; une vingtaine jamais présidents ; Hertenstein, 1888 ; aucune démission ; Dreifuss, 1999 ; dix présidences féminines | À rouvrir par la relectrice | ☐ |
+| 48 | Confédération (histoire) ; Dictionnaire historique de la Suisse | Jusqu'en 1920, le président dirigeait le plus souvent les affaires étrangères | Interruptions : 1888 à 1896 selon la Confédération ; 1887 à 1896 et 1914 à 1917 selon le DHS | ☐ |
+| 55 à 58, correction | Art. 26 al. 2 et 3 LOGA | La décision vaut ; elle doit être soumise à la ratification du Conseil fédéral | Cas fictif | ☐ |
+
+## Points laissés à l'autrice
+
+- C'est une proposition : le ton, l'accroche et le choix des anecdotes sont à reprendre à sa main.
+- Garder ou non le nom et le score du passage 17.
+- Accroche datée (présidence 2027) ou sans date : à trancher selon la date de sortie.
+- Si cette vidéo sort, raccourcir la partie 07 de l'épisode 05, qui dit la même chose en cinq passages.
