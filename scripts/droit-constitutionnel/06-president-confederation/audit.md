@@ -31,6 +31,10 @@ Le droit cité a été ouvert sur Fedlex. Les usages, la rémunération actuelle
 - **Passage 47.** Dix présidences féminines jusqu'en 2025 ; 2026 et 2027 n'en ajoutent pas.
 - **Ce que le script ne dit pas, volontairement :** les partis des personnes nommées ; toute appréciation sur un score ; la comparaison avec des pays étrangers nommés (aucun droit étranger n'a été ouvert).
 
+## Bases légales dans le script
+
+Demande de l'autrice du 11 décembre 2026 (« où sont les dispositions légales dans le texte ? ») : chaque passage qui énonce une règle porte sa base légale en marge de la feuille, reprise du tableau ci-dessous ; elle s'affichera à l'écran. Les passages qui décrivent un usage portent « aucune ». Deux articles sont dits à voix haute : art. 176 Cst. (passage 09) et art. 26 LOGA (passage 28) ; la loi sur les traitements des magistrats est nommée au passage 42.
+
 ## Tableau d'audit
 
 | Passage | Article ou source | Ce que le script lui fait dire | Point d'attention | Validé |

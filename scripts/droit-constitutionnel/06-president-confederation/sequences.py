@@ -5,14 +5,14 @@ Tout est à réécrire ou à valider par elle avant l'enregistrement ; c'est sa 
 import re
 
 TITRE = "À quoi sert le président de la Confédération ? | Droit suisse"
-SOUS_TITRE = "Droit constitutionnel · Épisode 06 · 63 passages · proposition du 11 décembre 2026, version 2 (après relecture croisée), à valider"
+SOUS_TITRE = "Droit constitutionnel · Épisode 06 · 63 passages · proposition du 11 décembre 2026, version 3 (bases légales en marge, deux articles dits), à valider"
 REF = "President Confederation"
 ENTETE = "L’ÉTUDE DU DROIT / DROIT CONSTITUTIONNEL · SCRIPT DE VOIX OFF · PROPOSITION À VALIDER"
 PARTIES = [(1, "01 — Introduction : un président pour un an"), (6, "02 — Qui le choisit, et pour combien de temps ?"),
            (12, "03 — Pourquoi connaît-on son nom à l'avance ?"), (18, "04 — Que fait-il pendant son année ?"),
            (27, "05 — Que peut-il décider seul ?"), (34, "06 — Ce que le président n'est pas"),
            (40, "07 — Combien gagne-t-il ?"), (43, "08 — Quelques records"), (49, "09 — Les cinq choses à retenir"), (55, "10 — La question pour vous")]
-TEXTE_MODIFIE = {13, 16, 27, 28, 30, 38, 39, 47, 53}   # retouchés le 11 décembre 2026 après la relecture croisée transmise par l'autrice (voir audit.md)
+TEXTE_MODIFIE = {9, 13, 16, 27, 28, 30, 38, 39, 42, 47, 53}   # retouchés le 11 décembre 2026 après la relecture croisée transmise par l'autrice (voir audit.md)
 DIRECTION_MODIFIEE = set()
 _E = {1: ("ACCROCHE", "intrigant, posé"), 6: ("L'ÉLECTION", "clair, pas à pas"), 12: ("LE TOUR DE RÔLE", "récit, sans hâte"),
       18: ("LES TÂCHES", "net, une tâche à la fois"), 27: ("L'URGENCE", "précis, un peu plus grave"), 34: ("LE PIÈGE", "posé, comparatif"),
@@ -27,7 +27,7 @@ _T = {
 6: "Le président de la Confédération est élu par l'Assemblée fédérale : les deux chambres du Parlement, réunies.",
 7: "Il est forcément choisi parmi les sept membres du Conseil fédéral. Impossible d'élire quelqu'un d'autre.",
 8: "L'élection a lieu chaque année en décembre, pendant la session d'hiver. Le vote est secret. Il faut plus de la moitié des bulletins valables.",
-9: "Le mandat dure un an. Et la Constitution interdit de l'enchaîner : le président ne peut pas être réélu pour l'année suivante.",
+9: "Le mandat dure un an. Et l'article 176 de la Constitution interdit de l'enchaîner : le président ne peut pas être réélu pour l'année suivante.",
 10: "Le même jour, le Parlement élit un vice-président du Conseil fédéral. Là aussi, pour un an. Et le président sortant ne peut pas prendre cette place.",
 11: "Nous avons détaillé ce scrutin dans la vidéo sur l'élection du Conseil fédéral.",
 12: "En droit, le Parlement est libre. Il peut élire n'importe lequel des sept, sauf le président sortant.",
@@ -46,7 +46,7 @@ _T = {
 25: "Pendant ce temps, il garde son département. Ignazio Cassis reste chef des affaires étrangères. Une année de présidence, ce sont donc deux fonctions à la fois.",
 26: "Pour l'épauler, un service présidentiel existe depuis 2015. Il est rattaché à la Chancellerie fédérale.",
 27: "Que peut-il décider seul ? En règle générale, les décisions appartiennent au collège. Mais la loi donne au président quelques compétences pour agir seul.",
-28: "La principale, c'est l'urgence. Le président peut alors ordonner des mesures provisionnelles, c'est-à-dire provisoires.",
+28: "La principale, c'est l'urgence, à l'article 26 de la loi sur l'organisation du gouvernement. Le président peut alors ordonner des mesures provisionnelles, c'est-à-dire provisoires.",
 29: "Et si le Conseil fédéral ne peut pas être réuni, le président décide à sa place.",
 30: "Il y a une contrepartie. Les décisions prises dans ces situations doivent ensuite être soumises à la ratification du Conseil fédéral.",
 31: "Le collège peut aussi lui confier une affaire importante qui relève d'un autre département. Mais jamais au-delà de la fin de son année.",
@@ -60,7 +60,7 @@ _T = {
 39: "Bien avant cela, un déplacement est resté dans les mémoires. En 1906, le Conseil fédéral se rend en corps à Domodossola, en Italie, pour l'inauguration du tunnel du Simplon.",
 40: "Combien gagne-t-il ? Le même traitement que ses six collègues : environ 478 000 francs brut par an, en 2026.",
 41: "S'y ajoute une indemnité présidentielle : douze mille francs pour l'année.",
-42: "Cette indemnité est prévue par la loi. Son montant est fixé dans le budget de la Confédération.",
+42: "Cette indemnité est prévue par la loi sur les traitements des magistrats. Son montant est fixé dans le budget de la Confédération.",
 43: "Le premier président de la Confédération s'appelait Jonas Furrer. C'était en 1848.",
 44: "Le record appartient à Karl Schenk et à Emil Welti : six présidences chacun.",
 45: "À l'inverse, une vingtaine de conseillers fédéraux n'ont jamais été présidents.",
@@ -91,8 +91,18 @@ def _lier(t):
 T = {n: _lier(t) for n, t in _T.items()}
 def _e(n):
     return _E[max(k for k in _E if k <= n)]
-S = [(n, _e(n)[0], _e(n)[1], "", T[n]) for n in range(1, 64)]
-VOIX = [("le 9 décembre", "le neuf décembre"), ("les années 1990", "les années nonante"), ("478 000 francs", "quatre cent septante-huit mille francs"),
+# Base légale de chaque passage, affichée en marge de la feuille (demande de l'autrice : « où sont les dispositions légales dans le texte ? »).
+# À l'image, elle s'affiche en bloc « Art. … » en bas de l'écran, comme le prévoit la charte.
+_LOI = {2: "art. 176 al. 2 et 3 Cst.", 3: "art. 175 al. 2 Cst. ; loi sur les traitements des magistrats, art. 1 al. 3", 6: "art. 176 al. 2 Cst. ; art. 134 LParl",
+        7: "art. 176 al. 2 Cst.", 8: "art. 130 al. 1 à 3 LParl", 9: "art. 176 al. 2 et 3 Cst.", 10: "art. 176 al. 2 et 3 Cst. ; art. 134 LParl", 12: "art. 176 al. 2 et 3 Cst.",
+        13: "aucune : règle non écrite", 14: "aucune : règle non écrite", 15: "aucune : règle non écrite", 18: "art. 25 al. 1 et 2 et 18 al. 1 LOGA",
+        19: "art. 25 al. 2 let. b et bbis LOGA", 20: "art. 19 al. 3 LOGA", 21: "art. 28 LOGA", 22: "art. 9 Org CF", 23: "art. 29 LOGA", 24: "aucune : traditions",
+        25: "art. 35 al. 2 LOGA", 27: "art. 177 al. 1 Cst. ; art. 26 LOGA", 28: "art. 26 al. 1 LOGA", 29: "art. 26 al. 2 LOGA", 30: "art. 26 al. 3 LOGA",
+        31: "art. 10 Org CF", 32: "art. 11 let. a Org CF", 33: "art. 27 al. 1 LOGA", 35: "aucune : formule de la Confédération", 36: "art. 175 al. 2 Cst. ; art. 37 al. 1 LOGA",
+        40: "ordonnance sur les traitements des magistrats, art. 1", 41: "loi sur les traitements des magistrats, art. 1 al. 3", 42: "loi sur les traitements des magistrats, art. 1 al. 3",
+        50: "art. 176 al. 2 Cst.", 51: "art. 176 al. 3 Cst.", 52: "art. 25, 28 et 35 al. 2 LOGA", 53: "art. 26 LOGA", 58: "art. 26 al. 2 et 3 LOGA"}
+S = [(n, _e(n)[0], _e(n)[1], ("Base légale : " + _LOI[n].rstrip(".") + ".") if n in _LOI else "", T[n]) for n in range(1, 64)]
+VOIX = [("article 176", "article cent septante-six"), ("article 26", "article vingt-six"), ("le 9 décembre", "le neuf décembre"), ("les années 1990", "les années nonante"), ("478 000 francs", "quatre cent septante-huit mille francs"),
         ("2027", "deux mille vingt-sept"), ("2026", "deux mille vingt-six"), ("2015", "deux mille quinze"), ("2011", "deux mille onze"), ("1917", "mille neuf cent dix-sept"),
         ("1999", "mille neuf cent nonante-neuf"), ("1979", "mille neuf cent septante-neuf"), ("1920", "mille neuf cent vingt"),
         ("1919", "mille neuf cent dix-neuf"), ("1918", "mille neuf cent dix-huit"), ("1906", "mille neuf cent six"),
@@ -117,6 +127,7 @@ NOTES = [
  "Passages 43 à 48 : page d'histoire de la Confédération (Furrer, 1848 et 1849 ; Schenk et Welti, six fois ; une vingtaine sur 119 ; Hertenstein, 1888 ; aucune démission ; Dreifuss, 1999 ; dix présidences féminines jusqu'en 2025 ; présidence et Département politique réunis jusqu'en 1920, avec des interruptions). Le Dictionnaire historique de la Suisse parle de « permutations annuelles ».",
  "Passages 55 à 58 et correction : art. 26 al. 2 et 3 LOGA. Cas fictif.",
  "Relecture croisée du 11 décembre 2026 (rapport d'un autre assistant sur les épisodes 05 et 06, transmis par l'autrice) : chaque remarque a été vérifiée ; passages 13, 16, 27, 28, 30, 38, 39, 47 et 53 retouchés, marqués d'un trait ambre. Détail dans audit.md.",
+ "Bases légales : chaque passage qui énonce une règle porte sa base légale en marge (« Base légale : … ») ; elle s'affichera à l'écran, en bloc « Art. … ». Quand la marge dit « aucune », le passage décrit un usage, pas une règle de droit. Deux articles sont dits à voix haute (passages 09 et 28) et la loi sur les traitements des magistrats est nommée (passage 42). Abréviations : Cst. = Constitution fédérale ; LParl = loi sur le Parlement ; LOGA = loi sur l'organisation du gouvernement et de l'administration ; Org CF = ordonnance sur l'organisation du Conseil fédéral.",
  "Liaisons marquées par règle (déterminant ou pronom sujet devant voyelle, « en », « dans », « sans », « très »). À compléter ou à retirer à ta guise. Les années sont écrites en chiffres ; tts.txt les donne à la manière romande (nonante, huitante).",
  "La promotion des fiches et l'appel à l'abonnement figurent uniquement à la fin (passages 60 et 61).",
 ]
