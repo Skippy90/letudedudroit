@@ -109,3 +109,17 @@ Second rapport du même assistant, transmis par l'autrice, sur les deux scripts 
 - L'accroche d'actualité date la vidéo : à réécrire si la mise en ligne tarde.
 - La partie 07 (le président) a été allégée au passage 47 ; elle peut l'être davantage si les deux vidéos sortent ensemble.
 - Tutoiement ou vouvoiement : le vouvoiement de l'épisode 04 est repris.
+
+## Texte enregistré (11 décembre 2026, enregistrements 49 et 51)
+
+Le texte du script suit ce que l'autrice a dit. Écarts avec la version 5, sans effet sur le droit :
+
+| Passage | Version 5 | Dit par l'autrice | Vérification |
+|---|---|---|---|
+| 09 | « le projet de budget » | « le projet du budget » | Mot de l'art. 183 al. 1 Cst. |
+| 13 | « L'Office fédéral des routes est rattaché… » | « L'OFROU est rattaché au département chargé des transports. » (sigle mal reconnu par la machine : à confirmer à l'oreille) | OFROU = Office fédéral des routes, rattaché au DETEC : annexe 1 OLOGA, ouverte le 11 décembre 2026. À l'image : « Office fédéral des routes (OFROU) » |
+| 25 | « le département attribué » | « le département qui lui est attribué » | Art. 35 al. 3 LOGA |
+| 48 | « Une vidéo […] lui est consacrée. » | « Une vidéo sur le président de la Confédération, qui sera à venir, lui est consacrée. » | Épisode 06 pas encore en ligne |
+
+Texte de voix coupé à la ponctuation pour garder la dernière prise de chaque moitié (table `VOIX`) : passages 08 (« Exécutive : »), 32 (« Elle prépare la décision : ») et 42 (« deux casquettes : »). Le texte affiché ne change pas.
+

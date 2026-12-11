@@ -1,0 +1,9369 @@
+{
+ "voix": "Enregistrement humain",
+ "source": "humaine",
+ "duree": 619.479,
+ "lignes": [
+  {
+   "ligne": 1,
+   "debut": 0.15,
+   "fin": 10.958,
+   "phrases": [
+    {
+     "texte": "Marco Chiesa vient d'être élu au Conseil fédéral.",
+     "debut": 0.15,
+     "fin": 2.794,
+     "mots": [
+      {
+       "mot": "marco",
+       "debut": 0.15,
+       "fin": 0.474
+      },
+      {
+       "mot": "chiesa",
+       "debut": 0.47,
+       "fin": 0.843
+      },
+      {
+       "mot": "vient",
+       "debut": 0.84,
+       "fin": 1.16
+      },
+      {
+       "mot": "d",
+       "debut": 1.16,
+       "fin": 1.529
+      },
+      {
+       "mot": "être",
+       "debut": 1.16,
+       "fin": 1.529
+      },
+      {
+       "mot": "élu",
+       "debut": 1.52,
+       "fin": 1.74
+      },
+      {
+       "mot": "au",
+       "debut": 1.74,
+       "fin": 1.898
+      },
+      {
+       "mot": "conseil",
+       "debut": 1.89,
+       "fin": 2.32
+      },
+      {
+       "mot": "fédéral",
+       "debut": 2.32,
+       "fin": 2.794
+      }
+     ]
+    },
+    {
+     "texte": "Dès le lendemain, on sait déjà quel département il dirigera en deux mille vingt-sept : l'économie, la formation et la recherche.",
+     "debut": 3.65,
+     "fin": 10.958,
+     "mots": [
+      {
+       "mot": "dès",
+       "debut": 3.65,
+       "fin": 3.913
+      },
+      {
+       "mot": "le",
+       "debut": 3.91,
+       "fin": 4.111
+      },
+      {
+       "mot": "lendemain",
+       "debut": 4.11,
+       "fin": 4.835
+      },
+      {
+       "mot": "on",
+       "debut": 4.83,
+       "fin": 5.033
+      },
+      {
+       "mot": "sait",
+       "debut": 5.03,
+       "fin": 5.362
+      },
+      {
+       "mot": "déjà",
+       "debut": 5.36,
+       "fin": 5.691
+      },
+      {
+       "mot": "quel",
+       "debut": 5.69,
+       "fin": 6.02
+      },
+      {
+       "mot": "département",
+       "debut": 6.02,
+       "fin": 6.81
+      },
+      {
+       "mot": "il",
+       "debut": 6.81,
+       "fin": 7.008
+      },
+      {
+       "mot": "dirigera",
+       "debut": 7.0,
+       "fin": 7.6
+      },
+      {
+       "mot": "en",
+       "debut": 7.59,
+       "fin": 7.798
+      },
+      {
+       "mot": "deux",
+       "debut": 7.79,
+       "fin": 8.193
+      },
+      {
+       "mot": "mille",
+       "debut": 7.79,
+       "fin": 8.193
+      },
+      {
+       "mot": "vingt",
+       "debut": 7.79,
+       "fin": 8.193
+      },
+      {
+       "mot": "sept",
+       "debut": 7.79,
+       "fin": 8.193
+      },
+      {
+       "mot": "l",
+       "debut": 8.19,
+       "fin": 8.983
+      },
+      {
+       "mot": "économie",
+       "debut": 8.19,
+       "fin": 8.983
+      },
+      {
+       "mot": "la",
+       "debut": 8.98,
+       "fin": 9.18
+      },
+      {
+       "mot": "formation",
+       "debut": 9.18,
+       "fin": 9.839
+      },
+      {
+       "mot": "et",
+       "debut": 9.83,
+       "fin": 10.036
+      },
+      {
+       "mot": "la",
+       "debut": 10.03,
+       "fin": 10.234
+      },
+      {
+       "mot": "recherche",
+       "debut": 10.23,
+       "fin": 10.958
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 2,
+   "debut": 11.9,
+   "fin": 17.806,
+   "phrases": [
+    {
+     "texte": "Ce n'est pas le Parlement qui l'a décidé.",
+     "debut": 11.9,
+     "fin": 13.838,
+     "mots": [
+      {
+       "mot": "ce",
+       "debut": 11.9,
+       "fin": 12.044
+      },
+      {
+       "mot": "n",
+       "debut": 12.04,
+       "fin": 12.32
+      },
+      {
+       "mot": "est",
+       "debut": 12.04,
+       "fin": 12.32
+      },
+      {
+       "mot": "pas",
+       "debut": 12.32,
+       "fin": 12.504
+      },
+      {
+       "mot": "le",
+       "debut": 12.5,
+       "fin": 12.642
+      },
+      {
+       "mot": "parlement",
+       "debut": 12.64,
+       "fin": 13.102
+      },
+      {
+       "mot": "qui",
+       "debut": 13.1,
+       "fin": 13.286
+      },
+      {
+       "mot": "l",
+       "debut": 13.28,
+       "fin": 13.47
+      },
+      {
+       "mot": "a",
+       "debut": 13.28,
+       "fin": 13.47
+      },
+      {
+       "mot": "décidé",
+       "debut": 13.47,
+       "fin": 13.838
+      }
+     ]
+    },
+    {
+     "texte": "Ce n'est pas son parti non plus.",
+     "debut": 13.95,
+     "fin": 15.438,
+     "mots": [
+      {
+       "mot": "ce",
+       "debut": 13.95,
+       "fin": 14.089
+      },
+      {
+       "mot": "n",
+       "debut": 14.08,
+       "fin": 14.359
+      },
+      {
+       "mot": "est",
+       "debut": 14.08,
+       "fin": 14.359
+      },
+      {
+       "mot": "pas",
+       "debut": 14.35,
+       "fin": 14.539
+      },
+      {
+       "mot": "son",
+       "debut": 14.53,
+       "fin": 14.718
+      },
+      {
+       "mot": "parti",
+       "debut": 14.71,
+       "fin": 14.988
+      },
+      {
+       "mot": "non",
+       "debut": 14.98,
+       "fin": 15.168
+      },
+      {
+       "mot": "plus",
+       "debut": 15.16,
+       "fin": 15.438
+      }
+     ]
+    },
+    {
+     "texte": "Et lui-même n'avait pas le droit de refuser.",
+     "debut": 15.74,
+     "fin": 17.806,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 15.74,
+       "fin": 15.883
+      },
+      {
+       "mot": "lui",
+       "debut": 15.88,
+       "fin": 16.295
+      },
+      {
+       "mot": "même",
+       "debut": 15.88,
+       "fin": 16.295
+      },
+      {
+       "mot": "n",
+       "debut": 16.29,
+       "fin": 16.662
+      },
+      {
+       "mot": "avait",
+       "debut": 16.29,
+       "fin": 16.662
+      },
+      {
+       "mot": "pas",
+       "debut": 16.66,
+       "fin": 16.845
+      },
+      {
+       "mot": "le",
+       "debut": 16.84,
+       "fin": 16.982
+      },
+      {
+       "mot": "droit",
+       "debut": 16.98,
+       "fin": 17.257
+      },
+      {
+       "mot": "de",
+       "debut": 17.25,
+       "fin": 17.394
+      },
+      {
+       "mot": "refuser",
+       "debut": 17.39,
+       "fin": 17.806
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 3,
+   "debut": 18.49,
+   "fin": 31.838,
+   "phrases": [
+    {
+     "texte": "Qui décide, alors ?",
+     "debut": 18.49,
+     "fin": 19.22,
+     "mots": [
+      {
+       "mot": "qui",
+       "debut": 18.49,
+       "fin": 18.834
+      },
+      {
+       "mot": "décide",
+       "debut": 18.83,
+       "fin": 19.036
+      },
+      {
+       "mot": "alors",
+       "debut": 19.03,
+       "fin": 19.22
+      }
+     ]
+    },
+    {
+     "texte": "Le Conseil fédéral lui-même.",
+     "debut": 19.87,
+     "fin": 21.23,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 19.87,
+       "fin": 20.014
+      },
+      {
+       "mot": "conseil",
+       "debut": 20.01,
+       "fin": 20.388
+      },
+      {
+       "mot": "fédéral",
+       "debut": 20.38,
+       "fin": 20.762
+      },
+      {
+       "mot": "lui",
+       "debut": 20.76,
+       "fin": 21.23
+      },
+      {
+       "mot": "même",
+       "debut": 20.76,
+       "fin": 21.23
+      }
+     ]
+    },
+    {
+     "texte": "Sept personnes dirigent chacune un département, mais elles décident ensemble.",
+     "debut": 21.85,
+     "fin": 25.358,
+     "mots": [
+      {
+       "mot": "cette",
+       "debut": 21.85,
+       "fin": 22.179
+      },
+      {
+       "mot": "personne",
+       "debut": 22.17,
+       "fin": 22.613
+      },
+      {
+       "mot": "dirige",
+       "debut": 22.61,
+       "fin": 22.95
+      },
+      {
+       "mot": "chacun",
+       "debut": 22.95,
+       "fin": 23.287
+      },
+      {
+       "mot": "un",
+       "debut": 23.28,
+       "fin": 23.431
+      },
+      {
+       "mot": "département",
+       "debut": 23.43,
+       "fin": 24.058
+      },
+      {
+       "mot": "mais",
+       "debut": 24.05,
+       "fin": 24.298
+      },
+      {
+       "mot": "elle",
+       "debut": 24.29,
+       "fin": 24.539
+      },
+      {
+       "mot": "décide",
+       "debut": 24.53,
+       "fin": 24.876
+      },
+      {
+       "mot": "ensemble",
+       "debut": 24.87,
+       "fin": 25.358
+      }
+     ]
+    },
+    {
+     "texte": "Au point de devoir parfois défendre une décision contre laquelle elles ont voté.",
+     "debut": 26.41,
+     "fin": 29.976,
+     "mots": [
+      {
+       "mot": "au",
+       "debut": 26.41,
+       "fin": 26.544
+      },
+      {
+       "mot": "point",
+       "debut": 26.54,
+       "fin": 26.808
+      },
+      {
+       "mot": "de",
+       "debut": 26.8,
+       "fin": 26.94
+      },
+      {
+       "mot": "devoir",
+       "debut": 26.94,
+       "fin": 27.248
+      },
+      {
+       "mot": "parfois",
+       "debut": 27.24,
+       "fin": 27.6
+      },
+      {
+       "mot": "défendre",
+       "debut": 27.6,
+       "fin": 27.996
+      },
+      {
+       "mot": "une",
+       "debut": 27.99,
+       "fin": 28.172
+      },
+      {
+       "mot": "décision",
+       "debut": 28.17,
+       "fin": 28.568
+      },
+      {
+       "mot": "contre",
+       "debut": 28.56,
+       "fin": 28.876
+      },
+      {
+       "mot": "laquelle",
+       "debut": 28.87,
+       "fin": 29.272
+      },
+      {
+       "mot": "elles",
+       "debut": 29.27,
+       "fin": 29.536
+      },
+      {
+       "mot": "ont",
+       "debut": 29.53,
+       "fin": 29.712
+      },
+      {
+       "mot": "voté",
+       "debut": 29.71,
+       "fin": 29.976
+      }
+     ]
+    },
+    {
+     "texte": "Comment est-ce possible ?",
+     "debut": 30.76,
+     "fin": 31.838,
+     "mots": [
+      {
+       "mot": "comment",
+       "debut": 30.76,
+       "fin": 31.122
+      },
+      {
+       "mot": "est",
+       "debut": 31.12,
+       "fin": 31.436
+      },
+      {
+       "mot": "ce",
+       "debut": 31.12,
+       "fin": 31.436
+      },
+      {
+       "mot": "possible",
+       "debut": 31.43,
+       "fin": 31.838
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 4,
+   "debut": 33.43,
+   "fin": 34.794,
+   "phrases": [
+    {
+     "texte": "Bienvenue sur L'étude du droit.",
+     "debut": 33.43,
+     "fin": 34.794,
+     "mots": [
+      {
+       "mot": "bienvenue",
+       "debut": 33.43,
+       "fin": 33.862
+      },
+      {
+       "mot": "sur",
+       "debut": 33.86,
+       "fin": 34.031
+      },
+      {
+       "mot": "l",
+       "debut": 34.03,
+       "fin": 34.37
+      },
+      {
+       "mot": "étude",
+       "debut": 34.03,
+       "fin": 34.37
+      },
+      {
+       "mot": "du",
+       "debut": 34.37,
+       "fin": 34.497
+      },
+      {
+       "mot": "droit",
+       "debut": 34.49,
+       "fin": 34.794
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 5,
+   "debut": 35.74,
+   "fin": 45.29,
+   "phrases": [
+    {
+     "texte": "Dans la vidéo sur l'élection du Conseil fédéral, nous avons vu comment ses membres sont choisis.",
+     "debut": 35.74,
+     "fin": 40.28,
+     "mots": [
+      {
+       "mot": "dans",
+       "debut": 35.74,
+       "fin": 35.975
+      },
+      {
+       "mot": "la",
+       "debut": 35.97,
+       "fin": 36.115
+      },
+      {
+       "mot": "vidéo",
+       "debut": 36.11,
+       "fin": 36.395
+      },
+      {
+       "mot": "sur",
+       "debut": 36.39,
+       "fin": 36.582
+      },
+      {
+       "mot": "l",
+       "debut": 36.58,
+       "fin": 37.095
+      },
+      {
+       "mot": "élection",
+       "debut": 36.58,
+       "fin": 37.095
+      },
+      {
+       "mot": "du",
+       "debut": 37.09,
+       "fin": 37.234
+      },
+      {
+       "mot": "conseil",
+       "debut": 37.23,
+       "fin": 37.608
+      },
+      {
+       "mot": "fédéral",
+       "debut": 37.6,
+       "fin": 38.027
+      },
+      {
+       "mot": "nous",
+       "debut": 38.02,
+       "fin": 38.261
+      },
+      {
+       "mot": "avons",
+       "debut": 38.26,
+       "fin": 38.54
+      },
+      {
+       "mot": "vu",
+       "debut": 38.54,
+       "fin": 38.68
+      },
+      {
+       "mot": "comment",
+       "debut": 38.68,
+       "fin": 39.053
+      },
+      {
+       "mot": "ces",
+       "debut": 39.05,
+       "fin": 39.24
+      },
+      {
+       "mot": "membres",
+       "debut": 39.23,
+       "fin": 39.613
+      },
+      {
+       "mot": "sont",
+       "debut": 39.61,
+       "fin": 39.846
+      },
+      {
+       "mot": "choisis",
+       "debut": 39.84,
+       "fin": 40.28
+      }
+     ]
+    },
+    {
+     "texte": "Aujourd'hui, nous regardons la suite : comment le gouvernement travaille, une fois élu.",
+     "debut": 40.89,
+     "fin": 45.29,
+     "mots": [
+      {
+       "mot": "aujourd",
+       "debut": 40.89,
+       "fin": 41.5
+      },
+      {
+       "mot": "hui",
+       "debut": 40.89,
+       "fin": 41.5
+      },
+      {
+       "mot": "nous",
+       "debut": 41.5,
+       "fin": 41.733
+      },
+      {
+       "mot": "regardons",
+       "debut": 41.73,
+       "fin": 42.2
+      },
+      {
+       "mot": "la",
+       "debut": 42.2,
+       "fin": 42.34
+      },
+      {
+       "mot": "suite",
+       "debut": 42.34,
+       "fin": 42.666
+      },
+      {
+       "mot": "comment",
+       "debut": 42.89,
+       "fin": 43.299
+      },
+      {
+       "mot": "le",
+       "debut": 43.29,
+       "fin": 43.444
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 43.44,
+       "fin": 44.076
+      },
+      {
+       "mot": "travaille",
+       "debut": 44.07,
+       "fin": 44.61
+      },
+      {
+       "mot": "une",
+       "debut": 44.61,
+       "fin": 44.804
+      },
+      {
+       "mot": "fois",
+       "debut": 44.8,
+       "fin": 45.047
+      },
+      {
+       "mot": "élu",
+       "debut": 45.04,
+       "fin": 45.29
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 6,
+   "debut": 46.84,
+   "fin": 55.878,
+   "phrases": [
+    {
+     "texte": "La Constitution définit le Conseil fédéral en une phrase, à l'article cent septante-quatre.",
+     "debut": 46.84,
+     "fin": 51.302,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 46.84,
+       "fin": 47.02
+      },
+      {
+       "mot": "constitution",
+       "debut": 47.02,
+       "fin": 47.793
+      },
+      {
+       "mot": "définit",
+       "debut": 47.79,
+       "fin": 48.269
+      },
+      {
+       "mot": "le",
+       "debut": 48.26,
+       "fin": 48.448
+      },
+      {
+       "mot": "conseil",
+       "debut": 48.44,
+       "fin": 48.923
+      },
+      {
+       "mot": "fédéral",
+       "debut": 48.92,
+       "fin": 49.399
+      },
+      {
+       "mot": "en",
+       "debut": 49.39,
+       "fin": 49.577
+      },
+      {
+       "mot": "une",
+       "debut": 49.57,
+       "fin": 49.815
+      },
+      {
+       "mot": "phrase",
+       "debut": 49.81,
+       "fin": 50.291
+      },
+      {
+       "mot": "à",
+       "debut": 50.29,
+       "fin": 50.41
+      },
+      {
+       "mot": "l",
+       "debut": 50.4,
+       "fin": 51.005
+      },
+      {
+       "mot": "article",
+       "debut": 50.4,
+       "fin": 51.005
+      },
+      {
+       "mot": "cent",
+       "debut": 51.0,
+       "fin": 51.302
+      },
+      {
+       "mot": "septante",
+       "debut": 51.0,
+       "fin": 51.302
+      },
+      {
+       "mot": "quatre",
+       "debut": 51.0,
+       "fin": 51.302
+      }
+     ]
+    },
+    {
+     "texte": "Il est l'autorité directoriale et exécutive suprême de la Confédération.",
+     "debut": 51.83,
+     "fin": 55.878,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 51.83,
+       "fin": 52.0
+      },
+      {
+       "mot": "est",
+       "debut": 52.0,
+       "fin": 52.222
+      },
+      {
+       "mot": "l",
+       "debut": 52.22,
+       "fin": 52.831
+      },
+      {
+       "mot": "autorité",
+       "debut": 52.22,
+       "fin": 52.831
+      },
+      {
+       "mot": "directoriale",
+       "debut": 52.83,
+       "fin": 53.551
+      },
+      {
+       "mot": "et",
+       "debut": 53.55,
+       "fin": 53.718
+      },
+      {
+       "mot": "exécutive",
+       "debut": 53.71,
+       "fin": 54.271
+      },
+      {
+       "mot": "suprême",
+       "debut": 54.27,
+       "fin": 54.715
+      },
+      {
+       "mot": "de",
+       "debut": 54.71,
+       "fin": 54.881
+      },
+      {
+       "mot": "la",
+       "debut": 54.88,
+       "fin": 55.047
+      },
+      {
+       "mot": "confédération",
+       "debut": 55.04,
+       "fin": 55.878
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 7,
+   "debut": 57.21,
+   "fin": 64.744,
+   "phrases": [
+    {
+     "texte": "Directoriale : il fixe le cap.",
+     "debut": 57.21,
+     "fin": 59.526,
+     "mots": [
+      {
+       "mot": "directorial",
+       "debut": 57.21,
+       "fin": 58.246
+      },
+      {
+       "mot": "il",
+       "debut": 58.68,
+       "fin": 58.84
+      },
+      {
+       "mot": "fixe",
+       "debut": 58.84,
+       "fin": 59.104
+      },
+      {
+       "mot": "le",
+       "debut": 59.1,
+       "fin": 59.262
+      },
+      {
+       "mot": "cap",
+       "debut": 59.26,
+       "fin": 59.526
+      }
+     ]
+    },
+    {
+     "texte": "Il détermine les buts de sa politique.",
+     "debut": 60.22,
+     "fin": 62.13,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 60.22,
+       "fin": 60.368
+      },
+      {
+       "mot": "détermine",
+       "debut": 60.36,
+       "fin": 60.859
+      },
+      {
+       "mot": "les",
+       "debut": 60.85,
+       "fin": 61.056
+      },
+      {
+       "mot": "buts",
+       "debut": 61.05,
+       "fin": 61.302
+      },
+      {
+       "mot": "de",
+       "debut": 61.3,
+       "fin": 61.449
+      },
+      {
+       "mot": "sa",
+       "debut": 61.44,
+       "fin": 61.597
+      },
+      {
+       "mot": "politique",
+       "debut": 61.59,
+       "fin": 62.138
+      }
+     ]
+    },
+    {
+     "texte": "Il planifie et il coordonne les activités de l'État.",
+     "debut": 62.138,
+     "fin": 64.744,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 62.13,
+       "fin": 62.285
+      },
+      {
+       "mot": "planifie",
+       "debut": 62.28,
+       "fin": 62.728
+      },
+      {
+       "mot": "et",
+       "debut": 62.72,
+       "fin": 62.875
+      },
+      {
+       "mot": "il",
+       "debut": 62.87,
+       "fin": 63.023
+      },
+      {
+       "mot": "coordonne",
+       "debut": 63.02,
+       "fin": 63.515
+      },
+      {
+       "mot": "les",
+       "debut": 63.51,
+       "fin": 63.711
+      },
+      {
+       "mot": "activités",
+       "debut": 63.71,
+       "fin": 64.203
+      },
+      {
+       "mot": "de",
+       "debut": 64.2,
+       "fin": 64.351
+      },
+      {
+       "mot": "l",
+       "debut": 64.35,
+       "fin": 64.744
+      },
+      {
+       "mot": "etat",
+       "debut": 64.35,
+       "fin": 64.744
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 8,
+   "debut": 65.82,
+   "fin": 72.422,
+   "phrases": [
+    {
+     "texte": "Exécutive.",
+     "debut": 65.82,
+     "fin": 66.76,
+     "mots": [
+      {
+       "mot": "exécutives",
+       "debut": 65.82,
+       "fin": 66.76
+      }
+     ]
+    },
+    {
+     "texte": "il veille à la mise en œuvre de la législation.",
+     "debut": 67.48,
+     "fin": 69.926,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 67.48,
+       "fin": 67.635
+      },
+      {
+       "mot": "veille",
+       "debut": 67.63,
+       "fin": 67.991
+      },
+      {
+       "mot": "à",
+       "debut": 67.99,
+       "fin": 68.093
+      },
+      {
+       "mot": "la",
+       "debut": 68.09,
+       "fin": 68.246
+      },
+      {
+       "mot": "mise",
+       "debut": 68.24,
+       "fin": 68.5
+      },
+      {
+       "mot": "en",
+       "debut": 68.5,
+       "fin": 68.653
+      },
+      {
+       "mot": "œuvre",
+       "debut": 68.65,
+       "fin": 68.959
+      },
+      {
+       "mot": "de",
+       "debut": 68.95,
+       "fin": 69.111
+      },
+      {
+       "mot": "la",
+       "debut": 69.11,
+       "fin": 69.264
+      },
+      {
+       "mot": "législation",
+       "debut": 69.26,
+       "fin": 69.926
+      }
+     ]
+    },
+    {
+     "texte": "Et il dirige l'administration fédérale.",
+     "debut": 70.55,
+     "fin": 72.422,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 70.55,
+       "fin": 70.694
+      },
+      {
+       "mot": "il",
+       "debut": 70.69,
+       "fin": 70.834
+      },
+      {
+       "mot": "dirige",
+       "debut": 70.83,
+       "fin": 71.161
+      },
+      {
+       "mot": "l",
+       "debut": 71.16,
+       "fin": 71.955
+      },
+      {
+       "mot": "administration",
+       "debut": 71.16,
+       "fin": 71.955
+      },
+      {
+       "mot": "fédérale",
+       "debut": 71.95,
+       "fin": 72.422
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 9,
+   "debut": 73.36,
+   "fin": 86.25,
+   "phrases": [
+    {
+     "texte": "Il a encore d'autres tâches.",
+     "debut": 73.36,
+     "fin": 74.594,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 73.36,
+       "fin": 73.493
+      },
+      {
+       "mot": "a",
+       "debut": 73.49,
+       "fin": 73.578
+      },
+      {
+       "mot": "encore",
+       "debut": 73.57,
+       "fin": 73.874
+      },
+      {
+       "mot": "d",
+       "debut": 73.87,
+       "fin": 74.255
+      },
+      {
+       "mot": "autres",
+       "debut": 73.87,
+       "fin": 74.255
+      },
+      {
+       "mot": "tâches",
+       "debut": 74.25,
+       "fin": 74.594
+      }
+     ]
+    },
+    {
+     "texte": "Il prépare les projets de loi soumis au Parlement.",
+     "debut": 74.9,
+     "fin": 77.122,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 74.9,
+       "fin": 75.035
+      },
+      {
+       "mot": "prépare",
+       "debut": 75.03,
+       "fin": 75.39
+      },
+      {
+       "mot": "les",
+       "debut": 75.38,
+       "fin": 75.568
+      },
+      {
+       "mot": "projets",
+       "debut": 75.56,
+       "fin": 75.923
+      },
+      {
+       "mot": "de",
+       "debut": 75.92,
+       "fin": 76.056
+      },
+      {
+       "mot": "loi",
+       "debut": 76.05,
+       "fin": 76.234
+      },
+      {
+       "mot": "soumis",
+       "debut": 76.23,
+       "fin": 76.545
+      },
+      {
+       "mot": "au",
+       "debut": 76.54,
+       "fin": 76.678
+      },
+      {
+       "mot": "parlement",
+       "debut": 76.67,
+       "fin": 77.122
+      }
+     ]
+    },
+    {
+     "texte": "Il élabore le projet du budget.",
+     "debut": 77.55,
+     "fin": 79.33,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 77.55,
+       "fin": 77.724
+      },
+      {
+       "mot": "élabore",
+       "debut": 77.72,
+       "fin": 78.167
+      },
+      {
+       "mot": "le",
+       "debut": 78.16,
+       "fin": 78.333
+      },
+      {
+       "mot": "projet",
+       "debut": 78.33,
+       "fin": 78.721
+      },
+      {
+       "mot": "du",
+       "debut": 78.72,
+       "fin": 78.887
+      },
+      {
+       "mot": "budget",
+       "debut": 78.88,
+       "fin": 79.33
+      }
+     ]
+    },
+    {
+     "texte": "Il est chargé des affaires étrangères.",
+     "debut": 79.7,
+     "fin": 81.346,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 79.7,
+       "fin": 79.828
+      },
+      {
+       "mot": "est",
+       "debut": 79.82,
+       "fin": 79.997
+      },
+      {
+       "mot": "chargé",
+       "debut": 79.99,
+       "fin": 80.292
+      },
+      {
+       "mot": "des",
+       "debut": 80.29,
+       "fin": 80.461
+      },
+      {
+       "mot": "affaires",
+       "debut": 80.46,
+       "fin": 80.84
+      },
+      {
+       "mot": "étrangères",
+       "debut": 80.84,
+       "fin": 81.346
+      }
+     ]
+    },
+    {
+     "texte": "Et il édicte des ordonnances, quand la Constitution ou une loi l'y autorise.",
+     "debut": 82.04,
+     "fin": 86.25,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 82.04,
+       "fin": 82.206
+      },
+      {
+       "mot": "il",
+       "debut": 82.2,
+       "fin": 82.365
+      },
+      {
+       "mot": "est",
+       "debut": 82.36,
+       "fin": 82.578
+      },
+      {
+       "mot": "dicte",
+       "debut": 82.57,
+       "fin": 82.897
+      },
+      {
+       "mot": "des",
+       "debut": 82.89,
+       "fin": 83.11
+      },
+      {
+       "mot": "ordonnances",
+       "debut": 83.11,
+       "fin": 83.749
+      },
+      {
+       "mot": "quand",
+       "debut": 83.74,
+       "fin": 84.068
+      },
+      {
+       "mot": "la",
+       "debut": 84.06,
+       "fin": 84.228
+      },
+      {
+       "mot": "constitution",
+       "debut": 84.22,
+       "fin": 84.92
+      },
+      {
+       "mot": "ou",
+       "debut": 84.92,
+       "fin": 85.079
+      },
+      {
+       "mot": "une",
+       "debut": 85.07,
+       "fin": 85.292
+      },
+      {
+       "mot": "loi",
+       "debut": 85.29,
+       "fin": 85.505
+      },
+      {
+       "mot": "l",
+       "debut": 85.5,
+       "fin": 85.718
+      },
+      {
+       "mot": "y",
+       "debut": 85.5,
+       "fin": 85.718
+      },
+      {
+       "mot": "autorise",
+       "debut": 85.71,
+       "fin": 86.25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 10,
+   "debut": 87.19,
+   "fin": 97.764,
+   "phrases": [
+    {
+     "texte": "Pour accomplir tout cela, la Constitution pose deux principes, à l'article cent septante-sept.",
+     "debut": 87.19,
+     "fin": 91.844,
+     "mots": [
+      {
+       "mot": "pour",
+       "debut": 87.19,
+       "fin": 87.486
+      },
+      {
+       "mot": "accomplir",
+       "debut": 87.48,
+       "fin": 88.075
+      },
+      {
+       "mot": "tout",
+       "debut": 88.07,
+       "fin": 88.37
+      },
+      {
+       "mot": "cela",
+       "debut": 88.37,
+       "fin": 88.723
+      },
+      {
+       "mot": "la",
+       "debut": 88.72,
+       "fin": 88.9
+      },
+      {
+       "mot": "constitution",
+       "debut": 88.9,
+       "fin": 89.665
+      },
+      {
+       "mot": "pose",
+       "debut": 89.66,
+       "fin": 89.96
+      },
+      {
+       "mot": "deux",
+       "debut": 89.96,
+       "fin": 90.254
+      },
+      {
+       "mot": "principes",
+       "debut": 90.25,
+       "fin": 90.843
+      },
+      {
+       "mot": "à",
+       "debut": 90.84,
+       "fin": 90.961
+      },
+      {
+       "mot": "l",
+       "debut": 90.96,
+       "fin": 91.55
+      },
+      {
+       "mot": "article",
+       "debut": 90.96,
+       "fin": 91.55
+      },
+      {
+       "mot": "cent",
+       "debut": 91.55,
+       "fin": 91.844
+      },
+      {
+       "mot": "septante",
+       "debut": 91.55,
+       "fin": 91.844
+      },
+      {
+       "mot": "sept",
+       "debut": 91.55,
+       "fin": 91.844
+      }
+     ]
+    },
+    {
+     "texte": "Le Conseil fédéral décide en collège.",
+     "debut": 92.4,
+     "fin": 94.244,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 92.4,
+       "fin": 92.553
+      },
+      {
+       "mot": "conseil",
+       "debut": 92.55,
+       "fin": 92.939
+      },
+      {
+       "mot": "fédéral",
+       "debut": 92.93,
+       "fin": 93.326
+      },
+      {
+       "mot": "décide",
+       "debut": 93.32,
+       "fin": 93.664
+      },
+      {
+       "mot": "en",
+       "debut": 93.66,
+       "fin": 93.809
+      },
+      {
+       "mot": "collège",
+       "debut": 93.8,
+       "fin": 94.244
+      }
+     ]
+    },
+    {
+     "texte": "Et ses affaires sont réparties entre ses membres, par département.",
+     "debut": 94.58,
+     "fin": 97.764,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 94.58,
+       "fin": 94.729
+      },
+      {
+       "mot": "ses",
+       "debut": 94.72,
+       "fin": 94.921
+      },
+      {
+       "mot": "affaires",
+       "debut": 94.92,
+       "fin": 95.355
+      },
+      {
+       "mot": "sont",
+       "debut": 95.35,
+       "fin": 95.596
+      },
+      {
+       "mot": "réparties",
+       "debut": 95.59,
+       "fin": 96.078
+      },
+      {
+       "mot": "entre",
+       "debut": 96.07,
+       "fin": 96.367
+      },
+      {
+       "mot": "ses",
+       "debut": 96.36,
+       "fin": 96.559
+      },
+      {
+       "mot": "membres",
+       "debut": 96.55,
+       "fin": 96.945
+      },
+      {
+       "mot": "par",
+       "debut": 96.94,
+       "fin": 97.138
+      },
+      {
+       "mot": "département",
+       "debut": 97.13,
+       "fin": 97.764
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 11,
+   "debut": 99.12,
+   "fin": 106.724,
+   "phrases": [
+    {
+     "texte": "Commençons par les départements.",
+     "debut": 99.12,
+     "fin": 100.516,
+     "mots": [
+      {
+       "mot": "commençons",
+       "debut": 99.12,
+       "fin": 99.591
+      },
+      {
+       "mot": "par",
+       "debut": 99.59,
+       "fin": 99.759
+      },
+      {
+       "mot": "les",
+       "debut": 99.75,
+       "fin": 99.927
+      },
+      {
+       "mot": "départements",
+       "debut": 99.92,
+       "fin": 100.516
+      }
+     ]
+    },
+    {
+     "texte": "L'administration fédérale est divisée en départements.",
+     "debut": 101.08,
+     "fin": 103.876,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 101.08,
+       "fin": 101.944
+      },
+      {
+       "mot": "administration",
+       "debut": 101.08,
+       "fin": 101.944
+      },
+      {
+       "mot": "fédérale",
+       "debut": 101.94,
+       "fin": 102.402
+      },
+      {
+       "mot": "est",
+       "debut": 102.4,
+       "fin": 102.605
+      },
+      {
+       "mot": "divisée",
+       "debut": 102.6,
+       "fin": 103.012
+      },
+      {
+       "mot": "en",
+       "debut": 103.01,
+       "fin": 103.164
+      },
+      {
+       "mot": "départements",
+       "debut": 103.16,
+       "fin": 103.876
+      }
+     ]
+    },
+    {
+     "texte": "Chacun est dirigé par un membre du Conseil fédéral.",
+     "debut": 104.28,
+     "fin": 106.724,
+     "mots": [
+      {
+       "mot": "chacun",
+       "debut": 104.28,
+       "fin": 104.609
+      },
+      {
+       "mot": "est",
+       "debut": 104.6,
+       "fin": 104.797
+      },
+      {
+       "mot": "dirigé",
+       "debut": 104.79,
+       "fin": 105.126
+      },
+      {
+       "mot": "par",
+       "debut": 105.12,
+       "fin": 105.314
+      },
+      {
+       "mot": "un",
+       "debut": 105.31,
+       "fin": 105.455
+      },
+      {
+       "mot": "membre",
+       "debut": 105.45,
+       "fin": 105.784
+      },
+      {
+       "mot": "du",
+       "debut": 105.78,
+       "fin": 105.925
+      },
+      {
+       "mot": "conseil",
+       "debut": 105.92,
+       "fin": 106.301
+      },
+      {
+       "mot": "fédéral",
+       "debut": 106.3,
+       "fin": 106.724
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 12,
+   "debut": 107.83,
+   "fin": 127.44,
+   "phrases": [
+    {
+     "texte": "Sept membres, donc sept départements.",
+     "debut": 107.83,
+     "fin": 109.7,
+     "mots": [
+      {
+       "mot": "sept",
+       "debut": 107.83,
+       "fin": 107.949
+      },
+      {
+       "mot": "membres",
+       "debut": 107.94,
+       "fin": 108.474
+      },
+      {
+       "mot": "donc",
+       "debut": 108.47,
+       "fin": 108.766
+      },
+      {
+       "mot": "sept",
+       "debut": 108.76,
+       "fin": 108.883
+      },
+      {
+       "mot": "départements",
+       "debut": 108.88,
+       "fin": 109.7
+      }
+     ]
+    },
+    {
+     "texte": "Les affaires étrangères.",
+     "debut": 110.57,
+     "fin": 112.0,
+     "mots": [
+      {
+       "mot": "les",
+       "debut": 110.57,
+       "fin": 110.8
+      },
+      {
+       "mot": "affaires",
+       "debut": 110.8,
+       "fin": 111.319
+      },
+      {
+       "mot": "étrangères",
+       "debut": 111.31,
+       "fin": 112.009
+      }
+     ]
+    },
+    {
+     "texte": "L'intérieur.",
+     "debut": 112.009,
+     "fin": 112.758,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 112.0,
+       "fin": 112.758
+      },
+      {
+       "mot": "intérieur",
+       "debut": 112.0,
+       "fin": 112.758
+      }
+     ]
+    },
+    {
+     "texte": "La justice et la police.",
+     "debut": 113.06,
+     "fin": 114.48,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 113.06,
+       "fin": 113.236
+      },
+      {
+       "mot": "justice",
+       "debut": 113.23,
+       "fin": 113.691
+      },
+      {
+       "mot": "et",
+       "debut": 113.69,
+       "fin": 113.861
+      },
+      {
+       "mot": "la",
+       "debut": 113.86,
+       "fin": 114.032
+      },
+      {
+       "mot": "police",
+       "debut": 114.03,
+       "fin": 114.486
+      }
+     ]
+    },
+    {
+     "texte": "La défense, la protection de la population et les sports.",
+     "debut": 114.97,
+     "fin": 118.126,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 114.97,
+       "fin": 115.141
+      },
+      {
+       "mot": "défense",
+       "debut": 115.14,
+       "fin": 115.629
+      },
+      {
+       "mot": "la",
+       "debut": 115.62,
+       "fin": 115.792
+      },
+      {
+       "mot": "protection",
+       "debut": 115.79,
+       "fin": 116.389
+      },
+      {
+       "mot": "de",
+       "debut": 116.38,
+       "fin": 116.552
+      },
+      {
+       "mot": "la",
+       "debut": 116.55,
+       "fin": 116.715
+      },
+      {
+       "mot": "population",
+       "debut": 116.71,
+       "fin": 117.312
+      },
+      {
+       "mot": "et",
+       "debut": 117.31,
+       "fin": 117.475
+      },
+      {
+       "mot": "les",
+       "debut": 117.47,
+       "fin": 117.692
+      },
+      {
+       "mot": "sports",
+       "debut": 117.69,
+       "fin": 118.126
+      }
+     ]
+    },
+    {
+     "texte": "Les finances.",
+     "debut": 119.01,
+     "fin": 120.08,
+     "mots": [
+      {
+       "mot": "les",
+       "debut": 119.01,
+       "fin": 119.317
+      },
+      {
+       "mot": "finances",
+       "debut": 119.31,
+       "fin": 120.08
+      }
+     ]
+    },
+    {
+     "texte": "L'économie, la formation et la recherche.",
+     "debut": 120.16,
+     "fin": 122.864,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 120.16,
+       "fin": 120.917
+      },
+      {
+       "mot": "économie",
+       "debut": 120.16,
+       "fin": 120.917
+      },
+      {
+       "mot": "l",
+       "debut": 120.91,
+       "fin": 121.797
+      },
+      {
+       "mot": "information",
+       "debut": 120.91,
+       "fin": 121.797
+      },
+      {
+       "mot": "et",
+       "debut": 121.79,
+       "fin": 121.985
+      },
+      {
+       "mot": "la",
+       "debut": 121.98,
+       "fin": 122.173
+      },
+      {
+       "mot": "recherche",
+       "debut": 122.17,
+       "fin": 122.864
+      }
+     ]
+    },
+    {
+     "texte": "Et l'environnement, les transports, l'énergie et la communication.",
+     "debut": 123.97,
+     "fin": 127.44,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 123.97,
+       "fin": 124.127
+      },
+      {
+       "mot": "l",
+       "debut": 124.12,
+       "fin": 125.007
+      },
+      {
+       "mot": "environnement",
+       "debut": 124.12,
+       "fin": 125.007
+      },
+      {
+       "mot": "les",
+       "debut": 125.0,
+       "fin": 125.214
+      },
+      {
+       "mot": "transports",
+       "debut": 125.21,
+       "fin": 125.835
+      },
+      {
+       "mot": "l",
+       "debut": 125.83,
+       "fin": 126.353
+      },
+      {
+       "mot": "énergie",
+       "debut": 125.83,
+       "fin": 126.353
+      },
+      {
+       "mot": "et",
+       "debut": 126.35,
+       "fin": 126.508
+      },
+      {
+       "mot": "la",
+       "debut": 126.5,
+       "fin": 126.664
+      },
+      {
+       "mot": "communication",
+       "debut": 126.66,
+       "fin": 127.44
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 13,
+   "debut": 128.83,
+   "fin": 141.358,
+   "phrases": [
+    {
+     "texte": "Chaque département regroupe des offices.",
+     "debut": 128.83,
+     "fin": 130.8,
+     "mots": [
+      {
+       "mot": "chaque",
+       "debut": 128.83,
+       "fin": 129.171
+      },
+      {
+       "mot": "département",
+       "debut": 129.17,
+       "fin": 129.746
+      },
+      {
+       "mot": "regroupe",
+       "debut": 129.74,
+       "fin": 130.177
+      },
+      {
+       "mot": "des",
+       "debut": 130.17,
+       "fin": 130.369
+      },
+      {
+       "mot": "offices",
+       "debut": 130.36,
+       "fin": 130.8
+      }
+     ]
+    },
+    {
+     "texte": "L'Office fédéral de la santé publique, par exemple, est rattaché au Département de l'intérieur.",
+     "debut": 131.78,
+     "fin": 136.81,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 131.78,
+       "fin": 132.216
+      },
+      {
+       "mot": "office",
+       "debut": 131.78,
+       "fin": 132.216
+      },
+      {
+       "mot": "fédéral",
+       "debut": 132.21,
+       "fin": 132.602
+      },
+      {
+       "mot": "de",
+       "debut": 132.6,
+       "fin": 132.747
+      },
+      {
+       "mot": "la",
+       "debut": 132.74,
+       "fin": 132.891
+      },
+      {
+       "mot": "santé",
+       "debut": 132.89,
+       "fin": 133.181
+      },
+      {
+       "mot": "publique",
+       "debut": 133.18,
+       "fin": 133.663
+      },
+      {
+       "mot": "par",
+       "debut": 133.66,
+       "fin": 133.856
+      },
+      {
+       "mot": "exemple",
+       "debut": 133.85,
+       "fin": 134.29
+      },
+      {
+       "mot": "est",
+       "debut": 134.63,
+       "fin": 134.819
+      },
+      {
+       "mot": "rattachée",
+       "debut": 134.81,
+       "fin": 135.291
+      },
+      {
+       "mot": "au",
+       "debut": 135.29,
+       "fin": 135.432
+      },
+      {
+       "mot": "département",
+       "debut": 135.43,
+       "fin": 135.999
+      },
+      {
+       "mot": "de",
+       "debut": 135.99,
+       "fin": 136.14
+      },
+      {
+       "mot": "l",
+       "debut": 136.14,
+       "fin": 136.754
+      },
+      {
+       "mot": "intérieur",
+       "debut": 136.14,
+       "fin": 136.81
+      }
+     ]
+    },
+    {
+     "texte": "L'OFROU est rattaché au département chargé des transports.",
+     "debut": 137.53,
+     "fin": 141.358,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 137.53,
+       "fin": 138.056
+      },
+      {
+       "mot": "ofrou",
+       "debut": 137.53,
+       "fin": 138.056
+      },
+      {
+       "mot": "est",
+       "debut": 138.05,
+       "fin": 138.315
+      },
+      {
+       "mot": "rattaché",
+       "debut": 138.31,
+       "fin": 138.898
+      },
+      {
+       "mot": "au",
+       "debut": 138.89,
+       "fin": 139.092
+      },
+      {
+       "mot": "département",
+       "debut": 139.09,
+       "fin": 139.869
+      },
+      {
+       "mot": "chargé",
+       "debut": 139.86,
+       "fin": 140.322
+      },
+      {
+       "mot": "des",
+       "debut": 140.32,
+       "fin": 140.581
+      },
+      {
+       "mot": "transports",
+       "debut": 140.58,
+       "fin": 141.358
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 14,
+   "debut": 142.3,
+   "fin": 149.034,
+   "phrases": [
+    {
+     "texte": "La personne placée à la tête d'un département est souvent appelée ministre.",
+     "debut": 142.3,
+     "fin": 145.866,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 142.3,
+       "fin": 142.443
+      },
+      {
+       "mot": "personne",
+       "debut": 142.44,
+       "fin": 142.865
+      },
+      {
+       "mot": "placée",
+       "debut": 142.86,
+       "fin": 143.193
+      },
+      {
+       "mot": "à",
+       "debut": 143.19,
+       "fin": 143.287
+      },
+      {
+       "mot": "la",
+       "debut": 143.28,
+       "fin": 143.427
+      },
+      {
+       "mot": "tête",
+       "debut": 143.42,
+       "fin": 143.662
+      },
+      {
+       "mot": "d",
+       "debut": 143.66,
+       "fin": 143.896
+      },
+      {
+       "mot": "un",
+       "debut": 143.66,
+       "fin": 143.896
+      },
+      {
+       "mot": "département",
+       "debut": 143.89,
+       "fin": 144.459
+      },
+      {
+       "mot": "est",
+       "debut": 144.45,
+       "fin": 144.647
+      },
+      {
+       "mot": "souvent",
+       "debut": 144.64,
+       "fin": 145.022
+      },
+      {
+       "mot": "appelée",
+       "debut": 145.02,
+       "fin": 145.397
+      },
+      {
+       "mot": "ministre",
+       "debut": 145.39,
+       "fin": 145.866
+      }
+     ]
+    },
+    {
+     "texte": "La loi, elle, parle de chef de département.",
+     "debut": 146.36,
+     "fin": 149.034,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 146.36,
+       "fin": 146.548
+      },
+      {
+       "mot": "loi",
+       "debut": 146.54,
+       "fin": 146.851
+      },
+      {
+       "mot": "elle",
+       "debut": 146.85,
+       "fin": 147.215
+      },
+      {
+       "mot": "parle",
+       "debut": 147.21,
+       "fin": 147.579
+      },
+      {
+       "mot": "de",
+       "debut": 147.57,
+       "fin": 147.761
+      },
+      {
+       "mot": "chef",
+       "debut": 147.76,
+       "fin": 148.064
+      },
+      {
+       "mot": "de",
+       "debut": 148.06,
+       "fin": 148.246
+      },
+      {
+       "mot": "département",
+       "debut": 148.24,
+       "fin": 149.034
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 15,
+   "debut": 149.98,
+   "fin": 160.046,
+   "phrases": [
+    {
+     "texte": "Le chef de département dirige son département sous sa propre responsabilité politique.",
+     "debut": 149.98,
+     "fin": 154.606,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 149.98,
+       "fin": 150.145
+      },
+      {
+       "mot": "chef",
+       "debut": 150.14,
+       "fin": 150.411
+      },
+      {
+       "mot": "de",
+       "debut": 150.41,
+       "fin": 150.57
+      },
+      {
+       "mot": "département",
+       "debut": 150.57,
+       "fin": 151.207
+      },
+      {
+       "mot": "dirige",
+       "debut": 151.2,
+       "fin": 151.579
+      },
+      {
+       "mot": "son",
+       "debut": 151.57,
+       "fin": 151.792
+      },
+      {
+       "mot": "département",
+       "debut": 151.79,
+       "fin": 152.429
+      },
+      {
+       "mot": "sous",
+       "debut": 152.42,
+       "fin": 152.694
+      },
+      {
+       "mot": "sa",
+       "debut": 152.69,
+       "fin": 152.854
+      },
+      {
+       "mot": "propre",
+       "debut": 152.85,
+       "fin": 153.225
+      },
+      {
+       "mot": "responsabilité",
+       "debut": 153.22,
+       "fin": 154.022
+      },
+      {
+       "mot": "politique",
+       "debut": 154.02,
+       "fin": 154.606
+      }
+     ]
+    },
+    {
+     "texte": "Il peut donner des instructions, procéder à des contrôles et intervenir lui-même dans une affaire.",
+     "debut": 155.04,
+     "fin": 160.046,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 155.04,
+       "fin": 155.183
+      },
+      {
+       "mot": "peut",
+       "debut": 155.18,
+       "fin": 155.417
+      },
+      {
+       "mot": "donner",
+       "debut": 155.41,
+       "fin": 155.746
+      },
+      {
+       "mot": "des",
+       "debut": 155.74,
+       "fin": 155.933
+      },
+      {
+       "mot": "instructions",
+       "debut": 155.93,
+       "fin": 156.59
+      },
+      {
+       "mot": "procéder",
+       "debut": 156.86,
+       "fin": 157.302
+      },
+      {
+       "mot": "à",
+       "debut": 157.3,
+       "fin": 157.399
+      },
+      {
+       "mot": "des",
+       "debut": 157.39,
+       "fin": 157.593
+      },
+      {
+       "mot": "contrôles",
+       "debut": 157.59,
+       "fin": 158.126
+      },
+      {
+       "mot": "et",
+       "debut": 158.24,
+       "fin": 158.374
+      },
+      {
+       "mot": "intervenir",
+       "debut": 158.37,
+       "fin": 158.858
+      },
+      {
+       "mot": "lui",
+       "debut": 158.85,
+       "fin": 159.254
+      },
+      {
+       "mot": "même",
+       "debut": 158.85,
+       "fin": 159.254
+      },
+      {
+       "mot": "dans",
+       "debut": 159.25,
+       "fin": 159.474
+      },
+      {
+       "mot": "une",
+       "debut": 159.47,
+       "fin": 159.65
+      },
+      {
+       "mot": "affaire",
+       "debut": 159.64,
+       "fin": 160.046
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 16,
+   "debut": 161.07,
+   "fin": 170.912,
+   "phrases": [
+    {
+     "texte": "À côté des sept départements, il y a la Chancellerie fédérale.",
+     "debut": 161.07,
+     "fin": 164.256,
+     "mots": [
+      {
+       "mot": "a",
+       "debut": 161.07,
+       "fin": 161.177
+      },
+      {
+       "mot": "côté",
+       "debut": 161.17,
+       "fin": 161.429
+      },
+      {
+       "mot": "des",
+       "debut": 161.42,
+       "fin": 161.631
+      },
+      {
+       "mot": "sept",
+       "debut": 161.63,
+       "fin": 161.884
+      },
+      {
+       "mot": "départements",
+       "debut": 161.88,
+       "fin": 162.59
+      },
+      {
+       "mot": "il",
+       "debut": 162.59,
+       "fin": 162.742
+      },
+      {
+       "mot": "y",
+       "debut": 162.74,
+       "fin": 162.843
+      },
+      {
+       "mot": "a",
+       "debut": 162.84,
+       "fin": 162.944
+      },
+      {
+       "mot": "la",
+       "debut": 162.94,
+       "fin": 163.095
+      },
+      {
+       "mot": "chancellerie",
+       "debut": 163.09,
+       "fin": 163.751
+      },
+      {
+       "mot": "fédérale",
+       "debut": 163.75,
+       "fin": 164.256
+      }
+     ]
+    },
+    {
+     "texte": "C'est l'état-major du Conseil fédéral.",
+     "debut": 165.04,
+     "fin": 167.136,
+     "mots": [
+      {
+       "mot": "c",
+       "debut": 165.04,
+       "fin": 165.366
+      },
+      {
+       "mot": "est",
+       "debut": 165.04,
+       "fin": 165.366
+      },
+      {
+       "mot": "l",
+       "debut": 165.36,
+       "fin": 166.063
+      },
+      {
+       "mot": "état",
+       "debut": 165.36,
+       "fin": 166.063
+      },
+      {
+       "mot": "major",
+       "debut": 165.36,
+       "fin": 166.063
+      },
+      {
+       "mot": "du",
+       "debut": 166.06,
+       "fin": 166.224
+      },
+      {
+       "mot": "conseil",
+       "debut": 166.22,
+       "fin": 166.653
+      },
+      {
+       "mot": "fédéral",
+       "debut": 166.65,
+       "fin": 167.136
+      }
+     ]
+    },
+    {
+     "texte": "Elle est dirigée par le chancelier ou la chancelière de la Confédération.",
+     "debut": 167.63,
+     "fin": 170.912,
+     "mots": [
+      {
+       "mot": "elle",
+       "debut": 167.63,
+       "fin": 167.857
+      },
+      {
+       "mot": "est",
+       "debut": 167.85,
+       "fin": 168.034
+      },
+      {
+       "mot": "dirigée",
+       "debut": 168.03,
+       "fin": 168.389
+      },
+      {
+       "mot": "par",
+       "debut": 168.38,
+       "fin": 168.566
+      },
+      {
+       "mot": "le",
+       "debut": 168.56,
+       "fin": 168.698
+      },
+      {
+       "mot": "chancelier",
+       "debut": 168.69,
+       "fin": 169.185
+      },
+      {
+       "mot": "ou",
+       "debut": 169.18,
+       "fin": 169.318
+      },
+      {
+       "mot": "la",
+       "debut": 169.31,
+       "fin": 169.451
+      },
+      {
+       "mot": "chancelaire",
+       "debut": 169.45,
+       "fin": 169.982
+      },
+      {
+       "mot": "de",
+       "debut": 169.98,
+       "fin": 170.115
+      },
+      {
+       "mot": "la",
+       "debut": 170.11,
+       "fin": 170.248
+      },
+      {
+       "mot": "confédération",
+       "debut": 170.24,
+       "fin": 170.912
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 17,
+   "debut": 172.47,
+   "fin": 180.9,
+   "phrases": [
+    {
+     "texte": "Le chancelier prend part aux séances du gouvernement.",
+     "debut": 172.47,
+     "fin": 174.884,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 172.47,
+       "fin": 172.606
+      },
+      {
+       "mot": "chancelier",
+       "debut": 172.6,
+       "fin": 173.097
+      },
+      {
+       "mot": "prend",
+       "debut": 173.09,
+       "fin": 173.365
+      },
+      {
+       "mot": "part",
+       "debut": 173.36,
+       "fin": 173.589
+      },
+      {
+       "mot": "aux",
+       "debut": 173.58,
+       "fin": 173.767
+      },
+      {
+       "mot": "séances",
+       "debut": 173.76,
+       "fin": 174.125
+      },
+      {
+       "mot": "du",
+       "debut": 174.12,
+       "fin": 174.259
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 174.25,
+       "fin": 174.884
+      }
+     ]
+    },
+    {
+     "texte": "Mais il n'est pas un huitième conseiller fédéral.",
+     "debut": 175.35,
+     "fin": 177.316,
+     "mots": [
+      {
+       "mot": "mais",
+       "debut": 175.35,
+       "fin": 175.592
+      },
+      {
+       "mot": "n",
+       "debut": 175.59,
+       "fin": 175.879
+      },
+      {
+       "mot": "est",
+       "debut": 175.59,
+       "fin": 175.879
+      },
+      {
+       "mot": "pas",
+       "debut": 175.87,
+       "fin": 176.071
+      },
+      {
+       "mot": "un",
+       "debut": 176.07,
+       "fin": 176.214
+      },
+      {
+       "mot": "huite",
+       "debut": 176.21,
+       "fin": 176.358
+      },
+      {
+       "mot": "conseiller",
+       "debut": 176.35,
+       "fin": 176.885
+      },
+      {
+       "mot": "fédéral",
+       "debut": 176.88,
+       "fin": 177.316
+      }
+     ]
+    },
+    {
+     "texte": "Sa voix est consultative : il donne son avis, il ne vote pas.",
+     "debut": 177.65,
+     "fin": 180.9,
+     "mots": [
+      {
+       "mot": "sa",
+       "debut": 177.65,
+       "fin": 177.816
+      },
+      {
+       "mot": "voix",
+       "debut": 177.81,
+       "fin": 178.081
+      },
+      {
+       "mot": "est",
+       "debut": 178.08,
+       "fin": 178.294
+      },
+      {
+       "mot": "consultative",
+       "debut": 178.29,
+       "fin": 179.039
+      },
+      {
+       "mot": "il",
+       "debut": 179.03,
+       "fin": 179.198
+      },
+      {
+       "mot": "donne",
+       "debut": 179.19,
+       "fin": 179.517
+      },
+      {
+       "mot": "son",
+       "debut": 179.51,
+       "fin": 179.73
+      },
+      {
+       "mot": "avis",
+       "debut": 179.73,
+       "fin": 180.049
+      },
+      {
+       "mot": "il",
+       "debut": 180.04,
+       "fin": 180.209
+      },
+      {
+       "mot": "ne",
+       "debut": 180.2,
+       "fin": 180.368
+      },
+      {
+       "mot": "vote",
+       "debut": 180.36,
+       "fin": 180.634
+      },
+      {
+       "mot": "pas",
+       "debut": 180.63,
+       "fin": 180.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 18,
+   "debut": 181.97,
+   "fin": 184.701,
+   "phrases": [
+    {
+     "texte": "Reste une question : qui reçoit quel département ?",
+     "debut": 181.97,
+     "fin": 184.701,
+     "mots": [
+      {
+       "mot": "reste",
+       "debut": 181.97,
+       "fin": 182.284
+      },
+      {
+       "mot": "une",
+       "debut": 182.28,
+       "fin": 182.494
+      },
+      {
+       "mot": "question",
+       "debut": 182.49,
+       "fin": 182.965
+      },
+      {
+       "mot": "qui",
+       "debut": 183.34,
+       "fin": 183.54
+      },
+      {
+       "mot": "reçoit",
+       "debut": 183.54,
+       "fin": 183.878
+      },
+      {
+       "mot": "quel",
+       "debut": 183.87,
+       "fin": 184.12
+      },
+      {
+       "mot": "département",
+       "debut": 184.12,
+       "fin": 184.701
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 19,
+   "debut": 185.65,
+   "fin": 194.146,
+   "phrases": [
+    {
+     "texte": "Ce n'est pas le Parlement qui décide.",
+     "debut": 185.65,
+     "fin": 187.234,
+     "mots": [
+      {
+       "mot": "ce",
+       "debut": 185.65,
+       "fin": 185.779
+      },
+      {
+       "mot": "n",
+       "debut": 185.77,
+       "fin": 186.028
+      },
+      {
+       "mot": "est",
+       "debut": 185.77,
+       "fin": 186.028
+      },
+      {
+       "mot": "pas",
+       "debut": 186.02,
+       "fin": 186.195
+      },
+      {
+       "mot": "le",
+       "debut": 186.19,
+       "fin": 186.319
+      },
+      {
+       "mot": "parlement",
+       "debut": 186.31,
+       "fin": 186.735
+      },
+      {
+       "mot": "qui",
+       "debut": 186.73,
+       "fin": 186.901
+      },
+      {
+       "mot": "décide",
+       "debut": 186.9,
+       "fin": 187.234
+      }
+     ]
+    },
+    {
+     "texte": "Le Parlement élit les membres du gouvernement.",
+     "debut": 188.1,
+     "fin": 190.326,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 188.1,
+       "fin": 188.248
+      },
+      {
+       "mot": "parlement",
+       "debut": 188.24,
+       "fin": 188.72
+      },
+      {
+       "mot": "élit",
+       "debut": 188.72,
+       "fin": 188.956
+      },
+      {
+       "mot": "les",
+       "debut": 188.95,
+       "fin": 189.145
+      },
+      {
+       "mot": "membres",
+       "debut": 189.14,
+       "fin": 189.523
+      },
+      {
+       "mot": "du",
+       "debut": 189.52,
+       "fin": 189.665
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 189.66,
+       "fin": 190.326
+      }
+     ]
+    },
+    {
+     "texte": "Il n'élit pas un chef des finances, ni une cheffe de la justice.",
+     "debut": 191.25,
+     "fin": 194.146,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 191.25,
+       "fin": 191.394
+      },
+      {
+       "mot": "n",
+       "debut": 191.39,
+       "fin": 191.72
+      },
+      {
+       "mot": "élit",
+       "debut": 191.39,
+       "fin": 191.72
+      },
+      {
+       "mot": "pas",
+       "debut": 191.72,
+       "fin": 191.907
+      },
+      {
+       "mot": "un",
+       "debut": 191.9,
+       "fin": 192.047
+      },
+      {
+       "mot": "chef",
+       "debut": 192.04,
+       "fin": 192.28
+      },
+      {
+       "mot": "des",
+       "debut": 192.28,
+       "fin": 192.467
+      },
+      {
+       "mot": "finances",
+       "debut": 192.46,
+       "fin": 192.887
+      },
+      {
+       "mot": "ni",
+       "debut": 192.88,
+       "fin": 193.027
+      },
+      {
+       "mot": "une",
+       "debut": 193.02,
+       "fin": 193.213
+      },
+      {
+       "mot": "chef",
+       "debut": 193.21,
+       "fin": 193.446
+      },
+      {
+       "mot": "de",
+       "debut": 193.44,
+       "fin": 193.586
+      },
+      {
+       "mot": "la",
+       "debut": 193.58,
+       "fin": 193.726
+      },
+      {
+       "mot": "justice",
+       "debut": 193.72,
+       "fin": 194.146
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 20,
+   "debut": 195.1,
+   "fin": 204.848,
+   "phrases": [
+    {
+     "texte": "Ce ne sont pas non plus les partis politiques.",
+     "debut": 195.1,
+     "fin": 197.04,
+     "mots": [
+      {
+       "mot": "ce",
+       "debut": 195.1,
+       "fin": 195.231
+      },
+      {
+       "mot": "ne",
+       "debut": 195.23,
+       "fin": 195.355
+      },
+      {
+       "mot": "sont",
+       "debut": 195.35,
+       "fin": 195.56
+      },
+      {
+       "mot": "pas",
+       "debut": 195.56,
+       "fin": 195.725
+      },
+      {
+       "mot": "non",
+       "debut": 195.72,
+       "fin": 195.889
+      },
+      {
+       "mot": "plus",
+       "debut": 195.88,
+       "fin": 196.095
+      },
+      {
+       "mot": "les",
+       "debut": 196.09,
+       "fin": 196.259
+      },
+      {
+       "mot": "partis",
+       "debut": 196.25,
+       "fin": 196.547
+      },
+      {
+       "mot": "politiques",
+       "debut": 196.54,
+       "fin": 197.04
+      }
+     ]
+    },
+    {
+     "texte": "L'article trente-cinq de la loi sur l'organisation du gouvernement est clair : le Conseil fédéral répartit lui-même les départements entre ses membres.",
+     "debut": 197.34,
+     "fin": 204.848,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 197.34,
+       "fin": 197.865
+      },
+      {
+       "mot": "article",
+       "debut": 197.34,
+       "fin": 197.865
+      },
+      {
+       "mot": "trente",
+       "debut": 197.86,
+       "fin": 198.019
+      },
+      {
+       "mot": "cinq",
+       "debut": 197.86,
+       "fin": 198.019
+      },
+      {
+       "mot": "de",
+       "debut": 198.01,
+       "fin": 198.174
+      },
+      {
+       "mot": "la",
+       "debut": 198.17,
+       "fin": 198.329
+      },
+      {
+       "mot": "loi",
+       "debut": 198.32,
+       "fin": 198.536
+      },
+      {
+       "mot": "sur",
+       "debut": 198.53,
+       "fin": 198.743
+      },
+      {
+       "mot": "l",
+       "debut": 198.74,
+       "fin": 199.517
+      },
+      {
+       "mot": "organisation",
+       "debut": 198.74,
+       "fin": 199.517
+      },
+      {
+       "mot": "du",
+       "debut": 199.51,
+       "fin": 199.672
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 199.67,
+       "fin": 200.344
+      },
+      {
+       "mot": "est",
+       "debut": 200.34,
+       "fin": 200.55
+      },
+      {
+       "mot": "clair",
+       "debut": 200.55,
+       "fin": 200.912
+      },
+      {
+       "mot": "le",
+       "debut": 201.31,
+       "fin": 201.461
+      },
+      {
+       "mot": "conseil",
+       "debut": 201.46,
+       "fin": 201.848
+      },
+      {
+       "mot": "fédéral",
+       "debut": 201.84,
+       "fin": 202.235
+      },
+      {
+       "mot": "répartit",
+       "debut": 202.23,
+       "fin": 202.671
+      },
+      {
+       "mot": "lui",
+       "debut": 202.67,
+       "fin": 203.106
+      },
+      {
+       "mot": "même",
+       "debut": 202.67,
+       "fin": 203.106
+      },
+      {
+       "mot": "les",
+       "debut": 203.1,
+       "fin": 203.3
+      },
+      {
+       "mot": "départements",
+       "debut": 203.3,
+       "fin": 203.929
+      },
+      {
+       "mot": "entre",
+       "debut": 203.92,
+       "fin": 204.219
+      },
+      {
+       "mot": "ses",
+       "debut": 204.21,
+       "fin": 204.413
+      },
+      {
+       "mot": "membres",
+       "debut": 204.41,
+       "fin": 204.848
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 21,
+   "debut": 205.87,
+   "fin": 216.238,
+   "phrases": [
+    {
+     "texte": "Quand ?",
+     "debut": 205.87,
+     "fin": 206.221,
+     "mots": [
+      {
+       "mot": "quand",
+       "debut": 205.87,
+       "fin": 206.221
+      }
+     ]
+    },
+    {
+     "texte": "Après chaque renouvellement intégral, et après chaque élection d'un nouveau membre.",
+     "debut": 206.93,
+     "fin": 210.752,
+     "mots": [
+      {
+       "mot": "après",
+       "debut": 206.93,
+       "fin": 207.208
+      },
+      {
+       "mot": "chaque",
+       "debut": 207.2,
+       "fin": 207.53
+      },
+      {
+       "mot": "renouvellement",
+       "debut": 207.53,
+       "fin": 208.221
+      },
+      {
+       "mot": "intégral",
+       "debut": 208.22,
+       "fin": 208.635
+      },
+      {
+       "mot": "et",
+       "debut": 208.63,
+       "fin": 208.773
+      },
+      {
+       "mot": "après",
+       "debut": 208.77,
+       "fin": 209.049
+      },
+      {
+       "mot": "chaque",
+       "debut": 209.04,
+       "fin": 209.371
+      },
+      {
+       "mot": "élection",
+       "debut": 209.37,
+       "fin": 209.785
+      },
+      {
+       "mot": "d",
+       "debut": 209.78,
+       "fin": 210.016
+      },
+      {
+       "mot": "un",
+       "debut": 209.78,
+       "fin": 210.016
+      },
+      {
+       "mot": "nouveau",
+       "debut": 210.01,
+       "fin": 210.384
+      },
+      {
+       "mot": "membre",
+       "debut": 210.38,
+       "fin": 210.752
+      }
+     ]
+    },
+    {
+     "texte": "C'est le Conseil fédéral, dans sa nouvelle composition, qui procède à la répartition.",
+     "debut": 211.45,
+     "fin": 216.238,
+     "mots": [
+      {
+       "mot": "c",
+       "debut": 211.45,
+       "fin": 211.776
+      },
+      {
+       "mot": "est",
+       "debut": 211.45,
+       "fin": 211.776
+      },
+      {
+       "mot": "le",
+       "debut": 211.77,
+       "fin": 211.935
+      },
+      {
+       "mot": "conseil",
+       "debut": 211.93,
+       "fin": 212.358
+      },
+      {
+       "mot": "fédéral",
+       "debut": 212.35,
+       "fin": 212.79
+      },
+      {
+       "mot": "dans",
+       "debut": 212.93,
+       "fin": 213.21
+      },
+      {
+       "mot": "sa",
+       "debut": 213.21,
+       "fin": 213.379
+      },
+      {
+       "mot": "nouvelle",
+       "debut": 213.37,
+       "fin": 213.883
+      },
+      {
+       "mot": "composition",
+       "debut": 213.88,
+       "fin": 214.556
+      },
+      {
+       "mot": "qui",
+       "debut": 214.55,
+       "fin": 214.78
+      },
+      {
+       "mot": "procède",
+       "debut": 214.78,
+       "fin": 215.229
+      },
+      {
+       "mot": "à",
+       "debut": 215.22,
+       "fin": 215.341
+      },
+      {
+       "mot": "la",
+       "debut": 215.34,
+       "fin": 215.509
+      },
+      {
+       "mot": "répartition",
+       "debut": 215.5,
+       "fin": 216.238
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 22,
+   "debut": 217.57,
+   "fin": 229.678,
+   "phrases": [
+    {
+     "texte": "Comment ?",
+     "debut": 217.57,
+     "fin": 218.04,
+     "mots": [
+      {
+       "mot": "comment",
+       "debut": 217.57,
+       "fin": 218.04
+      }
+     ]
+    },
+    {
+     "texte": "Les membres s'expriment par ordre d'ancienneté.",
+     "debut": 219.1,
+     "fin": 221.134,
+     "mots": [
+      {
+       "mot": "les",
+       "debut": 219.1,
+       "fin": 219.275
+      },
+      {
+       "mot": "membres",
+       "debut": 219.27,
+       "fin": 219.613
+      },
+      {
+       "mot": "s",
+       "debut": 219.61,
+       "fin": 220.12
+      },
+      {
+       "mot": "expriment",
+       "debut": 219.61,
+       "fin": 220.12
+      },
+      {
+       "mot": "par",
+       "debut": 220.12,
+       "fin": 220.289
+      },
+      {
+       "mot": "ordre",
+       "debut": 220.28,
+       "fin": 220.542
+      },
+      {
+       "mot": "d",
+       "debut": 220.54,
+       "fin": 221.134
+      },
+      {
+       "mot": "ancienneté",
+       "debut": 220.54,
+       "fin": 221.134
+      }
+     ]
+    },
+    {
+     "texte": "Celui qui siège depuis le plus longtemps dit en premier ce qu'il souhaite : garder son département, ou en changer.",
+     "debut": 221.57,
+     "fin": 227.246,
+     "mots": [
+      {
+       "mot": "celui",
+       "debut": 221.57,
+       "fin": 221.822
+      },
+      {
+       "mot": "qui",
+       "debut": 221.82,
+       "fin": 221.99
+      },
+      {
+       "mot": "siège",
+       "debut": 221.99,
+       "fin": 222.242
+      },
+      {
+       "mot": "depuis",
+       "debut": 222.24,
+       "fin": 222.535
+      },
+      {
+       "mot": "le",
+       "debut": 222.53,
+       "fin": 222.661
+      },
+      {
+       "mot": "plus",
+       "debut": 222.66,
+       "fin": 222.871
+      },
+      {
+       "mot": "longtemps",
+       "debut": 222.87,
+       "fin": 223.291
+      },
+      {
+       "mot": "dit",
+       "debut": 223.29,
+       "fin": 223.459
+      },
+      {
+       "mot": "en",
+       "debut": 223.45,
+       "fin": 223.585
+      },
+      {
+       "mot": "premier",
+       "debut": 223.58,
+       "fin": 223.921
+      },
+      {
+       "mot": "ce",
+       "debut": 223.92,
+       "fin": 224.046
+      },
+      {
+       "mot": "qu",
+       "debut": 224.04,
+       "fin": 224.298
+      },
+      {
+       "mot": "il",
+       "debut": 224.04,
+       "fin": 224.298
+      },
+      {
+       "mot": "souhaite",
+       "debut": 224.29,
+       "fin": 224.718
+      },
+      {
+       "mot": "garder",
+       "debut": 225.09,
+       "fin": 225.487
+      },
+      {
+       "mot": "son",
+       "debut": 225.48,
+       "fin": 225.714
+      },
+      {
+       "mot": "département",
+       "debut": 225.71,
+       "fin": 226.395
+      },
+      {
+       "mot": "ou",
+       "debut": 226.39,
+       "fin": 226.565
+      },
+      {
+       "mot": "en",
+       "debut": 226.56,
+       "fin": 226.735
+      },
+      {
+       "mot": "changer",
+       "debut": 226.73,
+       "fin": 227.246
+      }
+     ]
+    },
+    {
+     "texte": "Le nouvel élu s'exprime en dernier.",
+     "debut": 227.93,
+     "fin": 229.678,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 227.93,
+       "fin": 228.083
+      },
+      {
+       "mot": "nouvel",
+       "debut": 228.08,
+       "fin": 228.421
+      },
+      {
+       "mot": "élu",
+       "debut": 228.42,
+       "fin": 228.615
+      },
+      {
+       "mot": "s",
+       "debut": 228.61,
+       "fin": 229.098
+      },
+      {
+       "mot": "exprime",
+       "debut": 228.61,
+       "fin": 229.098
+      },
+      {
+       "mot": "en",
+       "debut": 229.09,
+       "fin": 229.243
+      },
+      {
+       "mot": "dernier",
+       "debut": 229.24,
+       "fin": 229.678
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 23,
+   "debut": 231.25,
+   "fin": 236.102,
+   "phrases": [
+    {
+     "texte": "L'ancienneté ne dépend pas de l'âge.",
+     "debut": 231.25,
+     "fin": 233.03,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 231.25,
+       "fin": 231.881
+      },
+      {
+       "mot": "ancienneté",
+       "debut": 231.25,
+       "fin": 231.881
+      },
+      {
+       "mot": "ne",
+       "debut": 231.88,
+       "fin": 232.024
+      },
+      {
+       "mot": "dépend",
+       "debut": 232.02,
+       "fin": 232.36
+      },
+      {
+       "mot": "pas",
+       "debut": 232.36,
+       "fin": 232.551
+      },
+      {
+       "mot": "de",
+       "debut": 232.55,
+       "fin": 232.695
+      },
+      {
+       "mot": "l",
+       "debut": 232.69,
+       "fin": 233.03
+      },
+      {
+       "mot": "âge",
+       "debut": 232.69,
+       "fin": 233.03
+      }
+     ]
+    },
+    {
+     "texte": "Elle dépend de la date de la première élection au Conseil fédéral.",
+     "debut": 233.27,
+     "fin": 236.102,
+     "mots": [
+      {
+       "mot": "elle",
+       "debut": 233.27,
+       "fin": 233.485
+      },
+      {
+       "mot": "dépend",
+       "debut": 233.48,
+       "fin": 233.781
+      },
+      {
+       "mot": "de",
+       "debut": 233.78,
+       "fin": 233.907
+      },
+      {
+       "mot": "la",
+       "debut": 233.9,
+       "fin": 234.034
+      },
+      {
+       "mot": "date",
+       "debut": 234.03,
+       "fin": 234.245
+      },
+      {
+       "mot": "de",
+       "debut": 234.24,
+       "fin": 234.371
+      },
+      {
+       "mot": "la",
+       "debut": 234.37,
+       "fin": 234.498
+      },
+      {
+       "mot": "première",
+       "debut": 234.49,
+       "fin": 234.878
+      },
+      {
+       "mot": "élection",
+       "debut": 234.87,
+       "fin": 235.258
+      },
+      {
+       "mot": "au",
+       "debut": 235.25,
+       "fin": 235.384
+      },
+      {
+       "mot": "conseil",
+       "debut": 235.38,
+       "fin": 235.722
+      },
+      {
+       "mot": "fédéral",
+       "debut": 235.72,
+       "fin": 236.102
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 24,
+   "debut": 237.64,
+   "fin": 246.734,
+   "phrases": [
+    {
+     "texte": "Attention : l'ancienneté donne un ordre de parole, pas un droit.",
+     "debut": 237.64,
+     "fin": 241.206,
+     "mots": [
+      {
+       "mot": "attention",
+       "debut": 237.64,
+       "fin": 238.185
+      },
+      {
+       "mot": "l",
+       "debut": 238.66,
+       "fin": 239.289
+      },
+      {
+       "mot": "ancienneté",
+       "debut": 238.66,
+       "fin": 239.289
+      },
+      {
+       "mot": "donne",
+       "debut": 239.28,
+       "fin": 239.577
+      },
+      {
+       "mot": "un",
+       "debut": 239.57,
+       "fin": 239.72
+      },
+      {
+       "mot": "ordre",
+       "debut": 239.72,
+       "fin": 240.008
+      },
+      {
+       "mot": "de",
+       "debut": 240.0,
+       "fin": 240.152
+      },
+      {
+       "mot": "parole",
+       "debut": 240.15,
+       "fin": 240.535
+      },
+      {
+       "mot": "pas",
+       "debut": 240.53,
+       "fin": 240.727
+      },
+      {
+       "mot": "un",
+       "debut": 240.72,
+       "fin": 240.871
+      },
+      {
+       "mot": "droit",
+       "debut": 240.87,
+       "fin": 241.206
+      }
+     ]
+    },
+    {
+     "texte": "La répartition reste une décision du collège.",
+     "debut": 242.17,
+     "fin": 244.462,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 242.17,
+       "fin": 242.327
+      },
+      {
+       "mot": "répartition",
+       "debut": 242.32,
+       "fin": 242.923
+      },
+      {
+       "mot": "reste",
+       "debut": 242.92,
+       "fin": 243.221
+      },
+      {
+       "mot": "une",
+       "debut": 243.22,
+       "fin": 243.419
+      },
+      {
+       "mot": "décision",
+       "debut": 243.41,
+       "fin": 243.866
+      },
+      {
+       "mot": "du",
+       "debut": 243.86,
+       "fin": 244.015
+      },
+      {
+       "mot": "collège",
+       "debut": 244.01,
+       "fin": 244.462
+      }
+     ]
+    },
+    {
+     "texte": "Faute d'accord, le collège peut voter.",
+     "debut": 244.8,
+     "fin": 246.734,
+     "mots": [
+      {
+       "mot": "faute",
+       "debut": 244.8,
+       "fin": 245.099
+      },
+      {
+       "mot": "d",
+       "debut": 245.09,
+       "fin": 245.595
+      },
+      {
+       "mot": "accord",
+       "debut": 245.09,
+       "fin": 245.595
+      },
+      {
+       "mot": "le",
+       "debut": 245.59,
+       "fin": 245.743
+      },
+      {
+       "mot": "collège",
+       "debut": 245.74,
+       "fin": 246.14
+      },
+      {
+       "mot": "peut",
+       "debut": 246.14,
+       "fin": 246.387
+      },
+      {
+       "mot": "voter",
+       "debut": 246.38,
+       "fin": 246.734
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 25,
+   "debut": 248.28,
+   "fin": 255.734,
+   "phrases": [
+    {
+     "texte": "Autre règle, plus surprenante.",
+     "debut": 248.28,
+     "fin": 249.894,
+     "mots": [
+      {
+       "mot": "autre",
+       "debut": 248.28,
+       "fin": 248.604
+      },
+      {
+       "mot": "règle",
+       "debut": 248.6,
+       "fin": 248.927
+      },
+      {
+       "mot": "plus",
+       "debut": 248.92,
+       "fin": 249.195
+      },
+      {
+       "mot": "surprenante",
+       "debut": 249.19,
+       "fin": 249.894
+      }
+     ]
+    },
+    {
+     "texte": "Chaque membre est tenu d'accepter le département qui lui est attribué.",
+     "debut": 250.29,
+     "fin": 253.67,
+     "mots": [
+      {
+       "mot": "chaque",
+       "debut": 250.29,
+       "fin": 250.63
+      },
+      {
+       "mot": "membre",
+       "debut": 250.63,
+       "fin": 250.963
+      },
+      {
+       "mot": "est",
+       "debut": 250.96,
+       "fin": 251.153
+      },
+      {
+       "mot": "tenu",
+       "debut": 251.15,
+       "fin": 251.39
+      },
+      {
+       "mot": "d",
+       "debut": 251.39,
+       "fin": 251.913
+      },
+      {
+       "mot": "accepter",
+       "debut": 251.39,
+       "fin": 251.913
+      },
+      {
+       "mot": "le",
+       "debut": 251.91,
+       "fin": 252.055
+      },
+      {
+       "mot": "département",
+       "debut": 252.05,
+       "fin": 252.625
+      },
+      {
+       "mot": "qui",
+       "debut": 252.62,
+       "fin": 252.815
+      },
+      {
+       "mot": "lui",
+       "debut": 252.81,
+       "fin": 253.005
+      },
+      {
+       "mot": "est",
+       "debut": 253.0,
+       "fin": 253.195
+      },
+      {
+       "mot": "attribué",
+       "debut": 253.19,
+       "fin": 253.67
+      }
+     ]
+    },
+    {
+     "texte": "Il ne peut pas le refuser.",
+     "debut": 254.47,
+     "fin": 255.734,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 254.47,
+       "fin": 254.614
+      },
+      {
+       "mot": "ne",
+       "debut": 254.61,
+       "fin": 254.754
+      },
+      {
+       "mot": "peut",
+       "debut": 254.75,
+       "fin": 254.987
+      },
+      {
+       "mot": "pas",
+       "debut": 254.98,
+       "fin": 255.174
+      },
+      {
+       "mot": "le",
+       "debut": 255.17,
+       "fin": 255.314
+      },
+      {
+       "mot": "refuser",
+       "debut": 255.31,
+       "fin": 255.734
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 26,
+   "debut": 257.28,
+   "fin": 262.448,
+   "phrases": [
+    {
+     "texte": "Et rien n'est figé.",
+     "debut": 257.28,
+     "fin": 258.224,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 257.28,
+       "fin": 257.425
+      },
+      {
+       "mot": "rien",
+       "debut": 257.42,
+       "fin": 257.66
+      },
+      {
+       "mot": "n",
+       "debut": 257.66,
+       "fin": 257.942
+      },
+      {
+       "mot": "est",
+       "debut": 257.66,
+       "fin": 257.942
+      },
+      {
+       "mot": "figé",
+       "debut": 257.94,
+       "fin": 258.224
+      }
+     ]
+    },
+    {
+     "texte": "Le Conseil fédéral peut modifier la répartition des départements en tout temps.",
+     "debut": 258.75,
+     "fin": 262.448,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 258.75,
+       "fin": 258.894
+      },
+      {
+       "mot": "conseil",
+       "debut": 258.89,
+       "fin": 259.264
+      },
+      {
+       "mot": "fédéral",
+       "debut": 259.26,
+       "fin": 259.633
+      },
+      {
+       "mot": "peut",
+       "debut": 259.63,
+       "fin": 259.864
+      },
+      {
+       "mot": "modifier",
+       "debut": 259.86,
+       "fin": 260.279
+      },
+      {
+       "mot": "la",
+       "debut": 260.27,
+       "fin": 260.417
+      },
+      {
+       "mot": "répartition",
+       "debut": 260.41,
+       "fin": 260.971
+      },
+      {
+       "mot": "des",
+       "debut": 260.97,
+       "fin": 261.156
+      },
+      {
+       "mot": "départements",
+       "debut": 261.15,
+       "fin": 261.756
+      },
+      {
+       "mot": "en",
+       "debut": 261.75,
+       "fin": 261.894
+      },
+      {
+       "mot": "tout",
+       "debut": 261.89,
+       "fin": 262.125
+      },
+      {
+       "mot": "temps",
+       "debut": 262.12,
+       "fin": 262.448
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 27,
+   "debut": 263.97,
+   "fin": 277.186,
+   "phrases": [
+    {
+     "texte": "Revenons à l'exemple du début.",
+     "debut": 263.97,
+     "fin": 265.872,
+     "mots": [
+      {
+       "mot": "revenons",
+       "debut": 263.97,
+       "fin": 264.524
+      },
+      {
+       "mot": "à",
+       "debut": 264.52,
+       "fin": 264.646
+      },
+      {
+       "mot": "l",
+       "debut": 264.64,
+       "fin": 265.259
+      },
+      {
+       "mot": "exemple",
+       "debut": 264.64,
+       "fin": 265.259
+      },
+      {
+       "mot": "du",
+       "debut": 265.25,
+       "fin": 265.443
+      },
+      {
+       "mot": "début",
+       "debut": 265.44,
+       "fin": 265.872
+      }
+     ]
+    },
+    {
+     "texte": "Le neuf décembre deux mille vingt-six, l'Assemblée fédérale élit Marco Chiesa au Conseil fédéral.",
+     "debut": 266.56,
+     "fin": 271.824,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 266.56,
+       "fin": 266.829
+      },
+      {
+       "mot": "neuf",
+       "debut": 266.82,
+       "fin": 267.005
+      },
+      {
+       "mot": "décembre",
+       "debut": 267.0,
+       "fin": 267.799
+      },
+      {
+       "mot": "deux",
+       "debut": 267.79,
+       "fin": 268.24
+      },
+      {
+       "mot": "mille",
+       "debut": 267.79,
+       "fin": 268.24
+      },
+      {
+       "mot": "vingt",
+       "debut": 267.79,
+       "fin": 268.24
+      },
+      {
+       "mot": "six",
+       "debut": 267.79,
+       "fin": 268.24
+      },
+      {
+       "mot": "l",
+       "debut": 268.35,
+       "fin": 268.996
+      },
+      {
+       "mot": "assemblée",
+       "debut": 268.35,
+       "fin": 268.996
+      },
+      {
+       "mot": "fédérale",
+       "debut": 268.99,
+       "fin": 269.476
+      },
+      {
+       "mot": "et",
+       "debut": 269.47,
+       "fin": 269.636
+      },
+      {
+       "mot": "il",
+       "debut": 269.63,
+       "fin": 269.797
+      },
+      {
+       "mot": "y",
+       "debut": 269.79,
+       "fin": 269.903
+      },
+      {
+       "mot": "marque",
+       "debut": 269.9,
+       "fin": 270.277
+      },
+      {
+       "mot": "au",
+       "debut": 270.27,
+       "fin": 270.437
+      },
+      {
+       "mot": "kiasa",
+       "debut": 270.43,
+       "fin": 270.757
+      },
+      {
+       "mot": "au",
+       "debut": 270.75,
+       "fin": 270.917
+      },
+      {
+       "mot": "conseil",
+       "debut": 270.91,
+       "fin": 271.344
+      },
+      {
+       "mot": "fédéral",
+       "debut": 271.34,
+       "fin": 271.824
+      }
+     ]
+    },
+    {
+     "texte": "Dès le lendemain, le gouvernement, dans sa nouvelle composition, répartit les départements.",
+     "debut": 272.53,
+     "fin": 277.186,
+     "mots": [
+      {
+       "mot": "dès",
+       "debut": 272.53,
+       "fin": 272.778
+      },
+      {
+       "mot": "le",
+       "debut": 272.77,
+       "fin": 272.961
+      },
+      {
+       "mot": "lendemain",
+       "debut": 272.96,
+       "fin": 273.57
+      },
+      {
+       "mot": "le",
+       "debut": 273.75,
+       "fin": 273.889
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 273.88,
+       "fin": 274.539
+      },
+      {
+       "mot": "dans",
+       "debut": 274.53,
+       "fin": 274.772
+      },
+      {
+       "mot": "sa",
+       "debut": 274.77,
+       "fin": 274.911
+      },
+      {
+       "mot": "nouvelle",
+       "debut": 274.91,
+       "fin": 275.329
+      },
+      {
+       "mot": "composition",
+       "debut": 275.32,
+       "fin": 275.932
+      },
+      {
+       "mot": "répartit",
+       "debut": 275.93,
+       "fin": 276.35
+      },
+      {
+       "mot": "les",
+       "debut": 276.35,
+       "fin": 276.536
+      },
+      {
+       "mot": "départements",
+       "debut": 276.53,
+       "fin": 277.186
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 28,
+   "debut": 278.1,
+   "fin": 287.778,
+   "phrases": [
+    {
+     "texte": "Résultat : les six membres déjà en place gardent leur département.",
+     "debut": 278.1,
+     "fin": 281.73,
+     "mots": [
+      {
+       "mot": "résultat",
+       "debut": 278.1,
+       "fin": 278.882
+      },
+      {
+       "mot": "les",
+       "debut": 279.28,
+       "fin": 279.467
+      },
+      {
+       "mot": "six",
+       "debut": 279.46,
+       "fin": 279.558
+      },
+      {
+       "mot": "membres",
+       "debut": 279.55,
+       "fin": 279.92
+      },
+      {
+       "mot": "déjà",
+       "debut": 279.92,
+       "fin": 280.146
+      },
+      {
+       "mot": "en",
+       "debut": 280.14,
+       "fin": 280.282
+      },
+      {
+       "mot": "place",
+       "debut": 280.28,
+       "fin": 280.553
+      },
+      {
+       "mot": "cartent",
+       "debut": 280.55,
+       "fin": 280.915
+      },
+      {
+       "mot": "leur",
+       "debut": 280.91,
+       "fin": 281.142
+      },
+      {
+       "mot": "département",
+       "debut": 281.14,
+       "fin": 281.73
+      }
+     ]
+    },
+    {
+     "texte": "Le nouvel élu reprend celui qui se libère.",
+     "debut": 282.23,
+     "fin": 284.258,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 282.23,
+       "fin": 282.371
+      },
+      {
+       "mot": "nouvel",
+       "debut": 282.37,
+       "fin": 282.702
+      },
+      {
+       "mot": "élu",
+       "debut": 282.7,
+       "fin": 282.89
+      },
+      {
+       "mot": "reprend",
+       "debut": 282.89,
+       "fin": 283.268
+      },
+      {
+       "mot": "celui",
+       "debut": 283.26,
+       "fin": 283.551
+      },
+      {
+       "mot": "qui",
+       "debut": 283.55,
+       "fin": 283.739
+      },
+      {
+       "mot": "se",
+       "debut": 283.73,
+       "fin": 283.881
+      },
+      {
+       "mot": "libère",
+       "debut": 283.88,
+       "fin": 284.258
+      }
+     ]
+    },
+    {
+     "texte": "Cette répartition vaut dès le premier janvier deux mille vingt-sept.",
+     "debut": 284.98,
+     "fin": 287.778,
+     "mots": [
+      {
+       "mot": "cette",
+       "debut": 284.98,
+       "fin": 285.331
+      },
+      {
+       "mot": "répartition",
+       "debut": 285.33,
+       "fin": 286.03
+      },
+      {
+       "mot": "vaut",
+       "debut": 286.02,
+       "fin": 286.322
+      },
+      {
+       "mot": "dès",
+       "debut": 286.32,
+       "fin": 286.555
+      },
+      {
+       "mot": "le",
+       "debut": 286.55,
+       "fin": 286.729
+      },
+      {
+       "mot": "uner",
+       "debut": 286.72,
+       "fin": 286.962
+      },
+      {
+       "mot": "janvier",
+       "debut": 286.96,
+       "fin": 287.428
+      },
+      {
+       "mot": "deux",
+       "debut": 287.42,
+       "fin": 287.778
+      },
+      {
+       "mot": "mille",
+       "debut": 287.42,
+       "fin": 287.778
+      },
+      {
+       "mot": "vingt",
+       "debut": 287.42,
+       "fin": 287.778
+      },
+      {
+       "mot": "sept",
+       "debut": 287.42,
+       "fin": 287.778
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 29,
+   "debut": 288.73,
+   "fin": 298.668,
+   "phrases": [
+    {
+     "texte": "Chaque chef de département a aussi un suppléant, choisi parmi les autres membres.",
+     "debut": 288.73,
+     "fin": 293.132,
+     "mots": [
+      {
+       "mot": "chaque",
+       "debut": 288.73,
+       "fin": 289.117
+      },
+      {
+       "mot": "chef",
+       "debut": 289.11,
+       "fin": 289.389
+      },
+      {
+       "mot": "de",
+       "debut": 289.38,
+       "fin": 289.553
+      },
+      {
+       "mot": "département",
+       "debut": 289.55,
+       "fin": 290.206
+      },
+      {
+       "mot": "a",
+       "debut": 290.2,
+       "fin": 290.315
+      },
+      {
+       "mot": "aussi",
+       "debut": 290.31,
+       "fin": 290.642
+      },
+      {
+       "mot": "un",
+       "debut": 290.64,
+       "fin": 290.805
+      },
+      {
+       "mot": "suppléant",
+       "debut": 290.8,
+       "fin": 291.404
+      },
+      {
+       "mot": "choisie",
+       "debut": 291.64,
+       "fin": 291.997
+      },
+      {
+       "mot": "parmi",
+       "debut": 291.99,
+       "fin": 292.259
+      },
+      {
+       "mot": "les",
+       "debut": 292.25,
+       "fin": 292.434
+      },
+      {
+       "mot": "autres",
+       "debut": 292.43,
+       "fin": 292.739
+      },
+      {
+       "mot": "membres",
+       "debut": 292.73,
+       "fin": 293.132
+      }
+     ]
+    },
+    {
+     "texte": "Et lors de sa première séance ordinaire, le Conseil fédéral confirme formellement la répartition.",
+     "debut": 293.85,
+     "fin": 298.668,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 293.85,
+       "fin": 293.992
+      },
+      {
+       "mot": "lors",
+       "debut": 293.99,
+       "fin": 294.218
+      },
+      {
+       "mot": "de",
+       "debut": 294.21,
+       "fin": 294.354
+      },
+      {
+       "mot": "sa",
+       "debut": 294.35,
+       "fin": 294.489
+      },
+      {
+       "mot": "première",
+       "debut": 294.48,
+       "fin": 294.896
+      },
+      {
+       "mot": "science",
+       "debut": 294.89,
+       "fin": 295.258
+      },
+      {
+       "mot": "ordinaire",
+       "debut": 295.25,
+       "fin": 295.756
+      },
+      {
+       "mot": "le",
+       "debut": 296.0,
+       "fin": 296.14
+      },
+      {
+       "mot": "conseil",
+       "debut": 296.13,
+       "fin": 296.515
+      },
+      {
+       "mot": "fédéral",
+       "debut": 296.51,
+       "fin": 296.889
+      },
+      {
+       "mot": "confirme",
+       "debut": 296.88,
+       "fin": 297.311
+      },
+      {
+       "mot": "formellement",
+       "debut": 297.31,
+       "fin": 297.919
+      },
+      {
+       "mot": "la",
+       "debut": 297.91,
+       "fin": 298.06
+      },
+      {
+       "mot": "répartition",
+       "debut": 298.06,
+       "fin": 298.668
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 30,
+   "debut": 300.21,
+   "fin": 310.0,
+   "phrases": [
+    {
+     "texte": "Passons au second principe : le Conseil fédéral décide en collège.",
+     "debut": 300.21,
+     "fin": 304.452,
+     "mots": [
+      {
+       "mot": "passons",
+       "debut": 300.21,
+       "fin": 300.649
+      },
+      {
+       "mot": "au",
+       "debut": 300.64,
+       "fin": 300.812
+      },
+      {
+       "mot": "second",
+       "debut": 300.81,
+       "fin": 301.191
+      },
+      {
+       "mot": "principe",
+       "debut": 301.19,
+       "fin": 301.732
+      },
+      {
+       "mot": "le",
+       "debut": 302.61,
+       "fin": 302.761
+      },
+      {
+       "mot": "conseil",
+       "debut": 302.76,
+       "fin": 303.147
+      },
+      {
+       "mot": "fédéral",
+       "debut": 303.14,
+       "fin": 303.534
+      },
+      {
+       "mot": "décide",
+       "debut": 303.53,
+       "fin": 303.872
+      },
+      {
+       "mot": "en",
+       "debut": 303.87,
+       "fin": 304.017
+      },
+      {
+       "mot": "collège",
+       "debut": 304.01,
+       "fin": 304.452
+      }
+     ]
+    },
+    {
+     "texte": "Chaque département prépare ses dossiers.",
+     "debut": 304.82,
+     "fin": 306.692,
+     "mots": [
+      {
+       "mot": "chaque",
+       "debut": 304.82,
+       "fin": 305.143
+      },
+      {
+       "mot": "département",
+       "debut": 305.14,
+       "fin": 305.69
+      },
+      {
+       "mot": "prépare",
+       "debut": 305.69,
+       "fin": 306.054
+      },
+      {
+       "mot": "ses",
+       "debut": 306.05,
+       "fin": 306.236
+      },
+      {
+       "mot": "dossiers",
+       "debut": 306.23,
+       "fin": 306.692
+      }
+     ]
+    },
+    {
+     "texte": "Mais les affaires importantes sont tranchées par le collège.",
+     "debut": 307.33,
+     "fin": 310.0,
+     "mots": [
+      {
+       "mot": "mais",
+       "debut": 307.33,
+       "fin": 307.551
+      },
+      {
+       "mot": "les",
+       "debut": 307.55,
+       "fin": 307.726
+      },
+      {
+       "mot": "affaires",
+       "debut": 307.72,
+       "fin": 308.119
+      },
+      {
+       "mot": "importantes",
+       "debut": 308.11,
+       "fin": 308.644
+      },
+      {
+       "mot": "sont",
+       "debut": 308.64,
+       "fin": 308.863
+      },
+      {
+       "mot": "tranchées",
+       "debut": 308.86,
+       "fin": 309.3
+      },
+      {
+       "mot": "par",
+       "debut": 309.29,
+       "fin": 309.475
+      },
+      {
+       "mot": "le",
+       "debut": 309.47,
+       "fin": 309.606
+      },
+      {
+       "mot": "collège",
+       "debut": 309.6,
+       "fin": 310.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 31,
+   "debut": 311.1,
+   "fin": 320.784,
+   "phrases": [
+    {
+     "texte": "Le gouvernement se réunit, en règle générale, une fois par semaine.",
+     "debut": 311.1,
+     "fin": 314.704,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 311.1,
+       "fin": 311.267
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 311.26,
+       "fin": 311.954
+      },
+      {
+       "mot": "serait",
+       "debut": 311.95,
+       "fin": 312.324
+      },
+      {
+       "mot": "unis",
+       "debut": 312.32,
+       "fin": 312.589
+      },
+      {
+       "mot": "en",
+       "debut": 312.58,
+       "fin": 312.747
+      },
+      {
+       "mot": "règne",
+       "debut": 312.74,
+       "fin": 313.065
+      },
+      {
+       "mot": "générale",
+       "debut": 313.06,
+       "fin": 313.541
+      },
+      {
+       "mot": "une",
+       "debut": 313.54,
+       "fin": 313.752
+      },
+      {
+       "mot": "fois",
+       "debut": 313.75,
+       "fin": 314.017
+      },
+      {
+       "mot": "par",
+       "debut": 314.01,
+       "fin": 314.228
+      },
+      {
+       "mot": "semaine",
+       "debut": 314.22,
+       "fin": 314.704
+      }
+     ]
+    },
+    {
+     "texte": "Le président de la Confédération dirige la séance.",
+     "debut": 315.33,
+     "fin": 318.256,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 315.33,
+       "fin": 315.49
+      },
+      {
+       "mot": "président",
+       "debut": 315.49,
+       "fin": 316.017
+      },
+      {
+       "mot": "de",
+       "debut": 316.01,
+       "fin": 316.176
+      },
+      {
+       "mot": "la",
+       "debut": 316.17,
+       "fin": 316.334
+      },
+      {
+       "mot": "confédération",
+       "debut": 316.33,
+       "fin": 317.072
+      },
+      {
+       "mot": "dirige",
+       "debut": 317.15,
+       "fin": 317.584
+      },
+      {
+       "mot": "la",
+       "debut": 317.58,
+       "fin": 317.767
+      },
+      {
+       "mot": "séance",
+       "debut": 317.76,
+       "fin": 318.256
+      }
+     ]
+    },
+    {
+     "texte": "Et les délibérations ne sont pas publiques.",
+     "debut": 318.75,
+     "fin": 320.784,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 318.75,
+       "fin": 318.894
+      },
+      {
+       "mot": "les",
+       "debut": 318.89,
+       "fin": 319.079
+      },
+      {
+       "mot": "délibérations",
+       "debut": 319.07,
+       "fin": 319.724
+      },
+      {
+       "mot": "ne",
+       "debut": 319.72,
+       "fin": 319.862
+      },
+      {
+       "mot": "sont",
+       "debut": 319.86,
+       "fin": 320.093
+      },
+      {
+       "mot": "pas",
+       "debut": 320.09,
+       "fin": 320.277
+      },
+      {
+       "mot": "publiques",
+       "debut": 320.27,
+       "fin": 320.784
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 32,
+   "debut": 322.33,
+   "fin": 333.644,
+   "phrases": [
+    {
+     "texte": "Avant d'être tranchée par le Conseil fédéral, une affaire est soumise à ses membres.",
+     "debut": 322.33,
+     "fin": 326.126,
+     "mots": [
+      {
+       "mot": "avant",
+       "debut": 322.33,
+       "fin": 322.621
+      },
+      {
+       "mot": "d",
+       "debut": 322.62,
+       "fin": 322.952
+      },
+      {
+       "mot": "être",
+       "debut": 322.62,
+       "fin": 322.952
+      },
+      {
+       "mot": "tranché",
+       "debut": 322.95,
+       "fin": 323.329
+      },
+      {
+       "mot": "par",
+       "debut": 323.32,
+       "fin": 323.518
+      },
+      {
+       "mot": "le",
+       "debut": 323.51,
+       "fin": 323.66
+      },
+      {
+       "mot": "conseil",
+       "debut": 323.65,
+       "fin": 324.037
+      },
+      {
+       "mot": "fédéral",
+       "debut": 324.03,
+       "fin": 324.52
+      },
+      {
+       "mot": "une",
+       "debut": 324.54,
+       "fin": 324.708
+      },
+      {
+       "mot": "affaire",
+       "debut": 324.7,
+       "fin": 325.032
+      },
+      {
+       "mot": "est",
+       "debut": 325.03,
+       "fin": 325.194
+      },
+      {
+       "mot": "soumise",
+       "debut": 325.19,
+       "fin": 325.518
+      },
+      {
+       "mot": "à",
+       "debut": 325.51,
+       "fin": 325.599
+      },
+      {
+       "mot": "ses",
+       "debut": 325.59,
+       "fin": 325.761
+      },
+      {
+       "mot": "membres",
+       "debut": 325.76,
+       "fin": 326.126
+      }
+     ]
+    },
+    {
+     "texte": "C'est la procédure de co-rapport.",
+     "debut": 326.69,
+     "fin": 328.334,
+     "mots": [
+      {
+       "mot": "c",
+       "debut": 326.69,
+       "fin": 326.957
+      },
+      {
+       "mot": "est",
+       "debut": 326.69,
+       "fin": 326.957
+      },
+      {
+       "mot": "la",
+       "debut": 326.95,
+       "fin": 327.09
+      },
+      {
+       "mot": "procédure",
+       "debut": 327.09,
+       "fin": 327.534
+      },
+      {
+       "mot": "de",
+       "debut": 327.53,
+       "fin": 327.668
+      },
+      {
+       "mot": "court",
+       "debut": 327.66,
+       "fin": 327.934
+      },
+      {
+       "mot": "rapport",
+       "debut": 327.93,
+       "fin": 328.334
+      }
+     ]
+    },
+    {
+     "texte": "Elle prépare la décision.",
+     "debut": 329.14,
+     "fin": 330.506,
+     "mots": [
+      {
+       "mot": "elle",
+       "debut": 329.14,
+       "fin": 329.411
+      },
+      {
+       "mot": "prépare",
+       "debut": 329.41,
+       "fin": 329.828
+      },
+      {
+       "mot": "la",
+       "debut": 329.82,
+       "fin": 329.984
+      },
+      {
+       "mot": "décision",
+       "debut": 329.98,
+       "fin": 330.506
+      }
+     ]
+    },
+    {
+     "texte": "le collège peut ensuite se concentrer sur l'essentiel.",
+     "debut": 331.2,
+     "fin": 333.644,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 331.2,
+       "fin": 331.333
+      },
+      {
+       "mot": "collège",
+       "debut": 331.33,
+       "fin": 331.689
+      },
+      {
+       "mot": "peut",
+       "debut": 331.68,
+       "fin": 331.911
+      },
+      {
+       "mot": "ensuite",
+       "debut": 331.91,
+       "fin": 332.266
+      },
+      {
+       "mot": "se",
+       "debut": 332.26,
+       "fin": 332.4
+      },
+      {
+       "mot": "concentrer",
+       "debut": 332.39,
+       "fin": 332.889
+      },
+      {
+       "mot": "sur",
+       "debut": 332.88,
+       "fin": 333.066
+      },
+      {
+       "mot": "l",
+       "debut": 333.06,
+       "fin": 333.644
+      },
+      {
+       "mot": "essentiel",
+       "debut": 333.06,
+       "fin": 333.644
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 33,
+   "debut": 334.97,
+   "fin": 338.508,
+   "phrases": [
+    {
+     "texte": "Pour décider valablement, quatre membres au moins doivent être présents.",
+     "debut": 334.97,
+     "fin": 338.508,
+     "mots": [
+      {
+       "mot": "pour",
+       "debut": 334.97,
+       "fin": 335.249
+      },
+      {
+       "mot": "décider",
+       "debut": 335.24,
+       "fin": 335.686
+      },
+      {
+       "mot": "valablement",
+       "debut": 335.68,
+       "fin": 336.396
+      },
+      {
+       "mot": "quatre",
+       "debut": 336.57,
+       "fin": 336.668
+      },
+      {
+       "mot": "membres",
+       "debut": 336.66,
+       "fin": 337.036
+      },
+      {
+       "mot": "au",
+       "debut": 337.03,
+       "fin": 337.174
+      },
+      {
+       "mot": "moins",
+       "debut": 337.17,
+       "fin": 337.45
+      },
+      {
+       "mot": "doivent",
+       "debut": 337.45,
+       "fin": 337.818
+      },
+      {
+       "mot": "être",
+       "debut": 337.81,
+       "fin": 338.048
+      },
+      {
+       "mot": "présents",
+       "debut": 338.04,
+       "fin": 338.508
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 34,
+   "debut": 340.06,
+   "fin": 348.792,
+   "phrases": [
+    {
+     "texte": "La décision se prend à la majorité des voix.",
+     "debut": 340.06,
+     "fin": 342.186,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 340.06,
+       "fin": 340.204
+      },
+      {
+       "mot": "décision",
+       "debut": 340.2,
+       "fin": 340.628
+      },
+      {
+       "mot": "se",
+       "debut": 340.62,
+       "fin": 340.77
+      },
+      {
+       "mot": "prend",
+       "debut": 340.76,
+       "fin": 341.053
+      },
+      {
+       "mot": "à",
+       "debut": 341.05,
+       "fin": 341.148
+      },
+      {
+       "mot": "la",
+       "debut": 341.14,
+       "fin": 341.289
+      },
+      {
+       "mot": "majorité",
+       "debut": 341.28,
+       "fin": 341.714
+      },
+      {
+       "mot": "des",
+       "debut": 341.71,
+       "fin": 341.903
+      },
+      {
+       "mot": "voix",
+       "debut": 341.9,
+       "fin": 342.186
+      }
+     ]
+    },
+    {
+     "texte": "L'abstention est permise.",
+     "debut": 343.3,
+     "fin": 344.568,
+     "mots": [
+      {
+       "mot": "l",
+       "debut": 343.3,
+       "fin": 343.938
+      },
+      {
+       "mot": "abstention",
+       "debut": 343.3,
+       "fin": 343.938
+      },
+      {
+       "mot": "est",
+       "debut": 343.93,
+       "fin": 344.132
+      },
+      {
+       "mot": "permise",
+       "debut": 344.13,
+       "fin": 344.568
+      }
+     ]
+    },
+    {
+     "texte": "Mais attention : toute décision doit réunir au moins trois voix.",
+     "debut": 345.06,
+     "fin": 348.792,
+     "mots": [
+      {
+       "mot": "mais",
+       "debut": 345.06,
+       "fin": 345.363
+      },
+      {
+       "mot": "attention",
+       "debut": 345.36,
+       "fin": 345.954
+      },
+      {
+       "mot": "une",
+       "debut": 346.5,
+       "fin": 346.72
+      },
+      {
+       "mot": "décision",
+       "debut": 346.71,
+       "fin": 347.199
+      },
+      {
+       "mot": "doit",
+       "debut": 347.19,
+       "fin": 347.464
+      },
+      {
+       "mot": "réunir",
+       "debut": 347.46,
+       "fin": 347.836
+      },
+      {
+       "mot": "au",
+       "debut": 347.83,
+       "fin": 347.995
+      },
+      {
+       "mot": "moins",
+       "debut": 347.99,
+       "fin": 348.314
+      },
+      {
+       "mot": "trois",
+       "debut": 348.31,
+       "fin": 348.42
+      },
+      {
+       "mot": "voix",
+       "debut": 348.42,
+       "fin": 348.792
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 35,
+   "debut": 350.33,
+   "fin": 360.65,
+   "phrases": [
+    {
+     "texte": "Un exemple.",
+     "debut": 350.33,
+     "fin": 351.0,
+     "mots": [
+      {
+       "mot": "un",
+       "debut": 350.33,
+       "fin": 350.497
+      },
+      {
+       "mot": "exemple",
+       "debut": 350.49,
+       "fin": 351.0
+      }
+     ]
+    },
+    {
+     "texte": "Les sept membres sont présents.",
+     "debut": 351.61,
+     "fin": 353.13,
+     "mots": [
+      {
+       "mot": "les",
+       "debut": 351.61,
+       "fin": 351.803
+      },
+      {
+       "mot": "sept",
+       "debut": 351.8,
+       "fin": 352.04
+      },
+      {
+       "mot": "membres",
+       "debut": 352.04,
+       "fin": 352.419
+      },
+      {
+       "mot": "sont",
+       "debut": 352.41,
+       "fin": 352.656
+      },
+      {
+       "mot": "présents",
+       "debut": 352.65,
+       "fin": 353.13
+      }
+     ]
+    },
+    {
+     "texte": "Trois votent oui, deux votent non, deux s'abstiennent.",
+     "debut": 353.5,
+     "fin": 356.618,
+     "mots": [
+      {
+       "mot": "trois",
+       "debut": 353.5,
+       "fin": 353.633
+      },
+      {
+       "mot": "votes",
+       "debut": 353.63,
+       "fin": 354.028
+      },
+      {
+       "mot": "oui",
+       "debut": 354.02,
+       "fin": 354.356
+      },
+      {
+       "mot": "deux",
+       "debut": 354.35,
+       "fin": 354.487
+      },
+      {
+       "mot": "votes",
+       "debut": 354.48,
+       "fin": 354.882
+      },
+      {
+       "mot": "non",
+       "debut": 354.88,
+       "fin": 355.21
+      },
+      {
+       "mot": "de",
+       "debut": 355.61,
+       "fin": 355.865
+      },
+      {
+       "mot": "sapsien",
+       "debut": 355.86,
+       "fin": 356.618
+      }
+     ]
+    },
+    {
+     "texte": "La proposition est acceptée, par trois voix contre deux.",
+     "debut": 357.27,
+     "fin": 360.65,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 357.27,
+       "fin": 357.455
+      },
+      {
+       "mot": "proposition",
+       "debut": 357.45,
+       "fin": 358.161
+      },
+      {
+       "mot": "est",
+       "debut": 358.16,
+       "fin": 358.397
+      },
+      {
+       "mot": "acceptée",
+       "debut": 358.39,
+       "fin": 358.986
+      },
+      {
+       "mot": "par",
+       "debut": 359.29,
+       "fin": 359.541
+      },
+      {
+       "mot": "trois",
+       "debut": 359.54,
+       "fin": 359.664
+      },
+      {
+       "mot": "votes",
+       "debut": 359.66,
+       "fin": 360.034
+      },
+      {
+       "mot": "contre",
+       "debut": 360.03,
+       "fin": 360.465
+      },
+      {
+       "mot": "deux",
+       "debut": 360.46,
+       "fin": 360.65
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 36,
+   "debut": 362.19,
+   "fin": 376.627,
+   "phrases": [
+    {
+     "texte": "Autre exemple.",
+     "debut": 362.19,
+     "fin": 362.984,
+     "mots": [
+      {
+       "mot": "autres",
+       "debut": 362.19,
+       "fin": 362.544
+      },
+      {
+       "mot": "exemples",
+       "debut": 362.54,
+       "fin": 362.984
+      }
+     ]
+    },
+    {
+     "texte": "Quatre membres seulement sont présents.",
+     "debut": 363.9,
+     "fin": 365.672,
+     "mots": [
+      {
+       "mot": "quatre",
+       "debut": 363.9,
+       "fin": 364.001
+      },
+      {
+       "mot": "membres",
+       "debut": 364.0,
+       "fin": 364.406
+      },
+      {
+       "mot": "seulement",
+       "debut": 364.4,
+       "fin": 364.913
+      },
+      {
+       "mot": "sont",
+       "debut": 364.91,
+       "fin": 365.166
+      },
+      {
+       "mot": "présents",
+       "debut": 365.16,
+       "fin": 365.672
+      }
+     ]
+    },
+    {
+     "texte": "Deux votent oui, un vote non, un s'abstient.",
+     "debut": 366.1,
+     "fin": 369.032,
+     "mots": [
+      {
+       "mot": "de",
+       "debut": 366.1,
+       "fin": 366.327
+      },
+      {
+       "mot": "votre",
+       "debut": 366.32,
+       "fin": 366.766
+      },
+      {
+       "mot": "oui",
+       "debut": 366.76,
+       "fin": 367.058
+      },
+      {
+       "mot": "à",
+       "debut": 367.05,
+       "fin": 367.204
+      },
+      {
+       "mot": "votre",
+       "debut": 367.2,
+       "fin": 367.643
+      },
+      {
+       "mot": "non",
+       "debut": 367.64,
+       "fin": 368.008
+      },
+      {
+       "mot": "enception",
+       "debut": 368.25,
+       "fin": 369.032
+      }
+     ]
+    },
+    {
+     "texte": "Le oui est en tête, mais avec deux voix seulement.",
+     "debut": 370.1,
+     "fin": 372.808,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 370.1,
+       "fin": 370.264
+      },
+      {
+       "mot": "oui",
+       "debut": 370.26,
+       "fin": 370.575
+      },
+      {
+       "mot": "est",
+       "debut": 370.57,
+       "fin": 370.783
+      },
+      {
+       "mot": "en",
+       "debut": 370.78,
+       "fin": 370.939
+      },
+      {
+       "mot": "tête",
+       "debut": 370.93,
+       "fin": 371.198
+      },
+      {
+       "mot": "mais",
+       "debut": 371.19,
+       "fin": 371.458
+      },
+      {
+       "mot": "avec",
+       "debut": 371.45,
+       "fin": 371.718
+      },
+      {
+       "mot": "deux",
+       "debut": 371.71,
+       "fin": 371.977
+      },
+      {
+       "mot": "voix",
+       "debut": 371.97,
+       "fin": 372.237
+      },
+      {
+       "mot": "seulement",
+       "debut": 372.23,
+       "fin": 372.808
+      }
+     ]
+    },
+    {
+     "texte": "Il en faut trois : aucune décision n'est prise.",
+     "debut": 373.759,
+     "fin": 376.627,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 373.759,
+       "fin": 373.924
+      },
+      {
+       "mot": "en",
+       "debut": 373.919,
+       "fin": 374.08
+      },
+      {
+       "mot": "faut",
+       "debut": 374.079,
+       "fin": 374.341
+      },
+      {
+       "mot": "trois",
+       "debut": 374.339,
+       "fin": 374.707
+      },
+      {
+       "mot": "aucune",
+       "debut": 375.199,
+       "fin": 375.55
+      },
+      {
+       "mot": "décision",
+       "debut": 375.549,
+       "fin": 375.99
+      },
+      {
+       "mot": "n",
+       "debut": 375.989,
+       "fin": 376.284
+      },
+      {
+       "mot": "est",
+       "debut": 375.989,
+       "fin": 376.284
+      },
+      {
+       "mot": "prise",
+       "debut": 376.279,
+       "fin": 376.627
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 37,
+   "debut": 378.159,
+   "fin": 388.801,
+   "phrases": [
+    {
+     "texte": "Et en cas d'égalité ?",
+     "debut": 378.159,
+     "fin": 379.395,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 378.159,
+       "fin": 378.342
+      },
+      {
+       "mot": "en",
+       "debut": 378.339,
+       "fin": 378.518
+      },
+      {
+       "mot": "cas",
+       "debut": 378.509,
+       "fin": 378.752
+      },
+      {
+       "mot": "d",
+       "debut": 378.749,
+       "fin": 379.395
+      },
+      {
+       "mot": "égalité",
+       "debut": 378.749,
+       "fin": 379.395
+      }
+     ]
+    },
+    {
+     "texte": "Le président vote comme les autres.",
+     "debut": 379.989,
+     "fin": 381.667,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 379.989,
+       "fin": 380.131
+      },
+      {
+       "mot": "président",
+       "debut": 380.129,
+       "fin": 380.596
+      },
+      {
+       "mot": "vote",
+       "debut": 380.589,
+       "fin": 380.829
+      },
+      {
+       "mot": "comme",
+       "debut": 380.829,
+       "fin": 381.108
+      },
+      {
+       "mot": "les",
+       "debut": 381.099,
+       "fin": 381.295
+      },
+      {
+       "mot": "autres",
+       "debut": 381.289,
+       "fin": 381.667
+      }
+     ]
+    },
+    {
+     "texte": "Mais si les voix sont à égalité, la sienne compte double.",
+     "debut": 382.689,
+     "fin": 386.037,
+     "mots": [
+      {
+       "mot": "mais",
+       "debut": 382.689,
+       "fin": 382.953
+      },
+      {
+       "mot": "si",
+       "debut": 382.949,
+       "fin": 383.106
+      },
+      {
+       "mot": "les",
+       "debut": 383.099,
+       "fin": 383.311
+      },
+      {
+       "mot": "voies",
+       "debut": 383.309,
+       "fin": 383.618
+      },
+      {
+       "mot": "sont",
+       "debut": 383.609,
+       "fin": 383.874
+      },
+      {
+       "mot": "à",
+       "debut": 383.869,
+       "fin": 383.976
+      },
+      {
+       "mot": "égalité",
+       "debut": 383.969,
+       "fin": 384.437
+      },
+      {
+       "mot": "la",
+       "debut": 384.739,
+       "fin": 384.9
+      },
+      {
+       "mot": "sienne",
+       "debut": 384.899,
+       "fin": 385.262
+      },
+      {
+       "mot": "compte",
+       "debut": 385.259,
+       "fin": 385.624
+      },
+      {
+       "mot": "double",
+       "debut": 385.619,
+       "fin": 386.037
+      }
+     ]
+    },
+    {
+     "texte": "Sauf lorsqu'il s'agit de nominations.",
+     "debut": 387.279,
+     "fin": 388.801,
+     "mots": [
+      {
+       "mot": "sauf",
+       "debut": 387.279,
+       "fin": 387.49
+      },
+      {
+       "mot": "lorsqu",
+       "debut": 387.489,
+       "fin": 387.9
+      },
+      {
+       "mot": "il",
+       "debut": 387.489,
+       "fin": 387.9
+      },
+      {
+       "mot": "s",
+       "debut": 387.899,
+       "fin": 388.186
+      },
+      {
+       "mot": "agit",
+       "debut": 387.899,
+       "fin": 388.186
+      },
+      {
+       "mot": "de",
+       "debut": 388.179,
+       "fin": 388.309
+      },
+      {
+       "mot": "nomination",
+       "debut": 388.309,
+       "fin": 388.801
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 38,
+   "debut": 390.349,
+   "fin": 396.333,
+   "phrases": [
+    {
+     "texte": "Une fois la décision prise, elle n'est plus celle d'une majorité.",
+     "debut": 390.349,
+     "fin": 393.389,
+     "mots": [
+      {
+       "mot": "une",
+       "debut": 390.349,
+       "fin": 390.572
+      },
+      {
+       "mot": "fois",
+       "debut": 390.569,
+       "fin": 390.825
+      },
+      {
+       "mot": "la",
+       "debut": 390.819,
+       "fin": 390.978
+      },
+      {
+       "mot": "décision",
+       "debut": 390.969,
+       "fin": 391.434
+      },
+      {
+       "mot": "prise",
+       "debut": 391.429,
+       "fin": 391.789
+      },
+      {
+       "mot": "elle",
+       "debut": 391.969,
+       "fin": 392.156
+      },
+      {
+       "mot": "n",
+       "debut": 392.149,
+       "fin": 392.38
+      },
+      {
+       "mot": "est",
+       "debut": 392.149,
+       "fin": 392.38
+      },
+      {
+       "mot": "plus",
+       "debut": 392.379,
+       "fin": 392.567
+      },
+      {
+       "mot": "celle",
+       "debut": 392.559,
+       "fin": 392.791
+      },
+      {
+       "mot": "d",
+       "debut": 392.789,
+       "fin": 393.015
+      },
+      {
+       "mot": "une",
+       "debut": 392.789,
+       "fin": 393.015
+      },
+      {
+       "mot": "majorité",
+       "debut": 393.009,
+       "fin": 393.389
+      }
+     ]
+    },
+    {
+     "texte": "Elle devient la décision du Conseil fédéral tout entier.",
+     "debut": 393.849,
+     "fin": 396.333,
+     "mots": [
+      {
+       "mot": "elle",
+       "debut": 393.849,
+       "fin": 394.074
+      },
+      {
+       "mot": "devient",
+       "debut": 394.069,
+       "fin": 394.422
+      },
+      {
+       "mot": "la",
+       "debut": 394.419,
+       "fin": 394.552
+      },
+      {
+       "mot": "décision",
+       "debut": 394.549,
+       "fin": 394.943
+      },
+      {
+       "mot": "du",
+       "debut": 394.939,
+       "fin": 395.073
+      },
+      {
+       "mot": "conseil",
+       "debut": 395.069,
+       "fin": 395.421
+      },
+      {
+       "mot": "fédéral",
+       "debut": 395.419,
+       "fin": 395.768
+      },
+      {
+       "mot": "tout",
+       "debut": 395.759,
+       "fin": 395.985
+      },
+      {
+       "mot": "entier",
+       "debut": 395.979,
+       "fin": 396.333
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 39,
+   "debut": 397.269,
+   "fin": 406.267,
+   "phrases": [
+    {
+     "texte": "La loi le dit expressément : les membres du Conseil fédéral défendent les décisions prises par le collège.",
+     "debut": 397.269,
+     "fin": 402.593,
+     "mots": [
+      {
+       "mot": "la",
+       "debut": 397.269,
+       "fin": 397.425
+      },
+      {
+       "mot": "loi",
+       "debut": 397.419,
+       "fin": 397.632
+      },
+      {
+       "mot": "le",
+       "debut": 397.629,
+       "fin": 397.788
+      },
+      {
+       "mot": "dit",
+       "debut": 397.779,
+       "fin": 397.995
+      },
+      {
+       "mot": "expressément",
+       "debut": 397.989,
+       "fin": 398.721
+      },
+      {
+       "mot": "les",
+       "debut": 399.249,
+       "fin": 399.424
+      },
+      {
+       "mot": "membres",
+       "debut": 399.419,
+       "fin": 399.767
+      },
+      {
+       "mot": "du",
+       "debut": 399.759,
+       "fin": 399.895
+      },
+      {
+       "mot": "conseil",
+       "debut": 399.889,
+       "fin": 400.238
+      },
+      {
+       "mot": "fédéral",
+       "debut": 400.229,
+       "fin": 400.58
+      },
+      {
+       "mot": "défendent",
+       "debut": 400.579,
+       "fin": 401.009
+      },
+      {
+       "mot": "les",
+       "debut": 401.009,
+       "fin": 401.18
+      },
+      {
+       "mot": "décisions",
+       "debut": 401.179,
+       "fin": 401.608
+      },
+      {
+       "mot": "prises",
+       "debut": 401.599,
+       "fin": 401.908
+      },
+      {
+       "mot": "par",
+       "debut": 401.899,
+       "fin": 402.079
+      },
+      {
+       "mot": "le",
+       "debut": 402.079,
+       "fin": 402.208
+      },
+      {
+       "mot": "collège",
+       "debut": 402.199,
+       "fin": 402.593
+      }
+     ]
+    },
+    {
+     "texte": "Tous.",
+     "debut": 403.309,
+     "fin": 403.899,
+     "mots": [
+      {
+       "mot": "tous",
+       "debut": 403.309,
+       "fin": 403.899
+      }
+     ]
+    },
+    {
+     "texte": "Y compris ceux qui ont voté contre.",
+     "debut": 404.709,
+     "fin": 406.267,
+     "mots": [
+      {
+       "mot": "y",
+       "debut": 404.709,
+       "fin": 404.805
+      },
+      {
+       "mot": "compris",
+       "debut": 404.799,
+       "fin": 405.149
+      },
+      {
+       "mot": "ceux",
+       "debut": 405.149,
+       "fin": 405.364
+      },
+      {
+       "mot": "qui",
+       "debut": 405.359,
+       "fin": 405.536
+      },
+      {
+       "mot": "ont",
+       "debut": 405.529,
+       "fin": 405.708
+      },
+      {
+       "mot": "voté",
+       "debut": 405.699,
+       "fin": 405.923
+      },
+      {
+       "mot": "contre",
+       "debut": 405.919,
+       "fin": 406.267
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 40,
+   "debut": 407.239,
+   "fin": 418.225,
+   "phrases": [
+    {
+     "texte": "Imaginons une conseillère fédérale opposée à un projet.",
+     "debut": 407.239,
+     "fin": 410.291,
+     "mots": [
+      {
+       "mot": "imaginons",
+       "debut": 407.239,
+       "fin": 407.784
+      },
+      {
+       "mot": "une",
+       "debut": 407.779,
+       "fin": 408.002
+      },
+      {
+       "mot": "conseillère",
+       "debut": 407.999,
+       "fin": 408.656
+      },
+      {
+       "mot": "fédérale",
+       "debut": 408.649,
+       "fin": 409.146
+      },
+      {
+       "mot": "opposée",
+       "debut": 409.139,
+       "fin": 409.582
+      },
+      {
+       "mot": "à",
+       "debut": 409.579,
+       "fin": 409.691
+      },
+      {
+       "mot": "un",
+       "debut": 409.689,
+       "fin": 409.855
+      },
+      {
+       "mot": "projet",
+       "debut": 409.849,
+       "fin": 410.291
+      }
+     ]
+    },
+    {
+     "texte": "Elle est mise en minorité.",
+     "debut": 410.979,
+     "fin": 412.209,
+     "mots": [
+      {
+       "mot": "elle",
+       "debut": 410.979,
+       "fin": 411.208
+      },
+      {
+       "mot": "est",
+       "debut": 411.199,
+       "fin": 411.39
+      },
+      {
+       "mot": "mise",
+       "debut": 411.389,
+       "fin": 411.618
+      },
+      {
+       "mot": "en",
+       "debut": 411.609,
+       "fin": 411.754
+      },
+      {
+       "mot": "minorité",
+       "debut": 411.749,
+       "fin": 412.209
+      }
+     ]
+    },
+    {
+     "texte": "Devant le Parlement, puis devant la presse, c'est pourtant ce projet qu'elle défend, au nom du gouvernement.",
+     "debut": 412.929,
+     "fin": 418.225,
+     "mots": [
+      {
+       "mot": "devant",
+       "debut": 412.929,
+       "fin": 413.296
+      },
+      {
+       "mot": "le",
+       "debut": 413.289,
+       "fin": 413.452
+      },
+      {
+       "mot": "parlement",
+       "debut": 413.449,
+       "fin": 414.023
+      },
+      {
+       "mot": "puis",
+       "debut": 414.019,
+       "fin": 414.283
+      },
+      {
+       "mot": "devant",
+       "debut": 414.279,
+       "fin": 414.646
+      },
+      {
+       "mot": "la",
+       "debut": 414.639,
+       "fin": 414.802
+      },
+      {
+       "mot": "presse",
+       "debut": 414.799,
+       "fin": 415.217
+      },
+      {
+       "mot": "c",
+       "debut": 415.329,
+       "fin": 415.583
+      },
+      {
+       "mot": "est",
+       "debut": 415.329,
+       "fin": 415.583
+      },
+      {
+       "mot": "pourtant",
+       "debut": 415.579,
+       "fin": 415.958
+      },
+      {
+       "mot": "ce",
+       "debut": 415.949,
+       "fin": 416.083
+      },
+      {
+       "mot": "projet",
+       "debut": 416.079,
+       "fin": 416.374
+      },
+      {
+       "mot": "qu",
+       "debut": 416.369,
+       "fin": 416.708
+      },
+      {
+       "mot": "elle",
+       "debut": 416.369,
+       "fin": 416.708
+      },
+      {
+       "mot": "défend",
+       "debut": 416.699,
+       "fin": 417.041
+      },
+      {
+       "mot": "au",
+       "debut": 417.119,
+       "fin": 417.263
+      },
+      {
+       "mot": "nom",
+       "debut": 417.259,
+       "fin": 417.446
+      },
+      {
+       "mot": "du",
+       "debut": 417.439,
+       "fin": 417.583
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 417.579,
+       "fin": 418.225
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 41,
+   "debut": 419.159,
+   "fin": 431.115,
+   "phrases": [
+    {
+     "texte": "C'est le principe de collégialité.",
+     "debut": 419.159,
+     "fin": 420.875,
+     "mots": [
+      {
+       "mot": "c",
+       "debut": 419.159,
+       "fin": 419.46
+      },
+      {
+       "mot": "est",
+       "debut": 419.159,
+       "fin": 419.46
+      },
+      {
+       "mot": "le",
+       "debut": 419.459,
+       "fin": 419.606
+      },
+      {
+       "mot": "principe",
+       "debut": 419.599,
+       "fin": 420.045
+      },
+      {
+       "mot": "de",
+       "debut": 420.039,
+       "fin": 420.192
+      },
+      {
+       "mot": "collégialité",
+       "debut": 420.189,
+       "fin": 420.875
+      }
+     ]
+    },
+    {
+     "texte": "Le Conseil fédéral assume collégialement ses responsabilités gouvernementales.",
+     "debut": 421.789,
+     "fin": 425.739,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 421.789,
+       "fin": 421.941
+      },
+      {
+       "mot": "conseil",
+       "debut": 421.939,
+       "fin": 422.341
+      },
+      {
+       "mot": "fédéral",
+       "debut": 422.339,
+       "fin": 422.741
+      },
+      {
+       "mot": "assume",
+       "debut": 422.739,
+       "fin": 423.09
+      },
+      {
+       "mot": "collégialement",
+       "debut": 423.089,
+       "fin": 423.84
+      },
+      {
+       "mot": "ses",
+       "debut": 423.839,
+       "fin": 424.04
+      },
+      {
+       "mot": "responsabilités",
+       "debut": 424.039,
+       "fin": 424.839
+      },
+      {
+       "mot": "gouvernementales",
+       "debut": 424.839,
+       "fin": 425.739
+      }
+     ]
+    },
+    {
+     "texte": "En règle générale, aucun membre ne décide seul des affaires de grande importance.",
+     "debut": 426.619,
+     "fin": 431.115,
+     "mots": [
+      {
+       "mot": "en",
+       "debut": 426.619,
+       "fin": 426.796
+      },
+      {
+       "mot": "règle",
+       "debut": 426.789,
+       "fin": 427.141
+      },
+      {
+       "mot": "générale",
+       "debut": 427.139,
+       "fin": 427.659
+      },
+      {
+       "mot": "aucun",
+       "debut": 428.299,
+       "fin": 428.585
+      },
+      {
+       "mot": "membre",
+       "debut": 428.579,
+       "fin": 428.896
+      },
+      {
+       "mot": "ne",
+       "debut": 428.889,
+       "fin": 429.029
+      },
+      {
+       "mot": "décide",
+       "debut": 429.029,
+       "fin": 429.34
+      },
+      {
+       "mot": "seul",
+       "debut": 429.339,
+       "fin": 429.562
+      },
+      {
+       "mot": "des",
+       "debut": 429.559,
+       "fin": 429.739
+      },
+      {
+       "mot": "affaires",
+       "debut": 429.739,
+       "fin": 430.139
+      },
+      {
+       "mot": "de",
+       "debut": 430.139,
+       "fin": 430.272
+      },
+      {
+       "mot": "grande",
+       "debut": 430.269,
+       "fin": 430.582
+      },
+      {
+       "mot": "importance",
+       "debut": 430.579,
+       "fin": 431.115
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 42,
+   "debut": 432.659,
+   "fin": 446.011,
+   "phrases": [
+    {
+     "texte": "Voici le piège classique.",
+     "debut": 432.659,
+     "fin": 433.983,
+     "mots": [
+      {
+       "mot": "voici",
+       "debut": 432.659,
+       "fin": 432.965
+      },
+      {
+       "mot": "le",
+       "debut": 432.959,
+       "fin": 433.117
+      },
+      {
+       "mot": "piège",
+       "debut": 433.109,
+       "fin": 433.423
+      },
+      {
+       "mot": "classique",
+       "debut": 433.419,
+       "fin": 433.983
+      }
+     ]
+    },
+    {
+     "texte": "On croit souvent qu'un conseiller fédéral décide seul dans son domaine.",
+     "debut": 434.689,
+     "fin": 438.319,
+     "mots": [
+      {
+       "mot": "on",
+       "debut": 434.689,
+       "fin": 434.842
+      },
+      {
+       "mot": "croit",
+       "debut": 434.839,
+       "fin": 435.144
+      },
+      {
+       "mot": "souvent",
+       "debut": 435.139,
+       "fin": 435.548
+      },
+      {
+       "mot": "qu",
+       "debut": 435.539,
+       "fin": 435.85
+      },
+      {
+       "mot": "un",
+       "debut": 435.539,
+       "fin": 435.85
+      },
+      {
+       "mot": "conseiller",
+       "debut": 435.849,
+       "fin": 436.404
+      },
+      {
+       "mot": "fédéral",
+       "debut": 436.399,
+       "fin": 436.807
+      },
+      {
+       "mot": "décide",
+       "debut": 436.799,
+       "fin": 437.16
+      },
+      {
+       "mot": "seul",
+       "debut": 437.159,
+       "fin": 437.412
+      },
+      {
+       "mot": "dans",
+       "debut": 437.409,
+       "fin": 437.664
+      },
+      {
+       "mot": "son",
+       "debut": 437.659,
+       "fin": 437.865
+      },
+      {
+       "mot": "domaine",
+       "debut": 437.859,
+       "fin": 438.319
+      }
+     ]
+    },
+    {
+     "texte": "En réalité, il porte deux casquettes.",
+     "debut": 439.099,
+     "fin": 441.583,
+     "mots": [
+      {
+       "mot": "en",
+       "debut": 439.099,
+       "fin": 439.302
+      },
+      {
+       "mot": "réalité",
+       "debut": 439.299,
+       "fin": 439.889
+      },
+      {
+       "mot": "il",
+       "debut": 439.889,
+       "fin": 440.084
+      },
+      {
+       "mot": "porte",
+       "debut": 440.079,
+       "fin": 440.475
+      },
+      {
+       "mot": "deux",
+       "debut": 440.469,
+       "fin": 440.801
+      },
+      {
+       "mot": "casquettes",
+       "debut": 440.799,
+       "fin": 441.583
+      }
+     ]
+    },
+    {
+     "texte": "chef de son département, et membre d'un collège de sept personnes.",
+     "debut": 442.319,
+     "fin": 446.011,
+     "mots": [
+      {
+       "mot": "chef",
+       "debut": 442.319,
+       "fin": 442.641
+      },
+      {
+       "mot": "de",
+       "debut": 442.639,
+       "fin": 442.835
+      },
+      {
+       "mot": "son",
+       "debut": 442.829,
+       "fin": 443.093
+      },
+      {
+       "mot": "département",
+       "debut": 443.089,
+       "fin": 443.867
+      },
+      {
+       "mot": "et",
+       "debut": 444.009,
+       "fin": 444.154
+      },
+      {
+       "mot": "membre",
+       "debut": 444.149,
+       "fin": 444.526
+      },
+      {
+       "mot": "d",
+       "debut": 444.519,
+       "fin": 444.758
+      },
+      {
+       "mot": "un",
+       "debut": 444.519,
+       "fin": 444.758
+      },
+      {
+       "mot": "collège",
+       "debut": 444.749,
+       "fin": 445.129
+      },
+      {
+       "mot": "de",
+       "debut": 445.129,
+       "fin": 445.268
+      },
+      {
+       "mot": "sept",
+       "debut": 445.259,
+       "fin": 445.547
+      },
+      {
+       "mot": "personnes",
+       "debut": 445.539,
+       "fin": 446.011
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 43,
+   "debut": 447.399,
+   "fin": 456.763,
+   "phrases": [
+    {
+     "texte": "Les affaires courantes peuvent être réglées dans les départements et dans leurs offices.",
+     "debut": 447.399,
+     "fin": 451.707,
+     "mots": [
+      {
+       "mot": "les",
+       "debut": 447.399,
+       "fin": 447.6
+      },
+      {
+       "mot": "affaires",
+       "debut": 447.599,
+       "fin": 448.035
+      },
+      {
+       "mot": "courantes",
+       "debut": 448.029,
+       "fin": 448.518
+      },
+      {
+       "mot": "peuvent",
+       "debut": 448.509,
+       "fin": 448.905
+      },
+      {
+       "mot": "être",
+       "debut": 448.899,
+       "fin": 449.146
+      },
+      {
+       "mot": "réglées",
+       "debut": 449.139,
+       "fin": 449.533
+      },
+      {
+       "mot": "dans",
+       "debut": 449.529,
+       "fin": 449.774
+      },
+      {
+       "mot": "les",
+       "debut": 449.769,
+       "fin": 449.968
+      },
+      {
+       "mot": "départements",
+       "debut": 449.959,
+       "fin": 450.596
+      },
+      {
+       "mot": "et",
+       "debut": 450.589,
+       "fin": 450.741
+      },
+      {
+       "mot": "dans",
+       "debut": 450.739,
+       "fin": 450.982
+      },
+      {
+       "mot": "leurs",
+       "debut": 450.979,
+       "fin": 451.272
+      },
+      {
+       "mot": "offices",
+       "debut": 451.269,
+       "fin": 451.707
+      }
+     ]
+    },
+    {
+     "texte": "Mais les affaires de grande importance, ou de portée politique, reviennent au collège.",
+     "debut": 452.199,
+     "fin": 456.763,
+     "mots": [
+      {
+       "mot": "mais",
+       "debut": 452.199,
+       "fin": 452.469
+      },
+      {
+       "mot": "les",
+       "debut": 452.469,
+       "fin": 452.678
+      },
+      {
+       "mot": "affaires",
+       "debut": 452.669,
+       "fin": 453.15
+      },
+      {
+       "mot": "de",
+       "debut": 453.149,
+       "fin": 453.307
+      },
+      {
+       "mot": "grandes",
+       "debut": 453.299,
+       "fin": 453.726
+      },
+      {
+       "mot": "importances",
+       "debut": 453.719,
+       "fin": 454.354
+      },
+      {
+       "mot": "ou",
+       "debut": 454.349,
+       "fin": 454.511
+      },
+      {
+       "mot": "de",
+       "debut": 454.509,
+       "fin": 454.668
+      },
+      {
+       "mot": "portée",
+       "debut": 454.659,
+       "fin": 455.035
+      },
+      {
+       "mot": "politique",
+       "debut": 455.029,
+       "fin": 455.559
+      },
+      {
+       "mot": "reviennent",
+       "debut": 455.559,
+       "fin": 456.135
+      },
+      {
+       "mot": "au",
+       "debut": 456.129,
+       "fin": 456.292
+      },
+      {
+       "mot": "collège",
+       "debut": 456.289,
+       "fin": 456.763
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 44,
+   "debut": 457.709,
+   "fin": 464.699,
+   "phrases": [
+    {
+     "texte": "Et le président de la Confédération ?",
+     "debut": 457.709,
+     "fin": 459.483,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 457.709,
+       "fin": 457.855
+      },
+      {
+       "mot": "le",
+       "debut": 457.849,
+       "fin": 457.998
+      },
+      {
+       "mot": "président",
+       "debut": 457.989,
+       "fin": 458.477
+      },
+      {
+       "mot": "de",
+       "debut": 458.469,
+       "fin": 458.621
+      },
+      {
+       "mot": "la",
+       "debut": 458.619,
+       "fin": 458.765
+      },
+      {
+       "mot": "confédération",
+       "debut": 458.759,
+       "fin": 459.483
+      }
+     ]
+    },
+    {
+     "texte": "Dans la vidéo sur l'élection du Conseil fédéral, nous avons vu qu'il est élu pour un an.",
+     "debut": 460.269,
+     "fin": 464.699,
+     "mots": [
+      {
+       "mot": "dans",
+       "debut": 460.269,
+       "fin": 460.514
+      },
+      {
+       "mot": "la",
+       "debut": 460.509,
+       "fin": 460.66
+      },
+      {
+       "mot": "vidéo",
+       "debut": 460.659,
+       "fin": 460.952
+      },
+      {
+       "mot": "sur",
+       "debut": 460.949,
+       "fin": 461.147
+      },
+      {
+       "mot": "l",
+       "debut": 461.139,
+       "fin": 461.682
+      },
+      {
+       "mot": "élection",
+       "debut": 461.139,
+       "fin": 461.682
+      },
+      {
+       "mot": "du",
+       "debut": 461.679,
+       "fin": 461.828
+      },
+      {
+       "mot": "conseil",
+       "debut": 461.819,
+       "fin": 462.217
+      },
+      {
+       "mot": "fédéral",
+       "debut": 462.209,
+       "fin": 462.655
+      },
+      {
+       "mot": "nous",
+       "debut": 462.649,
+       "fin": 462.899
+      },
+      {
+       "mot": "avons",
+       "debut": 462.899,
+       "fin": 463.191
+      },
+      {
+       "mot": "vu",
+       "debut": 463.189,
+       "fin": 463.337
+      },
+      {
+       "mot": "qu",
+       "debut": 463.329,
+       "fin": 463.628
+      },
+      {
+       "mot": "il",
+       "debut": 463.329,
+       "fin": 463.628
+      },
+      {
+       "mot": "était",
+       "debut": 463.619,
+       "fin": 463.92
+      },
+      {
+       "mot": "élu",
+       "debut": 463.919,
+       "fin": 464.115
+      },
+      {
+       "mot": "pour",
+       "debut": 464.109,
+       "fin": 464.358
+      },
+      {
+       "mot": "un",
+       "debut": 464.349,
+       "fin": 464.504
+      },
+      {
+       "mot": "an",
+       "debut": 464.499,
+       "fin": 464.699
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 45,
+   "debut": 465.659,
+   "fin": 477.033,
+   "phrases": [
+    {
+     "texte": "Son rôle : il dirige le Conseil fédéral.",
+     "debut": 465.659,
+     "fin": 468.143,
+     "mots": [
+      {
+       "mot": "son",
+       "debut": 465.659,
+       "fin": 466.017
+      },
+      {
+       "mot": "gole",
+       "debut": 466.009,
+       "fin": 466.543
+      },
+      {
+       "mot": "il",
+       "debut": 466.659,
+       "fin": 466.807
+      },
+      {
+       "mot": "dirige",
+       "debut": 466.799,
+       "fin": 467.154
+      },
+      {
+       "mot": "le",
+       "debut": 467.149,
+       "fin": 467.302
+      },
+      {
+       "mot": "conseil",
+       "debut": 467.299,
+       "fin": 467.698
+      },
+      {
+       "mot": "fédéral",
+       "debut": 467.689,
+       "fin": 468.143
+      }
+     ]
+    },
+    {
+     "texte": "Il prépare les délibérations.",
+     "debut": 468.969,
+     "fin": 470.647,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 468.969,
+       "fin": 469.144
+      },
+      {
+       "mot": "prépare",
+       "debut": 469.139,
+       "fin": 469.607
+      },
+      {
+       "mot": "les",
+       "debut": 469.599,
+       "fin": 469.838
+      },
+      {
+       "mot": "délibérations",
+       "debut": 469.829,
+       "fin": 470.647
+      }
+     ]
+    },
+    {
+     "texte": "Il établit la liste des objets à examiner.",
+     "debut": 471.509,
+     "fin": 474.081,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 471.509,
+       "fin": 471.688
+      },
+      {
+       "mot": "établit",
+       "debut": 471.679,
+       "fin": 472.167
+      },
+      {
+       "mot": "la",
+       "debut": 472.159,
+       "fin": 472.346
+      },
+      {
+       "mot": "liste",
+       "debut": 472.339,
+       "fin": 472.705
+      },
+      {
+       "mot": "des",
+       "debut": 472.699,
+       "fin": 472.945
+      },
+      {
+       "mot": "objets",
+       "debut": 472.939,
+       "fin": 473.363
+      },
+      {
+       "mot": "à",
+       "debut": 473.359,
+       "fin": 473.483
+      },
+      {
+       "mot": "examiner",
+       "debut": 473.479,
+       "fin": 474.081
+      }
+     ]
+    },
+    {
+     "texte": "Et il cherche à concilier les points de vue.",
+     "debut": 474.779,
+     "fin": 477.033,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 474.779,
+       "fin": 474.931
+      },
+      {
+       "mot": "il",
+       "debut": 474.929,
+       "fin": 475.081
+      },
+      {
+       "mot": "cherche",
+       "debut": 475.079,
+       "fin": 475.482
+      },
+      {
+       "mot": "à",
+       "debut": 475.479,
+       "fin": 475.582
+      },
+      {
+       "mot": "concilier",
+       "debut": 475.579,
+       "fin": 476.082
+      },
+      {
+       "mot": "les",
+       "debut": 476.079,
+       "fin": 476.282
+      },
+      {
+       "mot": "points",
+       "debut": 476.279,
+       "fin": 476.633
+      },
+      {
+       "mot": "de",
+       "debut": 476.629,
+       "fin": 476.783
+      },
+      {
+       "mot": "vue",
+       "debut": 476.779,
+       "fin": 477.033
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 46,
+   "debut": 478.389,
+   "fin": 481.993,
+   "phrases": [
+    {
+     "texte": "Il représente aussi le Conseil fédéral, en Suisse et à l'étranger.",
+     "debut": 478.389,
+     "fin": 481.993,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 478.389,
+       "fin": 478.56
+      },
+      {
+       "mot": "représente",
+       "debut": 478.559,
+       "fin": 479.16
+      },
+      {
+       "mot": "aussi",
+       "debut": 479.159,
+       "fin": 479.487
+      },
+      {
+       "mot": "le",
+       "debut": 479.479,
+       "fin": 479.65
+      },
+      {
+       "mot": "conseil",
+       "debut": 479.649,
+       "fin": 480.086
+      },
+      {
+       "mot": "fédéral",
+       "debut": 480.079,
+       "fin": 480.522
+      },
+      {
+       "mot": "en",
+       "debut": 480.519,
+       "fin": 480.685
+      },
+      {
+       "mot": "suisse",
+       "debut": 480.679,
+       "fin": 481.067
+      },
+      {
+       "mot": "et",
+       "debut": 481.059,
+       "fin": 481.23
+      },
+      {
+       "mot": "à",
+       "debut": 481.229,
+       "fin": 481.339
+      },
+      {
+       "mot": "l",
+       "debut": 481.339,
+       "fin": 481.993
+      },
+      {
+       "mot": "étranger",
+       "debut": 481.339,
+       "fin": 481.993
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 47,
+   "debut": 482.949,
+   "fin": 487.673,
+   "phrases": [
+    {
+     "texte": "Il dispose aussi de compétences exceptionnelles, notamment en cas d'urgence.",
+     "debut": 482.949,
+     "fin": 487.673,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 482.949,
+       "fin": 483.141
+      },
+      {
+       "mot": "dispose",
+       "debut": 483.139,
+       "fin": 483.631
+      },
+      {
+       "mot": "aussi",
+       "debut": 483.629,
+       "fin": 483.998
+      },
+      {
+       "mot": "de",
+       "debut": 483.989,
+       "fin": 484.182
+      },
+      {
+       "mot": "compétences",
+       "debut": 484.179,
+       "fin": 484.917
+      },
+      {
+       "mot": "exceptionnelles",
+       "debut": 484.909,
+       "fin": 485.958
+      },
+      {
+       "mot": "notamment",
+       "debut": 485.949,
+       "fin": 486.571
+      },
+      {
+       "mot": "en",
+       "debut": 486.569,
+       "fin": 486.754
+      },
+      {
+       "mot": "cas",
+       "debut": 486.749,
+       "fin": 486.999
+      },
+      {
+       "mot": "d",
+       "debut": 486.999,
+       "fin": 487.673
+      },
+      {
+       "mot": "urgence",
+       "debut": 486.999,
+       "fin": 487.673
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 48,
+   "debut": 488.629,
+   "fin": 502.862,
+   "phrases": [
+    {
+     "texte": "Pour le reste, il demeure un membre du collège, et il continue de diriger son propre département.",
+     "debut": 488.629,
+     "fin": 494.246,
+     "mots": [
+      {
+       "mot": "pour",
+       "debut": 488.629,
+       "fin": 488.923
+      },
+      {
+       "mot": "le",
+       "debut": 488.919,
+       "fin": 489.097
+      },
+      {
+       "mot": "reste",
+       "debut": 489.089,
+       "fin": 489.502
+      },
+      {
+       "mot": "il",
+       "debut": 489.499,
+       "fin": 489.675
+      },
+      {
+       "mot": "demeure",
+       "debut": 489.669,
+       "fin": 490.138
+      },
+      {
+       "mot": "un",
+       "debut": 490.129,
+       "fin": 490.312
+      },
+      {
+       "mot": "membre",
+       "debut": 490.309,
+       "fin": 490.717
+      },
+      {
+       "mot": "du",
+       "debut": 490.709,
+       "fin": 490.89
+      },
+      {
+       "mot": "collège",
+       "debut": 490.889,
+       "fin": 491.353
+      },
+      {
+       "mot": "et",
+       "debut": 491.349,
+       "fin": 491.527
+      },
+      {
+       "mot": "il",
+       "debut": 491.519,
+       "fin": 491.7
+      },
+      {
+       "mot": "continue",
+       "debut": 491.699,
+       "fin": 492.221
+      },
+      {
+       "mot": "de",
+       "debut": 492.219,
+       "fin": 492.395
+      },
+      {
+       "mot": "diriger",
+       "debut": 492.389,
+       "fin": 492.857
+      },
+      {
+       "mot": "son",
+       "debut": 492.849,
+       "fin": 493.089
+      },
+      {
+       "mot": "propre",
+       "debut": 493.089,
+       "fin": 493.494
+      },
+      {
+       "mot": "département",
+       "debut": 493.489,
+       "fin": 494.246
+      }
+     ]
+    },
+    {
+     "texte": "Il n'est pas un chef de gouvernement.",
+     "debut": 495.249,
+     "fin": 496.934,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 495.249,
+       "fin": 495.39
+      },
+      {
+       "mot": "n",
+       "debut": 495.389,
+       "fin": 495.655
+      },
+      {
+       "mot": "est",
+       "debut": 495.389,
+       "fin": 495.655
+      },
+      {
+       "mot": "pas",
+       "debut": 495.649,
+       "fin": 495.831
+      },
+      {
+       "mot": "un",
+       "debut": 495.829,
+       "fin": 495.964
+      },
+      {
+       "mot": "chef",
+       "debut": 495.959,
+       "fin": 496.184
+      },
+      {
+       "mot": "de",
+       "debut": 496.179,
+       "fin": 496.317
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 496.309,
+       "fin": 496.934
+      }
+     ]
+    },
+    {
+     "texte": "Une vidéo sur le président de la Confédération, qui sera à venir, lui est consacrée.",
+     "debut": 497.659,
+     "fin": 502.862,
+     "mots": [
+      {
+       "mot": "une",
+       "debut": 497.659,
+       "fin": 497.888
+      },
+      {
+       "mot": "vidéo",
+       "debut": 497.879,
+       "fin": 498.22
+      },
+      {
+       "mot": "sur",
+       "debut": 498.219,
+       "fin": 498.442
+      },
+      {
+       "mot": "le",
+       "debut": 498.439,
+       "fin": 498.608
+      },
+      {
+       "mot": "président",
+       "debut": 498.599,
+       "fin": 499.162
+      },
+      {
+       "mot": "de",
+       "debut": 499.159,
+       "fin": 499.328
+      },
+      {
+       "mot": "la",
+       "debut": 499.319,
+       "fin": 499.494
+      },
+      {
+       "mot": "confédération",
+       "debut": 499.489,
+       "fin": 500.27
+      },
+      {
+       "mot": "qui",
+       "debut": 500.569,
+       "fin": 500.837
+      },
+      {
+       "mot": "sera",
+       "debut": 500.829,
+       "fin": 501.16
+      },
+      {
+       "mot": "à",
+       "debut": 501.159,
+       "fin": 501.289
+      },
+      {
+       "mot": "venir",
+       "debut": 501.289,
+       "fin": 501.742
+      },
+      {
+       "mot": "lui",
+       "debut": 501.939,
+       "fin": 502.156
+      },
+      {
+       "mot": "est",
+       "debut": 502.149,
+       "fin": 502.358
+      },
+      {
+       "mot": "consacré",
+       "debut": 502.349,
+       "fin": 502.862
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 49,
+   "debut": 504.419,
+   "fin": 506.66,
+   "phrases": [
+    {
+     "texte": "Retenons maintenant cinq éléments essentiels.",
+     "debut": 504.419,
+     "fin": 506.66,
+     "mots": [
+      {
+       "mot": "retenons",
+       "debut": 504.419,
+       "fin": 504.905
+      },
+      {
+       "mot": "maintenant",
+       "debut": 504.899,
+       "fin": 505.473
+      },
+      {
+       "mot": "cinq",
+       "debut": 505.469,
+       "fin": 505.576
+      },
+      {
+       "mot": "éléments",
+       "debut": 505.569,
+       "fin": 506.04
+      },
+      {
+       "mot": "essentiels",
+       "debut": 506.039,
+       "fin": 506.66
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 50,
+   "debut": 507.859,
+   "fin": 516.388,
+   "phrases": [
+    {
+     "texte": "Premièrement, le Conseil fédéral est l'autorité directoriale et exécutive suprême de la Confédération.",
+     "debut": 507.859,
+     "fin": 514.084,
+     "mots": [
+      {
+       "mot": "premièrement",
+       "debut": 507.859,
+       "fin": 508.676
+      },
+      {
+       "mot": "le",
+       "debut": 508.949,
+       "fin": 509.127
+      },
+      {
+       "mot": "conseil",
+       "debut": 509.119,
+       "fin": 509.593
+      },
+      {
+       "mot": "fédéral",
+       "debut": 509.589,
+       "fin": 510.06
+      },
+      {
+       "mot": "est",
+       "debut": 510.059,
+       "fin": 510.293
+      },
+      {
+       "mot": "l",
+       "debut": 510.289,
+       "fin": 510.935
+      },
+      {
+       "mot": "autorité",
+       "debut": 510.289,
+       "fin": 510.935
+      },
+      {
+       "mot": "directoriale",
+       "debut": 510.929,
+       "fin": 511.693
+      },
+      {
+       "mot": "et",
+       "debut": 511.689,
+       "fin": 511.868
+      },
+      {
+       "mot": "exécutif",
+       "debut": 511.859,
+       "fin": 512.393
+      },
+      {
+       "mot": "suprême",
+       "debut": 512.389,
+       "fin": 512.859
+      },
+      {
+       "mot": "de",
+       "debut": 512.859,
+       "fin": 513.034
+      },
+      {
+       "mot": "la",
+       "debut": 513.029,
+       "fin": 513.209
+      },
+      {
+       "mot": "confédération",
+       "debut": 513.209,
+       "fin": 514.084
+      }
+     ]
+    },
+    {
+     "texte": "Il compte sept membres.",
+     "debut": 515.059,
+     "fin": 516.388,
+     "mots": [
+      {
+       "mot": "il",
+       "debut": 515.059,
+       "fin": 515.23
+      },
+      {
+       "mot": "compte",
+       "debut": 515.229,
+       "fin": 515.616
+      },
+      {
+       "mot": "sept",
+       "debut": 515.609,
+       "fin": 515.892
+      },
+      {
+       "mot": "membres",
+       "debut": 515.889,
+       "fin": 516.388
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 51,
+   "debut": 517.349,
+   "fin": 522.2,
+   "phrases": [
+    {
+     "texte": "Deuxièmement, chaque membre dirige l'un des sept départements de l'administration fédérale.",
+     "debut": 517.349,
+     "fin": 522.2,
+     "mots": [
+      {
+       "mot": "deuxièmement",
+       "debut": 517.349,
+       "fin": 518.296
+      },
+      {
+       "mot": "chaque",
+       "debut": 518.539,
+       "fin": 518.868
+      },
+      {
+       "mot": "membre",
+       "debut": 518.859,
+       "fin": 519.197
+      },
+      {
+       "mot": "dirige",
+       "debut": 519.189,
+       "fin": 519.525
+      },
+      {
+       "mot": "l",
+       "debut": 519.519,
+       "fin": 519.76
+      },
+      {
+       "mot": "un",
+       "debut": 519.519,
+       "fin": 519.76
+      },
+      {
+       "mot": "des",
+       "debut": 519.759,
+       "fin": 519.948
+      },
+      {
+       "mot": "sept",
+       "debut": 519.939,
+       "fin": 520.182
+      },
+      {
+       "mot": "départements",
+       "debut": 520.179,
+       "fin": 520.792
+      },
+      {
+       "mot": "de",
+       "debut": 520.789,
+       "fin": 520.933
+      },
+      {
+       "mot": "l",
+       "debut": 520.929,
+       "fin": 521.731
+      },
+      {
+       "mot": "administration",
+       "debut": 520.929,
+       "fin": 521.731
+      },
+      {
+       "mot": "fédérale",
+       "debut": 521.729,
+       "fin": 522.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 52,
+   "debut": 523.499,
+   "fin": 532.28,
+   "phrases": [
+    {
+     "texte": "Troisièmement, le Conseil fédéral répartit lui-même les départements.",
+     "debut": 523.499,
+     "fin": 526.904,
+     "mots": [
+      {
+       "mot": "troisièmement",
+       "debut": 523.499,
+       "fin": 524.229
+      },
+      {
+       "mot": "le",
+       "debut": 524.229,
+       "fin": 524.375
+      },
+      {
+       "mot": "conseil",
+       "debut": 524.369,
+       "fin": 524.764
+      },
+      {
+       "mot": "fédéral",
+       "debut": 524.759,
+       "fin": 525.153
+      },
+      {
+       "mot": "répartit",
+       "debut": 525.149,
+       "fin": 525.591
+      },
+      {
+       "mot": "lui",
+       "debut": 525.589,
+       "fin": 526.029
+      },
+      {
+       "mot": "même",
+       "debut": 525.589,
+       "fin": 526.029
+      },
+      {
+       "mot": "les",
+       "debut": 526.029,
+       "fin": 526.223
+      },
+      {
+       "mot": "départements",
+       "debut": 526.219,
+       "fin": 526.904
+      }
+     ]
+    },
+    {
+     "texte": "Ses membres s'expriment par ordre d'ancienneté, et chacun doit accepter le département attribué.",
+     "debut": 527.369,
+     "fin": 532.28,
+     "mots": [
+      {
+       "mot": "ces",
+       "debut": 527.369,
+       "fin": 527.572
+      },
+      {
+       "mot": "membres",
+       "debut": 527.569,
+       "fin": 527.971
+      },
+      {
+       "mot": "s",
+       "debut": 527.969,
+       "fin": 528.571
+      },
+      {
+       "mot": "expriment",
+       "debut": 527.969,
+       "fin": 528.571
+      },
+      {
+       "mot": "par",
+       "debut": 528.569,
+       "fin": 528.771
+      },
+      {
+       "mot": "ordre",
+       "debut": 528.769,
+       "fin": 529.071
+      },
+      {
+       "mot": "d",
+       "debut": 529.069,
+       "fin": 529.72
+      },
+      {
+       "mot": "ancienneté",
+       "debut": 529.069,
+       "fin": 529.829
+      },
+      {
+       "mot": "et",
+       "debut": 529.719,
+       "fin": 529.986
+      },
+      {
+       "mot": "chacun",
+       "debut": 529.979,
+       "fin": 530.335
+      },
+      {
+       "mot": "doit",
+       "debut": 530.329,
+       "fin": 530.584
+      },
+      {
+       "mot": "accepter",
+       "debut": 530.579,
+       "fin": 531.033
+      },
+      {
+       "mot": "le",
+       "debut": 531.029,
+       "fin": 531.183
+      },
+      {
+       "mot": "département",
+       "debut": 531.179,
+       "fin": 531.781
+      },
+      {
+       "mot": "attribué",
+       "debut": 531.779,
+       "fin": 532.28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 53,
+   "debut": 533.239,
+   "fin": 542.84,
+   "phrases": [
+    {
+     "texte": "Quatrièmement, les décisions importantes se prennent en collège, à la majorité, avec trois voix au moins.",
+     "debut": 533.239,
+     "fin": 539.438,
+     "mots": [
+      {
+       "mot": "quatrièmement",
+       "debut": 533.239,
+       "fin": 534.19
+      },
+      {
+       "mot": "les",
+       "debut": 534.459,
+       "fin": 534.654
+      },
+      {
+       "mot": "décisions",
+       "debut": 534.649,
+       "fin": 535.123
+      },
+      {
+       "mot": "importantes",
+       "debut": 535.119,
+       "fin": 535.687
+      },
+      {
+       "mot": "se",
+       "debut": 535.679,
+       "fin": 535.828
+      },
+      {
+       "mot": "prennent",
+       "debut": 535.819,
+       "fin": 536.25
+      },
+      {
+       "mot": "en",
+       "debut": 536.249,
+       "fin": 536.391
+      },
+      {
+       "mot": "collège",
+       "debut": 536.389,
+       "fin": 536.814
+      },
+      {
+       "mot": "à",
+       "debut": 537.049,
+       "fin": 537.22
+      },
+      {
+       "mot": "la",
+       "debut": 537.219,
+       "fin": 537.462
+      },
+      {
+       "mot": "majorité",
+       "debut": 537.459,
+       "fin": 538.19
+      },
+      {
+       "mot": "avec",
+       "debut": 538.269,
+       "fin": 538.498
+      },
+      {
+       "mot": "trois",
+       "debut": 538.489,
+       "fin": 538.766
+      },
+      {
+       "mot": "voix",
+       "debut": 538.759,
+       "fin": 538.99
+      },
+      {
+       "mot": "au",
+       "debut": 538.989,
+       "fin": 539.125
+      },
+      {
+       "mot": "moins",
+       "debut": 539.119,
+       "fin": 539.438
+      }
+     ]
+    },
+    {
+     "texte": "Ensuite, chaque membre défend la décision commune.",
+     "debut": 540.259,
+     "fin": 542.84,
+     "mots": [
+      {
+       "mot": "ensuite",
+       "debut": 540.259,
+       "fin": 540.722
+      },
+      {
+       "mot": "chaque",
+       "debut": 540.719,
+       "fin": 541.075
+      },
+      {
+       "mot": "membre",
+       "debut": 541.069,
+       "fin": 541.428
+      },
+      {
+       "mot": "défend",
+       "debut": 541.419,
+       "fin": 541.781
+      },
+      {
+       "mot": "la",
+       "debut": 541.779,
+       "fin": 541.932
+      },
+      {
+       "mot": "décision",
+       "debut": 541.929,
+       "fin": 542.386
+      },
+      {
+       "mot": "commune",
+       "debut": 542.379,
+       "fin": 542.84
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 54,
+   "debut": 543.939,
+   "fin": 550.616,
+   "phrases": [
+    {
+     "texte": "Cinquièmement, le président de la Confédération dirige le collège et le représente.",
+     "debut": 543.939,
+     "fin": 548.664,
+     "mots": [
+      {
+       "mot": "cinquièmement",
+       "debut": 543.939,
+       "fin": 544.728
+      },
+      {
+       "mot": "le",
+       "debut": 545.219,
+       "fin": 545.377
+      },
+      {
+       "mot": "président",
+       "debut": 545.369,
+       "fin": 545.875
+      },
+      {
+       "mot": "de",
+       "debut": 545.869,
+       "fin": 546.025
+      },
+      {
+       "mot": "la",
+       "debut": 546.019,
+       "fin": 546.174
+      },
+      {
+       "mot": "confédération",
+       "debut": 546.169,
+       "fin": 546.871
+      },
+      {
+       "mot": "dirige",
+       "debut": 546.869,
+       "fin": 547.22
+      },
+      {
+       "mot": "le",
+       "debut": 547.219,
+       "fin": 547.369
+      },
+      {
+       "mot": "collège",
+       "debut": 547.369,
+       "fin": 547.768
+      },
+      {
+       "mot": "et",
+       "debut": 547.759,
+       "fin": 547.917
+      },
+      {
+       "mot": "le",
+       "debut": 547.909,
+       "fin": 548.066
+      },
+      {
+       "mot": "représente",
+       "debut": 548.059,
+       "fin": 548.664
+      }
+     ]
+    },
+    {
+     "texte": "Mais il n'est pas un chef de gouvernement.",
+     "debut": 548.939,
+     "fin": 550.616,
+     "mots": [
+      {
+       "mot": "mais",
+       "debut": 548.939,
+       "fin": 549.135
+      },
+      {
+       "mot": "il",
+       "debut": 549.129,
+       "fin": 549.252
+      },
+      {
+       "mot": "n",
+       "debut": 549.249,
+       "fin": 549.486
+      },
+      {
+       "mot": "est",
+       "debut": 549.249,
+       "fin": 549.486
+      },
+      {
+       "mot": "pas",
+       "debut": 549.479,
+       "fin": 549.642
+      },
+      {
+       "mot": "en",
+       "debut": 549.639,
+       "fin": 549.759
+      },
+      {
+       "mot": "chef",
+       "debut": 549.759,
+       "fin": 549.953
+      },
+      {
+       "mot": "de",
+       "debut": 549.949,
+       "fin": 550.07
+      },
+      {
+       "mot": "gouvernement",
+       "debut": 550.069,
+       "fin": 550.616
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 55,
+   "debut": 552.169,
+   "fin": 561.852,
+   "phrases": [
+    {
+     "texte": "Terminons par un petit cas pratique.",
+     "debut": 552.169,
+     "fin": 554.556,
+     "mots": [
+      {
+       "mot": "terminons",
+       "debut": 552.169,
+       "fin": 552.956
+      },
+      {
+       "mot": "par",
+       "debut": 553.099,
+       "fin": 553.319
+      },
+      {
+       "mot": "un",
+       "debut": 553.319,
+       "fin": 553.48
+      },
+      {
+       "mot": "petit",
+       "debut": 553.479,
+       "fin": 553.803
+      },
+      {
+       "mot": "cas",
+       "debut": 553.799,
+       "fin": 554.018
+      },
+      {
+       "mot": "pratique",
+       "debut": 554.009,
+       "fin": 554.556
+      }
+     ]
+    },
+    {
+     "texte": "Une nouvelle conseillère fédérale vient d'être élue.",
+     "debut": 555.179,
+     "fin": 557.692,
+     "mots": [
+      {
+       "mot": "une",
+       "debut": 555.179,
+       "fin": 555.373
+      },
+      {
+       "mot": "nouvelle",
+       "debut": 555.369,
+       "fin": 555.799
+      },
+      {
+       "mot": "conseillère",
+       "debut": 555.799,
+       "fin": 556.367
+      },
+      {
+       "mot": "fédérale",
+       "debut": 556.359,
+       "fin": 556.793
+      },
+      {
+       "mot": "vient",
+       "debut": 556.789,
+       "fin": 557.077
+      },
+      {
+       "mot": "d",
+       "debut": 557.069,
+       "fin": 557.408
+      },
+      {
+       "mot": "être",
+       "debut": 557.069,
+       "fin": 557.408
+      },
+      {
+       "mot": "élue",
+       "debut": 557.399,
+       "fin": 557.692
+      }
+     ]
+    },
+    {
+     "texte": "Elle annonce qu'elle veut diriger le Département des finances, et aucun autre.",
+     "debut": 558.219,
+     "fin": 561.852,
+     "mots": [
+      {
+       "mot": "elle",
+       "debut": 558.219,
+       "fin": 558.457
+      },
+      {
+       "mot": "annonce",
+       "debut": 558.449,
+       "fin": 558.829
+      },
+      {
+       "mot": "qu",
+       "debut": 558.829,
+       "fin": 559.201
+      },
+      {
+       "mot": "elle",
+       "debut": 558.829,
+       "fin": 559.201
+      },
+      {
+       "mot": "veut",
+       "debut": 559.199,
+       "fin": 559.433
+      },
+      {
+       "mot": "diriger",
+       "debut": 559.429,
+       "fin": 559.805
+      },
+      {
+       "mot": "le",
+       "debut": 559.799,
+       "fin": 559.945
+      },
+      {
+       "mot": "département",
+       "debut": 559.939,
+       "fin": 560.503
+      },
+      {
+       "mot": "des",
+       "debut": 560.499,
+       "fin": 560.689
+      },
+      {
+       "mot": "finances",
+       "debut": 560.689,
+       "fin": 561.108
+      },
+      {
+       "mot": "et",
+       "debut": 561.099,
+       "fin": 561.247
+      },
+      {
+       "mot": "aucun",
+       "debut": 561.239,
+       "fin": 561.526
+      },
+      {
+       "mot": "autre",
+       "debut": 561.519,
+       "fin": 561.852
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 56,
+   "debut": 562.809,
+   "fin": 574.278,
+   "phrases": [
+    {
+     "texte": "Lors de la répartition, le collège lui attribue pourtant le département chargé de la défense.",
+     "debut": 562.809,
+     "fin": 567.944,
+     "mots": [
+      {
+       "mot": "lors",
+       "debut": 562.809,
+       "fin": 563.135
+      },
+      {
+       "mot": "de",
+       "debut": 563.129,
+       "fin": 563.328
+      },
+      {
+       "mot": "la",
+       "debut": 563.319,
+       "fin": 563.522
+      },
+      {
+       "mot": "répartition",
+       "debut": 563.519,
+       "fin": 564.399
+      },
+      {
+       "mot": "le",
+       "debut": 564.439,
+       "fin": 564.59
+      },
+      {
+       "mot": "collège",
+       "debut": 564.589,
+       "fin": 564.979
+      },
+      {
+       "mot": "lui",
+       "debut": 564.979,
+       "fin": 565.173
+      },
+      {
+       "mot": "attribuait",
+       "debut": 565.169,
+       "fin": 565.708
+      },
+      {
+       "mot": "pourtant",
+       "debut": 565.699,
+       "fin": 566.145
+      },
+      {
+       "mot": "le",
+       "debut": 566.139,
+       "fin": 566.291
+      },
+      {
+       "mot": "département",
+       "debut": 566.289,
+       "fin": 566.875
+      },
+      {
+       "mot": "chargé",
+       "debut": 566.869,
+       "fin": 567.215
+      },
+      {
+       "mot": "de",
+       "debut": 567.209,
+       "fin": 567.361
+      },
+      {
+       "mot": "la",
+       "debut": 567.359,
+       "fin": 567.507
+      },
+      {
+       "mot": "défense",
+       "debut": 567.499,
+       "fin": 567.944
+      }
+     ]
+    },
+    {
+     "texte": "Elle proteste.",
+     "debut": 568.539,
+     "fin": 569.48,
+     "mots": [
+      {
+       "mot": "elle",
+       "debut": 568.539,
+       "fin": 568.853
+      },
+      {
+       "mot": "proteste",
+       "debut": 568.849,
+       "fin": 569.48
+      }
+     ]
+    },
+    {
+     "texte": "Selon elle, le Parlement l'a élue pour son expérience des finances publiques.",
+     "debut": 570.189,
+     "fin": 574.278,
+     "mots": [
+      {
+       "mot": "sur",
+       "debut": 570.189,
+       "fin": 570.537
+      },
+      {
+       "mot": "moelle",
+       "debut": 570.529,
+       "fin": 571.078
+      },
+      {
+       "mot": "le",
+       "debut": 571.249,
+       "fin": 571.397
+      },
+      {
+       "mot": "parlement",
+       "debut": 571.389,
+       "fin": 571.862
+      },
+      {
+       "mot": "l",
+       "debut": 571.859,
+       "fin": 572.048
+      },
+      {
+       "mot": "a",
+       "debut": 571.859,
+       "fin": 572.048
+      },
+      {
+       "mot": "élu",
+       "debut": 572.039,
+       "fin": 572.234
+      },
+      {
+       "mot": "pour",
+       "debut": 572.229,
+       "fin": 572.466
+      },
+      {
+       "mot": "son",
+       "debut": 572.459,
+       "fin": 572.652
+      },
+      {
+       "mot": "expérience",
+       "debut": 572.649,
+       "fin": 573.163
+      },
+      {
+       "mot": "des",
+       "debut": 573.159,
+       "fin": 573.349
+      },
+      {
+       "mot": "finances",
+       "debut": 573.349,
+       "fin": 573.767
+      },
+      {
+       "mot": "publiques",
+       "debut": 573.759,
+       "fin": 574.278
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 57,
+   "debut": 575.479,
+   "fin": 583.078,
+   "phrases": [
+    {
+     "texte": "Question : peut-elle refuser le département qui lui a été attribué ?",
+     "debut": 575.479,
+     "fin": 579.305,
+     "mots": [
+      {
+       "mot": "question",
+       "debut": 575.479,
+       "fin": 576.07
+      },
+      {
+       "mot": "peut",
+       "debut": 576.689,
+       "fin": 577.164
+      },
+      {
+       "mot": "elle",
+       "debut": 576.689,
+       "fin": 577.164
+      },
+      {
+       "mot": "refuser",
+       "debut": 577.159,
+       "fin": 577.536
+      },
+      {
+       "mot": "le",
+       "debut": 577.529,
+       "fin": 577.676
+      },
+      {
+       "mot": "département",
+       "debut": 577.669,
+       "fin": 578.234
+      },
+      {
+       "mot": "qui",
+       "debut": 578.229,
+       "fin": 578.42
+      },
+      {
+       "mot": "lui",
+       "debut": 578.419,
+       "fin": 578.607
+      },
+      {
+       "mot": "a",
+       "debut": 578.599,
+       "fin": 578.7
+      },
+      {
+       "mot": "été",
+       "debut": 578.699,
+       "fin": 578.886
+      },
+      {
+       "mot": "attribué",
+       "debut": 578.879,
+       "fin": 579.305
+      }
+     ]
+    },
+    {
+     "texte": "Et qui a le dernier mot sur la répartition ?",
+     "debut": 580.369,
+     "fin": 583.078,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 580.369,
+       "fin": 580.562
+      },
+      {
+       "mot": "qui",
+       "debut": 580.559,
+       "fin": 580.808
+      },
+      {
+       "mot": "a",
+       "debut": 580.799,
+       "fin": 580.93
+      },
+      {
+       "mot": "le",
+       "debut": 580.929,
+       "fin": 581.114
+      },
+      {
+       "mot": "dernier",
+       "debut": 581.109,
+       "fin": 581.605
+      },
+      {
+       "mot": "mot",
+       "debut": 581.599,
+       "fin": 581.851
+      },
+      {
+       "mot": "sur",
+       "debut": 581.849,
+       "fin": 582.096
+      },
+      {
+       "mot": "la",
+       "debut": 582.089,
+       "fin": 582.28
+      },
+      {
+       "mot": "répartition",
+       "debut": 582.279,
+       "fin": 583.078
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 58,
+   "debut": 584.529,
+   "fin": 591.11,
+   "phrases": [
+    {
+     "texte": "Écrivez votre réponse en commentaire.",
+     "debut": 584.529,
+     "fin": 586.438,
+     "mots": [
+      {
+       "mot": "écrivez",
+       "debut": 584.529,
+       "fin": 584.938
+      },
+      {
+       "mot": "votre",
+       "debut": 584.929,
+       "fin": 585.238
+      },
+      {
+       "mot": "réponse",
+       "debut": 585.229,
+       "fin": 585.638
+      },
+      {
+       "mot": "en",
+       "debut": 585.629,
+       "fin": 585.788
+      },
+      {
+       "mot": "commentaire",
+       "debut": 585.779,
+       "fin": 586.438
+      }
+     ]
+    },
+    {
+     "texte": "Vous trouverez la correction et les références juridiques dans la description de la vidéo.",
+     "debut": 586.929,
+     "fin": 591.11,
+     "mots": [
+      {
+       "mot": "vous",
+       "debut": 586.929,
+       "fin": 587.167
+      },
+      {
+       "mot": "trouverez",
+       "debut": 587.159,
+       "fin": 587.626
+      },
+      {
+       "mot": "la",
+       "debut": 587.619,
+       "fin": 587.763
+      },
+      {
+       "mot": "correction",
+       "debut": 587.759,
+       "fin": 588.268
+      },
+      {
+       "mot": "et",
+       "debut": 588.259,
+       "fin": 588.405
+      },
+      {
+       "mot": "les",
+       "debut": 588.399,
+       "fin": 588.588
+      },
+      {
+       "mot": "références",
+       "debut": 588.579,
+       "fin": 589.093
+      },
+      {
+       "mot": "juridiques",
+       "debut": 589.089,
+       "fin": 589.597
+      },
+      {
+       "mot": "dans",
+       "debut": 589.589,
+       "fin": 589.826
+      },
+      {
+       "mot": "la",
+       "debut": 589.819,
+       "fin": 589.964
+      },
+      {
+       "mot": "description",
+       "debut": 589.959,
+       "fin": 590.514
+      },
+      {
+       "mot": "de",
+       "debut": 590.509,
+       "fin": 590.652
+      },
+      {
+       "mot": "la",
+       "debut": 590.649,
+       "fin": 590.789
+      },
+      {
+       "mot": "vidéo",
+       "debut": 590.789,
+       "fin": 591.11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 59,
+   "debut": 592.529,
+   "fin": 601.414,
+   "phrases": [
+    {
+     "texte": "Si cette vidéo vous a aidé à mieux comprendre le Conseil fédéral, pensez à mettre un pouce bleu, à vous abonner à la chaîne et à activer la cloche pour ne pas manquer les prochaines vidéos.",
+     "debut": 592.529,
+     "fin": 601.414,
+     "mots": [
+      {
+       "mot": "si",
+       "debut": 592.529,
+       "fin": 592.667
+      },
+      {
+       "mot": "cette",
+       "debut": 592.659,
+       "fin": 592.924
+      },
+      {
+       "mot": "vidéo",
+       "debut": 592.919,
+       "fin": 593.181
+      },
+      {
+       "mot": "vous",
+       "debut": 593.179,
+       "fin": 593.395
+      },
+      {
+       "mot": "a",
+       "debut": 593.389,
+       "fin": 593.481
+      },
+      {
+       "mot": "aidé",
+       "debut": 593.479,
+       "fin": 593.695
+      },
+      {
+       "mot": "à",
+       "debut": 593.689,
+       "fin": 593.781
+      },
+      {
+       "mot": "mieux",
+       "debut": 593.779,
+       "fin": 594.038
+      },
+      {
+       "mot": "comprendre",
+       "debut": 594.029,
+       "fin": 594.509
+      },
+      {
+       "mot": "le",
+       "debut": 594.499,
+       "fin": 594.638
+      },
+      {
+       "mot": "conseil",
+       "debut": 594.629,
+       "fin": 594.98
+      },
+      {
+       "mot": "fédéral",
+       "debut": 594.979,
+       "fin": 595.366
+      },
+      {
+       "mot": "pensez",
+       "debut": 595.509,
+       "fin": 595.827
+      },
+      {
+       "mot": "à",
+       "debut": 595.819,
+       "fin": 595.917
+      },
+      {
+       "mot": "mettre",
+       "debut": 595.909,
+       "fin": 596.23
+      },
+      {
+       "mot": "un",
+       "debut": 596.229,
+       "fin": 596.365
+      },
+      {
+       "mot": "pouce",
+       "debut": 596.359,
+       "fin": 596.633
+      },
+      {
+       "mot": "bleu",
+       "debut": 596.629,
+       "fin": 596.902
+      },
+      {
+       "mot": "à",
+       "debut": 597.079,
+       "fin": 597.175
+      },
+      {
+       "mot": "vous",
+       "debut": 597.169,
+       "fin": 597.408
+      },
+      {
+       "mot": "abonner",
+       "debut": 597.399,
+       "fin": 597.781
+      },
+      {
+       "mot": "à",
+       "debut": 597.779,
+       "fin": 597.874
+      },
+      {
+       "mot": "la",
+       "debut": 597.869,
+       "fin": 598.014
+      },
+      {
+       "mot": "chaîne",
+       "debut": 598.009,
+       "fin": 598.34
+      },
+      {
+       "mot": "et",
+       "debut": 598.339,
+       "fin": 598.479
+      },
+      {
+       "mot": "à",
+       "debut": 598.469,
+       "fin": 598.573
+      },
+      {
+       "mot": "activer",
+       "debut": 598.569,
+       "fin": 598.945
+      },
+      {
+       "mot": "la",
+       "debut": 598.939,
+       "fin": 599.085
+      },
+      {
+       "mot": "cloche",
+       "debut": 599.079,
+       "fin": 599.411
+      },
+      {
+       "mot": "pour",
+       "debut": 599.409,
+       "fin": 599.644
+      },
+      {
+       "mot": "ne",
+       "debut": 599.639,
+       "fin": 599.784
+      },
+      {
+       "mot": "pas",
+       "debut": 599.779,
+       "fin": 599.97
+      },
+      {
+       "mot": "manquer",
+       "debut": 599.969,
+       "fin": 600.343
+      },
+      {
+       "mot": "les",
+       "debut": 600.339,
+       "fin": 600.529
+      },
+      {
+       "mot": "prochaines",
+       "debut": 600.529,
+       "fin": 601.041
+      },
+      {
+       "mot": "vidéos",
+       "debut": 601.039,
+       "fin": 601.414
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 60,
+   "debut": 602.649,
+   "fin": 612.364,
+   "phrases": [
+    {
+     "texte": "Et si vous étudiez le droit suisse, vous retrouverez également nos fiches de révision, avec les articles essentiels, les schémas et les cas pratiques corrigés.",
+     "debut": 602.649,
+     "fin": 610.06,
+     "mots": [
+      {
+       "mot": "et",
+       "debut": 602.649,
+       "fin": 602.797
+      },
+      {
+       "mot": "si",
+       "debut": 602.789,
+       "fin": 602.939
+      },
+      {
+       "mot": "vous",
+       "debut": 602.929,
+       "fin": 603.175
+      },
+      {
+       "mot": "étudiez",
+       "debut": 603.169,
+       "fin": 603.552
+      },
+      {
+       "mot": "le",
+       "debut": 603.549,
+       "fin": 603.694
+      },
+      {
+       "mot": "droit",
+       "debut": 603.689,
+       "fin": 603.976
+      },
+      {
+       "mot": "suisse",
+       "debut": 603.969,
+       "fin": 604.354
+      },
+      {
+       "mot": "vous",
+       "debut": 604.349,
+       "fin": 604.59
+      },
+      {
+       "mot": "retrouvez",
+       "debut": 604.589,
+       "fin": 605.061
+      },
+      {
+       "mot": "également",
+       "debut": 605.059,
+       "fin": 605.533
+      },
+      {
+       "mot": "nos",
+       "debut": 605.529,
+       "fin": 605.721
+      },
+      {
+       "mot": "fiches",
+       "debut": 605.719,
+       "fin": 606.051
+      },
+      {
+       "mot": "de",
+       "debut": 606.049,
+       "fin": 606.193
+      },
+      {
+       "mot": "révision",
+       "debut": 606.189,
+       "fin": 606.617
+      },
+      {
+       "mot": "avec",
+       "debut": 606.609,
+       "fin": 606.853
+      },
+      {
+       "mot": "les",
+       "debut": 606.849,
+       "fin": 607.042
+      },
+      {
+       "mot": "articles",
+       "debut": 607.039,
+       "fin": 607.466
+      },
+      {
+       "mot": "essentiels",
+       "debut": 607.459,
+       "fin": 608.032
+      },
+      {
+       "mot": "les",
+       "debut": 608.029,
+       "fin": 608.221
+      },
+      {
+       "mot": "schémas",
+       "debut": 608.219,
+       "fin": 608.598
+      },
+      {
+       "mot": "et",
+       "debut": 608.589,
+       "fin": 608.74
+      },
+      {
+       "mot": "les",
+       "debut": 608.739,
+       "fin": 608.928
+      },
+      {
+       "mot": "cas",
+       "debut": 608.919,
+       "fin": 609.117
+      },
+      {
+       "mot": "pratiques",
+       "debut": 609.109,
+       "fin": 609.588
+      },
+      {
+       "mot": "corrigés",
+       "debut": 609.579,
+       "fin": 610.06
+      }
+     ]
+    },
+    {
+     "texte": "Le lien se trouve dans la description.",
+     "debut": 610.839,
+     "fin": 612.364,
+     "mots": [
+      {
+       "mot": "le",
+       "debut": 610.839,
+       "fin": 610.965
+      },
+      {
+       "mot": "lien",
+       "debut": 610.959,
+       "fin": 611.159
+      },
+      {
+       "mot": "se",
+       "debut": 611.149,
+       "fin": 611.276
+      },
+      {
+       "mot": "trouve",
+       "debut": 611.269,
+       "fin": 611.548
+      },
+      {
+       "mot": "dans",
+       "debut": 611.539,
+       "fin": 611.742
+      },
+      {
+       "mot": "la",
+       "debut": 611.739,
+       "fin": 611.859
+      },
+      {
+       "mot": "description",
+       "debut": 611.859,
+       "fin": 612.364
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 61,
+   "debut": 613.179,
+   "fin": 616.876,
+   "phrases": [
+    {
+     "texte": "N'hésitez pas à partager cette vidéo avec quelqu'un qu'elle pourrait intéresser.",
+     "debut": 613.179,
+     "fin": 616.876,
+     "mots": [
+      {
+       "mot": "n",
+       "debut": 613.179,
+       "fin": 613.676
+      },
+      {
+       "mot": "hésitez",
+       "debut": 613.179,
+       "fin": 613.676
+      },
+      {
+       "mot": "pas",
+       "debut": 613.669,
+       "fin": 613.872
+      },
+      {
+       "mot": "à",
+       "debut": 613.869,
+       "fin": 613.971
+      },
+      {
+       "mot": "partager",
+       "debut": 613.969,
+       "fin": 614.413
+      },
+      {
+       "mot": "cette",
+       "debut": 614.409,
+       "fin": 614.708
+      },
+      {
+       "mot": "vidéo",
+       "debut": 614.699,
+       "fin": 615.052
+      },
+      {
+       "mot": "avec",
+       "debut": 615.199,
+       "fin": 615.371
+      },
+      {
+       "mot": "quelqu",
+       "debut": 615.369,
+       "fin": 615.713
+      },
+      {
+       "mot": "un",
+       "debut": 615.369,
+       "fin": 615.713
+      },
+      {
+       "mot": "qu",
+       "debut": 615.709,
+       "fin": 615.987
+      },
+      {
+       "mot": "elle",
+       "debut": 615.709,
+       "fin": 615.987
+      },
+      {
+       "mot": "pourrait",
+       "debut": 615.979,
+       "fin": 616.295
+      },
+      {
+       "mot": "être",
+       "debut": 616.289,
+       "fin": 616.466
+      },
+      {
+       "mot": "intéressée",
+       "debut": 616.459,
+       "fin": 616.876
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ligne": 62,
+   "debut": 617.879,
+   "fin": 619.276,
+   "phrases": [
+    {
+     "texte": "À bientôt sur L'étude du droit !",
+     "debut": 617.879,
+     "fin": 619.276,
+     "mots": [
+      {
+       "mot": "a",
+       "debut": 617.879,
+       "fin": 617.975
+      },
+      {
+       "mot": "bientôt",
+       "debut": 617.969,
+       "fin": 618.322
+      },
+      {
+       "mot": "sur",
+       "debut": 618.319,
+       "fin": 618.495
+      },
+      {
+       "mot": "l",
+       "debut": 618.489,
+       "fin": 618.842
+      },
+      {
+       "mot": "étude",
+       "debut": 618.489,
+       "fin": 618.842
+      },
+      {
+       "mot": "du",
+       "debut": 618.839,
+       "fin": 618.972
+      },
+      {
+       "mot": "droit",
+       "debut": 618.969,
+       "fin": 619.276
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
