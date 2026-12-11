@@ -123,3 +123,7 @@ Le texte du script suit ce que l'autrice a dit. Écarts avec la version 5, sans 
 
 Texte de voix coupé à la ponctuation pour garder la dernière prise de chaque moitié (table `VOIX`) : passages 08 (« Exécutive : »), 32 (« Elle prépare la décision : ») et 42 (« deux casquettes : »). Le texte affiché ne change pas.
 
+## Pictogrammes des départements (11 décembre 2026, demande de l'autrice)
+
+Chaque symbole correspond à un domaine du nom du département. Pour l'Intérieur, dont le nom ne dit pas les domaines, trois offices de l'annexe 1 OLOGA, ch. II (ouverte sur Fedlex le 11 décembre 2026, état le 1er octobre 2026) : Office fédéral de la santé publique (croix verte), Office fédéral des assurances sociales (parapluie), Office fédéral de la culture (note de musique). Le même chiffre II liste aussi le Bureau fédéral de l'égalité, les Archives fédérales, MétéoSuisse, l'Office fédéral de la statistique et l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires, non représentés.
+

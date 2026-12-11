@@ -27,6 +27,19 @@ while k < nb:
         seg[:r] *= np.linspace(0, 1, r); seg[-r:] *= np.linspace(1, 0, r); v[a:b] += seg; rempli += b - a; k = j
     else: k += 1
 print("trous remplis :", round(rempli / SR, 1), "s")
+# Respirations fortes dans une pause (demande de l'autrice, 11 décembre 2026, « à 0:08 je respire fort ») : reglages.json de la voix,
+# {"souffles": [[début, fin], ...]} en secondes de la narration. Le passage est remplacé par le ton de pièce, ramené au niveau
+# du fond autour de lui, avec un fondu de 30 ms à chaque bord. Les durées ne changent pas ; la voix n'est pas touchée.
+import json as _js, temps as _tp
+_rg = _tp._F.with_name("reglages.json"); _sf = _js.loads(_rg.read_text(encoding="utf-8")).get("souffles", []) if _rg.exists() else []
+for _a, _b in _sf:
+    ia, ib = int(_a * SR), int(_b * SR); fo = int(0.03 * SR)
+    j0, j1 = max(0, ia - 3 * SR), min(len(v), ib + 3 * SR); nbl = (j1 - j0) // pw
+    loc = 20 * np.log10(np.sqrt((v[j0:j0 + nbl * pw].reshape(nbl, pw) ** 2).mean(1)) + 1e-9); fond = float(np.percentile(loc[loc > -78], 10))
+    g = 10 ** (float(np.clip(fond - niv(q[f:-f]), -8, 8)) / 20); seg = ton(ib - ia) * g
+    win = np.ones(ib - ia); win[:fo] = np.linspace(0, 1, fo); win[-fo:] = np.linspace(1, 0, fo)
+    avant = niv(v[ia:ib]); v[ia:ib] = v[ia:ib] * (1 - win) + seg * win
+    print(f"souffle {_a:.2f}–{_b:.2f} s : {avant:.0f} dB → {niv(v[ia:ib]):.0f} dB (fond voisin {fond:.0f} dB)")
 morceaux, p = [], 0
 fd = int(0.02 * SR); rmp = np.linspace(1, 0, fd)
 for x, s in sorted(AJOUTS):

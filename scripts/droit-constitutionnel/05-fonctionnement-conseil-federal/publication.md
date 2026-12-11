@@ -56,7 +56,7 @@ Conseil fédéral, droit suisse, droit constitutionnel, départements fédéraux
 
 ## Fichiers
 
-- Vidéo : `Conseil-federal-fonctionnement_v1.mp4` (1920 × 1080) ; version légère 1280 × 720.
+- Vidéo : `Conseil-federal-fonctionnement_v2.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Conseil-federal-fonctionnement_sous-titres.srt`.
 - Miniature : `miniature-conseil-federal-fonctionnement.png` (« Voter non. Défendre le oui. »).
 
@@ -65,7 +65,7 @@ Conseil fédéral, droit suisse, droit constitutionnel, départements fédéraux
 - **Marco Chiesa** (0:00 à 0:17, 4:15 à 4:40) : un bonhomme de la série, sans ressemblance ni photo, une étiquette de nom ; aucune mention de parti.
 - **« Son parti »** (0:14) et **« Les partis »** (3:11) : trois militants sous une banderole blanche, sans logo ni couleur de parti.
 - **Les membres du Conseil fédéral** : sept bonhommes de sept couleurs fixes, sans rapport avec les partis ni avec des personnes réelles. Dans l'exemple de décembre 2026, seul le nouvel élu est nommé ; les six autres ne le sont pas et les pictogrammes placés au-dessus d'eux ne disent pas qui dirige quoi.
-- **Les sept départements** : un pictogramme par domaine (passeport, cœur, balance, bouclier, pièce, mallette, ampoule) et le domaine en toutes lettres, comme dans le script ; pas les noms officiels complets.
+- **Les sept départements** : un pictogramme par département, fait d'un symbole par domaine de son nom (Justice et police : balance et casquette ; Défense, population, sports : bouclier, deux personnes, ballon ; Économie, formation, recherche : mallette, toque de diplômé, loupe ; Environnement, transports, énergie, communication : feuille, voiture, éclair, ondes ; Affaires étrangères : passeport ; Finances : pièce). Intérieur : croix verte de la santé, parapluie des assurances sociales, note de musique de la culture, trois offices de la liste officielle (annexe 1 OLOGA). Le nom s'affiche en toutes lettres, comme dans le script ; pas les noms officiels complets.
 - **La présidence** : une pastille ambre « Présidence », toujours sur le même personnage, sans couronne ni emblème.
 - **Les offices** (2:09 à 2:20) : l'étiquette du second office dit « Office fédéral des routes (OFROU) », parce que la voix dit le sigle.
 - **Les votes** : cartons « Oui » verts, « Non » rouges, « — » gris pour l'abstention ; les deux exemples chiffrés et la conseillère mise en minorité (« Oui × 4, Non × 3 », 6:33) portent l'étiquette « Exemple fictif ».
@@ -124,6 +124,7 @@ Le souffle de l'enregistrement monte d'environ 5 dB (de −78 à −73,5 dB, mes
 ### Contrôles faits
 
 - Montage : aucune coupe ne mord sur un passage voisin, chaque coupe tombe dans un silence de l'enregistrement brut mesuré au-dessus de 250 Hz (`controle_voix.py`) ; aucun faux départ (`controle_departs.py`) ; aucune redite, aucun premier ou dernier mot manquant (`controle_repetitions.py`, écrit pour cette vidéo : il a trouvé « le collège peut ensuite » dit deux fois, « Exécutive » perdu, la prise interrompue du passage 13 et le début du passage 54 daté trop tard, tous corrigés) ; chaque phrase retranscrite en entier et par morceaux (`controle_texte.py`).
+- Respirations : six respirations fortes dans des pauses (0:08, 7:14, 7:24, 7:45, 7:51, 8:29) sont remplacées par le fond de la pièce, sans toucher à la voix ni aux durées ; à écouter une fois, pour vérifier qu'aucun raccord ne s'entend.
 - Son : fichier livré à −16,9 LUFS, crête −0,8 dB ; le limiteur touche 0,9 % des échantillons (le gain a été baissé d'un demi-décibel pour rester sous 1 %) ; aucun nettoyage, aucune égalisation.
 - Image : journaux de rendu sans retard, sans élément hors cadre ni texte qui déborde ; aucune phrase ne commence sur un écran vide (`vides.py`, trois cas corrigés) ; toute la vidéo relue sur planches, une image toutes les trois secondes.
 - Droit : rien n'a été ajouté au script audité ; les quatre écarts entre le texte validé et le texte dit sont dans `audit.md` (« Texte enregistré »). Le communiqué officiel du 10 décembre 2026 reste à ouvrir par la relectrice (lien à ajouter dans la description).
