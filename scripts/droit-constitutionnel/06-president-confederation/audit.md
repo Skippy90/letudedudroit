@@ -21,9 +21,9 @@ Le droit cité a été ouvert sur Fedlex. Les usages, la rémunération actuelle
 
 - **Passages 01 à 03.** Accroche d'actualité : la vidéo est datée dès sa première phrase (présidence 2027). C'est le choix fait par l'autrice pour l'épisode 05 ; à confirmer pour celui-ci. « Il ne peut pas les renvoyer » : aucun texte lu ne donne ce pouvoir au président ; c'est une absence de règle, pas une règle citée.
 - **Passage 08.** « En décembre, pendant la session d'hiver » : pratique décrite par les Services du Parlement (le mercredi de la deuxième semaine), pas par la loi.
-- **Passages 13 à 16.** Le tour de rôle selon l'ancienneté est une règle non écrite ; « vers 1890 » et « dernière exception en 1918 » viennent de la Confédération et du Parlement. L'élection contestée de 1858 n'est pas racontée : les deux récits officiels diffèrent (pour la Confédération, Frey-Herosé l'emporte aux urnes puis Stämpfli est proclamé ; pour le Parlement, l'élection est annulée et Stämpfli élu une semaine plus tard).
+- **Passages 13 à 16.** Le tour de rôle selon l'ancienneté est une règle non écrite ; « vers 1890 » et « dernière exception en 1918 » viennent de la Confédération et du Parlement. Passage 16 : la page de la Confédération dit qu'Ador est élu « quelques mois » après son entrée ; il est entré au Conseil fédéral le 26 juin 1917, soit environ un an et demi avant l'élection de décembre 1918 : le script suit les dates. L'élection contestée de 1858 n'est pas racontée : les deux récits officiels diffèrent (pour la Confédération, Frey-Herosé l'emporte aux urnes puis Stämpfli est proclamé ; pour le Parlement, l'élection est annulée et Stämpfli élu une semaine plus tard).
 - **Passage 17.** Deux noms et deux scores. Le plus faible résultat depuis 1979 (106 voix, présidence 2011) vient de la fiche du Parlement. Aucun record de voix n'est dit : la page d'histoire donne 213 voix (1970 et 1978), la presse parle d'un « score historique » de 203 voix pour la présidence 2026 ; les périodes et la taille de l'Assemblée diffèrent. **À l'autrice de dire si elle garde le nom de la présidente la moins bien élue** ; la phrase se retire sans toucher au reste.
-- **Passages 27 et 53.** « Presque rien » et « par exception » réservent l'art. 26 al. 4 LOGA (affaires de nature essentiellement formelle réglées seul sur autorisation du Conseil fédéral), qui n'est pas dit.
+- **Passages 27, 30 et 53.** « Quelques compétences pour agir seul » réserve l'art. 26 al. 4 LOGA (affaires de nature essentiellement formelle réglées seul sur autorisation du Conseil fédéral), qui n'est pas détaillé ; la ratification n'est dite que pour les décisions d'urgence (al. 1 à 3).
 - **Passage 30.** La loi ne dit pas ce qui arrive si le Conseil fédéral refuse de ratifier ; le script ne le dit pas non plus.
 - **Passages 35 à 38.** « Le chef de l'État, c'est le Conseil fédéral tout entier » : formule de la Confédération, pas d'un texte de loi. « Primus inter pares » : usage.
 - **Passage 39.** « Restée dans les mémoires » est une formule de l'agent ; le fait (Domodossola, 1906) vient de la Confédération.
@@ -43,7 +43,7 @@ Le droit cité a été ouvert sur Fedlex. Les usages, la rémunération actuelle
 | 10 | Art. 176 al. 2 et 3 Cst. ; art. 134 LParl | Vice-président élu pour un an ; le président sortant ne peut pas l'être | — | ☐ |
 | 11 | Épisode 03, partie 09 | Renvoi nommé | — | ☐ |
 | 12 | Art. 176 al. 2 et 3 Cst. | Libre choix parmi les sept, sauf le sortant | — | ☐ |
-| 13 à 16 | Services du Parlement ; Confédération (histoire) | Tour de rôle selon l'ancienneté, règle non écrite ; vers 1890 ; Ador, 1918 pour 1919 | Usage, pas du droit | ☐ |
+| 13 à 16 | Services du Parlement ; Confédération (histoire) ; encyclopédie 1914-1918-online | Résultat presque toujours prévisible ; tour de rôle selon l'ancienneté, règle non écrite ; vers 1890 ; Ador, entré en juin 1917, élu en 1918 pour 1919 | Usage, pas du droit ; dates d'Ador à relire | ☐ |
 | 17 | Confédération, DFAE, presse ; fiche du Parlement | 155 voix pour 2027 ; 106 voix pour 2011, plus faible résultat depuis 1979 | Nom à confirmer par l'autrice | ☐ |
 | 18, 19 | Art. 25 al. 1 et al. 2 let. b et bbis, art. 18 al. 1 LOGA | Dirige le Conseil fédéral et ses séances ; prépare, liste des objets, concilie ; peut charger un membre de soumettre un objet dans un délai | — | ☐ |
 | 20 | Art. 19 al. 3 LOGA | Vote ; voix double en cas d'égalité, sauf nominations | — | ☐ |
@@ -53,17 +53,34 @@ Le droit cité a été ouvert sur Fedlex. Les usages, la rémunération actuelle
 | 24 | Confédération (fonction) ; DFAE | Allocutions du Nouvel An et du 1er août ; réception du corps diplomatique | Traditions | ☐ |
 | 25 | Art. 35 al. 2 LOGA ; répartition du 10 décembre 2026 | Garde son département ; Ignazio Cassis aux affaires étrangères | — | ☐ |
 | 26 | Confédération (année présidentielle 2026) | Service présidentiel depuis 2015, rattaché à la Chancellerie fédérale | — | ☐ |
-| 27 à 30, 53 | Art. 26 al. 1 à 3 LOGA ; art. 177 al. 1 Cst. | Mesures provisionnelles en cas d'urgence ; décide à la place du Conseil fédéral s'il ne peut être réuni ; ratification après coup | Al. 4 non dit | ☐ |
+| 27 à 30, 53 | Art. 26 LOGA ; art. 177 al. 1 Cst. | Quelques compétences pour agir seul ; mesures provisionnelles en cas d'urgence ; décide à la place du Conseil fédéral s'il ne peut être réuni ; ratification de ces décisions après coup | Al. 4 réservé, non détaillé | ☐ |
 | 31 | Art. 10 al. 1 et al. 2 let. a Org CF | Affaire importante d'un autre département confiée au président, au plus jusqu'au terme de son mandat | — | ☐ |
 | 32 | Art. 11 let. a Org CF | Situation extraordinaire : direction des délibérations confiée au vice-président | Let. b non dite | ☐ |
 | 33 | Art. 27 al. 1 LOGA | Le vice-président supplée le président empêché et assume toutes ses obligations | — | ☐ |
 | 34, 35, 37, 54 | Confédération (fonction) | Pas le chef de l'État ; le Conseil fédéral dans son ensemble ; primus inter pares | Formules officielles, pas la loi | ☐ |
-| 38, 39 | Confédération (fonction) | Pas de visite d'État ; visites présidentielles depuis les années 1990 ; Domodossola, 1906 | — | ☐ |
+| 38, 39 | Confédération (fonction) | Visite présidentielle et non visite d'État, du point de vue suisse ; voyages officiels devenus la règle depuis les années 1990 ; Domodossola, 1906 | — | ☐ |
 | 40 | Confédération (revenu) ; ordonnance sur les traitements, art. 1 | Environ 478 000 francs brut par an en 2026, comme les six autres | 478 166 francs au 1er janvier 2026 | ☐ |
 | 41, 42 | Loi sur les traitements des magistrats, art. 1 al. 3 ; Confédération (revenu) | Indemnité présidentielle de 12 000 francs, fixée dans le budget | — | ☐ |
 | 43 à 47 | Confédération (histoire) | Furrer, 1848 ; Schenk et Welti, six fois ; une vingtaine jamais présidents ; Hertenstein, 1888 ; aucune démission ; Dreifuss, 1999 ; dix présidences féminines | À rouvrir par la relectrice | ☐ |
 | 48 | Confédération (histoire) ; Dictionnaire historique de la Suisse | Jusqu'en 1920, le président dirigeait le plus souvent les affaires étrangères | Interruptions : 1888 à 1896 selon la Confédération ; 1887 à 1896 et 1914 à 1917 selon le DHS | ☐ |
 | 55 à 58, correction | Art. 26 al. 2 et 3 LOGA | La décision vaut ; elle doit être soumise à la ratification du Conseil fédéral | Cas fictif | ☐ |
+
+## Relecture croisée du 11 décembre 2026 (épisodes 05 et 06)
+
+L'autrice a fait relire les deux scripts réunis par un autre assistant et a transmis son rapport. Chaque remarque a été vérifiée avant d'être appliquée.
+
+| Remarque | Vérification | Suite |
+| --- | --- | --- |
+| Passage 16 : Ador est entré au Conseil fédéral le 26 juin 1917 ; « quelques mois » est trompeur | Date confirmée (encyclopédie 1914-1918-online ; fiche de la Confédération : Département politique en 1917). La page d'histoire de la Confédération dit bien « quelques mois » : elle simplifie | Appliqué : « entré au Conseil fédéral en juin 1917 […] après un an et demi seulement au gouvernement » |
+| Passage 38 : les voyages ne commencent pas dans les années 1990, ils deviennent la règle ; le président peut être reçu en visite d'État | Page « La fonction de la présidence », relue : depuis les années 1990, la règle veut que le président entreprenne des voyages officiels ; un pays peut le recevoir en visite d'État ; la Suisse parle de visite présidentielle | Appliqué : « du point de vue suisse […] ne sont devenus la règle que depuis les années 1990 » ; passage 39 raccordé |
+| Passages 27, 30 et 53 : ne pas occulter l'art. 26 al. 4 LOGA ; la ratification ne vise que l'urgence | Art. 26 al. 1 à 4 LOGA, lu sur Fedlex | Appliqué : « quelques compétences pour agir seul » ; ratification des décisions prises dans ces situations ; passage 28 raccordé |
+| Passage 13 : « connu d'avance » est trop fort, le Parlement reste libre | Art. 176 al. 2 Cst. ; règle non écrite | Appliqué : « presque toujours prévisible » |
+| Passage 17 : faits confirmés ; garder ou raccourcir, au choix | Fiche du Parlement | Inchangé : décision de l'autrice |
+| Passage 46 : mentionner Victor Ruffy dans la description | Page d'histoire : élu pour 1870, mort le 29 décembre 1869 avant d'entrer en fonction | À reprendre dans le kit de publication ; rien à changer dans le texte |
+| Passage 47 : tournure peu naturelle ; proposition « Depuis Ruth Dreifuss, […] dix fois » | La proposition peut se lire comme dix présidences après la sienne ; la page en compte dix au total | Appliqué autrement : « Au total, dix présidences ont été exercées par une femme » |
+| Passages 40 à 42 validés ; signaler que le chiffre est daté | Page de la Confédération | Déjà dit (« environ », « en 2026 ») ; à rappeler dans la description |
+| Mention des « art. 25 à 29a LOGA » | L'agent n'a pas lu d'art. 29a | Non repris |
+| Affirmation qu'Ador s'est rendu deux fois à Paris en 1919 | Non vérifié par l'agent | Non repris dans le script |
 
 ## Points laissés à l'autrice
 

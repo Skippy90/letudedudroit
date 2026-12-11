@@ -1,6 +1,6 @@
 # À quoi sert le président de la Confédération ? | Droit suisse
 
-Droit constitutionnel, épisode 06. Vidéo généraliste. **Texte proposé par l'agent le 11 décembre 2026**, à la demande de l'autrice (« après on en fera une sur le président de la Confédération ? », puis « ajoute tout ça au texte pour la vidéo ») : 63 passages, environ 1 230 mots, durée visée de 7 à 8 minutes. Textes de loi ouverts sur Fedlex le même jour ; usages, rémunération et histoire tirés des pages officielles de la Confédération et du Parlement.
+Droit constitutionnel, épisode 06. Vidéo généraliste. **Texte proposé par l'agent le 11 décembre 2026**, à la demande de l'autrice (« après on en fera une sur le président de la Confédération ? », puis « ajoute tout ça au texte pour la vidéo ») : 63 passages, environ 1 260 mots, durée visée de 7 à 8 minutes. Textes de loi ouverts sur Fedlex le même jour ; usages, rémunération et histoire tirés des pages officielles de la Confédération et du Parlement. Version 2 : neuf passages retouchés après une relecture croisée transmise par l'autrice (13, 16, 27, 28, 30, 38, 39, 47, 53), chaque remarque ayant été vérifiée : voir `audit.md`.
 
 **Proposition, en attente de réécriture ou de validation par l'autrice.** Rien n'est enregistré. Sources et tableau d'audit : `audit.md`. `tts.txt` reprend exactement ce texte, une phrase par ligne, nombres en toutes lettres.
 
@@ -36,10 +36,10 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
 | 12 | **LE TOUR DE RÔLE** — récit, sans hâte.  | En droit, le Parlement est libre. Il peut élire n'importe lequel des sept, sauf le président sortant. |
-| 13 | **LE TOUR DE RÔLE** — récit, sans hâte.  | En pratique, le résultat est connu d'avance. Une règle non écrite s'applique : le tour de rôle, selon l'ancienneté. |
+| 13 | **LE TOUR DE RÔLE** — récit, sans hâte.  | En pratique, le résultat est presque toujours prévisible. Une règle non écrite s'applique : le tour de rôle, selon l'ancienneté. |
 | 14 | **LE TOUR DE RÔLE** — récit, sans hâte.  | Les membres du Conseil fédéral deviennent vice-président, puis président l'année suivante, chacun à son tour. |
 | 15 | **LE TOUR DE RÔLE** — récit, sans hâte.  | Cette règle ne figure dans aucune loi. Elle s'est imposée vers 1890. |
-| 16 | **LE TOUR DE RÔLE** — récit, sans hâte.  | La dernière exception remonte à 1918. Gustave Ador est élu président pour 1919, quelques mois seulement après son entrée au gouvernement. |
+| 16 | **LE TOUR DE RÔLE** — récit, sans hâte.  | La dernière exception remonte à 1918. Gustave Ador, entré au Conseil fédéral en juin 1917, est élu président pour 1919, après un an et demi seulement au gouvernement. |
 | 17 | **LE TOUR DE RÔLE** — récit, sans hâte.  | Ce qui varie, c'est le score. Pour 2027, Ignazio Cassis obtient cent cinquante-cinq voix. Pour 2011, Micheline Calmy-Rey avait été élue avec cent six voix : le résultat le plus faible depuis 1979. |
 
 ## 04 — Que fait-il pendant son année ?
@@ -60,10 +60,10 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 27 | **L'URGENCE** — précis, un peu plus grave.  | Que peut-il décider seul ? En temps normal, presque rien : les décisions restent celles du collège. |
-| 28 | **L'URGENCE** — précis, un peu plus grave.  | Mais la loi prévoit l'urgence. Le président peut alors ordonner des mesures provisionnelles, c'est-à-dire provisoires. |
+| 27 | **L'URGENCE** — précis, un peu plus grave.  | Que peut-il décider seul ? En règle générale, les décisions appartiennent au collège. Mais la loi donne au président quelques compétences pour agir seul. |
+| 28 | **L'URGENCE** — précis, un peu plus grave.  | La principale, c'est l'urgence. Le président peut alors ordonner des mesures provisionnelles, c'est-à-dire provisoires. |
 | 29 | **L'URGENCE** — précis, un peu plus grave.  | Et si le Conseil fédéral ne peut pas être réuni, le président décide à sa place. |
-| 30 | **L'URGENCE** — précis, un peu plus grave.  | Il y a une contrepartie. Ses décisions doivent être soumises, après coup, à la ratification du Conseil fédéral. |
+| 30 | **L'URGENCE** — précis, un peu plus grave.  | Il y a une contrepartie. Les décisions prises dans ces situations doivent ensuite être soumises à la ratification du Conseil fédéral. |
 | 31 | **L'URGENCE** — précis, un peu plus grave.  | Le collège peut aussi lui confier une affaire importante qui relève d'un autre département. Mais jamais au-delà de la fin de son année. |
 | 32 | **L'URGENCE** — précis, un peu plus grave.  | L'inverse existe. En situation extraordinaire, si l'affaire relève de son propre département, le collège peut confier la direction des débats au vice-président. |
 | 33 | **L'URGENCE** — précis, un peu plus grave.  | Et s'il est empêché ? Le vice-président le remplace, et il assume alors toutes ses obligations. |
@@ -76,8 +76,8 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 35 | **LE PIÈGE** — posé, comparatif.  | Le chef de l'État, c'est le Conseil fédéral tout entier. Quand un chef d'État étranger est reçu en visite officielle, c'est le Conseil fédéral qui l'accueille. |
 | 36 | **LE PIÈGE** — posé, comparatif.  | Le président n'est pas non plus un chef de gouvernement. Il ne nomme pas ses collègues, et il ne dirige pas leurs départements. |
 | 37 | **LE PIÈGE** — posé, comparatif.  | On dit de lui qu'il est primus inter pares : le premier parmi ses pairs. |
-| 38 | **LE PIÈGE** — posé, comparatif.  | Autre particularité : le président suisse ne se rend pas en visite d'État. Il effectue des visites présidentielles à l'étranger, et seulement depuis les années 1990. |
-| 39 | **LE PIÈGE** — posé, comparatif.  | Une exception ancienne est restée dans les mémoires. En 1906, le Conseil fédéral se rend en corps à Domodossola, en Italie, pour l'inauguration du tunnel du Simplon. |
+| 38 | **LE PIÈGE** — posé, comparatif.  | Autre particularité : du point de vue suisse, le président ne part pas en visite d'État, mais en visite présidentielle. Et ces voyages officiels à l'étranger ne sont devenus la règle que depuis les années 1990. |
+| 39 | **LE PIÈGE** — posé, comparatif.  | Bien avant cela, un déplacement est resté dans les mémoires. En 1906, le Conseil fédéral se rend en corps à Domodossola, en Italie, pour l'inauguration du tunnel du Simplon. |
 
 ## 07 — Combien gagne-t-il ?
 
@@ -95,7 +95,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 44 | **LES RECORDS** — léger, un fait à la fois.  | Le record appartient à Karl Schenk et à Emil Welti : six présidences chacun. |
 | 45 | **LES RECORDS** — léger, un fait à la fois.  | À l'inverse, une vingtaine de conseillers fédéraux n'ont jamais été présidents. |
 | 46 | **LES RECORDS** — léger, un fait à la fois.  | Un seul président est mort pendant son année : Wilhelm Hertenstein, en 1888. Et aucun n'a jamais démissionné en cours de mandat. |
-| 47 | **LES RECORDS** — léger, un fait à la fois.  | La première présidente s'appelle Ruth Dreifuss, en 1999. Elle comprise, la fonction a été occupée dix fois par une femme. |
+| 47 | **LES RECORDS** — léger, un fait à la fois.  | La première présidente s'appelle Ruth Dreifuss, en 1999. Au total, dix présidences ont été exercées par une femme. |
 | 48 | **LES RECORDS** — léger, un fait à la fois.  | Autre curiosité : jusqu'en 1920, le président dirigeait le plus souvent les affaires étrangères. Des conseillers fédéraux changeaient donc de département d'une année à l'autre. |
 
 ## 09 — Les cinq choses à retenir
@@ -106,7 +106,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 50 | **À RETENIR** — un point à la fois.  | Premièrement, le président de la Confédération est un membre du Conseil fédéral, élu par le Parlement pour un an. |
 | 51 | **À RETENIR** — un point à la fois.  | Deuxièmement, il ne peut pas être réélu pour l'année suivante. Et selon une règle non écrite, la présidence revient à chacun, à tour de rôle. |
 | 52 | **À RETENIR** — un point à la fois.  | Troisièmement, il dirige le Conseil fédéral et il le représente. Mais il garde son département. |
-| 53 | **À RETENIR** — un point à la fois.  | Quatrièmement, il ne décide seul que par exception, surtout en cas d'urgence. Et ses décisions doivent alors être soumises au collège pour ratification. |
+| 53 | **À RETENIR** — un point à la fois.  | Quatrièmement, il peut décider seul dans quelques cas, surtout en cas d'urgence. Ses décisions d'urgence doivent ensuite être soumises au collège pour ratification. |
 | 54 | **À RETENIR** — un point à la fois.  | Cinquièmement, il n'est ni chef de l'État, ni chef du gouvernement. Il est le premier parmi ses pairs. |
 
 ## 10 — La question pour vous
