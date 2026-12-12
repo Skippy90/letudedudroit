@@ -127,3 +127,10 @@ Texte de voix coupé à la ponctuation pour garder la dernière prise de chaque 
 
 Chaque symbole correspond à un domaine du nom du département. Pour l'Intérieur, dont le nom ne dit pas les domaines, trois offices de l'annexe 1 OLOGA, ch. II (ouverte sur Fedlex le 11 décembre 2026, état le 1er octobre 2026) : Office fédéral de la santé publique (croix verte), Office fédéral des assurances sociales (parapluie), Office fédéral de la culture (note de musique). Le même chiffre II liste aussi le Bureau fédéral de l'égalité, les Archives fédérales, MétéoSuisse, l'Office fédéral de la statistique et l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires, non représentés.
 
+## Questions de l'autrice sur la vidéo (12 décembre 2026)
+
+| Question | Source ouverte le 12 décembre 2026 | Réponse | Suite |
+|---|---|---|---|
+| Le suppléant est-il celui du conseiller fédéral ou du département ? | Art. 22 LOGA (état le 1er mai 2025) : « Le Conseil fédéral désigne en son sein le suppléant de chaque chef de département » ; al. 2 et 3 : information du suppléant, transmission des affaires. Art. 4 al. 3 Org CF (état le 1er mars 2025) : en cas de récusation, l'affaire est en règle générale confiée au suppléant | Suppléant du chef de département : un autre membre du collège, qui garde son propre département | Texte du passage 29 inchangé ; image refaite (étiquettes « Chef de département », « Son suppléant », département entouré) |
+| « Dès le lendemain » : règle ou actualité ? | Art. 2 al. 1 et 2 Org CF : répartition après le renouvellement intégral ou l'élection d'un nouveau membre ; confirmation formelle et désignation des suppléants à la première séance ordinaire. Aucun délai | Actualité du 10 décembre 2026, pas une règle | Rien à changer : la phrase est dans « L'exemple du début », la date est à l'image |
+

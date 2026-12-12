@@ -56,7 +56,7 @@ Conseil fédéral, droit suisse, droit constitutionnel, départements fédéraux
 
 ## Fichiers
 
-- Vidéo : `Conseil-federal-fonctionnement_v3.mp4` (1920 × 1080) ; version légère 1280 × 720.
+- Vidéo : `Conseil-federal-fonctionnement_v4.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Conseil-federal-fonctionnement_sous-titres.srt`.
 - Miniature : `miniature-conseil-federal-fonctionnement.png` (« Voter non. Défendre le oui. »).
 
@@ -72,6 +72,7 @@ Conseil fédéral, droit suisse, droit constitutionnel, départements fédéraux
 - **Le cas pratique** : étiquette « Cas fictif » ; la nouvelle élue n'est personne de réel.
 - **Les actes** : la loi et le projet de loi (1:14, 6:33), l'ordonnance (1:23) et la décision du Conseil fédéral (6:17) reprennent les modèles d'illustration de la série.
 - **La responsabilité politique** (2:30) : la cheffe de département le dit elle-même dans une bulle, « Je suis responsable ».
+- **Le suppléant** (4:40 à 4:45) : un chef de département, son département entouré, et le collègue étiqueté « Son suppléant », la flèche allant du suppléant au département (art. 22 al. 1 LOGA).
 - **Les bases légales** s'affichent en bloc « Art. … » au moment où la règle est dite (art. 174 et 177 Cst. ; art. 4, 12, 15, 19, 25, 28 et 35 LOGA ; art. 1 Org CF).
 
 ## À vérifier avant de publier

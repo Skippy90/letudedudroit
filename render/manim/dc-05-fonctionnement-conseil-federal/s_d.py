@@ -143,11 +143,19 @@ class D(CF):
         self.at(W(28, 3, "dès") - 0.1, FadeIn(v27, shift=0.15 * UP), rt=0.3); self.son("tic")
         # 29.1 — chaque chef de département a aussi un suppléant, choisi parmi les autres membres
         self.at(S(29, 1) - 0.35, FadeOut(VGroup(g6, v27, d5, l6, ex)), rt=0.25)
-        su = puce("Un suppléant pour chacun", 26).move_to([0, 2.5, 0]); arc = CurvedArrow(m7[1].get_top() + [0.1, 0.15, 0], m7[2].get_top() + [-0.1, 0.15, 0], angle=-1.4, color=AMBRE, stroke_width=6)
-        self.at(W(29, 1, "suppléant") - 0.4, FadeIn(su, scale=0.85), rt=0.3); self.son("plop")
-        self.at(W(29, 1, "choisi") - 0.3, FadeOut(r7b[1:3]), Create(arc), m7[2].animate(rate_func=there_and_back).shift(0.15 * UP), rt=0.45); self.son("hop")
+        # Le suppléant est celui du chef de département (art. 22 al. 1 LOGA : « le suppléant de chaque chef de département », désigné « en son sein ») :
+        # un autre membre du collège, qui garde son propre département. L'autrice ne comprenait pas l'image (12 décembre 2026) : on montre un chef,
+        # son département, et le collègue qui est son suppléant, la flèche allant du suppléant au département de l'autre.
+        su = puce("Un suppléant par chef de département", 26).move_to([0, 2.5, 0])
+        an = Circle(0.52, color=AMBRE, stroke_width=7).move_to(r7b[1]); lc = sous(m7[1], "Chef de département", 17); ls = sous(m7[2], "Son suppléant", 17); ls.set_y(lc.get_y())
+        ecart = 0.3 - (ls.get_left()[0] - lc.get_right()[0])   # les deux étiquettes sur une ligne, séparées de 0,3 : on les écarte d'autant qu'il faut
+        if ecart > 0: lc.shift(ecart / 2 * LEFT); ls.shift(ecart / 2 * RIGHT)
+        arc = CurvedArrow(m7[2].get_top() + [-0.22, 0.12, 0], r7b[1].get_right() + [0.14, -0.12, 0], angle=-0.55, color=AMBRE, stroke_width=7)
+        self.at(W(29, 1, "chef") - 0.25, Create(an), FadeIn(lc, shift=0.1 * UP), m7[1].animate(rate_func=there_and_back).shift(0.12 * UP), rt=0.35); self.son("plop")
+        self.at(W(29, 1, "suppléant") - 0.4, FadeIn(su, scale=0.85), FadeIn(ls, shift=0.1 * UP), m7[2].animate(rate_func=there_and_back).shift(0.15 * UP), rt=0.3); self.son("plop")
+        self.at(W(29, 1, "choisi") - 0.3, Create(arc), m7[1].animate.set_opacity(0.45), rt=0.45); self.son("hop")
         # 29.2 — et lors de sa première séance ordinaire, le Conseil fédéral confirme formellement la répartition
         tv = tampon_vert("Confirmé", 26).move_to([3.6, 1.3, 0]); ps = bandeau("Première séance ordinaire", 22).move_to([3.6, 2.5, 0])
-        self.at(W(29, 2, "première") - 0.4, FadeOut(su), FadeOut(arc), FadeIn(ps, shift=0.15 * DOWN), rt=0.3); self.son("tic")
+        self.at(W(29, 2, "première") - 0.4, FadeOut(su), FadeOut(arc), FadeOut(an), FadeOut(lc), FadeOut(ls), m7[1].animate.set_opacity(1), FadeIn(ps, shift=0.15 * DOWN), rt=0.3); self.son("tic")
         self.at(W(29, 2, "confirme") - 0.3, FadeIn(tv, scale=1.6), rt=0.25); self.son("thud", 0.7)
         self.fin()
