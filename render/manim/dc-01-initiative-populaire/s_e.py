@@ -37,7 +37,7 @@ class E1(Ini):
         tm = puce("2. L'unité de la matière", 40).move_to([0, 2.6, 0])
         self.at(S(33, 1) + 0.2, FadeIn(tm, scale=0.85), rt=0.35); self.son("thud", 0.4)
         pA = tuile("Partie A", CREME, 3.6, 1.3, 32).move_to([-3.6, 0.1, 0]); pB = tuile("Partie B", CREME, 3.6, 1.3, 32).move_to([3.6, 0.1, 0])
-        ch = Line(pA.get_right(), pB.get_left(), color=AMBRE, stroke_width=10); ri = puce("Un rapport intrinsèque", 30).next_to(ch, UP, buff=0.25)
+        ch = Line(pA.get_right(), pB.get_left(), color=AMBRE, stroke_width=10); ri = puce("Un rapport intrinsèque", 30).move_to([0, 1.5, 0])
         ar = article("Art. 75 de la loi sur les droits politiques", 20).move_to([0, -2.2, 0])
         self.ap(W(33, 2, "rapport") - 0.8, pA, pB, rt=0.3)
         self.at(W(33, 2, "rapport") - 0.3, Create(ch), FadeIn(ri, scale=0.85), rt=0.35); self.son("ding")
@@ -64,10 +64,11 @@ class E1(Ini):
         self.sursaut(W(35, 2, "deux") - 0.2, m1, m2)
         # 36 — ce que le principe évite ; il protège la liberté de vote
         self.vider(S(36, 1) - 0.4, rt=0.3)
-        p3 = cit(1, 2.0, "content").move_to([-3.4, -0.6, 0]); bo = bouclier(1.6, None, MENTHE).move_to([-1.5, -0.4, 0])
+        p3 = cit(1, 1.9, "content").move_to([-4.3, -1.2, 0]); bv = bulletin("OUI", 0.85).move_to([-1.9, -1.45, 0])
+        bo = parapluie(2.3).move_to([-3.3, 0.75, 0])      # le parapluie, pas le bouclier (standards, section 4)
         t36 = puce("L'unité de la matière", 34).move_to([2.9, 1.0, 0]); pr = puce("protège la liberté de vote", 34).move_to([2.9, -0.3, 0])
-        self.at(S(36, 1) - 0.05, entre(p3), FadeIn(t36, scale=0.85), rt=0.35)
-        self.at(W(36, 2, "protège") - 0.4, FadeIn(bo, scale=0.5), rt=0.3); self.son("ding")
+        self.at(S(36, 1) - 0.05, entre(p3), entre(bv), FadeIn(t36, scale=0.85), rt=0.35)
+        self.at(W(36, 2, "protège") - 0.4, FadeIn(bo, shift=0.5 * DOWN), rt=0.35); self.son("ding")
         self.at(W(36, 2, "liberté") - 0.3, FadeIn(pr, shift=0.15 * UP), rt=0.3)
         self.fin()
 
@@ -87,7 +88,7 @@ class E2(Ini):
             self.ap(W(37, 2, m) - 0.5, ex[k], rt=0.3, son="plop")
         # 38.1 — une tension avec un traité ne suffit pas
         self.vider(S(38, 1) - 0.4, rt=0.3)
-        ini = feuille("Initiative populaire", ["Art. …", "Texte proposé"], 0.75).move_to([-4.4, 0.2, 0]); tr = feuille("Traité international", ["Art. …", "Engagement"], 0.75).move_to([4.4, 0.2, 0])
+        ini = feuille("Initiative populaire", ["Art. …", "Texte proposé"], 0.75).move_to([-4.4, 0.2, 0]); tr = traite("Traité", "international").scale(0.78).move_to([4.6, 0.2, 0])      # l'icône du traité : couverture bleu nuit et or, globe
         ec = eclair(1.4).move_to([0, 0.3, 0]); lt = bandeau("Une tension", 24).next_to(ec, DOWN, buff=0.2)
         self.at(W(38, 1, "initiative") - 0.4, entre(ini), rt=0.3); self.ap(W(38, 1, "traité") - 0.5, tr, d=LEFT, rt=0.3)
         self.at(W(38, 1, "tension") - 0.3, FadeIn(ec, scale=0.5), FadeIn(lt), rt=0.25); self.son("tic")
