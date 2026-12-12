@@ -109,3 +109,28 @@ Second rapport du même assistant, transmis par l'autrice, sur les deux scripts 
 - L'accroche d'actualité date la vidéo : à réécrire si la mise en ligne tarde.
 - La partie 07 (le président) a été allégée au passage 47 ; elle peut l'être davantage si les deux vidéos sortent ensemble.
 - Tutoiement ou vouvoiement : le vouvoiement de l'épisode 04 est repris.
+
+## Texte enregistré (11 décembre 2026, enregistrements 49 et 51)
+
+Le texte du script suit ce que l'autrice a dit. Écarts avec la version 5, sans effet sur le droit :
+
+| Passage | Version 5 | Dit par l'autrice | Vérification |
+|---|---|---|---|
+| 09 | « le projet de budget » | « le projet du budget » | Mot de l'art. 183 al. 1 Cst. |
+| 13 | « L'Office fédéral des routes est rattaché… » | « L'OFROU est rattaché au département chargé des transports. » (sigle mal reconnu par la machine : à confirmer à l'oreille) | OFROU = Office fédéral des routes, rattaché au DETEC : annexe 1 OLOGA, ouverte le 11 décembre 2026. À l'image : « Office fédéral des routes (OFROU) » |
+| 25 | « le département attribué » | « le département qui lui est attribué » | Art. 35 al. 3 LOGA |
+| 48 | « Une vidéo […] lui est consacrée. » | « Une vidéo sur le président de la Confédération, qui sera à venir, lui est consacrée. » | Épisode 06 pas encore en ligne |
+
+Texte de voix coupé à la ponctuation pour garder la dernière prise de chaque moitié (table `VOIX`) : passages 08 (« Exécutive : »), 32 (« Elle prépare la décision : ») et 42 (« deux casquettes : »). Le texte affiché ne change pas.
+
+## Pictogrammes des départements (11 décembre 2026, demande de l'autrice)
+
+Chaque symbole correspond à un domaine du nom du département. Pour l'Intérieur, dont le nom ne dit pas les domaines, trois offices de l'annexe 1 OLOGA, ch. II (ouverte sur Fedlex le 11 décembre 2026, état le 1er octobre 2026) : Office fédéral de la santé publique (croix verte), Office fédéral des assurances sociales (parapluie), Office fédéral de la culture (note de musique). Le même chiffre II liste aussi le Bureau fédéral de l'égalité, les Archives fédérales, MétéoSuisse, l'Office fédéral de la statistique et l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires, non représentés.
+
+## Questions de l'autrice sur la vidéo (12 décembre 2026)
+
+| Question | Source ouverte le 12 décembre 2026 | Réponse | Suite |
+|---|---|---|---|
+| Le suppléant est-il celui du conseiller fédéral ou du département ? | Art. 22 LOGA (état le 1er mai 2025) : « Le Conseil fédéral désigne en son sein le suppléant de chaque chef de département » ; al. 2 et 3 : information du suppléant, transmission des affaires. Art. 4 al. 3 Org CF (état le 1er mars 2025) : en cas de récusation, l'affaire est en règle générale confiée au suppléant | Suppléant du chef de département : un autre membre du collège, qui garde son propre département | Texte du passage 29 inchangé ; image refaite (étiquettes « Chef de département », « Son suppléant », département entouré) |
+| « Dès le lendemain » : règle ou actualité ? | Art. 2 al. 1 et 2 Org CF : répartition après le renouvellement intégral ou l'élection d'un nouveau membre ; confirmation formelle et désignation des suppléants à la première séance ordinaire. Aucun délai | Actualité du 10 décembre 2026, pas une règle | Rien à changer : la phrase est dans « L'exemple du début », la date est à l'image |
+| « Votes » dit pour « voix » aux passages 34 et 35 : est-ce pénalisant ? | Art. 19 al. 2 LOGA (majorité des voix, trois voix au moins) | Non : le sens est juste, l'exemple chiffré suit. Écart de mot entre la voix et le texte | Texte du script, texte du bas et image gardent « voix » ; l'écart est signalé dans le kit |

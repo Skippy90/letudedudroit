@@ -5,7 +5,7 @@ Tout est à réécrire ou à valider par elle avant l'enregistrement ; c'est sa 
 import re
 
 TITRE = "Comment fonctionne le Conseil fédéral ? | Droit suisse"
-SOUS_TITRE = "Droit constitutionnel · Épisode 05 · 62 passages · proposition du 11 décembre 2026, version 5 (bases légales en marge, trois articles dits), à valider"
+SOUS_TITRE = "Droit constitutionnel · Épisode 05 · 62 passages · proposition du 11 décembre 2026, version 6, enregistrée par l'autrice le 11 décembre 2026 (enregistrements 49 et 51)"
 REF = "Fonctionnement Conseil federal"
 ENTETE = "L’ÉTUDE DU DROIT / DROIT CONSTITUTIONNEL · SCRIPT DE VOIX OFF · PROPOSITION À VALIDER"
 PARTIES = [(1, "01 — Introduction : un nouvel élu, un département déjà attribué"), (6, "02 — Que fait le Conseil fédéral ?"),
@@ -26,11 +26,11 @@ _T = {
 6: "La Constitution définit le Conseil fédéral en une phrase, à l'article 174. Il est l'autorité directoriale et exécutive suprême de la Confédération.",
 7: "Directoriale : il fixe le cap. Il détermine les buts de sa politique. Il planifie et il coordonne les activités de l'État.",
 8: "Exécutive : il veille à la mise en œuvre de la législation. Et il dirige l'administration fédérale.",
-9: "Il a encore d'autres tâches. Il prépare les projets de loi soumis au Parlement. Il élabore le projet de budget. Il est chargé des affaires étrangères. Et il édicte des ordonnances, quand la Constitution ou une loi l'y autorise.",
+9: "Il a encore d'autres tâches. Il prépare les projets de loi soumis au Parlement. Il élabore le projet du budget. Il est chargé des affaires étrangères. Et il édicte des ordonnances, quand la Constitution ou une loi l'y autorise.",
 10: "Pour accomplir tout cela, la Constitution pose deux principes, à l'article 177. Le Conseil fédéral décide en collège. Et ses affaires sont réparties entre ses membres, par département.",
 11: "Commençons par les départements. L'administration fédérale est divisée en départements. Chacun est dirigé par un membre du Conseil fédéral.",
 12: "Sept membres, donc sept départements. Les affaires étrangères. L'intérieur. La justice et la police. La défense, la protection de la population et les sports. Les finances. L'économie, la formation et la recherche. Et l'environnement, les transports, l'énergie et la communication.",
-13: "Chaque département regroupe des offices. L'Office fédéral de la santé publique, par exemple, est rattaché au Département de l'intérieur. L'Office fédéral des routes est rattaché au département chargé des transports.",
+13: "Chaque département regroupe des offices. L'Office fédéral de la santé publique, par exemple, est rattaché au Département de l'intérieur. L'OFROU est rattaché au département chargé des transports.",
 14: "La personne placée à la tête d'un département est souvent appelée ministre. La loi, elle, parle de chef de département.",
 15: "Le chef de département dirige son département sous sa propre responsabilité politique. Il peut donner des instructions, procéder à des contrôles et intervenir lui-même dans une affaire.",
 16: "À côté des sept départements, il y a la Chancellerie fédérale. C'est l'état-major du Conseil fédéral. Elle est dirigée par le chancelier ou la chancelière de la Confédération.",
@@ -42,7 +42,7 @@ _T = {
 22: "Comment ? Les membres s'expriment par ordre d'ancienneté. Celui qui siège depuis le plus longtemps dit en premier ce qu'il souhaite : garder son département, ou en changer. Le nouvel élu s'exprime en dernier.",
 23: "L'ancienneté ne dépend pas de l'âge. Elle dépend de la date de la première élection au Conseil fédéral.",
 24: "Attention : l'ancienneté donne un ordre de parole, pas un droit. La répartition reste une décision du collège. Faute d'accord, le collège peut voter.",
-25: "Autre règle, plus surprenante. Chaque membre est tenu d'accepter le département qui lui a été attribué. Il ne peut pas le refuser.",
+25: "Autre règle, plus surprenante. Chaque membre est tenu d'accepter le département qui lui est attribué. Il ne peut pas le refuser.",
 26: "Et rien n'est figé. Le Conseil fédéral peut modifier la répartition des départements en tout temps.",
 27: "Revenons à l'exemple du début. Le 9 décembre 2026, l'Assemblée fédérale élit Marco Chiesa au Conseil fédéral. Dès le lendemain, le gouvernement, dans sa nouvelle composition, répartit les départements.",
 28: "Résultat : les six membres déjà en place gardent leur département. Le nouvel élu reprend celui qui se libère. Cette répartition vaut dès le premier janvier 2027.",
@@ -65,7 +65,7 @@ _T = {
 45: "Son rôle : il dirige le Conseil fédéral. Il prépare les délibérations. Il établit la liste des objets à examiner. Et il cherche à concilier les points de vue.",
 46: "Il représente aussi le Conseil fédéral, en Suisse et à l'étranger.",
 47: "Il dispose aussi de compétences exceptionnelles, notamment en cas d'urgence.",
-48: "Pour le reste, il demeure un membre du collège, et il continue de diriger son propre département. Il n'est pas un chef de gouvernement. La vidéo sur le président de la Confédération lui est consacrée.",
+48: "Pour le reste, il demeure un membre du collège, et il continue de diriger son propre département. Il n'est pas un chef de gouvernement. Une vidéo sur le président de la Confédération, qui sera à venir, lui est consacrée.",
 49: "Retenons maintenant cinq éléments essentiels.",
 50: "Premièrement, le Conseil fédéral est l'autorité directoriale et exécutive suprême de la Confédération. Il compte sept membres.",
 51: "Deuxièmement, chaque membre dirige l'un des sept départements de l'administration fédérale.",
@@ -103,7 +103,10 @@ _LOI = {1: "art. 35 al. 3 LOGA", 2: "art. 35 al. 3 LOGA", 3: "art. 177 al. 1 et 
         51: "art. 178 al. 2 Cst.", 52: "art. 35 al. 3 LOGA ; art. 1 Org CF", 53: "art. 12 et 19 LOGA", 54: "art. 25 et 28 LOGA", 57: "art. 35 al. 3 et 4 LOGA"}
 S = [(n, _e(n)[0], _e(n)[1], ("Base légale : " + _LOI[n].rstrip(".") + ".") if n in _LOI else "", T[n]) for n in range(1, 63)]
 VOIX = [("9 décembre 2026", "neuf décembre deux mille vingt-six"), ("janvier 2027", "janvier deux mille vingt-sept"), ("en 2027", "en deux mille vingt-sept"),
-        ("article 174", "article cent septante-quatre"), ("article 177", "article cent septante-sept"), ("article 35", "article trente-cinq")]
+        ("article 174", "article cent septante-quatre"), ("article 177", "article cent septante-sept"), ("article 35", "article trente-cinq"),
+        ("deux casquettes :", "deux casquettes."),   # 42 : l'autrice a repris la fin de la phrase ; le texte de voix est coupé là pour garder sa reprise
+        ("prépare la décision :", "prépare la décision."),
+        ("Exécutive :", "Exécutive.")]   # 08 : « Exécutive » dit une fois, puis « il veille… » repris sept fois ; sans cette coupe, la dernière reprise était montée sans le mot « Exécutive »   # 32 : « le collège peut ensuite » dit deux fois de suite ; même coupe, pour ne garder que la seconde
 NOTES = [
  "PROPOSITION de l'agent, à la demande de l'autrice (11 décembre 2026). Rien n'est à enregistrer avant sa validation ; elle peut réécrire chaque passage, c'est son texte qui sera monté.",
  "Textes ouverts sur Fedlex le 11 décembre 2026 : Constitution fédérale (état le 3 mars 2024), art. 174 à 187 ; loi sur l'organisation du gouvernement et de l'administration, LOGA (état le 1er mai 2025), art. 1, 2, 4, 10, 12 à 30, 35 à 38, 43, 60 et 61 ; ordonnance sur l'organisation du gouvernement et de l'administration, OLOGA (état le 1er octobre 2026), art. 1, 4, début de l'art. 5 et annexe 1 ; ordonnance sur l'organisation du Conseil fédéral, Org CF (état le 1er mars 2025), art. 1 à 5.",
@@ -128,6 +131,9 @@ NOTES = [
  "Passage 43 : art. 177 al. 3 Cst. ; art. 13 al. 1 et 2 LOGA. « Affaires courantes » est un raccourci pour les affaires dont le règlement est confié aux départements ou aux unités qui leur sont subordonnées.",
  "Passages 44 à 48 : art. 176 Cst. (élu pour un an, vu dans l'épisode 03) ; art. 25 al. 1 et al. 2 let. b, art. 26, art. 28 et art. 35 al. 2 LOGA. Passage 47 raccourci après la relecture croisée : le détail des décisions présidentielles est dans l'épisode 06. « Il n'est pas un chef de gouvernement » reprend le passage 89 du script validé de l'épisode 03.",
  "Passages 55 à 57 et correction : art. 35 al. 3 et 4 LOGA ; art. 2 Org CF. Cas fictif, aucune personne réelle.",
+ "Enregistré par l'autrice le 11 décembre 2026 (enregistrements 49 et 51) : le texte de la version 5 est donc le sien. Passage 48 : elle a dit trois versions de la dernière phrase ; la dernière est montée (« Une vidéo sur le président de la Confédération, qui sera à venir, lui est consacrée »), puisque cette vidéo n'est pas encore en ligne.",
+ "Texte ajusté sur ce que l'autrice a dit : passage 09, « le projet du budget » (c'est le mot de l'art. 183 al. 1 Cst.) ; passage 25, « qui lui est attribué ».",
+ "Passage 13, troisième phrase : l'autrice l'a dite quatre fois. Deux prises et la dernière commencent par le sigle (reconnu par la machine comme « FFER », « FFDR » : très probablement « L'OFROU ») ; la seule prise avec « L'Office fédéral des routes » s'arrête avant « des transports ». La dernière prise complète est montée et le texte suit ce qu'elle dit : « L'OFROU est rattaché au département chargé des transports. » À l'image, l'étiquette donne le nom entier. À confirmer à l'oreille ; pour la forme longue, redire les trois phrases du passage 13.",
  "Bases légales : chaque passage qui énonce une règle porte sa base légale en marge (« Base légale : … ») ; elle s'affichera à l'écran, en bloc « Art. … ». Trois articles sont dits à voix haute (passages 06, 10 et 20), comme dans les épisodes 03 et 04 ; les autres ne se lisent pas. Abréviations : Cst. = Constitution fédérale ; LOGA = loi sur l'organisation du gouvernement et de l'administration ; OLOGA = son ordonnance ; Org CF = ordonnance sur l'organisation du Conseil fédéral.",
  "Liaisons marquées par règle (déterminant ou pronom sujet devant voyelle, « en », « dans », « sans », « très »). À compléter ou à retirer à ta guise.",
  "La promotion des fiches et l'appel à l'abonnement figurent uniquement à la fin (passages 59 et 60).",

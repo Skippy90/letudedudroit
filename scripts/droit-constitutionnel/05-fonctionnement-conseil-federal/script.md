@@ -27,7 +27,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 6 | **LE RÔLE** — clair, pédagogique. Base légale : art. 174 Cst. | La Constitution définit le Conseil fédéral en une phrase, à l'article 174. Il est l'autorité directoriale et exécutive suprême de la Confédération. |
 | 7 | **LE RÔLE** — clair, pédagogique. Base légale : art. 180 al. 1 Cst. | Directoriale : il fixe le cap. Il détermine les buts de sa politique. Il planifie et il coordonne les activités de l'État. |
 | 8 | **LE RÔLE** — clair, pédagogique. Base légale : art. 182 al. 2 et 178 al. 1 Cst. | Exécutive : il veille à la mise en œuvre de la législation. Et il dirige l'administration fédérale. |
-| 9 | **LE RÔLE** — clair, pédagogique. Base légale : art. 181, 183 al. 1, 184 al. 1 et 182 al. 1 Cst. | Il a encore d'autres tâches. Il prépare les projets de loi soumis au Parlement. Il élabore le projet de budget. Il est chargé des affaires étrangères. Et il édicte des ordonnances, quand la Constitution ou une loi l'y autorise. |
+| 9 | **LE RÔLE** — clair, pédagogique. Base légale : art. 181, 183 al. 1, 184 al. 1 et 182 al. 1 Cst. | Il a encore d'autres tâches. Il prépare les projets de loi soumis au Parlement. Il élabore le projet du budget. Il est chargé des affaires étrangères. Et il édicte des ordonnances, quand la Constitution ou une loi l'y autorise. |
 | 10 | **LE RÔLE** — clair, pédagogique. Base légale : art. 177 al. 1 et 2 Cst. | Pour accomplir tout cela, la Constitution pose deux principes, à l'article 177. Le Conseil fédéral décide en collège. Et ses affaires sont réparties entre ses membres, par département. |
 
 ## 03 — Sept membres, sept départements
@@ -36,7 +36,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | --- | --- | --- |
 | 11 | **LES DÉPARTEMENTS** — net, un élément à la fois. Base légale : art. 178 al. 2 Cst. | Commençons par les départements. L'administration fédérale est divisée en départements. Chacun est dirigé par un membre du Conseil fédéral. |
 | 12 | **LES DÉPARTEMENTS** — net, un élément à la fois. Base légale : annexe 1 OLOGA. | Sept membres, donc sept départements. Les affaires étrangères. L'intérieur. La justice et la police. La défense, la protection de la population et les sports. Les finances. L'économie, la formation et la recherche. Et l'environnement, les transports, l'énergie et la communication. |
-| 13 | **LES DÉPARTEMENTS** — net, un élément à la fois. Base légale : art. 2 al. 2 LOGA ; annexe 1 OLOGA. | Chaque département regroupe des offices. L'Office fédéral de la santé publique, par exemple, est rattaché au Département de l'intérieur. L'Office fédéral des routes est rattaché au département chargé des transports. |
+| 13 | **LES DÉPARTEMENTS** — net, un élément à la fois. Base légale : art. 2 al. 2 LOGA ; annexe 1 OLOGA. | Chaque département regroupe des offices. L'Office fédéral de la santé publique, par exemple, est rattaché au Département de l'intérieur. L'OFROU est rattaché au département chargé des transports. |
 | 14 | **LES DÉPARTEMENTS** — net, un élément à la fois. Base légale : art. 37 LOGA. | La personne placée à la tête d'un département est souvent appelée ministre. La loi, elle, parle de chef de département. |
 | 15 | **LES DÉPARTEMENTS** — net, un élément à la fois. Base légale : art. 37 al. 1 et 38 LOGA. | Le chef de département dirige son département sous sa propre responsabilité politique. Il peut donner des instructions, procéder à des contrôles et intervenir lui-même dans une affaire. |
 | 16 | **LES DÉPARTEMENTS** — net, un élément à la fois. Base légale : art. 179 Cst. | À côté des sept départements, il y a la Chancellerie fédérale. C'est l'état-major du Conseil fédéral. Elle est dirigée par le chancelier ou la chancelière de la Confédération. |
@@ -53,7 +53,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 22 | **LA RÉPARTITION** — pas à pas. Base légale : art. 1 Org CF. | Comment ? Les membres s'expriment par ordre d'ancienneté. Celui qui siège depuis le plus longtemps dit en premier ce qu'il souhaite : garder son département, ou en changer. Le nouvel élu s'exprime en dernier. |
 | 23 | **LA RÉPARTITION** — pas à pas. Base légale : art. 1 al. 1 Org CF. | L'ancienneté ne dépend pas de l'âge. Elle dépend de la date de la première élection au Conseil fédéral. |
 | 24 | **LA RÉPARTITION** — pas à pas. Base légale : art. 35 al. 3 et 19 al. 2 LOGA. | Attention : l'ancienneté donne un ordre de parole, pas un droit. La répartition reste une décision du collège. Faute d'accord, le collège peut voter. |
-| 25 | **LA RÉPARTITION** — pas à pas. Base légale : art. 35 al. 3 LOGA. | Autre règle, plus surprenante. Chaque membre est tenu d'accepter le département qui lui a été attribué. Il ne peut pas le refuser. |
+| 25 | **LA RÉPARTITION** — pas à pas. Base légale : art. 35 al. 3 LOGA. | Autre règle, plus surprenante. Chaque membre est tenu d'accepter le département qui lui est attribué. Il ne peut pas le refuser. |
 | 26 | **LA RÉPARTITION** — pas à pas. Base légale : art. 35 al. 4 LOGA. | Et rien n'est figé. Le Conseil fédéral peut modifier la répartition des départements en tout temps. |
 | 27 | **LA RÉPARTITION** — pas à pas.  | Revenons à l'exemple du début. Le 9 décembre 2026, l'Assemblée fédérale élit Marco Chiesa au Conseil fédéral. Dès le lendemain, le gouvernement, dans sa nouvelle composition, répartit les départements. |
 | 28 | **LA RÉPARTITION** — pas à pas.  | Résultat : les six membres déjà en place gardent leur département. Le nouvel élu reprend celui qui se libère. Cette répartition vaut dès le premier janvier 2027. |
@@ -91,7 +91,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 45 | **LA PRÉSIDENCE** — clair, comparatif. Base légale : art. 25 al. 1 et 2 LOGA. | Son rôle : il dirige le Conseil fédéral. Il prépare les délibérations. Il établit la liste des objets à examiner. Et il cherche à concilier les points de vue. |
 | 46 | **LA PRÉSIDENCE** — clair, comparatif. Base légale : art. 28 LOGA. | Il représente aussi le Conseil fédéral, en Suisse et à l'étranger. |
 | 47 | **LA PRÉSIDENCE** — clair, comparatif. Base légale : art. 26 LOGA. | Il dispose aussi de compétences exceptionnelles, notamment en cas d'urgence. |
-| 48 | **LA PRÉSIDENCE** — clair, comparatif. Base légale : art. 35 al. 2 LOGA. | Pour le reste, il demeure un membre du collège, et il continue de diriger son propre département. Il n'est pas un chef de gouvernement. La vidéo sur le président de la Confédération lui est consacrée. |
+| 48 | **LA PRÉSIDENCE** — clair, comparatif. Base légale : art. 35 al. 2 LOGA. | Pour le reste, il demeure un membre du collège, et il continue de diriger son propre département. Il n'est pas un chef de gouvernement. Une vidéo sur le président de la Confédération, qui sera à venir, lui est consacrée. |
 
 ## 08 — Les cinq choses à retenir
 
