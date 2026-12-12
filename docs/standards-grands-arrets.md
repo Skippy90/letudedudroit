@@ -213,3 +213,37 @@ Ouverte le 26 novembre 2026 avec FR-01, Morsang-sur-Orge. Tout ce qui précède 
 
 Toute nouvelle demande récurrente de l'autrice est ajoutée ici le jour même, avec la brique ou le contrôle qui l'applique.
 - Reprise par une autre session ou un autre modèle : `docs/passation-grands-arrets.md` (état des pull requests, chaîne de production, chemins à adapter, erreurs à surveiller) ; outils `tools/transcrire_secours.py` et `tools/extrait_audio.py`.
+
+## 10. Vidéos généralistes de droit constitutionnel
+
+Normes fixées par l'autrice les 4 et 5 décembre 2026 sur l'épisode 01 (« L'initiative populaire »). Elles s'appliquent d'office à toutes les vidéos généralistes suivantes (épisode 02, « Le référendum », et après). Les sections 1 à 7 restent valables, sauf sur les points ci-dessous.
+
+### Script
+- **Accroche sans date** : la vidéo ne s'ouvre jamais sur une date (« une introduction catchy qui ne donne pas l'impression que la vidéo est périmée »). L'exemple daté vient après l'accroche.
+- **« Bienvenue sur L'étude du droit »** après l'accroche, avant l'annonce du plan.
+- **Promotion des fiches** uniquement dans la conclusion.
+- Passages numérotés conservés ; phrases longues scindées ; peu de numéros d'articles dans la narration ; correction du cas pratique rédigée pour la description.
+
+### Son
+- **Voix à sa vitesse réelle** : pas d'accélération (`temps.py`, `K = 1.0`), silences à peine resserrés (0,55 à 1,25 s). Une vidéo de 14 minutes ne pose pas de problème.
+- **Aucun traitement de la voix au-delà de la mise à niveau** : pas de nettoyage (il changeait les « s » en « ch »), pas d'égalisation (« un grésillement ou un truc flou », « la version originale est plus claire »). `tout.sh` : `D296_NETTOYAGE=0`, `D296_EQ=0`. On ne monte pas plus fort si le limiteur doit retoucher plus de 1 % du son (épisode 01 : −16,8 LUFS).
+- Ces étages ne se rallument que pour un enregistrement très faible ou très réverbéré, et **toujours après écoute par l'autrice du même extrait à chaque étage**, enregistrement brut compris. Les mesures de spectre ne suffisent pas.
+- **Marque sonore** sur le logo (`son/mix.py`, son « marque »), à l'accroche et à la fin.
+
+### Image
+- **Jamais d'ouverture muette.** L'effet d'entrée se joue sur les premiers mots, puis coupe franche vers la scène. Épisode 01 : fond uni, le seul contour de la Suisse (`contour_ch`), traversé en une demi-seconde sur « En Suisse », zoom centré sur le milieu du pays.
+- **Logo** après l'accroche, juste avant « Bienvenue sur L'étude du droit », et à la fin.
+- **Constitution fédérale** : couverture rouge semée de petites croix suisses, titre blanc, à la manière de la brochure de la Chancellerie (`constit`). Dessin de la chaîne, pas une reproduction.
+- **Feuille fédérale** : son propre dessin de journal officiel (`feuille_federale`).
+- **Traité** : toujours l'icône du traité (`traite`), jamais une feuille.
+- **Protection** : le parapluie (`parapluie`), jamais le bouclier.
+- **Pouce, abonnement, cloche** : des icônes dessinées par la chaîne (`pouce`, `bouton_abo`, `cloche`), pas des tuiles de texte. Le pouce est un aplat bleu, sans contour (la première version, à gros traits, a été jugée « très moche »). **Dès l'épisode 02, sans la pastille crème autour** (« bien mieux, mais pour la prochaine vidéo sans le blanc autour ») : `pouce()` la retire par défaut ; seul l'épisode 01 la garde.
+- **Choix d'image sensibles** (origine, politique, religion, couples) soumis à l'autrice avant tout rendu. Épisode 01 : personne étrangère = personnage comme les autres, carte « permis de séjour », signature grisée ; votation = bulletin et chiffres officiels, sans personnage ni slogan.
+
+### Contrôles avant tout rendu en haute définition
+- **Cadrage** : zéro ligne « HORS CADRE » dans les journaux (`_cadre_controle`, `briques.py`). Tout tient dans l'image la plus serrée et au-dessus du fil du bas.
+- **Chevauchements** : lignes « CHEVAUCHEMENT » regardées une à une (`_chevauchements`) ; un tampon sur une feuille est voulu.
+- Ce que les contrôles ne voient pas, à chercher à l'œil sur les planches : un cadre de mise en évidence qui touche un titre, une étiquette posée sur un trait, un manche ou un objet sur un autre objet.
+- Après une correction, dire ce qui a été revu à l'image et ce qui ne l'a pas été.
+
+Socle à reprendre : `render/manim/dc-01-initiative-populaire/` (`briques.py`, `temps.py`, `tout.sh`, `son/`).
