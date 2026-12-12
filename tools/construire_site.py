@@ -23,14 +23,29 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "tools"))
 MATIERES = {"droit-penal-general": "Droit pénal général", "procedure-penale": "Procédure pénale",
-            "arrets": "Les arrêts du Tribunal fédéral", "loi-decortiquee": "La loi décortiquée"}
+            "arrets": "Les arrêts du Tribunal fédéral", "loi-decortiquee": "La loi décortiquée",
+            "arrets-francais": "Les grands arrêts français", "droit-constitutionnel": "Droit constitutionnel"}
+
+
+TITRES_SERIES = {"droit-penal-general": "Les vidéos", "arrets": "Les arrêts expliqués", "arrets-francais": "Les arrêts français expliqués"}
 
 
 def numero_atf(slug: str) -> str:
     """« arrets/01-atf-130-iv-58 » → « ATF 130 IV 58 » ; chaîne vide hors de la série des arrêts."""
-    m = re.match(r"\d+-atf-(\d+)-([a-z]+)-(\d+)", slug.split("/")[1])
-    return f"ATF {m[1]} {m[2].upper()} {m[3]}" if m else ""
+    nom = slug.split("/")[1]
+    m = re.match(r"(?:\d+-)?atf-(\d+)-([a-z]+)-(\d+)", nom)   # avec ou sans numéro dans la série
+    if m: return f"ATF {m[1]} {m[2].upper()} {m[3]}"
+    m = re.match(r"fr-(\d+)-", nom)                              # série française : « FR-01 »
+    return f"FR-{m[1]}" if m else ""
 e = html.escape
+
+
+def typo(texte: str) -> str:
+    """Titre échappé, avec une espace insécable devant « : », « ? », « ! » et dans les guillemets : la ponctuation ne passe jamais seule à la ligne."""
+    t = e(texte)
+    for avant, apres in ((" :", "&nbsp;:"), (" ?", "&nbsp;?"), (" !", "&nbsp;!"), ("« ", "«&nbsp;"), (" »", "&nbsp;»")):
+        t = t.replace(avant, apres)
+    return t
 
 
 # ----- lecture du dépôt -----
@@ -38,18 +53,28 @@ e = html.escape
 def lire_script(slug: str) -> dict:
     """Titre, sections (nom, [(numéro, texte lu)]) et réponse attendue du script."""
     texte = (RACINE / "scripts" / slug / "script.md").read_text(encoding="utf-8")
-    titre = re.sub(r"^#\s*Vidéo\s+\d+\s*[—-]\s*", "", texte.splitlines()[0]).strip()
+    # « # Vidéo 3 — … », « # ATF 123 I 296 — … », « # FR-01 — … » : seul le titre est gardé
+    titre = re.sub(r"^#\s*(?:(?:Vidéo\s+\d+|ATF\s+\d+\s+[IVXa]+\s+\d+|FR-\d+)\s*[—-]\s*)?", "", texte.splitlines()[0]).strip()
+    titre = re.sub(r"\s*\|\s*Droit suisse\s*$", "", titre)   # vidéos généralistes : le titre YouTube porte ce suffixe, pas la page
+    # Scripts des grands arrêts : numéro, direction de voix, texte. La page reprend le texte, jamais la direction.
+    col_texte = 3 if re.search(r"^\|\s*N°\s*\|\s*Direction de voix", texte, re.M) else 2
     sections, courante = [], None
     for ligne in texte.splitlines():
         if ligne.startswith("## "):
             courante = (ligne[3:].strip(), [])
             sections.append(courante)
-        m = re.match(r"\|\s*(\d+)\s*\|\s*(.+?)\s*\|", ligne)
-        if m and courante:
-            courante[1].append((int(m[1]), m[2]))
+        cases = [c.strip() for c in ligne.split("|")[1:-1]] if ligne.startswith("|") else []
+        if courante and len(cases) >= col_texte and cases[0].isdigit():
+            courante[1].append((int(cases[0]), cases[col_texte - 1].replace("‿", " ")))
     reponse = re.search(r"\*\*Réponse attendue à la question finale\*\*[^:]*:\s*(.+)", texte)
-    return {"titre": titre, "sections": [s for s in sections if s[1]],
-            "reponse": reponse[1].strip() if reponse else ""}
+    rep = reponse[1].strip() if reponse else ""
+    if not rep:   # vidéos généralistes : la correction du cas pratique, telle qu'elle figure dans le script audité
+        corr = re.search(r"^## Correction du cas pratique[^\n]*\n+(.+?)(?=\n## |\Z)", texte, re.S | re.M)
+        if corr:
+            rep = " ".join(l.strip() for l in corr[1].splitlines() if l.strip()).replace("**", "")
+    # Vidéos généralistes : « 01 — Introduction : … » ; le numéro de partie ne s'affiche pas sur la page.
+    sections = [(re.sub(r"^\d+\s*[—-]\s*", "", nom), lignes) for nom, lignes in sections]
+    return {"titre": titre, "sections": [s for s in sections if s[1]], "reponse": rep}
 
 
 def lire_sources(slug: str) -> list[tuple[str, str]]:
@@ -57,8 +82,12 @@ def lire_sources(slug: str) -> list[tuple[str, str]]:
     pub = RACINE / "scripts" / slug / "publication.md"
     if not pub.exists():
         return []
-    description = re.search(r"```text\n(.*?)```", pub.read_text(encoding="utf-8"), re.S)[1]
-    return re.findall(r"• (.+)\n  (\S+)", description)
+    texte = pub.read_text(encoding="utf-8")
+    bloc = re.search(r"```text\n(.*?)```", texte, re.S)     # kits récents : la description est dans un bloc ; plus anciens : dans le corps
+    trouve = re.findall(r"• (.+)\n  (\S+)", bloc[1] if bloc else texte)
+    if not trouve:   # kits des vidéos généralistes : « - Constitution fédérale (RS 101), art. 136 : https://… »
+        trouve = [(t.replace(", art. ", " : art. ", 1), u) for t, u in re.findall(r"^- (.+?) : (https?://\S+)\s*$", texte, re.M)]
+    return trouve
 
 
 def lire_curriculum() -> list[dict]:
@@ -109,7 +138,7 @@ def page(titre: str, corps: str, prof: int, description: str, apercu: bool = Fal
 <nav><a href="{r}index.html#videos">Vidéos</a><a href="{r}parcours/index.html">Parcours</a><a href="{r}a-propos/index.html">À propos</a></nav>
 </div></header>"""
     pied = f"""<footer class="pied"><div class="cadre">
-<p><b>L’étude du droit</b> · Le droit suisse, une notion à la fois.</p>
+<p><b>L’étude du droit</b> · Le droit suisse démocratisé, notion par notion.</p>
 <p>Contenu sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>. Les vidéos sont des introductions pédagogiques et ne remplacent pas un conseil juridique.</p>
 <p><a href="{r}confidentialite/index.html">Protection des données</a> · <a href="{r}mentions/index.html">Mentions légales</a></p>
 </div></footer>"""
@@ -172,7 +201,7 @@ def carte(slug: str, info: dict, prof: int, numero: str) -> str:
     etat = "" if info.get("en_ligne") else '<span class="etat">Bientôt</span>'
     lien = f'{r}{slug}/index.html' if info.get("en_ligne") else None
     image = f'<img src="{r}{slug}/miniature.png" alt="" width="1280" height="720" loading="lazy">'
-    corps = f'{image}<span class="num">{e(numero_atf(slug) or "Vidéo " + numero)}</span><h3>{e(s["titre"])}</h3>{etat}'
+    corps = f'{image}<span class="num">{e(numero_atf(slug) or "Vidéo " + numero)}</span><h3>{typo(s["titre"])}</h3>{etat}'
     return f'<a class="carte" href="{lien}">{corps}</a>' if lien else f'<div class="carte inactive">{corps}</div>'
 
 
@@ -180,11 +209,11 @@ def accueil(reglages: dict, apercu: bool) -> str:
     series = {}
     for slug, info in reglages["videos"].items():
         series.setdefault(slug.split("/")[0], []).append(carte(slug, info, 0, slug.split("/")[1][:2].lstrip("0")))
-    grilles = "".join(f'<p class="sur"{"" if i == 0 else " style=\"margin-top:56px\""}>{e(MATIERES.get(m, m))}</p><h2>{"Les vidéos" if i == 0 else "Les arrêts expliqués"}</h2>'
+    grilles = "".join(f'<p class="sur"{"" if i == 0 else " style=\"margin-top:56px\""}>{e(MATIERES.get(m, m))}</p><h2>{TITRES_SERIES.get(m, "Les vidéos")}</h2>'
                       f'<div class="grille">{"".join(c)}</div>' for i, (m, c) in enumerate(series.items()))
     corps = f"""<section class="une"><div class="cadre">
 <p class="nom"><span>L’étude du droit</span></p>
-<h1>Le droit suisse, <em>une notion à la fois.</em></h1>
+<h1>Le droit suisse démocratisé, <em>notion par notion.</em></h1>
 <p class="chapeau">Des vidéos courtes qui partent d’un cas concret, posent la règle, montrent le piège classique et finissent par une question. Chaque article est vérifié sur Fedlex, chaque arrêt sur le site du Tribunal fédéral, et le script complet est en accès libre.</p>
 <p class="liens"><a class="bouton" href="#videos">Voir les vidéos</a><a class="bouton second" href="#fiches">Recevoir les fiches</a></p>
 </div></section>
@@ -199,7 +228,7 @@ def accueil(reglages: dict, apercu: bool) -> str:
 <li><b>Une question pour vous.</b> La réponse est dans la description et sur la page de la vidéo.</li>
 </ol></div></section>
 {inscription(reglages, 0)}"""
-    return page("L’étude du droit", corps, 0, "Le droit suisse, une notion à la fois : vidéos, scripts et fiches de cours.", apercu)
+    return page("L’étude du droit", corps, 0, "Le droit suisse démocratisé, notion par notion : vidéos, scripts et fiches de cours.", apercu)
 
 
 def page_video(slug: str, info: dict, reglages: dict) -> str:
@@ -217,23 +246,23 @@ def page_video(slug: str, info: dict, reglages: dict) -> str:
     # « branche » : tant que le script n'est pas fusionné dans main, le lien pointe sur sa branche.
     depot = f'{reglages["github"]}/tree/{info.get("branche", "main")}/scripts/{slug}'
     corps = f"""<section class="video"><div class="cadre">
-<p class="sur">{e(matiere)} · {e(atf or "Vidéo " + numero)}</p><h1>{e(titre_page)}</h1>
+<p class="sur">{e(matiere)} · {e(atf or "Vidéo " + numero)}</p><h1>{typo(titre_page)}</h1>
 {lecteur(info.get("youtube", ""), "scene.jpg" if (RACINE / "render/manim/media" / slug / "schemas.mp4").exists() else "miniature.png", s["titre"], reglages.get("youtube", ""))}
 </div></section>
 <section class="contenu"><div class="cadre colonnes">
 <article>
-<h2>{e(cas[0])}</h2>{"".join(f"<p>{e(t)}</p>" for _, t in cas[1])}
+<h2>{typo(cas[0])}</h2>{"".join(f"<p>{e(t)}</p>" for _, t in cas[1])}
 <details><summary>Lire le script complet</summary>{script}</details>
 {f'<details class="reponse"><summary>Voir la réponse à la question finale</summary><p>{e(s["reponse"])}</p></details>' if s["reponse"] else ''}
 </article>
 <aside>
-<div class="fiche"><p class="sur">Fiche de cours</p><p>Le cas, la règle, le piège et les sources sur une page.</p>
+<div class="fiche"><p class="sur">Fiche de cours</p><p>{"Le plan, les points à retenir, le cas pratique corrigé et les sources." if any("choses à retenir" in n.lower() for n, _ in s["sections"]) else "Le cas, la règle, le piège et les sources sur une page."}</p>
 <a class="bouton" href="fiche.pdf">Télécharger la fiche (PDF)</a></div>
 <h2>Articles et arrêts cités</h2><ul class="sources">{liste}</ul>
-<p class="petit">Lois vérifiées sur Fedlex, arrêts sur le site du Tribunal fédéral. <a href="{e(depot)}" rel="noopener">Script, audit des sources et code</a>.</p>
+<p class="petit">{"Arrêt vérifié sur le site du Conseil d’État ; textes à relire sur Légifrance." if slug.startswith("arrets-francais") else "Lois vérifiées sur Fedlex, arrêts sur le site du Tribunal fédéral."} <a href="{e(depot)}" rel="noopener">Script, audit des sources et code</a>.</p>
 </aside></div></section>
 {inscription(reglages, 2)}"""
-    if atf:
+    if atf.startswith("ATF"):
         description = (f"{atf} (BGE {atf[4:]}) expliqué simplement : {s['titre'][:1].lower() + s['titre'][1:]} "
                        "Les faits, la solution du Tribunal fédéral, le piège classique et les articles cités.")
     else:
@@ -248,7 +277,8 @@ def donnees_video(slug: str, info: dict, reglages: dict, titre: str, description
         return ""
     prog_f = RACINE / "docs/strategie/programmation.json"
     prog = json.loads(prog_f.read_text(encoding="utf-8")) if prog_f.exists() else {}
-    date = prog.get("videos", {}).get(slug) or prog.get("publiees", {}).get(slug, "")
+    # « date » dans site.json : jour de mise en ligne sur YouTube, quand il est connu avec certitude.
+    date = info.get("date") or prog.get("videos", {}).get(slug) or prog.get("publiees", {}).get(slug, "")
     domaine = reglages.get("domaine", "letudedudroit.ch")
     objet = {"@context": "https://schema.org", "@type": "VideoObject", "name": titre, "description": description,
              "thumbnailUrl": f"https://{domaine}/{slug}/miniature.png", "inLanguage": "fr-CH",
@@ -285,7 +315,7 @@ def page_texte(titre: str, chapeau: str, html_corps: str, description: str) -> s
 
 
 A_PROPOS = """<h2>Le projet</h2>
-<p>L’étude du droit explique le droit suisse une notion à la fois, pour les élèves, les apprentis, les étudiants de première année et toute personne curieuse. Les vidéos partent d’un cas, posent la règle, montrent le piège classique et finissent par une question.</p>
+<p>L’étude du droit explique le droit suisse pas à pas, pour les élèves, les apprentis, les étudiants de première année et toute personne curieuse. Les vidéos partent d’un cas, posent la règle, montrent le piège classique et finissent par une question.</p>
 <h2>Des sources vérifiées</h2>
 <p>Chaque article cité est vérifié dans sa version en vigueur sur Fedlex, et chaque arrêt sur le site du Tribunal fédéral. Pour chaque vidéo, un tableau d’audit relie chaque affirmation à sa source ; il est relu avant la publication. Le droit cantonal est signalé comme tel.</p>
 <h2>Ouvert</h2>

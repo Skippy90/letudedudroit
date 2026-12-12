@@ -1,6 +1,6 @@
 {
   "nom": "L’étude du droit",
-  "signature": "Le droit suisse, une notion à la fois.",
+  "signature": "Le droit suisse démocratisé, notion par notion.",
   "adresse": "",
   "contact": "contact@letudedudroit.ch",
   "domaine": "letudedudroit.ch",
@@ -17,49 +17,89 @@
   },
   "videos": {
     "droit-penal-general/01-trois-etages": {
-      "youtube": "",
+      "youtube": "AB1JeEiphsA",
       "en_ligne": true,
       "scene": 9.0
     },
     "droit-penal-general/02-pas-de-peine-sans-loi": {
-      "youtube": "",
+      "youtube": "B2b8NbrUm9c",
       "en_ligne": true,
       "scene": 12.8
     },
     "droit-penal-general/03-crime-delit-contravention": {
-      "youtube": "",
+      "youtube": "qvjD8xx22qA",
       "en_ligne": true,
       "scene": 9.5
     },
     "droit-penal-general/04-intention-negligence": {
-      "youtube": "",
+      "youtube": "4bj9VZ9SbqA",
       "en_ligne": true,
       "scene": 14.5
     },
     "droit-penal-general/05-commission-par-omission": {
-      "youtube": "",
+      "youtube": "8Utb5BwswHk",
       "en_ligne": true,
       "scene": 18.5
     },
     "droit-penal-general/06-faits-justificatifs": {
-      "youtube": "",
+      "youtube": "hiLrFnc7Ems",
       "en_ligne": true,
       "scene": 13.0
     },
+    "droit-penal-general/07-erreur": {
+      "youtube": "D5FmSySwCNo",
+      "scene": 12.0,
+      "en_ligne": true
+    },
+    "droit-penal-general/08-responsabilite": {
+      "youtube": "sgOu8dtV4AU",
+      "scene": 12.0,
+      "en_ligne": true
+    },
+    "droit-penal-general/10-participation": {
+      "youtube": "LTxPpmR1UDs",
+      "scene": 12.0,
+      "en_ligne": true
+    },
+    "droit-constitutionnel/01-initiative-populaire": {
+      "youtube": "hCW4uU8DaNo",
+      "en_ligne": true,
+      "scene": 10.0,
+      "branche": "site-videos-8-decembre"
+    },
+    "droit-constitutionnel/02-referendum": {
+      "youtube": "lR_YqQhqDAA",
+      "en_ligne": true,
+      "scene": 10.0,
+      "branche": "site-videos-8-decembre"
+    },
+    "droit-constitutionnel/03-conseil-federal": {
+      "youtube": "md-QMipQPbA",
+      "en_ligne": true,
+      "scene": 10.0,
+      "branche": "site-videos-8-decembre",
+      "date": "2026-12-08"
+    },
     "arrets/01-atf-130-iv-58": {
-      "youtube": "",
+      "youtube": "0SQVocBLtCU",
       "en_ligne": true,
       "scene": 18.0
     },
     "arrets/02-atf-122-iv-1": {
-      "youtube": "",
+      "youtube": "VncjWKyIRzw",
       "en_ligne": true,
       "scene": 18.0
     },
     "arrets/03-atf-141-iv-336": {
-      "youtube": "",
-      "en_ligne": false,
+      "youtube": "trKF5oHBPug",
+      "en_ligne": true,
       "scene": 18.0
+    },
+    "arrets/12-atf-116-ia-359": {
+      "youtube": "2W1Yd6EQN6s",
+      "scene": 18.0,
+      "branche": "site-videos-decembre",
+      "en_ligne": true
     },
     "arrets/15-atf-129-i-217": {
       "youtube": "h_w8Cqwrd-A",
@@ -67,6 +107,41 @@
       "scene": 18.0,
       "fiche": "scripts/arrets/15-atf-129-i-217/fiche.pdf",
       "branche": "arret-15-enregistrement"
+    },
+    "arrets/25-atf-146-i-145": {
+      "youtube": "-UamVPZM314",
+      "scene": 18.0,
+      "fiche": "scripts/arrets/25-atf-146-i-145/fiche.pdf",
+      "branche": "site-videos-decembre",
+      "en_ligne": true
+    },
+    "arrets/atf-129-i-232-zurich": {
+      "youtube": "GGB_XjCbReM",
+      "scene": 18.0,
+      "fiche": "scripts/arrets/atf-129-i-232-zurich/fiche.pdf",
+      "branche": "site-videos-decembre",
+      "en_ligne": true
+    },
+    "arrets/atf-121-i-367-minimum-vital": {
+      "youtube": "SsMUp7T9eAg",
+      "scene": 18.0,
+      "fiche": "scripts/arrets/atf-121-i-367-minimum-vital/fiche.pdf",
+      "branche": "site-videos-decembre",
+      "en_ligne": true
+    },
+    "arrets/atf-123-i-296-dahlab": {
+      "youtube": "pL_AHsrFDYw",
+      "scene": 18.0,
+      "fiche": "scripts/arrets/atf-123-i-296-dahlab/fiche.pdf",
+      "branche": "site-videos-decembre",
+      "en_ligne": true
+    },
+    "arrets-francais/fr-01-morsang-sur-orge": {
+      "youtube": "O3AP_3Rp9_4",
+      "scene": 18.0,
+      "fiche": "scripts/arrets-francais/fr-01-morsang-sur-orge/fiche.pdf",
+      "branche": "site-videos-decembre",
+      "en_ligne": true
     }
   }
 }
