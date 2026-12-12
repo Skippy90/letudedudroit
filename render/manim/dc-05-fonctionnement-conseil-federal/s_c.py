@@ -53,10 +53,10 @@ class C(CF):
         self.at(S(14, 2) - 0.02, FadeIn(lo, scale=0.8), rt=0.3); self.son("plop")
         self.at(W(14, 2, "chef") - 0.3, FadeIn(cd, shift=0.15 * DOWN), bm.animate.set_opacity(0.45), rt=0.3); self.son("ding")
         # 15.1 — le chef de département dirige son département sous sa propre responsabilité politique
-        rp_ = bandeau("Sous sa responsabilité politique", 24).move_to([3.4, -2.5, 0])
+        # L'étiquette « Sous sa responsabilité politique » est retirée : avec la bulle, c'était dit deux fois (autrice, 12 décembre 2026).
         self.at(S(15, 1) - 0.3, FadeOut(VGroup(bm, lo)), cd.animate.move_to([3.4, 2.3, 0]), rt=0.3)
         bj = bulle_mot("Je suis responsable", CREME, 22, cote=-1).move_to(ch.get_top() + [1.75, 0.45, 0])   # demande de l'autrice : la personne le dit elle-même
-        self.at(W(15, 1, "responsabilité") - 0.4, FadeIn(rp_, shift=0.15 * UP), FadeIn(bj, scale=0.7), ch.animate(rate_func=there_and_back).shift(0.12 * UP), rt=0.35); self.son("plop")
+        self.at(W(15, 1, "responsabilité") - 0.4, FadeIn(bj, scale=0.7), ch.animate(rate_func=there_and_back).shift(0.12 * UP), rt=0.35); self.son("plop")
         # 15.2 — il peut donner des instructions, procéder à des contrôles et intervenir lui-même dans une affaire
         i3 = [megaphone(0.6), loupe(0.6), dossier(0.6)]; n3 = ["Donner des instructions", "Contrôler", "Intervenir lui-même"]
         l3 = VGroup(*[VGroup(i3[k].set(height=0.6), tuile(n3[k], CREME, 4.2, 0.66, 21)).arrange(RIGHT, buff=0.3) for k in range(3)]).arrange(DOWN, buff=0.32, aligned_edge=LEFT).move_to([3.4, 0.2, 0])
