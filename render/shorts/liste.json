@@ -465,5 +465,294 @@
   "apres": 2.3,
   "son_debut": "/home/claude/natif/sons/pop.wav",
   "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "26-conseil-federal-trois-tours",
+  "video": "/tmp/shorts/cf-source-v2.mp4",
+  "srt": "/tmp/shorts/cf.srt",
+  "segments": [
+   [
+    365.75,
+    408.6
+   ]
+  ],
+  "accroche": [
+   "Conseil fédéral :",
+   "pourquoi plusieurs tours",
+   "de scrutin ?"
+  ],
+  "geant": "3 tours",
+  "accroche_reseaux": [
+   "pour élire un conseiller fédéral,",
+   "le 9 décembre 2026. Pourquoi ?"
+  ],
+  "note": "Actualité du 9 décembre 2026 : élection au troisième tour (admin.ch ; RTS). Aucun nom ni parti à l'image."
+ },
+ {
+  "id": "N02-conseil-federal-trois-tours",
+  "video": "/tmp/shorts/cf-source-v2.mp4",
+  "srt": "/tmp/shorts/cf.srt",
+  "segments": [
+   [
+    365.75,
+    408.6
+   ]
+  ],
+  "accroche": [
+   "Conseil fédéral :",
+   "pourquoi plusieurs tours ?"
+  ],
+  "natif": "/tmp/natif/videos/tours/1000p30/tours.mp4",
+  "hauteur_natif": 1000,
+  "note": "Scène redessinée pour le format vertical (render/shorts/natif/tours.py) ; voix de la vidéo validée. Actualité du 9 décembre 2026 : élection au troisième tour (admin.ch ; RTS). Aucun nom ni parti à l'image.",
+  "avant": 0.6,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N03-conseil-federal-qui-elit-actu",
+  "video": "/tmp/reel/out/voix-b.wav",
+  "srt": "/tmp/reel/out/sous-titres-b.srt",
+  "segments": [
+   [
+    0.0,
+    50.99
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu/1000p30/actu-b.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026 : accroche, chute et appel enregistrés par l'autrice, autour des passages 1 à 4 de la vidéo validée (render/shorts/natif/qui_elit_actu.py, voix montée par monter_reel.py). Aucun nom ni parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N04-conseil-federal-qui-elit-actu-date",
+  "video": "/tmp/reel/out/voix-g.wav",
+  "srt": "/tmp/reel/out/sous-titres-g.srt",
+  "segments": [
+   [
+    0.0,
+    50.84
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu/1000p30/actu-g.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026 : accroche, chute et appel enregistrés par l'autrice, autour des passages 1 à 4 de la vidéo validée (render/shorts/natif/qui_elit_actu.py, voix montée par monter_reel.py). Aucun nom ni parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N05-conseil-federal-qui-elit-actu-sans-chute",
+  "video": "/tmp/reel/out/voix-c.wav",
+  "srt": "/tmp/reel/out/sous-titres-c.srt",
+  "segments": [
+   [
+    0.0,
+    47.52
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu/1000p30/actu-c.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026 : accroche, chute et appel enregistrés par l'autrice, autour des passages 1 à 4 de la vidéo validée (render/shorts/natif/qui_elit_actu.py, voix montée par monter_reel.py). Aucun nom ni parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N06-conseil-federal-qui-elit-actu-date-sans-chute",
+  "video": "/tmp/reel/out/voix-d.wav",
+  "srt": "/tmp/reel/out/sous-titres-d.srt",
+  "segments": [
+   [
+    0.0,
+    47.37
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu/1000p30/actu-d.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026 : accroche, chute et appel enregistrés par l'autrice, autour des passages 1 à 4 de la vidéo validée (render/shorts/natif/qui_elit_actu.py, voix montée par monter_reel.py). Aucun nom ni parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N07-conseil-federal-qui-elit-actu-date-greffe",
+  "video": "/tmp/reel/out/voix-e.wav",
+  "srt": "/tmp/reel/out/sous-titres-e.srt",
+  "segments": [
+   [
+    0.0,
+    47.51
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu/1000p30/actu-e.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026, accroche datée avec une greffe demandée par l'autrice : « un fauteuil très convoité » vient de la prise précédente (monter_reel.py, version e). Sans la chute. Aucun nom ni parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N08-reel-qui-elit-final",
+  "video": "/tmp/reel/out2/voix-brut.wav",
+  "srt": "/tmp/reel/out2/sous-titres-brut.srt",
+  "segments": [
+   [
+    0.0,
+    47.44
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu2/1000p30/actu2.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026, version finale : accroche datée, deux premières phrases redites par l'autrice, voix de la vidéo validée à partir du passage 2, nom de l'élu dit par l'autrice (admin.ch), appel. Scène qui_elit_actu2.py, voix monter_reel2.py. Aucun parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N09-reel-qui-elit-pauses-nettoyees",
+  "video": "/tmp/reel/out2/voix-propre.wav",
+  "srt": "/tmp/reel/out2/sous-titres-propre.srt",
+  "segments": [
+   [
+    0.0,
+    47.44
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu2/1000p30/actu2.mp4",
+  "hauteur_natif": 1000,
+  "note": "Comme N08, mais les pauses de l'enregistrement 40 où une voix de fond s'entendait sont remplacées par le bruit de la pièce (render/shorts/natif/nettoyer_pauses.py, monter_reel2.py propre). Les mots ne sont pas touchés ; durées et repères identiques, même scène.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N10-reel-qui-elit-nom-au-debut",
+  "video": "/tmp/reel/out3/voix-brut.wav",
+  "srt": "/tmp/reel/out3/sous-titres-brut.srt",
+  "segments": [
+   [
+    0.0,
+    49.29
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu3/1000p30/actu3.mp4",
+  "hauteur_natif": 1000,
+  "note": "Reel d'actualité du 9 décembre 2026, enregistrement 42 (refait au calme : une voix de fond s'entendait dans le 40). « Le nouvel élu s'appelle Marco Chiesa » dans l'accroche, après « a trouvé preneur » (demande de l'autrice) ; phrase redite : « les citoyens suisses n'ont directement élu aucune d'entre elles » ; voix de la vidéo validée à partir du passage 2 ; appel. Scène qui_elit_actu3.py, voix monter_reel3.py. Source du fait : admin.ch. Aucun parti à l'image.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N11-reel-qui-elit-bruit-attenue",
+  "video": "/tmp/reel/out3/voix-net.wav",
+  "srt": "/tmp/reel/out3/sous-titres-net.srt",
+  "segments": [
+   [
+    0.0,
+    49.29
+   ]
+  ],
+  "accroche": [
+   "Qui élit vraiment",
+   "le Conseil fédéral ?"
+  ],
+  "natif": "/tmp/natif/videos/qui_elit_actu3/1000p30/actu3.mp4",
+  "hauteur_natif": 1000,
+  "note": "Comme N10, avec le bruit de pièce atténué sur la seule phrase « les citoyens suisses n'ont directement élu aucune d'entre elles » (render/shorts/natif/attenuer_bruit.py, monter_reel3.py net) : l'autrice entendait un bruit de fond vers 0:15. Traitement à juger par son oreille ; sinon la phrase est à redire au calme. Même scène, mêmes repères.",
+  "avant": 0.45,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N12-election-marco-chiesa",
+  "video": "/tmp/chiesa/out/voix.wav",
+  "srt": "/tmp/chiesa/out/sous-titres.srt",
+  "segments": [
+   [
+    0.0,
+    88.36
+   ]
+  ],
+  "accroche": [
+   "Comment Marco Chiesa",
+   "a été élu ?"
+  ],
+  "natif": "/tmp/natif/videos/chiesa/1000p30/chiesa.mp4",
+  "hauteur_natif": 1000,
+  "note": "Short d'actualité du 10 décembre 2026 : l'élection de Marco Chiesa au Conseil fédéral (9 décembre 2026), la formule magique, le ticket, le retrait de Michael Graber, les trois tours. Texte et audit : scripts/shorts/03-election-marco-chiesa. Voix : enregistrement 43 de l'autrice (voice/shorts/03-election-marco-chiesa), montage render/shorts/natif/monter_chiesa.py, scène render/shorts/natif/chiesa.py. Chiffres : tableau du Parlement (parlament.ch), consulté le 10 décembre 2026. Aucun logo ni couleur de parti ; rien n'est mis en ligne par l'agent.",
+  "avant": 0.75,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav"
+ },
+ {
+  "id": "N13-langues-conseil-federal",
+  "video": "/tmp/langues/out/voix.wav",
+  "srt": "/tmp/langues/out/sous-titres.srt",
+  "segments": [
+   [
+    0.0,
+    60.09
+   ]
+  ],
+  "accroche": [
+   "Deux Tessinois",
+   "au Conseil fédéral"
+  ],
+  "natif": "/tmp/natif/videos/langues/1150p30/langues.mp4",
+  "hauteur_natif": 1150,
+  "note": "Reel d'actualité du 10 décembre 2026 : la répartition linguistique du Conseil fédéral après l'élection du 9 décembre 2026 (art. 175 al. 4 Cst., pas de quota, clause cantonale supprimée en 1999). Texte et audit : scripts/shorts/04-repartition-linguistique. Voix : enregistrement 47 de l'autrice, montage render/shorts/natif/monter_langues.py, scène render/shorts/natif/langues.py. Question finale voulue par l'autrice. Aucun parti, aucun drapeau cantonal ; rien n'est mis en ligne par l'agent.",
+  "avant": 0.75,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav",
+  "taille_sous_titres": 70,
+  "y_natif": 215,
+  "y_marque": 130
  }
 ]
