@@ -168,7 +168,7 @@ class BandeAnnonce(Scene):
         bas = c.pastille(c.texte("du droit", 96, "#FFFFFF", gras=True), buff=0.14)
         titre = VGroup(haut, bas).arrange(DOWN, aligned_edge=LEFT, buff=0.18).next_to(logo, RIGHT, buff=0.55)
         titre.align_to(logo, UP).shift(UP * 0.12)
-        accroche = c.texte("Le droit suisse, une notion à la fois", c.T_SOUS_TITRE, c.GRIS)
+        accroche = c.texte("Le droit suisse démocratisé, notion par notion", c.T_SOUS_TITRE, c.GRIS)
         VGroup(logo, titre).move_to([0, 0.6, 0])
         accroche.next_to(VGroup(logo, titre), DOWN, buff=0.5)
         self.dechirer([pages, article], [], vertical=False, graine=19)

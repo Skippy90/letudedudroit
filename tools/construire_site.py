@@ -109,7 +109,7 @@ def page(titre: str, corps: str, prof: int, description: str, apercu: bool = Fal
 <nav><a href="{r}index.html#videos">Vidéos</a><a href="{r}parcours/index.html">Parcours</a><a href="{r}a-propos/index.html">À propos</a></nav>
 </div></header>"""
     pied = f"""<footer class="pied"><div class="cadre">
-<p><b>L’étude du droit</b> · Le droit suisse, une notion à la fois.</p>
+<p><b>L’étude du droit</b> · Le droit suisse démocratisé, notion par notion.</p>
 <p>Contenu sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>. Les vidéos sont des introductions pédagogiques et ne remplacent pas un conseil juridique.</p>
 <p><a href="{r}confidentialite/index.html">Protection des données</a> · <a href="{r}mentions/index.html">Mentions légales</a></p>
 </div></footer>"""
@@ -184,7 +184,7 @@ def accueil(reglages: dict, apercu: bool) -> str:
                       f'<div class="grille">{"".join(c)}</div>' for i, (m, c) in enumerate(series.items()))
     corps = f"""<section class="une"><div class="cadre">
 <p class="nom"><span>L’étude du droit</span></p>
-<h1>Le droit suisse, <em>une notion à la fois.</em></h1>
+<h1>Le droit suisse démocratisé, <em>notion par notion.</em></h1>
 <p class="chapeau">Des vidéos courtes qui partent d’un cas concret, posent la règle, montrent le piège classique et finissent par une question. Chaque article est vérifié sur Fedlex, chaque arrêt sur le site du Tribunal fédéral, et le script complet est en accès libre.</p>
 <p class="liens"><a class="bouton" href="#videos">Voir les vidéos</a><a class="bouton second" href="#fiches">Recevoir les fiches</a></p>
 </div></section>
@@ -199,7 +199,7 @@ def accueil(reglages: dict, apercu: bool) -> str:
 <li><b>Une question pour vous.</b> La réponse est dans la description et sur la page de la vidéo.</li>
 </ol></div></section>
 {inscription(reglages, 0)}"""
-    return page("L’étude du droit", corps, 0, "Le droit suisse, une notion à la fois : vidéos, scripts et fiches de cours.", apercu)
+    return page("L’étude du droit", corps, 0, "Le droit suisse démocratisé, notion par notion : vidéos, scripts et fiches de cours.", apercu)
 
 
 def page_video(slug: str, info: dict, reglages: dict) -> str:
@@ -285,7 +285,7 @@ def page_texte(titre: str, chapeau: str, html_corps: str, description: str) -> s
 
 
 A_PROPOS = """<h2>Le projet</h2>
-<p>L’étude du droit explique le droit suisse une notion à la fois, pour les élèves, les apprentis, les étudiants de première année et toute personne curieuse. Les vidéos partent d’un cas, posent la règle, montrent le piège classique et finissent par une question.</p>
+<p>L’étude du droit explique le droit suisse pas à pas, pour les élèves, les apprentis, les étudiants de première année et toute personne curieuse. Les vidéos partent d’un cas, posent la règle, montrent le piège classique et finissent par une question.</p>
 <h2>Des sources vérifiées</h2>
 <p>Chaque article cité est vérifié dans sa version en vigueur sur Fedlex, et chaque arrêt sur le site du Tribunal fédéral. Pour chaque vidéo, un tableau d’audit relie chaque affirmation à sa source ; il est relu avant la publication. Le droit cantonal est signalé comme tel.</p>
 <h2>Ouvert</h2>
