@@ -17,7 +17,7 @@ class K1(Ini):
         sg = VGroup(liste_sig(0.6, 5, 5), puce("120 000 signatures valables", 20)).arrange(DOWN, buff=0.2).move_to([4.6, 0.4, 0])
         self.ap(W(77, 2, "signatures") - 0.8, sg, d=LEFT, rt=0.35, son="ding")
         # 78 — deux propositions indépendantes
-        ce = cercle(ini.corps, AMBRE, 0.12); si = bandeau("Deux propositions sans lien entre elles", 24).next_to(ini, DOWN, buff=0.3)
+        ce = cercle(ini.corps, AMBRE, 0.2); si = bandeau("Deux propositions sans lien entre elles", 24).move_to([-0.7, -1.75, 0])
         self.at(W(78, 1, "deux") - 0.3, Create(ce), rt=0.3); self.son("tic")
         self.at(W(78, 1, "indépendantes") - 0.4, FadeIn(si, shift=0.15 * UP), ini.corps[0].animate.shift(0.12 * UP), ini.corps[1].animate.shift(0.12 * DOWN), rt=0.35)
         # 79 — le vote est-il obligatoire ?
@@ -39,7 +39,9 @@ class K1(Ini):
         # 82.1 — pouce, abonnement, cloche
         self.vider(S(82, 1) - 0.4, rt=0.3)
         mc = puce("Cette vidéo vous a aidé ?", 36).move_to([0, 2.4, 0])
-        act = VGroup(*[tuile(x, CREME, 3.9, 1.3, 28) for x in ("Un pouce bleu", "S'abonner", "Activer la cloche")]).arrange(RIGHT, buff=0.4).move_to([0, 0.0, 0])
+        ics = [pouce(0.95, pastille=True), bouton_abo(1.25), cloche(1.5)]      # des icônes, pas du texte (demande de l'autrice) ; dessins de la chaîne
+        for i, x in zip(ics, (-4.4, 0.0, 4.4)): i.move_to([x, 0.35, 0])
+        act = VGroup(*[VGroup(i, bandeau(n, 24).move_to([i.get_x(), -1.35, 0])) for i, n in zip(ics, ("Un pouce bleu", "S'abonner", "Activer la cloche"))])
         self.at(S(82, 1) + 0.2, FadeIn(mc, scale=0.85), rt=0.35)
         for k, m in enumerate(("pouce", "abonner", "cloche")):
             self.ap(W(82, 1, m) - 0.4, act[k], rt=0.3, son="plop")

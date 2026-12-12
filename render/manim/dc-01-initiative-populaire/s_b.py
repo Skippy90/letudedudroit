@@ -39,7 +39,7 @@ class Bb(Ini):
         ce = cercle(co); self.play(Create(ce), run_time=0.3)
         # 9.1 — la Constitution distingue deux possibilités
         self.vider(S(9, 1) - 0.4, rt=0.3)
-        t9 = puce("Deux possibilités", 40).move_to([0, 2.6, 0])
+        t9 = puce("Deux possibilités", 40).move_to([0, 3.05, 0])
         self.at(S(9, 1) + 0.2, FadeIn(t9, scale=0.85), rt=0.4)
         # 9.2 — art. 138 : révision totale ; 9.3 — art. 139 : révision partielle
         a = constit("Art. 138", 0.85).move_to([-3.6, 0.5, 0]); la = VGroup(puce("Révision totale", 30), bandeau("Toute la Constitution", 22)).arrange(DOWN, buff=0.15).next_to(a, DOWN, buff=0.22)
