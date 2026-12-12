@@ -264,3 +264,76 @@ _play0 = Ini.play
 def _play(self, *a, **k):
     _play0(self, *a, **k); _cadre_controle(self)
 Ini.play = _play
+
+
+def _textes(m):
+    return [x for x in m.get_family() if isinstance(x, Text) and getattr(x, "text", "") and x.get_fill_opacity() > 0.3]
+
+
+def _chevauchements(self):
+    """Contrôle des chevauchements : deux éléments porteurs de texte dont les boîtes se recouvrent en partie (aucun ne contient l'autre).
+    Écrit « CHEVAUCHEMENT » dans le journal ; chaque ligne est à regarder sur l'image (un tampon posé sur une feuille est voulu)."""
+    import os
+    if os.environ.get("INI_CADRE", "1") == "0" or not hasattr(self, "filc"): return
+    exclus = {id(m) for m in (self.fond, self.filc, self.deco, self.camera.frame)}
+    els = []
+    for top in self.mobjects:
+        if id(top) in exclus or not isinstance(top, VMobject): continue
+        tx = _textes(top)
+        if not tx or top.width > 13.5: continue
+        els.append((top, tx, top.get_left()[0], top.get_right()[0], top.get_bottom()[1], top.get_top()[1]))
+    vus = self.__dict__.setdefault("_ch", set())
+    for i in range(len(els)):
+        for j in range(i + 1, len(els)):
+            a, ta, al, ar, ab, at_ = els[i]; b, tb, bl, br, bb, bt = els[j]
+            w = min(ar, br) - max(al, bl); h = min(at_, bt) - max(ab, bb)
+            if w <= 0.06 or h <= 0.06: continue
+            if (al <= bl and ar >= br and ab <= bb and at_ >= bt) or (bl <= al and br >= ar and bb <= ab and bt >= at_): continue
+            # le recouvrement doit toucher un texte de l'un ou de l'autre
+            def touche(tx, l, r, bo, to): return any(min(x.get_right()[0], r) - max(x.get_left()[0], l) > 0.03 and min(x.get_top()[1], to) - max(x.get_bottom()[1], bo) > 0.03 for x in tx)
+            if not (touche(ta, bl, br, bb, bt) or touche(tb, al, ar, ab, at_)): continue
+            cle = (ta[0].text[:20], tb[0].text[:20])
+            if cle in vus: continue
+            vus.add(cle)
+            from temps import M
+            tv = self.renderer.time + M(self.T0)
+            print(f"CHEVAUCHEMENT {type(self).__name__} à {int(tv // 60)}:{tv % 60:04.1f} : « {ta[0].text[:28]} » / « {tb[0].text[:28]} »")
+
+
+def _play2(self, *a, **k):
+    _play0(self, *a, **k); _cadre_controle(self); _chevauchements(self)
+Ini.play = _play2
+
+
+BLEU_POUCE = "#3B82F6"
+
+
+def pouce(e=1.0, couleur=BLEU_POUCE, pastille=False):
+    """Un pouce levé, dessin de la chaîne : silhouette pleine dans une pastille crème (aplat, sans contour)."""
+    fonce = "#1D4ED8"
+    pastille_ = Circle(1.0, fill_color=CREME, fill_opacity=1, stroke_width=0)
+    paume = RoundedRectangle(corner_radius=0.2, width=0.78, height=0.74, fill_color=couleur, fill_opacity=1, stroke_width=0).move_to([0.14, -0.2, 0])
+    doigt = RoundedRectangle(corner_radius=0.15, width=0.3, height=0.86, fill_color=couleur, fill_opacity=1, stroke_width=0).rotate(-0.3).move_to([-0.02, 0.33, 0])
+    phal = VGroup(*[RoundedRectangle(corner_radius=0.085, width=0.36, height=0.17, fill_color=couleur, fill_opacity=1, stroke_color=fonce, stroke_width=1.5).move_to([0.46, 0.06 - 0.172 * k, 0]) for k in range(4)])
+    manche = RoundedRectangle(corner_radius=0.07, width=0.26, height=0.72, fill_color=fonce, fill_opacity=1, stroke_width=0).move_to([-0.48, -0.21, 0])
+    main = VGroup(doigt, paume, phal, manche).move_to([0.0, 0.02, 0])
+    # Dès l'épisode 02 : sans la pastille crème (demande de l'autrice, 5 décembre 2026) ; l'épisode 01 l'appelle avec pastille=True.
+    return _vivant((VGroup(pastille_, main) if pastille else VGroup(main)).scale(e), 0.04 * e)
+
+
+def bouton_abo(e=1.0):
+    """Un bouton « S'abonner » générique : pastille crème, texte rouge, petit personnage."""
+    f = RoundedRectangle(corner_radius=0.32, width=2.9, height=0.8, fill_color=CREME, fill_opacity=1, stroke_color=ENCRE, stroke_width=3)
+    t = T("S'abonner", 28, ROUGE).move_to(f.get_center() + 0.22 * RIGHT)
+    p = VGroup(Circle(0.11, fill_color=ROUGE, fill_opacity=1, stroke_width=0), Arc(radius=0.17, start_angle=0, angle=PI, color=ROUGE, stroke_width=5).shift(0.3 * DOWN)).move_to(f.get_left() + [0.42, 0.02, 0])
+    return _vivant(VGroup(f, t, p).scale(e), 0.04 * e)
+
+
+def cloche(e=1.0, couleur=AMBRE):
+    """Une cloche : dôme, bord, battant, deux ondes."""
+    pts = [[-0.48, -0.3, 0], [-0.4, -0.1, 0], [-0.36, 0.25, 0], [-0.2, 0.52, 0], [0, 0.6, 0], [0.2, 0.52, 0], [0.36, 0.25, 0], [0.4, -0.1, 0], [0.48, -0.3, 0]]
+    dome = VMobject(fill_color=couleur, fill_opacity=1, stroke_color=ENCRE, stroke_width=3).set_points_smoothly([np.array(p) for p in pts]); dome.add_line_to(np.array(pts[0]))
+    bord = RoundedRectangle(corner_radius=0.07, width=1.15, height=0.16, fill_color=couleur, fill_opacity=1, stroke_color=ENCRE, stroke_width=3).move_to([0, -0.36, 0])
+    batt = Circle(0.11, fill_color=ENCRE, fill_opacity=1, stroke_width=0).move_to([0, -0.52, 0]); anse = Circle(0.08, color=ENCRE, stroke_width=3).move_to([0, 0.68, 0])
+    ondes = VGroup(Arc(radius=0.78, start_angle=0.25, angle=0.7, color=CREME, stroke_width=5), Arc(radius=0.78, start_angle=PI - 0.95, angle=0.7, color=CREME, stroke_width=5))
+    return _vivant(VGroup(anse, batt, dome, bord, ondes).scale(e), 0.04 * e)
