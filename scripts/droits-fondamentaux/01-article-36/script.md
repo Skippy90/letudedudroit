@@ -13,7 +13,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
 | 1 | **LES FAITS** — récit, posé.  | Peut-on interdire une manifestation au nom de la sécurité routière ? Et si l'interdiction est prévue par la loi, cela suffit-il à la rendre constitutionnelle ? |
-| 2 | **LES FAITS** — récit, posé.  | En juillet 2023, une organisation demande l'autorisation de manifester sur un tronçon de l'autoroute N01, à l'entrée de Lausanne, entre la Bourdonnette et la Maladière. |
+| 2 | **LES FAITS** — récit, posé.  | En juillet 2023, une organisation demande l'autorisation de manifester sur un tronçon de l'autoroute, à l'entrée de Lausanne, entre la Bourdonnette et la Maladière. |
 | 3 | **LES FAITS** — récit, posé.  | Son objectif : protester contre la politique d'élargissement des autoroutes. Elle prévoit une journée de rassemblement, des cortèges et des activités ouvertes au public. |
 | 4 | **LES FAITS** — récit, posé.  | La manifestation devait avoir lieu le 20 avril 2024, de sept heures à minuit, avec des activités ouvertes au public jusqu'à vingt-deux heures. Environ mille personnes étaient attendues. Pour l'organiser, il aurait fallu fermer une partie de l'autoroute. |
 | 5 | **LES FAITS** — récit, posé.  | L'Office fédéral des routes refuse. Il invoque les intérêts publics touchés, notamment la circulation et la sécurité. Le Tribunal administratif fédéral confirme ce refus. |
