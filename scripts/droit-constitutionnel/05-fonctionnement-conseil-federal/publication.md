@@ -44,6 +44,8 @@ Sources
 
 Script, audit et sources : https://github.com/Skippy90/letudedudroit/tree/main/scripts/droit-constitutionnel/05-fonctionnement-conseil-federal (en ligne après la fusion de la pull request)
 
+Miniature : photo « Bundeshaus West Vestibül und Vorzimmer » par Sandstein, Wikimedia Commons, licence CC BY 3.0 (recadrée ; texte et rouages ajoutés). https://commons.wikimedia.org/wiki/File:Bundeshaus_West_Vestib%C3%BCl_und_Vorzimmer.jpg
+
 Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Commentaire à épingler
@@ -58,7 +60,7 @@ Conseil fédéral, droit suisse, droit constitutionnel, départements fédéraux
 
 - Vidéo : `Conseil-federal-fonctionnement_v5.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Conseil-federal-fonctionnement_sous-titres.srt`.
-- Miniature : `miniature-conseil-federal-fonctionnement.png` (« Voter non. Défendre le oui. »).
+- Miniature (demande du 13 décembre 2026, photo réelle et rouage) : `miniature-conseil-federal-fonctionnement-photo-A.jpg`, recommandée : le vestibule du Palais fédéral ouest, siège du Conseil fédéral, avec deux rouages posés sur le sol ; la croix suisse du dallage est le moyeu du grand. Variante `…-photo-B.jpg` : deux rouages debout, à droite. La miniature dessinée (« Voter non. Défendre le oui. ») est écartée.
 
 ## Choix d'image (à confirmer)
 
