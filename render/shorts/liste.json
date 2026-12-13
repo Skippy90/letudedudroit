@@ -762,7 +762,7 @@
   "segments": [
    [
     0.0,
-    56.43
+    56.83
    ]
   ],
   "accroche": [
@@ -771,7 +771,7 @@
   ],
   "natif": "/tmp/natif/videos/departements/1150p30/Departements.mp4",
   "hauteur_natif": 1150,
-  "note": "Reel du 13 décembre 2026, version 3 : comment les départements sont répartis au Conseil fédéral. Ouverture sur l'actualité (élection de Marco Chiesa le 9 décembre 2026, département connu le lendemain) ; la question est « comment » (couverture), le passage 18 de la version 2 n'est plus dit ; question finale écrite à l'écran, sans voix, proposée par l'agent et à valider par l'autrice. Voix de la vidéo validée « Comment fonctionne le Conseil fédéral ? » (épisode 05, version 5), passages 1, 19, 20, 22, 24 (phrase 1) et 25, sans les bruitages de la vidéo ; montage render/shorts/natif/monter_departements.py, scène render/shorts/natif/departements.py. Fait d'actualité : sources de l'audit de l'épisode 05. Base légale affichée : art. 35 al. 3 LOGA (Fedlex, état le 1er mai 2025). Seul nom à l'image : Marco Chiesa, que la voix nomme ; aucun parti ; rien n'est mis en ligne par l'agent.",
+  "note": "Reel du 13 décembre 2026, version 3 : comment les départements sont répartis au Conseil fédéral. Ouverture sur l'actualité (élection de Marco Chiesa le 9 décembre 2026, département connu le lendemain) ; la question est « comment » (couverture), le passage 18 de la version 2 n'est plus dit ; question finale écrite à l'écran, sans voix : celle de l'autrice (« que pensez-vous de la répartition actuelle du gouvernement ? »), précisée en « des départements » (version 4). Voix de la vidéo validée « Comment fonctionne le Conseil fédéral ? » (épisode 05, version 5), passages 1, 19, 20, 22, 24 (phrase 1) et 25, sans les bruitages de la vidéo ; montage render/shorts/natif/monter_departements.py, scène render/shorts/natif/departements.py. Fait d'actualité : sources de l'audit de l'épisode 05. Base légale affichée : art. 35 al. 3 LOGA (Fedlex, état le 1er mai 2025). Seul nom à l'image : Marco Chiesa, que la voix nomme ; aucun parti ; rien n'est mis en ligne par l'agent.",
   "avant": 0.75,
   "apres": 2.3,
   "son_debut": "/home/claude/natif/sons/pop.wav",

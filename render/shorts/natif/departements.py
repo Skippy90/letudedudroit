@@ -4,7 +4,8 @@ montée par render/shorts/natif/monter_departements.py. Rien n'est réenregistr�
 Version 2, à la demande de l'autrice : le reel s'ouvre sur l'actualité (passage 1) au lieu de la liste des départements ; la couverture pose
 la question ; un petit drapeau suisse et « Conseil fédéral » restent en haut de l'image du début à la fin.
 Version 3, à la demande de l'autrice : la question est « comment », pas « qui » (couverture ; le passage 18 n'est plus dit) ; le reel finit
-sur une question écrite à l'écran, pendant 3,6 secondes sans voix (proposée par l'agent, à valider), puis le logo.
+sur une question écrite à l'écran, pendant 4 secondes sans voix, puis le logo. La question est celle de l'autrice (« que pensez-vous de la
+répartition actuelle du gouvernement ? »), précisée en « des départements » pour qu'on ne la lise pas comme une question sur les partis.
 Choix d'image : les bonshommes de la série, sans ressemblance, aucun parti (un parti est montré par des militants et une banderole sans logo) ;
 seul Marco Chiesa porte une étiquette de nom, parce que la voix le nomme ; la date, « Le lendemain » et « Dès 2027 » sont ceux que la vidéo
 affiche ; les pictogrammes des départements sont ceux de la vidéo ; l'article affiché est celui que la vidéo affiche (art. 35 al. 3 LOGA,
@@ -255,16 +256,16 @@ class Departements(Scene):
         self.at(W("25c", "refuser") - 0.1, ta.animate(rate_func=there_and_back).scale(1.08), rt=0.4)
 
         # ---------- Question finale, écrite seulement (demande de l'autrice : « une question à la fin pour ne pas finir de manière si abrupte »).
-        # La voix de l'autrice ne la dit pas : aucune voix n'est ajoutée. Question proposée par l'agent, à valider par l'autrice.
+        # La voix de l'autrice ne la dit pas : aucune voix n'est ajoutée. Question d'opinion voulue par l'autrice ; la chaîne, elle, ne donne pas d'avis.
         self.vider(DV + 0.1, rt=0.25)
         ev = T("Et vous ?", 88, AMBRE).move_to([0, K * 3.05, 0])
-        qf = question(["Quel département", "aimeriez-vous diriger ?"], 54).move_to([0, K * 1.2, 0])
-        tf = VGroup(*[tuile_dep(k, 1.3).move_to([XS[k], K * -1.25, 0]) for k in range(7)])
-        lc = puce("Dites-le en commentaire", 42).move_to([0, K * -3.3, 0])
+        qf = question(["Que pensez-vous", "de la répartition actuelle", "des départements ?"], 48).move_to([0, K * 0.95, 0])
+        tf = VGroup(*[tuile_dep(k, 1.3).move_to([XS[k], K * -1.6, 0]) for k in range(7)])
+        lc = puce("Dites-le en commentaire", 42).move_to([0, K * -3.4, 0])
         self.play(FadeIn(ev, scale=1.2), FadeIn(qf, scale=0.92), run_time=0.3)
         self.play(LaggedStart(*[FadeIn(t, shift=0.2 * UP) for t in tf], lag_ratio=0.07), run_time=0.5)
         self.at(DV + 1.45, FadeIn(lc, shift=0.15 * UP), rt=0.3)
-        self.at(DV + 2.6, LaggedStart(*[t.animate(rate_func=there_and_back).scale(1.12) for t in tf], lag_ratio=0.07), rt=0.6)
+        self.at(DV + 3.0, LaggedStart(*[t.animate(rate_func=there_and_back).scale(1.12) for t in tf], lag_ratio=0.07), rt=0.6)
 
         # ---------- Sortie — le logo et la marque sonore, comme à la fin des vidéos
         self.vider(D + 0.15, rt=0.25)

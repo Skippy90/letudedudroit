@@ -34,7 +34,7 @@ Celles de l'audit de l'épisode 05 (`scripts/droit-constitutionnel/05-fonctionne
 
 ## Question finale (0:53)
 
-« Et vous ? Quel département aimeriez-vous diriger ? Dites-le en commentaire. » Écrite à l'écran pendant 3,6 secondes, sans voix : la voix de l'autrice n'est ni prolongée ni imitée. Question d'opinion, sans affirmation juridique, proposée par l'agent : **à valider par l'autrice**. Si elle veut la dire, elle enregistre la dernière phrase du reel puis la question, et la prise est montée à la place.
+« Et vous ? Que pensez-vous de la répartition actuelle des départements ? Dites-le en commentaire. » Écrite à l'écran pendant 4 secondes, sans voix : la voix de l'autrice n'est ni prolongée ni imitée. Question d'opinion voulue par l'autrice (ses mots : « que pensez-vous de la répartition actuelle du gouvernement ? »). **Un mot changé par l'agent, à confirmer** : « des départements » au lieu de « du gouvernement », pour que la question ne soit pas lue comme portant sur la répartition des sièges entre les partis, dont le reel ne parle pas. Aucune affirmation juridique. La chaîne ne donne pas son avis, ni dans le reel ni dans les réponses aux commentaires. Si l'autrice veut dire la question, elle enregistre la dernière phrase du reel puis la question, et la prise est montée à la place.
 
 ## Contrôles faits
 

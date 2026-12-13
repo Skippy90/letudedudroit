@@ -7,7 +7,7 @@ Version 2, à la demande de l'autrice : la liste des sept départements (passage
 (passage 1).
 Version 3, à la demande de l'autrice (« la question devrait être comment et pas qui », « une question à la fin pour ne pas finir de manière si
 abrupte ») : le passage 18 (« qui reçoit quel département ? ») est retiré, l'actualité enchaîne sur le passage 19 ; la question du reel est
-« comment » (couverture, puis « Comment ? » au passage 22). Après le dernier mot, quelques secondes sans voix (3,6 s) portent une question écrite à
+« comment » (couverture, puis « Comment ? » au passage 22). Après le dernier mot, quelques secondes sans voix (4 s) portent une question écrite à
 l'écran, avant le logo : la voix de l'autrice n'est ni prolongée ni imitée. Chaque raccord tombe entre deux phrases, dans un silence de la piste ;
 la pause qui suit chaque bloc est le vrai silence de la pièce, pris à la suite du bloc.
 Sorties : voix.wav, sous-titres.srt, sous-titres-a-livrer.srt, reperes.json.
@@ -22,7 +22,7 @@ SRC = os.environ.get("DEP_VOIX", CF5 + "/son/voix_p.wav")
 O = sys.argv[1] if len(sys.argv) > 1 else "/tmp/dep/out"; subprocess.run(["mkdir", "-p", O])
 TIM = {l["ligne"]: l for l in json.load(open(os.environ["D296_TIMINGS"]))["lignes"]}
 # Blocs : (ligne, première phrase, dernière phrase, pause après en secondes)
-QUESTION_FIN = 3.6          # secondes sans voix après le dernier bloc, pour la question écrite à l'écran
+QUESTION_FIN = 4.0          # secondes sans voix après le dernier bloc, pour la question écrite à l'écran
 BLOCS = [(1, 1, 2, 0.55), (19, 1, 3, None), (20, 1, 2, 0.60), (22, 1, 4, 0.60), (24, 1, 1, 0.50), (25, 1, 3, 0.35)]
 # None : le bloc suivant est la suite immédiate dans la vidéo, on garde le silence d'origine
 # Sous-titres : cartons de deux lignes au plus, 30 caractères par ligne (« | » = retour à la ligne) ; un carton qui n'ouvre pas la phrase commence au mot indiqué.
