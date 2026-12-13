@@ -16,3 +16,4 @@ Crédit à mettre dans la description de la vidéo :
 
 Demande de l'autrice du 13 décembre 2026 : une photo réelle et libre du Conseil fédéral, avec une roue de mécanisme. La photo officielle des membres n'est pas utilisée : l'agent ne place pas de photo de personnes réelles dans ses fichiers ; c'est le lieu qui est montré.
 - **Miniatures de test** : `faire_test.py` produit `test-d.html` (paradoxe), `test-e.html` (chiffre), `test-c.html` (témoin) ; la photo y est assombrie et légèrement floutée. Dessins ajoutés : `bons/contre.png` et `bons/feuille.png` (`mini_test.py`).
+- **Miniature principale** : `test-f.html` (« Conseil fédéral » en très grand, la table-rouage entière et les sept bonhommes à 60 %).

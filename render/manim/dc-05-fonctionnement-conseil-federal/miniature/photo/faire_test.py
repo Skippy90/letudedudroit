@@ -20,7 +20,7 @@ def chemin(dy=0):
     return d + f" M{CX + TROU},{CY + dy} A{TROU},{TROU * K:.1f} 0 1,0 {CX - TROU},{CY + dy} A{TROU},{TROU * K:.1f} 0 1,0 {CX + TROU},{CY + dy} Z"
 
 
-TABLE = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;left:0;top:0">
+TABLE = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;left:0;top:0;overflow:visible">
 <defs><filter id="fl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="22"/></filter></defs>
 <path d="{chemin(118)}" fill="rgba(12,2,2,.6)" fill-rule="evenodd" filter="url(#fl)"/>
 <path d="{chemin(EP)}" fill="#B77A12" fill-rule="evenodd" stroke="#1B1B1F" stroke-width="13" stroke-linejoin="round"/>
@@ -78,6 +78,13 @@ def page(v):
         return (CSS + bons() + "\n" + TABLE
                 + f'<img src="bons/feuille.png" style="position:absolute;height:250px;left:{CX}px;top:{CY - 215}px;transform:translateX(-50%) rotate(-4deg);filter:drop-shadow(0 16px 14px rgba(12,2,2,.55))">'
                 + '<div class="t"><b>7</b> membres.<br><b>1</b> seule décision.</div>' + REF)
+    if v == "f":
+        # demande du 13 décembre 2026 : « Conseil fédéral doit être en grand », les conseillers et la table-rouage plus petits, « Comment ça marche ? » gardé
+        return (CSS.replace("36%,rgba(160,20,14,0) 47%", "40%,rgba(160,20,14,0) 52%")
+                + '<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:960px 1080px;transform:translate(150px,-212px) scale(.6)">'
+                + bons() + "\n" + TABLE + '</div>'
+                + '<div class="t" style="top:18px;font-size:206px;letter-spacing:-8px">Conseil fédéral</div>'
+                + '<div class="t" style="top:252px;font-size:118px;letter-spacing:-4px;color:#FFC94A">Comment ça marche ?</div>' + REF)
     return (CSS + bons() + "\n" + TABLE + '<div class="pill">Conseil fédéral</div><div class="t" style="top:132px;font-size:150px">Comment ça <b>marche ?</b></div>' + REF)
 
 

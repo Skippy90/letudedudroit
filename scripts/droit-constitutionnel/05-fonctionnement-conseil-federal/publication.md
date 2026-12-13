@@ -58,32 +58,28 @@ Conseil fédéral, droit suisse, droit constitutionnel, départements fédéraux
 
 ## Miniature et test A/B
 
-Trois miniatures, trois idées différentes, le même décor (photo réelle du vestibule, les sept bonhommes autour de la table-rouage).
+**Miniature principale (choix de l'autrice, 13 décembre 2026)** : `miniature-conseil-federal-fonctionnement-principale.jpg`. « Conseil fédéral » en très grand, « Comment ça marche ? » dessous, les sept bonhommes autour de la table-rouage en plus petit, rouage entier, sur la photo réelle du vestibule.
+
+Deux autres idées, même décor, pour le test A/B de YouTube si l'autrice le veut :
 
 | Fichier | Idée | Texte | Ce que la vidéo tient | Base légale |
 |---|---|---|---|---|
-| `…-test-1-paradoxe.jpg` (recommandée) | Le paradoxe | Bulle « NON ! », puis « Elle devra défendre le OUI. » | Accroche à 0:26, chapitre « La collégialité » à 6:13 | Art. 12 al. 2 LOGA |
+| `…-principale.jpg` | Le sujet, en grand | « Conseil fédéral — Comment ça marche ? » | Toute la vidéo | — |
+| `…-test-1-paradoxe.jpg` | Le paradoxe | Bulle « NON ! », puis « Elle devra défendre le OUI. » | Accroche à 0:26, chapitre « La collégialité » à 6:13 | Art. 12 al. 2 LOGA |
 | `…-test-2-chiffre.jpg` | Le chiffre | « 7 membres. 1 seule décision. » | « Décider en collège » à 4:50 | Art. 175 al. 1 et 177 al. 1 Cst. ; art. 12 LOGA |
-| `…-test-3-temoin.jpg` | Le témoin, descriptif | « Conseil fédéral — Comment ça marche ? » | Toute la vidéo | — |
 
-Pourquoi la première :
-- le titre porte déjà les mots cherchés (« Comment fonctionne le Conseil fédéral ? ») ; la miniature dit autre chose, la contradiction qui donne envie de comprendre ;
-- un seul point de tension : six sourires, une conseillère qui dit non, détachée par la lumière et la bulle ;
-- cinq mots, lisibles sur téléphone ; rien dans le coin bas droit, où YouTube pose la durée ;
-- la promesse est tenue dès l'accroche (« défendre une décision contre laquelle elles ont voté »), donc pas de clic déçu.
+Titre : pas encore choisi par l'autrice (trois propositions en tête de ce kit). Avec la miniature principale, qui dit déjà « Conseil fédéral, comment ça marche ? », le titre 1 répète la miniature ; le titre 2 ajoute une question concrète et garde « Conseil fédéral » en premier mot. Proposition de l'agent : titre 2. À décider par l'autrice.
 
-Titre à associer : le titre 1. Ne pas associer le titre 3 à la miniature 1, ils disent la même chose deux fois.
-
-Le test, dans YouTube Studio sur ordinateur (à vérifier sur la chaîne : la fonction demande les « fonctionnalités avancées ») : page de la vidéo, « Miniature », « Tester et comparer », charger les trois fichiers. YouTube les montre à parts égales et désigne la gagnante à la part de durée de visionnage, pas au taux de clics ; compter jusqu'à deux semaines. Si la fonction n'est pas ouverte : mettre la miniature 1.
+Le test, dans YouTube Studio sur ordinateur (à vérifier sur la chaîne : la fonction demande les « fonctionnalités avancées ») : page de la vidéo, « Miniature », « Tester et comparer », charger les trois fichiers. YouTube les montre à parts égales et désigne la gagnante à la part de durée de visionnage, pas au taux de clics ; compter jusqu'à deux semaines. Sans test : mettre la miniature principale.
 Aide officielle : https://support.google.com/youtube/answer/13861714
 
-Un seul changement à la fois : tester les miniatures avec le titre 1, puis seulement ensuite les titres.
+Un seul changement à la fois : tester les miniatures avec un seul titre, puis seulement ensuite les titres.
 
 ## Fichiers
 
 - Vidéo : `Conseil-federal-fonctionnement_v5.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Conseil-federal-fonctionnement_sous-titres.srt`.
-- Miniatures (demandes du 13 décembre 2026 : photo réelle, rouage, « nos sept bonhommes autour d'une table », puis « comme un as du marketing ») : trois miniatures pour le test A/B de YouTube, voir la section « Miniature et test A/B » ci-dessus. Recommandée : `miniature-conseil-federal-fonctionnement-test-1-paradoxe.jpg`. Les essais précédents (dessinée, photo A, photo B, photo C) sont écartés.
+- Miniatures (demandes du 13 décembre 2026 : photo réelle, rouage, « nos sept bonhommes autour d'une table », puis « comme un as du marketing ») : trois miniatures pour le test A/B de YouTube, voir la section « Miniature et test A/B » ci-dessus. Principale : `miniature-conseil-federal-fonctionnement-principale.jpg`. Les essais précédents (dessinée, photo A, photo B, photo C) sont écartés.
 
 ## Choix d'image (à confirmer)
 
