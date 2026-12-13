@@ -1,0 +1,7 @@
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;font-family:Inter,sans-serif;background:#DA291C}
+.n{position:absolute;color:#FFC94A;font-weight:900;line-height:1;letter-spacing:-12px;text-shadow:0 8px 0 rgba(90,8,8,.6)}
+.s{position:absolute;color:#FBF4E4;font-weight:900;line-height:1;letter-spacing:-2px;text-shadow:0 5px 0 rgba(90,8,8,.6)}
+.q{position:absolute;color:#FFC94A;font-weight:900;line-height:1.02;letter-spacing:-3px;text-shadow:0 5px 0 rgba(90,8,8,.6)}
+.ch{position:absolute;width:104px;height:104px;background:#DA291C;border:7px solid #FBF4E4;border-radius:3px;box-shadow:0 6px 0 rgba(60,8,8,.5)}
+.ch i{position:absolute;background:#fff;left:50%;top:50%;transform:translate(-50%,-50%)}
+.ch i.h{width:65px;height:19.5px}.ch i.v{width:19.5px;height:65px}
