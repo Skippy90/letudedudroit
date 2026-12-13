@@ -754,5 +754,30 @@
   "taille_sous_titres": 70,
   "y_natif": 215,
   "y_marque": 130
+ },
+ {
+  "id": "N14-sept-departements-qui-recoit-lequel",
+  "video": "/tmp/dep/out/voix.wav",
+  "srt": "/tmp/dep/out/sous-titres.srt",
+  "segments": [
+   [
+    0.0,
+    64.29
+   ]
+  ],
+  "accroche": [
+   "7 départements :",
+   "qui reçoit lequel ?"
+  ],
+  "natif": "/tmp/natif/videos/departements/1150p30/Departements.mp4",
+  "hauteur_natif": 1150,
+  "note": "Reel du 13 décembre 2026 : les sept départements et leur répartition entre les membres du Conseil fédéral. Voix de la vidéo validée « Comment fonctionne le Conseil fédéral ? » (épisode 05, version 5), passages 12, 18 à 20, 22, 24 (phrase 1) et 25, sans les bruitages de la vidéo ; montage render/shorts/natif/monter_departements.py, scène render/shorts/natif/departements.py. Bases légales affichées : art. 35 al. 3 LOGA (Fedlex, état le 1er mai 2025). Aucun nom, aucun parti ; rien n'est mis en ligne par l'agent.",
+  "avant": 0.75,
+  "apres": 2.3,
+  "son_debut": "/home/claude/natif/sons/pop.wav",
+  "son_fin": "/home/claude/natif/sons/marque.wav",
+  "taille_sous_titres": 70,
+  "y_natif": 215,
+  "y_marque": 130
  }
 ]
