@@ -58,13 +58,13 @@ Conseil fédéral, droit suisse, droit constitutionnel, départements fédéraux
 
 ## Miniature et test A/B
 
-**Miniature principale (choix de l'autrice, 13 décembre 2026)** : `miniature-conseil-federal-fonctionnement-principale.jpg`. « Conseil fédéral » en très grand, « Comment ça marche ? » dessous, les sept bonhommes autour de la table-rouage en plus petit, rouage entier, sur la photo réelle du vestibule. À gauche, trois étiquettes (demande « mettre 1 2 3 en tag ») : « Rôle », « Départements », « Répartition », soit les trois premiers points à retenir de la vidéo (chapitres à 0:46, 1:37 et 2:57).
+**Miniature principale (choix de l'autrice, 13 décembre 2026)** : `miniature-conseil-federal-fonctionnement-principale.jpg`. « Conseil fédéral » en très grand, « Comment ça marche ? » dessous, les sept bonhommes autour de la table-rouage en plus petit, rouage entier, sur la photo réelle du vestibule. À gauche, quatre étiquettes (demandes « mettre 1 2 3 en tag », puis « rôle, départements, répartition, décision ») : « Rôle », « Départements », « Répartition », « Décision », soit les quatre premiers points à retenir de la vidéo (chapitres à 0:46, 1:37, 2:57 et 4:50).
 
 Deux autres idées, même décor, pour le test A/B de YouTube si l'autrice le veut :
 
 | Fichier | Idée | Texte | Ce que la vidéo tient | Base légale |
 |---|---|---|---|---|
-| `…-principale.jpg` | Le sujet, en grand | « Conseil fédéral — Comment ça marche ? », étiquettes « Rôle », « Départements », « Répartition » | Toute la vidéo | — |
+| `…-principale.jpg` | Le sujet, en grand | « Conseil fédéral — Comment ça marche ? », étiquettes « Rôle », « Départements », « Répartition », « Décision » | Toute la vidéo | — |
 | `…-test-1-paradoxe.jpg` | Le paradoxe | Bulle « NON ! », puis « Elle devra défendre le OUI. » | Accroche à 0:26, chapitre « La collégialité » à 6:13 | Art. 12 al. 2 LOGA |
 | `…-test-2-chiffre.jpg` | Le chiffre | « 7 membres. 1 seule décision. » | « Décider en collège » à 4:50 | Art. 175 al. 1 et 177 al. 1 Cst. ; art. 12 LOGA |
 
