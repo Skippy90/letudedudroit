@@ -1,8 +1,10 @@
-"""Voix du reel « Sept départements : qui reçoit lequel ? » (13 décembre 2026).
+"""Voix du reel « Qui reçoit quel département ? » (13 décembre 2026 ; version 1 : « Sept départements : qui reçoit lequel ? »).
 La voix est celle de la vidéo validée « Comment fonctionne le Conseil fédéral ? » (épisode 05, version 5), sans les bruitages de la vidéo :
 piste render/manim/dc-05-…/son/voix_p.wav, déjà montée et contrôlée. Rien n'est réenregistré, rien n'est synthétisé.
-Passages gardés, dans l'ordre de la vidéo : 12 (les sept départements), 18 à 20 (qui décide), 22 (l'ordre d'ancienneté),
-24 phrase 1 (un ordre de parole, pas un droit), 25 (l'obligation d'accepter). Chaque raccord tombe entre deux phrases, dans un silence de la piste ;
+Passages gardés, dans l'ordre de la vidéo : 1 (l'actualité : le nouvel élu et son département), 18 à 20 (qui décide),
+22 (l'ordre d'ancienneté), 24 phrase 1 (un ordre de parole, pas un droit), 25 (l'obligation d'accepter).
+Version 2, à la demande de l'autrice : la liste des sept départements (passage 12), jugée lente, est retirée ; le reel s'ouvre sur l'actualité
+(passage 1) et arrive tout de suite à la question « qui reçoit quel département ? ». Chaque raccord tombe entre deux phrases, dans un silence de la piste ;
 la pause qui suit chaque bloc est le vrai silence de la pièce, pris à la suite du bloc.
 Sorties : voix.wav, sous-titres.srt, sous-titres-a-livrer.srt, reperes.json.
 Usage : python3 monter_departements.py [dossier de sortie]"""
@@ -16,14 +18,12 @@ SRC = os.environ.get("DEP_VOIX", CF5 + "/son/voix_p.wav")
 O = sys.argv[1] if len(sys.argv) > 1 else "/tmp/dep/out"; subprocess.run(["mkdir", "-p", O])
 TIM = {l["ligne"]: l for l in json.load(open(os.environ["D296_TIMINGS"]))["lignes"]}
 # Blocs : (ligne, première phrase, dernière phrase, pause après en secondes)
-BLOCS = [(12, 1, 8, 0.55), (18, 1, 1, None), (19, 1, 3, None), (20, 1, 2, 0.60), (22, 1, 4, 0.60), (24, 1, 1, 0.50), (25, 1, 3, 0.35)]
+BLOCS = [(1, 1, 2, 0.55), (18, 1, 1, None), (19, 1, 3, None), (20, 1, 2, 0.60), (22, 1, 4, 0.60), (24, 1, 1, 0.50), (25, 1, 3, 0.35)]
 # None : le bloc suivant est la suite immédiate dans la vidéo, on garde le silence d'origine
 # Sous-titres : cartons de deux lignes au plus, 30 caractères par ligne (« | » = retour à la ligne) ; un carton qui n'ouvre pas la phrase commence au mot indiqué.
 ST = {
- (12, 1): [("7 membres,|donc 7 départements.", None)], (12, 2): [("Les affaires étrangères.", None)], (12, 3): [("L'intérieur.", None)],
- (12, 4): [("La justice et la police.", None)], (12, 5): [("La défense, la protection|de la population", None), ("et les sports.", "et")],
- (12, 6): [("Les finances.", None)], (12, 7): [("L'économie, la formation|et la recherche.", None)],
- (12, 8): [("Et l'environnement,|les transports,", None), ("l'énergie|et la communication.", "energie")],
+ (1, 1): [("Marco Chiesa vient d'être élu|au Conseil fédéral.", None)],
+ (1, 2): [("Dès le lendemain,|on sait déjà quel département", None), ("il dirigera en 2027 :", "il"), ("l'économie, la formation|et la recherche.", "economie")],
  (18, 1): [("Reste une question :", None), ("qui reçoit|quel département ?", "qui")],
  (19, 1): [("Ce n'est pas le Parlement|qui décide.", None)], (19, 2): [("Le Parlement élit les membres|du gouvernement.", None)],
  (19, 3): [("Il n'élit pas|un chef des finances,", None), ("ni une cheffe de la justice.", "ni")],

@@ -756,22 +756,22 @@
   "y_marque": 130
  },
  {
-  "id": "N14-sept-departements-qui-recoit-lequel",
+  "id": "N14-qui-recoit-quel-departement",
   "video": "/tmp/dep/out/voix.wav",
   "srt": "/tmp/dep/out/sous-titres.srt",
   "segments": [
    [
     0.0,
-    64.29
+    56.39
    ]
   ],
   "accroche": [
-   "7 départements :",
-   "qui reçoit lequel ?"
+   "Qui reçoit",
+   "quel département ?"
   ],
   "natif": "/tmp/natif/videos/departements/1150p30/Departements.mp4",
   "hauteur_natif": 1150,
-  "note": "Reel du 13 décembre 2026 : les sept départements et leur répartition entre les membres du Conseil fédéral. Voix de la vidéo validée « Comment fonctionne le Conseil fédéral ? » (épisode 05, version 5), passages 12, 18 à 20, 22, 24 (phrase 1) et 25, sans les bruitages de la vidéo ; montage render/shorts/natif/monter_departements.py, scène render/shorts/natif/departements.py. Bases légales affichées : art. 35 al. 3 LOGA (Fedlex, état le 1er mai 2025). Aucun nom, aucun parti ; rien n'est mis en ligne par l'agent.",
+  "note": "Reel du 13 décembre 2026, version 2 : qui reçoit quel département au Conseil fédéral. Ouverture sur l'actualité (élection de Marco Chiesa le 9 décembre 2026, département connu le lendemain), à la demande de l'autrice ; la liste des sept départements de la version 1 est retirée. Voix de la vidéo validée « Comment fonctionne le Conseil fédéral ? » (épisode 05, version 5), passages 1, 18 à 20, 22, 24 (phrase 1) et 25, sans les bruitages de la vidéo ; montage render/shorts/natif/monter_departements.py, scène render/shorts/natif/departements.py. Fait d'actualité : sources de l'audit de l'épisode 05 (chapeau du communiqué officiel du 10 décembre 2026 et presse). Base légale affichée : art. 35 al. 3 LOGA (Fedlex, état le 1er mai 2025). Seul nom à l'image : Marco Chiesa, que la voix nomme ; aucun parti ; rien n'est mis en ligne par l'agent.",
   "avant": 0.75,
   "apres": 2.3,
   "son_debut": "/home/claude/natif/sons/pop.wav",

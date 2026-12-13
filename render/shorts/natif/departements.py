@@ -1,9 +1,12 @@
-"""Reel « Sept départements : qui reçoit lequel ? », dessiné pour le format vertical (13 décembre 2026).
-Voix : celle de la vidéo validée « Comment fonctionne le Conseil fédéral ? » (épisode 05), passages 12, 18 à 20, 22, 24 (phrase 1) et 25,
+"""Reel « Qui reçoit quel département ? », dessiné pour le format vertical (13 décembre 2026, version 2).
+Voix : celle de la vidéo validée « Comment fonctionne le Conseil fédéral ? » (épisode 05), passages 1, 18 à 20, 22, 24 (phrase 1) et 25,
 montée par render/shorts/natif/monter_departements.py. Rien n'est réenregistré.
-Choix d'image : les sept bonshommes de la série, sans ressemblance ni nom, aucun parti (un parti est montré par des militants et une banderole
-sans logo) ; les pictogrammes des départements sont ceux de la vidéo ; l'article affiché est celui que la vidéo affiche (art. 35 al. 3 LOGA,
-vérifié sur Fedlex, état le 1er mai 2025), résumé sans guillemets. Les nombres à l'écran sont ceux de la voix (7, 35).
+Version 2, à la demande de l'autrice : le reel s'ouvre sur l'actualité (passage 1) au lieu de la liste des départements ; la couverture pose
+la question ; un petit drapeau suisse et « Conseil fédéral » restent en haut de l'image du début à la fin.
+Choix d'image : les bonshommes de la série, sans ressemblance, aucun parti (un parti est montré par des militants et une banderole sans logo) ;
+seul Marco Chiesa porte une étiquette de nom, parce que la voix le nomme ; la date, « Le lendemain » et « Dès 2027 » sont ceux que la vidéo
+affiche ; les pictogrammes des départements sont ceux de la vidéo ; l'article affiché est celui que la vidéo affiche (art. 35 al. 3 LOGA,
+vérifié sur Fedlex, état le 1er mai 2025), résumé sans guillemets. Les nombres à l'écran : 2026, 2027 et 35 (voix), 1 à 7 (rangs).
 Scène de 1080 × 1150 points, aucun texte sous 38 points, la première image est la couverture.
 Rendu : manim render -r 1080,1150 --fps 30 departements.py Departements"""
 import json, os, sys, unicodedata
@@ -61,6 +64,12 @@ def rang7(h=1.75, y=0.0, humeur="content"):
     return VGroup(*[membre(k, h, humeur).move_to([XS[k], y, 0]) for k in range(7)])
 
 
+def drapeau_ch(c=0.62):
+    return VGroup(Square(c, fill_color="#DA291C", fill_opacity=1, stroke_color=CREME, stroke_width=5),
+                  Rectangle(width=c * 0.625, height=c * 0.1875, fill_color=WHITE, fill_opacity=1, stroke_width=0),
+                  Rectangle(width=c * 0.1875, height=c * 0.625, fill_color=WHITE, fill_opacity=1, stroke_width=0))
+
+
 def numero(n, r=0.36):
     return VGroup(Circle(r, fill_color=AMBRE, fill_opacity=1, stroke_width=0), T(str(n), 42, ENCRE))
 
@@ -103,46 +112,57 @@ class Departements(Scene):
                      Circle(2.9, fill_color=ROUGE_2, fill_opacity=0.30, stroke_width=0).move_to([4.1, K * -3.4, 0])]
         self.add(*self.deco)
 
-        # ---------- Couverture : « 7 départements », les sept membres, les sept dessins, la question. Tout est là dès la première image.
-        n7 = T("7", 250, AMBRE).move_to([-4.0, K * 3.35, 0]); dd = T("départements", 84, WHITE); dd.move_to([-2.95 + dd.width / 2, K * 3.45, 0])
-        m0 = rang7(1.75, K * 0.95); t0 = VGroup(*[tuile_dep(k, 1.3).move_to([XS[k], K * -1.2, 0]) for k in range(7)])
-        q0 = question(["Qui reçoit lequel ?"], 62).move_to([0, K * -3.45, 0])
-        self.add(n7, dd, m0, t0, q0)
-        self.wait(0.1)
-        self.play(n7.animate(rate_func=there_and_back).scale(1.1), q0.animate(rate_func=there_and_back).scale(1.05), run_time=0.3)
+        # Repère fixe (demande de l'autrice : « un petit drapeau suisse et situer d'emblée qu'on parle du Conseil fédéral ») : il reste à l'écran du début à la fin
+        rep = VGroup(drapeau_ch(0.62), T("Conseil fédéral", 42, WHITE)).arrange(RIGHT, buff=0.25).move_to([0, 5.2, 0])
+        self.deco.append(rep); self.add(rep)
 
-        # ---------- 12 — Sept membres, donc sept départements. Les affaires étrangères. L'intérieur. … (un département par phrase)
-        self.at(S("12a") + 0.05, LaggedStart(*[m.animate(rate_func=there_and_back).shift(0.18 * UP) for m in m0], lag_ratio=0.08), rt=0.55)
-        self.at(W("12a", "sept", 2) - 0.2, LaggedStart(*[t.animate(rate_func=there_and_back).scale(1.15) for t in t0], lag_ratio=0.08), rt=0.55)
-        self.vider(S("12b") - 0.4, rt=0.25)
-        cartes = [carte_dep(k) for k in range(7)]; y = 4.97
-        for c in cartes: c.move_to([0, y - c[0].height / 2, 0]); y -= c[0].height + 0.17
-        for k, i in enumerate("bcdefgh"):
-            self.at(S("12" + i) - 0.12, FadeIn(cartes[k], shift=0.25 * RIGHT), rt=0.28)
-            self.play(cartes[k].ic.animate(rate_func=there_and_back).scale(1.18), run_time=0.25)
+        # ---------- Couverture : la question, le nouvel élu et son nom, la date, un département encore inconnu. Tout est là dès la première image.
+        q0 = question(["Qui reçoit", "quel département ?"], 66).move_to([0, K * 3.0, 0])
+        mc = membre(6, 3.3, "content").move_to([-2.5, K * -1.35, 0]); lmc = bandeau("Marco Chiesa", 42).next_to(mc, DOWN, buff=0.25)
+        da = puce("9 décembre 2026", 40).next_to(mc, UP, buff=0.3)
+        cadre = RoundedRectangle(corner_radius=0.3, width=3.0, height=3.0, fill_color=CREME, fill_opacity=1, stroke_width=0).move_to([2.45, K * -0.95, 0])
+        inc = T("?", 190, ROUGE).move_to(cadre); ld = bandeau("Son département", 40).next_to(cadre, DOWN, buff=0.3)
+        self.add(q0, mc, lmc, da, cadre, inc, ld)
+        self.wait(0.1)
+        self.play(q0.animate(rate_func=there_and_back).scale(1.05), inc.animate(rate_func=there_and_back).scale(1.15), run_time=0.3)
+
+        # ---------- 01 — Marco Chiesa vient d'être élu au Conseil fédéral. Dès le lendemain, on sait déjà quel département il dirigera en 2027 :
+        #                  l'économie, la formation et la recherche.
+        self.at(W("1a", "elu") - 0.2, mc.animate(rate_func=there_and_back).shift(0.25 * UP), da.animate(rate_func=there_and_back).scale(1.1), rt=0.35)
+        self.at(W("1a", "conseil") - 0.1, rep.animate(rate_func=there_and_back).scale(1.12), rt=0.35)
+        le = puce("Le lendemain", 40).move_to(da)
+        self.at(S("1b") + 0.05, FadeOut(da, shift=0.15 * UP), FadeIn(le, shift=0.15 * UP), rt=0.3)
+        self.at(W("1b", "quel") - 0.3, inc.animate(rate_func=there_and_back).scale(1.25), cadre.animate(rate_func=there_and_back).scale(1.05), rt=0.4)
+        an = VGroup(RoundedRectangle(corner_radius=0.16, width=3.0, height=0.95, fill_color=AMBRE, fill_opacity=1, stroke_width=0), T("Dès 2027", 44, ENCRE)).next_to(cadre, UP, buff=0.3)
+        self.at(W("1b", "deux") - 0.4, FadeIn(an, shift=0.15 * UP), rt=0.3)
+        d5 = _ic(5, 1.75).move_to(cadre)
+        nd = VGroup(T("Économie,", 42, WHITE), T("formation,", 42, WHITE), T("recherche", 42, WHITE)).arrange(DOWN, buff=0.14).next_to(cadre, DOWN, buff=0.3)
+        self.at(W("1b", "economie") - 0.45, FadeOut(inc), FadeOut(ld), FadeIn(d5, scale=0.7), rt=0.35)
+        self.play(FadeIn(nd, shift=0.1 * UP), run_time=0.25)
+        self.at(W("1b", "recherche") - 0.3, d5.animate(rate_func=there_and_back).scale(1.1), mc.animate(rate_func=there_and_back).shift(0.15 * UP), rt=0.4)
 
         # ---------- 18 — Reste une question : qui reçoit quel département ?
         self.vider(S("18a") - 0.3, rt=0.25)
         pq = T("?", 330, AMBRE).move_to([0, K * 0.5, 0])
         self.at(S("18a") - 0.02, FadeIn(pq, scale=0.6), rt=0.3)
-        q18 = question(["Qui reçoit", "quel département ?"], 62).move_to([0, K * 3.45, 0])
-        m18 = rang7(1.75, K * 0.85, "perplexe"); t18 = VGroup(*[tuile_dep(k, 1.3).move_to([XS[k], K * -3.0, 0]) for k in range(7)])
-        self.at(W("18a", "qui") - 0.35, pq.animate.scale(0.36).move_to([0, K * -1.15, 0]), FadeIn(q18, shift=0.15 * DOWN), rt=0.35)
+        q18 = question(["Qui reçoit", "quel département ?"], 62).move_to([0, K * 3.1, 0])
+        m18 = rang7(1.75, K * 0.65, "perplexe"); t18 = VGroup(*[tuile_dep(k, 1.3).move_to([XS[k], K * -3.0, 0]) for k in range(7)])
+        self.at(W("18a", "qui") - 0.35, pq.animate.scale(0.36).move_to([0, K * -1.25, 0]), FadeIn(q18, shift=0.15 * DOWN), rt=0.35)
         self.play(LaggedStart(*[entre(m) for m in m18], lag_ratio=0.06), run_time=0.4)
         self.at(W("18a", "quel") - 0.1, LaggedStart(*[FadeIn(t, shift=0.2 * UP) for t in t18], lag_ratio=0.06), rt=0.45)
 
         # ---------- 19 — Ce n'est pas le Parlement qui décide. Le Parlement élit les membres du gouvernement. Il n'élit pas un chef des finances, ni une cheffe de la justice.
         self.vider(S("19a") - 0.3, rt=0.25)
         hm = hemicycle(1.0); hm.set(width=4.4); lh = bandeau("Le Parlement", 42).next_to(hm, DOWN, buff=0.25)
-        gp = VGroup(hm, lh).move_to([0, K * 3.2, 0]); gp.save_state(); gp.scale(1.45).move_to([0, K * 0.6, 0])
+        gp = VGroup(hm, lh).move_to([0, K * 2.85, 0]); gp.save_state(); gp.scale(1.45).move_to([0, K * 0.6, 0])
         self.at(S("19a") - 0.02, FadeIn(gp, scale=0.9), rt=0.3)
         non = coche(False, 0.55).move_to(gp.get_corner(UR) + [0.1, 0.0, 0])
         self.at(W("19a", "pas") + 0.1, FadeIn(non, scale=0.4), rt=0.25)
         self.at(S("19b") - 0.45, FadeOut(non), Restore(gp), rt=0.35)
-        m19 = rang7(1.6, K * -0.05); fl19 = fleche([0, K * 1.62, 0], [0, K * 0.85, 0])
+        m19 = rang7(1.6, K * -0.2); fl19 = fleche([0, K * 1.3, 0], [0, K * 0.68, 0])
         self.at(W("19b", "elit") - 0.3, GrowArrow(fl19), rt=0.2)
         self.play(LaggedStart(*[entre(m, DOWN) for m in m19], lag_ratio=0.05), run_time=0.3)
-        el = puce("Il élit les 7 membres", 40).move_to([-0.35, K * -1.3, 0]); elc = coche(True, 0.36).next_to(el, RIGHT, buff=0.2)
+        el = puce("Il élit les 7 membres", 40).move_to([-0.35, K * -1.4, 0]); elc = coche(True, 0.36).next_to(el, RIGHT, buff=0.2)
         self.at(W("19b", "membres") - 0.05, FadeIn(el, shift=0.12 * UP), FadeIn(elc, scale=0.4), rt=0.3)
         v1 = vignette(4, ["Chef", "des finances"], 4.6, 2.9).move_to([-2.5, K * -3.45, 0]); v2 = vignette(2, ["Cheffe", "de la justice"], 4.6, 2.9).move_to([2.5, K * -3.45, 0])
         c1 = coche(False, 0.44).move_to(v1.f.get_corner(UR) + [-0.1, -0.1, 0]); c2 = coche(False, 0.44).move_to(v2.f.get_corner(UR) + [-0.1, -0.1, 0])
@@ -159,12 +179,12 @@ class Departements(Scene):
         nonp = coche(False, 0.7).move_to(bd.get_corner(UR) + [0.1, 0.15, 0])
         self.at(W("20a", "non") - 0.2, FadeIn(nonp, scale=0.4), rt=0.25)
         self.vider(S("20b") - 0.35, rt=0.25)
-        art = carte_article("Art. 35 al. 3 LOGA", ["Loi sur l'organisation", "du gouvernement", "et de l'administration"]).move_to([0, K * 3.05, 0])
+        art = carte_article("Art. 35 al. 3 LOGA", ["Loi sur l'organisation", "du gouvernement", "et de l'administration"]).move_to([0, K * 2.4, 0])
         regle = VGroup(T("Le Conseil fédéral répartit", 40, ENCRE), T("lui-même les départements", 40, ENCRE), T("entre ses membres", 40, ENCRE)).arrange(DOWN, buff=0.24).move_to(art.tx)
         art.save_state(); art.scale(1.08).move_to([0, K * 0.5, 0])        # seule à l'écran pendant quatre secondes : au centre, puis elle monte
         self.at(W("20b", "article") - 0.05, FadeIn(art, shift=0.2 * DOWN), rt=0.3)
         self.at(W("20b", "trente") + 0.1, art[2].animate(rate_func=there_and_back).scale(1.08), rt=0.35)
-        m20 = rang7(1.75, K * -0.75); t20 = VGroup(*[tuile_dep(k, 1.3).move_to([XS[k], K * -2.95, 0]) for k in range(7)])
+        m20 = rang7(1.75, K * -0.9); t20 = VGroup(*[tuile_dep(k, 1.3).move_to([XS[k], K * -3.05, 0]) for k in range(7)])
         places = [t.get_center().copy() for t in t20]
         for k, t in enumerate(t20): t.move_to([XS[k], K * -4.3, 0])
         self.at(W("20b", "conseil") - 0.75, Restore(art), rt=0.35)
@@ -178,12 +198,12 @@ class Departements(Scene):
         # ---------- 22 — Comment ? Les membres s'expriment par ordre d'ancienneté. Celui qui siège depuis le plus longtemps dit en premier
         #                  ce qu'il souhaite : garder son département, ou en changer. Le nouvel élu s'exprime en dernier.
         self.vider(S("22a") - 0.3, rt=0.25)
-        qc = question(["Comment ?"], 72).move_to([0, K * 4.15, 0]); qc.save_state(); qc.scale(1.25).move_to([0, K * 0.6, 0])
+        qc = question(["Comment ?"], 72).move_to([0, K * 3.4, 0]); qc.save_state(); qc.scale(1.25).move_to([0, K * 0.6, 0])
         self.at(S("22a") - 0.02, FadeIn(qc, scale=0.85), rt=0.3)
         self.at(S("22b") - 0.45, Restore(qc), rt=0.3)
-        YM = 0.1
+        YM = -0.3
         m22 = rang7(2.0, YM); nums = VGroup(*[numero(k + 1).move_to([XS[k], YM + 1.6, 0]) for k in range(7)])
-        oa = bandeau("Par ordre d'ancienneté", 44).move_to([0, K * 3.0, 0])
+        oa = bandeau("Par ordre d'ancienneté", 44).move_to([0, K * 2.35, 0])
         self.at(S("22b") - 0.1, LaggedStart(*[entre(m) for m in m22], lag_ratio=0.05), rt=0.4)
         self.at(W("22b", "ordre") - 0.3, FadeIn(oa, shift=0.12 * DOWN), LaggedStart(*[FadeIn(n, scale=0.5) for n in nums], lag_ratio=0.1), rt=0.6)
         fo = fleche([-4.9, YM - 1.3, 0], [4.9, YM - 1.3, 0])
@@ -193,7 +213,7 @@ class Departements(Scene):
         ep = bandeau("En premier", 40).next_to(anc, RIGHT, buff=0.25)
         self.at(W("22c", "dit") - 0.2, FadeIn(ep, shift=0.12 * LEFT), rt=0.25)
         def choix(mot, x, deux):
-            f = RoundedRectangle(corner_radius=0.25, width=4.8, height=2.55, fill_color=ROUGE_4, fill_opacity=0.85, stroke_color=CREME, stroke_width=5).move_to([x, K * -3.65, 0])
+            f = RoundedRectangle(corner_radius=0.25, width=4.8, height=2.55, fill_color=ROUGE_4, fill_opacity=0.85, stroke_color=CREME, stroke_width=5).move_to([x, K * -3.6, 0])
             if deux:
                 a, b = tuile_dep(0, 1.0), tuile_dep(4, 1.0); fa = fleche([-0.38, 0.14, 0], [0.38, 0.14, 0]); fb = fleche([0.38, -0.14, 0], [-0.38, -0.14, 0])
                 d = VGroup(a, VGroup(fa, fb), b).arrange(RIGHT, buff=0.2)
@@ -207,37 +227,37 @@ class Departements(Scene):
         self.at(W("22d", "dernier") - 0.3, nums[6].animate(rate_func=there_and_back).scale(1.35), rt=0.4)
 
         # ---------- 24 — Attention : l'ancienneté donne un ordre de parole, pas un droit.
-        att = cartouche(["Attention"], 60).move_to([0, K * 4.15, 0])
+        att = cartouche(["Attention"], 60).move_to([0, K * 3.4, 0])
         self.at(S("24a") - 0.3, FadeOut(VGroup(ga, ch)), FadeOut(qc), rt=0.25)
         self.play(FadeIn(att, scale=1.2), run_time=0.25)
         self.at(W("24a", "ancien") - 0.3, oa.animate(rate_func=there_and_back).scale(1.1), LaggedStart(*[n.animate(rate_func=there_and_back).scale(1.25) for n in nums], lag_ratio=0.08), rt=0.6)
-        op = cartouche(["Un ordre de parole"], 52).move_to([-0.4, K * -2.95, 0]); opc = coche(True, 0.46).next_to(op, RIGHT, buff=0.22)
-        pd = cartouche(["Pas un droit"], 52).move_to([-0.4, K * -4.1, 0]); pdc = coche(False, 0.46).next_to(pd, RIGHT, buff=0.22)
+        op = cartouche(["Un ordre de parole"], 52).move_to([-0.4, K * -3.2, 0]); opc = coche(True, 0.46).next_to(op, RIGHT, buff=0.22)
+        pd = cartouche(["Pas un droit"], 52).move_to([-0.4, K * -4.3, 0]); pdc = coche(False, 0.46).next_to(pd, RIGHT, buff=0.22)
         self.at(W("24a", "ordre") - 0.35, FadeIn(op, shift=0.15 * UP), FadeIn(opc, scale=0.4), fo.animate(rate_func=there_and_back).set_color(WHITE), rt=0.35)
         self.at(W("24a", "pas") - 0.25, FadeIn(pd, shift=0.15 * UP), FadeIn(pdc, scale=0.4), rt=0.3)
 
         # ---------- 25 — Autre règle, plus surprenante. Chaque membre est tenu d'accepter le département qui lui est attribué. Il ne peut pas le refuser.
         self.vider(S("25a") - 0.3, rt=0.25)
-        ar = cartouche(["Autre règle"], 60).move_to([0, K * 4.2, 0]); ar.save_state(); ar.scale(1.2).move_to([0, K * 0.9, 0])
+        ar = cartouche(["Autre règle"], 60).move_to([0, K * 3.45, 0]); ar.save_state(); ar.scale(1.2).move_to([0, K * 0.9, 0])
         ps = T("Plus surprenante", 52, AMBRE).move_to([0, K * -0.45, 0])
         self.at(S("25a") - 0.02, FadeIn(ar, scale=1.2), rt=0.25)
         self.at(W("25a", "plus") - 0.2, FadeIn(ps, shift=0.12 * UP), rt=0.25)
-        col = VGroup(*[membre(k, 1.45, "content") for k in (0, 1, 3, 4, 5, 6)]).arrange(RIGHT, buff=0.45).move_to([0, K * 2.75, 0])
+        col = VGroup(*[membre(k, 1.45, "content") for k in (0, 1, 3, 4, 5, 6)]).arrange(RIGHT, buff=0.45).move_to([0, K * 2.05, 0])
         lc = bandeau("Le collège", 40).next_to(col, DOWN, buff=0.22)
-        moi = membre(2, 3.3, "content").move_to([-2.2, K * -1.3, 0])
+        moi = membre(2, 3.2, "content").move_to([-2.2, K * -1.5, 0])
         td = tuile_dep(3, 2.2).move_to(col.get_center()); arrivee = np.array([2.5, K * -1.75, 0])
         self.at(S("25b") - 0.4, FadeOut(ps), Restore(ar), rt=0.3)
         self.play(LaggedStart(*[entre(m, DOWN) for m in col], lag_ratio=0.05), FadeIn(lc), entre(moi), run_time=0.4)
         self.at(W("25b", "tenu") - 0.5, FadeIn(td, scale=0.5), rt=0.2)
         self.play(td.animate.move_to(arrivee), run_time=0.45)
-        ta = cartouche(["Tenu d'accepter"], 52).move_to([0, K * -3.5, 0])
-        visage(moi, 3.3, "surpris")
+        ta = cartouche(["Tenu d'accepter"], 52).move_to([0, K * -3.65, 0])
+        visage(moi, 3.2, "surpris")
         self.play(FadeIn(ta, scale=1.3), run_time=0.25)
-        a35 = bandeau("Art. 35 al. 3 LOGA", 38).move_to([0, K * -4.4, 0])
+        a35 = bandeau("Art. 35 al. 3 LOGA", 38).move_to([0, K * -4.5, 0])
         self.at(W("25b", "attribue") - 0.3, FadeIn(a35, shift=0.1 * UP), td.animate(rate_func=there_and_back).scale(1.1), rt=0.35)
         bu = bulle_mot("Je refuse", CREME, 42, cote=-1); bu.move_to(moi.get_top() + [2.35, -0.1, 0])
         self.at(S("25c") - 0.1, FadeIn(bu, scale=0.6), rt=0.25)
-        visage(moi, 3.3, "perplexe")
+        visage(moi, 3.2, "perplexe")
         nb = coche(False, 0.5).move_to(bu.get_corner(UR) + [0.05, 0.05, 0])
         self.at(W("25c", "pas") - 0.2, FadeIn(nb, scale=0.4), rt=0.3)
         self.at(W("25c", "refuser") - 0.1, ta.animate(rate_func=there_and_back).scale(1.08), rt=0.4)
