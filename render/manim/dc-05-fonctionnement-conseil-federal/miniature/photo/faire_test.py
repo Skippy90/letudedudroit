@@ -53,6 +53,7 @@ html,body{margin:0;width:1920px;height:1080px;overflow:hidden;font-family:Inter,
 .t i{font-style:normal;display:inline-block;padding:0 26px 6px;border-radius:22px;line-height:1.0;text-shadow:none;box-shadow:0 8px 0 rgba(30,3,3,.85)}
 .oui{background:#2E9E5B;color:#fff}.non{background:#DA291C;color:#fff}
 .pill{position:absolute;left:70px;top:40px;background:#FBF4E4;color:#DA291C;font-weight:900;font-size:62px;padding:6px 28px 10px;border-radius:18px;white-space:nowrap;box-shadow:0 7px 0 rgba(40,4,4,.85)}
+.tag{position:absolute;left:70px;background:#FBF4E4;color:#DA291C;font-weight:900;font-size:70px;letter-spacing:-2px;padding:6px 30px 12px;border-radius:20px;white-space:nowrap;box-shadow:0 8px 0 rgba(30,3,3,.85)}
 .ref{position:absolute;left:64px;bottom:34px;color:#FBF4E4;font-weight:700;font-size:34px;letter-spacing:2px;background:rgba(30,4,4,.85);padding:8px 20px;border-radius:12px}
 </style><div class="ph"></div><div class="v"></div>
 '''
@@ -84,7 +85,10 @@ def page(v):
                 + '<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:960px 1080px;transform:translate(150px,-212px) scale(.6)">'
                 + bons() + "\n" + TABLE + '</div>'
                 + '<div class="t" style="top:18px;font-size:206px;letter-spacing:-8px">Conseil fédéral</div>'
-                + '<div class="t" style="top:252px;font-size:118px;letter-spacing:-4px;color:#FFC94A">Comment ça marche ?</div>' + REF)
+                + '<div class="t" style="top:252px;font-size:118px;letter-spacing:-4px;color:#FFC94A">Comment ça marche ?</div>'
+                # demande du 13 décembre 2026 : « mettre 1 2 3 en tag » : les trois premiers points de la vidéo, en étiquettes
+                + "".join(f'<div class="tag" style="top:{452 + 132 * i}px;transform:rotate({r}deg)">{m}</div>' for i, (m, r) in enumerate((("Rôle", -2), ("Départements", 1.5), ("Répartition", -1.5))))
+                + REF)
     return (CSS + bons() + "\n" + TABLE + '<div class="pill">Conseil fédéral</div><div class="t" style="top:132px;font-size:150px">Comment ça <b>marche ?</b></div>' + REF)
 
 
