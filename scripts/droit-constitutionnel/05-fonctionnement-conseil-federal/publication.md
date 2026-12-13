@@ -60,7 +60,7 @@ Conseil fédéral, droit suisse, droit constitutionnel, départements fédéraux
 
 **Miniature principale (choix de l'autrice, 13 décembre 2026)** : `miniature-conseil-federal-fonctionnement-principale.jpg`. « Conseil fédéral » en très grand, « Comment ça marche ? » dessous, les sept bonhommes autour de la table-rouage en plus petit, rouage entier, sur la photo réelle du vestibule. À gauche, quatre étiquettes (demandes « mettre 1 2 3 en tag », puis « rôle, départements, répartition, décision ») : « Rôle », « Départements », « Répartition », « Décision », soit les quatre premiers points à retenir de la vidéo (chapitres à 0:46, 1:37, 2:57 et 4:50).
 
-**Proposition « série » (13 décembre 2026, à choisir par l'autrice)** : `miniature-conseil-federal-fonctionnement-serie.jpg`. Même contenu, dans le gabarit de la miniature au Palais fédéral de la vidéo sur l'élection : voile rouge venu de la gauche, photo à sa lumière naturelle à droite, croix suisse en haut à droite, sujet en crème et question en ambre. Si elle est retenue, elle remplace la principale dans le paquet.
+**Cohérence avec la vidéo sur l'élection** : l'autrice a mis en ligne pour celle-ci la miniature « palais à droite, bonhommes en rang » (panneau rouge en biais, photo à droite, croix suisse en haut à droite). Une version de la nouvelle miniature dans ce gabarit a été essayée et écartée : l'autrice préfère la nouvelle avec le fond flouté. Le lien entre les deux se fait par des repères fixes : la croix suisse en haut à droite (ajoutée), les sept bonhommes, le sujet en crème et la question en ambre.
 
 Deux autres idées, même décor, pour le test A/B de YouTube si l'autrice le veut :
 
