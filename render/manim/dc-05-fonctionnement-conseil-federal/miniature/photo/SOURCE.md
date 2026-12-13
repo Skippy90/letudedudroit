@@ -1,4 +1,4 @@
-# Photo utilisée dans les miniatures A, B et C de l'épisode 05
+# Photo utilisée dans les miniatures A, B, C et des trois miniatures de test de l'épisode 05
 
 - **Titre** : « Bundeshaus West Vestibül und Vorzimmer »
 - **Ce qu'elle montre** : le vestibule et l'antichambre du Palais fédéral ouest, siège du Conseil fédéral, avec la croix suisse du dallage. Aucune personne ; à droite, un buste (sculpture) et son ombre sur le mur.
@@ -15,3 +15,4 @@ Crédit à mettre dans la description de la vidéo :
 > Miniature : photo « Bundeshaus West Vestibül und Vorzimmer » par Sandstein, Wikimedia Commons, licence CC BY 3.0 (recadrée ; texte, rouages et personnages dessinés ajoutés). https://commons.wikimedia.org/wiki/File:Bundeshaus_West_Vestib%C3%BCl_und_Vorzimmer.jpg
 
 Demande de l'autrice du 13 décembre 2026 : une photo réelle et libre du Conseil fédéral, avec une roue de mécanisme. La photo officielle des membres n'est pas utilisée : l'agent ne place pas de photo de personnes réelles dans ses fichiers ; c'est le lieu qui est montré.
+- **Miniatures de test** : `faire_test.py` produit `test-d.html` (paradoxe), `test-e.html` (chiffre), `test-c.html` (témoin) ; la photo y est assombrie et légèrement floutée. Dessins ajoutés : `bons/contre.png` et `bons/feuille.png` (`mini_test.py`).

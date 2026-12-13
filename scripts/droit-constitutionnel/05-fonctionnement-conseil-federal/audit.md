@@ -134,3 +134,11 @@ Chaque symbole correspond à un domaine du nom du département. Pour l'Intérieu
 | Le suppléant est-il celui du conseiller fédéral ou du département ? | Art. 22 LOGA (état le 1er mai 2025) : « Le Conseil fédéral désigne en son sein le suppléant de chaque chef de département » ; al. 2 et 3 : information du suppléant, transmission des affaires. Art. 4 al. 3 Org CF (état le 1er mars 2025) : en cas de récusation, l'affaire est en règle générale confiée au suppléant | Suppléant du chef de département : un autre membre du collège, qui garde son propre département | Texte du passage 29 inchangé ; image refaite (étiquettes « Chef de département », « Son suppléant », département entouré) |
 | « Dès le lendemain » : règle ou actualité ? | Art. 2 al. 1 et 2 Org CF : répartition après le renouvellement intégral ou l'élection d'un nouveau membre ; confirmation formelle et désignation des suppléants à la première séance ordinaire. Aucun délai | Actualité du 10 décembre 2026, pas une règle | Rien à changer : la phrase est dans « L'exemple du début », la date est à l'image |
 | « Votes » dit pour « voix » aux passages 34 et 35 : est-ce pénalisant ? | Art. 19 al. 2 LOGA (majorité des voix, trois voix au moins) | Non : le sens est juste, l'exemple chiffré suit. Écart de mot entre la voix et le texte | Texte du script, texte du bas et image gardent « voix » ; l'écart est signalé dans le kit |
+
+## Textes des miniatures de test (13 décembre 2026)
+
+| Texte de la miniature | Article | Ce que le texte lui fait dire | Point d'attention | Vérifié |
+|---|---|---|---|---|
+| « NON ! » puis « Elle devra défendre le OUI. » | Art. 12 al. 2 LOGA (état le 1er mai 2025) | Les membres du Conseil fédéral défendent les décisions prises par le collège, y compris celui qui a voté contre | Exemple fictif d'une conseillère en minorité (passage 40) ; aucun objet de vote réel, aucune personne réelle | ☑ agent ☐ relectrice |
+| « 7 membres. 1 seule décision. » | Art. 175 al. 1 et 177 al. 1 Cst. (état le 3 mars 2024) ; art. 12 al. 1 LOGA | Sept membres ; le Conseil fédéral prend ses décisions en autorité collégiale | « 1 seule décision » : celle du collège, pas l'unanimité | ☑ agent ☐ relectrice |
+| « Conseil fédéral — Comment ça marche ? » | — | Aucune affirmation juridique | — | ☑ agent ☐ relectrice |
