@@ -1,6 +1,6 @@
-# Audit — Reel « Qui reçoit quel département ? »
+# Audit — Reel « Comment sont répartis les départements ? »
 
-Reel monté par l'agent le 13 décembre 2026, à la demande de l'autrice. Aucun texte nouveau : toutes les phrases viennent du script validé de l'épisode 05 (« Comment fonctionne le Conseil fédéral ? ») et de son enregistrement. Version 2 du même jour : ouverture sur l'actualité (passage 1) à la place de la liste des départements (passage 12), à la demande de l'autrice. Tableau à cocher par la relectrice avant toute mise en ligne. Rien n'est publié par l'agent.
+Reel monté par l'agent le 13 décembre 2026, à la demande de l'autrice. Aucun texte nouveau : toutes les phrases viennent du script validé de l'épisode 05 (« Comment fonctionne le Conseil fédéral ? ») et de son enregistrement. Version 2 du même jour : ouverture sur l'actualité (passage 1) à la place de la liste des départements (passage 12), à la demande de l'autrice. Version 3 : la question est « comment » (le passage 18 n'est plus dit) et une question finale est écrite à l'écran, sans voix. Tableau à cocher par la relectrice avant toute mise en ligne. Rien n'est publié par l'agent.
 
 ## Sources
 
@@ -17,7 +17,6 @@ Celles de l'audit de l'épisode 05 (`scripts/droit-constitutionnel/05-fonctionne
 | Passage | Article ou source | Ce que le reel lui fait dire | Point d'attention | Vérifié |
 | --- | --- | --- | --- | --- |
 | 1 | Communiqué officiel du 10 décembre 2026 (chapeau) et presse | Marco Chiesa vient d'être élu au Conseil fédéral ; dès le lendemain, on sait quel département il dirigera en 2027 : l'économie, la formation et la recherche | **Reel daté** : « vient d'être élu » vieillit ; la date est à l'image (« 9 décembre 2026 », « Le lendemain », « Dès 2027 »). La répartition vaut dès le 1er janvier 2027 et doit être confirmée à la première séance ordinaire (presse). Seul nom à l'image, parce que la voix le dit ; aucun parti. Le communiqué n'a été lu que par son titre et son chapeau | ☐ |
-| 18 | — | Question : qui reçoit quel département ? | Aucune affirmation | ☐ |
 | 19 | Art. 168 al. 1 et 175 al. 2 Cst. ; art. 35 al. 3 LOGA ; fiche du Parlement, ch. I.8 | Le Parlement élit les membres du gouvernement ; il n'attribue pas les départements | À l'écran : « Il élit les 7 membres » ; « Chef des finances », « Cheffe de la justice », barrés | ☐ |
 | 20 | Art. 35 al. 3 LOGA | Ni les partis : le Conseil fédéral répartit lui-même les départements entre ses membres | À l'écran, la règle est résumée sans guillemets ; « lui-même » est le mot de la voix, pas celui de la loi. Les partis : militants et banderole sans logo, aucun parti nommé | ☐ |
 | 22 | Fiche du Parlement, ch. I.8 ; art. 1 Org CF | Les membres s'expriment par ordre d'ancienneté ; le plus ancien dit en premier s'il garde son département ou en change ; le nouvel élu s'exprime en dernier | **Réserve reprise de l'épisode 05** : cette procédure repose sur la fiche du Parlement et sur l'usage, pas sur un article de loi ouvert qui la décrive | ☐ |
@@ -28,13 +27,17 @@ Celles de l'audit de l'épisode 05 (`scripts/droit-constitutionnel/05-fonctionne
 
 | Raccord (dans le reel) | Phrases retirées | Le sens reste-t-il exact ? |
 | --- | --- | --- |
-| 0:11, entre 1 et 18 | 2 à 17 : le reste de l'accroche, le rôle du Conseil fédéral, les sept départements, la Chancellerie | Oui : on vient de dire quel département le nouvel élu dirigera ; « Reste une question : qui reçoit quel département ? » demande comment cela se décide. Les passages 2 et 3 de l'accroche disaient déjà en bref ce que les passages 19, 20 et 25 développent : rien n'est perdu |
-| 0:33, entre 20 et 22 | 21 : quand la répartition a lieu | Oui : « Comment ? » se rapporte à « répartit lui-même » |
-| 0:45, entre 22 et 24 | 23 : l'ancienneté dépend de la date de la première élection, pas de l'âge | Oui. Le reel ne dit plus ce qu'est l'ancienneté ; l'image dit « Le plus ancien », sans âge |
-| 0:49, entre 24 phrase 1 et 25 | 24, phrases 2 et 3 : décision du collège, vote faute d'accord | Oui : « pas un droit » puis « tenu d'accepter » disent la même chose que la vidéo, en plus court. Le reel ne dit pas comment un désaccord est tranché |
+| 0:11, entre 1 et 19 | 2 à 18 : le reste de l'accroche, le rôle du Conseil fédéral, les sept départements, la Chancellerie, la question « qui reçoit quel département ? » | Oui : on vient de dire quel département le nouvel élu dirigera ; « Ce n'est pas le Parlement qui décide » enchaîne comme le passage 2 de la vidéo (« Ce n'est pas le Parlement qui l'a décidé »). Les passages 2 et 3 disaient en bref ce que les passages 19, 20 et 25 développent : rien n'est perdu |
+| 0:30, entre 20 et 22 | 21 : quand la répartition a lieu | Oui : « Comment ? » se rapporte à « répartit lui-même » |
+| 0:42, entre 22 et 24 | 23 : l'ancienneté dépend de la date de la première élection, pas de l'âge | Oui. Le reel ne dit plus ce qu'est l'ancienneté ; l'image dit « Le plus ancien », sans âge |
+| 0:46, entre 24 phrase 1 et 25 | 24, phrases 2 et 3 : décision du collège, vote faute d'accord | Oui : « pas un droit » puis « tenu d'accepter » disent la même chose que la vidéo, en plus court. Le reel ne dit pas comment un désaccord est tranché |
+
+## Question finale (0:53)
+
+« Et vous ? Quel département aimeriez-vous diriger ? Dites-le en commentaire. » Écrite à l'écran pendant 3,6 secondes, sans voix : la voix de l'autrice n'est ni prolongée ni imitée. Question d'opinion, sans affirmation juridique, proposée par l'agent : **à valider par l'autrice**. Si elle veut la dire, elle enregistre la dernière phrase du reel puis la question, et la prise est montée à la place.
 
 ## Contrôles faits
 
-- Voix : piste de voix de la vidéo validée, sans ses bruitages ; cinq blocs, chaque coupe dans un silence d'au moins 0,89 s ; même fin de chaîne que la vidéo (+1,2 dB, limiteur à 0,89). Niveau du fichier : −16,9 LUFS, crête −0,9 dBFS, comme la vidéo. L'agent n'entend pas : les raccords sont à écouter par l'autrice.
+- Voix : piste de voix de la vidéo validée, sans ses bruitages ; cinq blocs, chaque coupe dans un silence d'au moins 0,89 s (0,29 s avant le tout premier mot, qui ouvre aussi la vidéo) ; même fin de chaîne que la vidéo (+1,2 dB, limiteur à 0,89). Niveau du fichier : −16,9 LUFS, crête −0,3 dBFS (−1,0 dBFS avant l'encodage). L'agent n'entend pas : les raccords sont à écouter par l'autrice.
 - Image : journal du rendu sans retard, mot introuvable ni texte qui déborde ; une trentaine d'images arrêtées relues à chaque version ; aucun texte sous 38 points ; la première image est la couverture.
-- Sous-titres : 27 cartons, deux lignes au plus, 30 caractères par ligne au plus, aucun chevauchement.
+- Sous-titres : 25 cartons, deux lignes au plus, 30 caractères par ligne au plus, aucun chevauchement.

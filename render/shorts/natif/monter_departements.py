@@ -4,7 +4,11 @@ piste render/manim/dc-05-…/son/voix_p.wav, déjà montée et contrôlée. Rien
 Passages gardés, dans l'ordre de la vidéo : 1 (l'actualité : le nouvel élu et son département), 18 à 20 (qui décide),
 22 (l'ordre d'ancienneté), 24 phrase 1 (un ordre de parole, pas un droit), 25 (l'obligation d'accepter).
 Version 2, à la demande de l'autrice : la liste des sept départements (passage 12), jugée lente, est retirée ; le reel s'ouvre sur l'actualité
-(passage 1) et arrive tout de suite à la question « qui reçoit quel département ? ». Chaque raccord tombe entre deux phrases, dans un silence de la piste ;
+(passage 1).
+Version 3, à la demande de l'autrice (« la question devrait être comment et pas qui », « une question à la fin pour ne pas finir de manière si
+abrupte ») : le passage 18 (« qui reçoit quel département ? ») est retiré, l'actualité enchaîne sur le passage 19 ; la question du reel est
+« comment » (couverture, puis « Comment ? » au passage 22). Après le dernier mot, quelques secondes sans voix (3,6 s) portent une question écrite à
+l'écran, avant le logo : la voix de l'autrice n'est ni prolongée ni imitée. Chaque raccord tombe entre deux phrases, dans un silence de la piste ;
 la pause qui suit chaque bloc est le vrai silence de la pièce, pris à la suite du bloc.
 Sorties : voix.wav, sous-titres.srt, sous-titres-a-livrer.srt, reperes.json.
 Usage : python3 monter_departements.py [dossier de sortie]"""
@@ -18,7 +22,8 @@ SRC = os.environ.get("DEP_VOIX", CF5 + "/son/voix_p.wav")
 O = sys.argv[1] if len(sys.argv) > 1 else "/tmp/dep/out"; subprocess.run(["mkdir", "-p", O])
 TIM = {l["ligne"]: l for l in json.load(open(os.environ["D296_TIMINGS"]))["lignes"]}
 # Blocs : (ligne, première phrase, dernière phrase, pause après en secondes)
-BLOCS = [(1, 1, 2, 0.55), (18, 1, 1, None), (19, 1, 3, None), (20, 1, 2, 0.60), (22, 1, 4, 0.60), (24, 1, 1, 0.50), (25, 1, 3, 0.35)]
+QUESTION_FIN = 3.6          # secondes sans voix après le dernier bloc, pour la question écrite à l'écran
+BLOCS = [(1, 1, 2, 0.55), (19, 1, 3, None), (20, 1, 2, 0.60), (22, 1, 4, 0.60), (24, 1, 1, 0.50), (25, 1, 3, 0.35)]
 # None : le bloc suivant est la suite immédiate dans la vidéo, on garde le silence d'origine
 # Sous-titres : cartons de deux lignes au plus, 30 caractères par ligne (« | » = retour à la ligne) ; un carton qui n'ouvre pas la phrase commence au mot indiqué.
 ST = {
@@ -98,7 +103,9 @@ while k < len(BLOCS):
 for u, v in zip(sous, sous[1:]):
     if u[1] > v[0] - 0.02: u[1] = v[0] - 0.02
 assert all(b_ - a_ >= 0.45 for a_, b_, _ in sous), [(a_, b_, tx) for a_, b_, tx in sous if b_ - a_ < 0.45]
-rep["D"] = round(t, 3)
+rep["Dv"] = round(t, 3)                                       # fin de la voix
+segs.append(np.zeros((int(QUESTION_FIN * sr), nc))); t += QUESTION_FIN
+rep["D"] = round(t, 3)                                        # fin de la question écrite : le logo commence ici
 y = np.concatenate(segs)
 o = wave.open(f"{O}/pre.wav", "w"); o.setnchannels(nc); o.setsampwidth(2); o.setframerate(sr); o.writeframes(np.clip(y * 32768, -32768, 32767).astype(np.int16).tobytes()); o.close()
 def lufs(f, af="anull"):
@@ -113,4 +120,4 @@ for nomf, sep in (("sous-titres.srt", "\\N"), ("sous-titres-a-livrer.srt", "\n")
     open(f"{O}/{nomf}", "w", encoding="utf-8").write("\n\n".join(f"{c + 1}\n{fm(a_)} --> {fm(b_)}\n{tx.replace('|', sep)}" for c, (a_, b_, tx) in enumerate(sous)) + "\n")
 json.dump(rep, open(f"{O}/reperes.json", "w"), ensure_ascii=False, indent=1)
 for i in rep:
-    if i != "D": print(i, rep[i]["t"], rep[i]["fin"], " ".join(f"{m}@{tt:.2f}" for m, tt in rep[i]["mots"]))
+    if i not in ("D", "Dv"): print(i, rep[i]["t"], rep[i]["fin"], " ".join(f"{m}@{tt:.2f}" for m, tt in rep[i]["mots"]))

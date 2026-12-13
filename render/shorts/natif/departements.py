@@ -1,8 +1,10 @@
-"""Reel « Qui reçoit quel département ? », dessiné pour le format vertical (13 décembre 2026, version 2).
-Voix : celle de la vidéo validée « Comment fonctionne le Conseil fédéral ? » (épisode 05), passages 1, 18 à 20, 22, 24 (phrase 1) et 25,
+"""Reel « Comment sont répartis les départements ? », dessiné pour le format vertical (13 décembre 2026, version 3).
+Voix : celle de la vidéo validée « Comment fonctionne le Conseil fédéral ? » (épisode 05), passages 1, 19, 20, 22, 24 (phrase 1) et 25,
 montée par render/shorts/natif/monter_departements.py. Rien n'est réenregistré.
 Version 2, à la demande de l'autrice : le reel s'ouvre sur l'actualité (passage 1) au lieu de la liste des départements ; la couverture pose
 la question ; un petit drapeau suisse et « Conseil fédéral » restent en haut de l'image du début à la fin.
+Version 3, à la demande de l'autrice : la question est « comment », pas « qui » (couverture ; le passage 18 n'est plus dit) ; le reel finit
+sur une question écrite à l'écran, pendant 3,6 secondes sans voix (proposée par l'agent, à valider), puis le logo.
 Choix d'image : les bonshommes de la série, sans ressemblance, aucun parti (un parti est montré par des militants et une banderole sans logo) ;
 seul Marco Chiesa porte une étiquette de nom, parce que la voix le nomme ; la date, « Le lendemain » et « Dès 2027 » sont ceux que la vidéo
 affiche ; les pictogrammes des départements sont ceux de la vidéo ; l'article affiché est celui que la vidéo affiche (art. 35 al. 3 LOGA,
@@ -20,7 +22,7 @@ K = 1.15                # chaque position verticale est étirée pour la scène 
 R = json.load(open(os.environ.get("DEP_REPERES", "/tmp/dep/out/reperes.json")))
 AVANT = 0.75           # la couverture, avant le premier mot
 APRES = 2.3            # sortie : logo et marque sonore
-D = R["D"]
+D = R["D"]; DV = R["Dv"]       # D : début du logo ; DV : fin de la voix
 def S(i): return R[i]["t"]
 def F(i): return R[i]["fin"]
 def _n(s): return "".join(c for c in unicodedata.normalize("NFD", s.lower()) if c.isalnum())
@@ -117,7 +119,7 @@ class Departements(Scene):
         self.deco.append(rep); self.add(rep)
 
         # ---------- Couverture : la question, le nouvel élu et son nom, la date, un département encore inconnu. Tout est là dès la première image.
-        q0 = question(["Qui reçoit", "quel département ?"], 66).move_to([0, K * 3.0, 0])
+        q0 = question(["Comment sont répartis", "les départements ?"], 54).move_to([0, K * 3.0, 0])
         mc = membre(6, 3.3, "content").move_to([-2.5, K * -1.35, 0]); lmc = bandeau("Marco Chiesa", 42).next_to(mc, DOWN, buff=0.25)
         da = puce("9 décembre 2026", 40).next_to(mc, UP, buff=0.3)
         cadre = RoundedRectangle(corner_radius=0.3, width=3.0, height=3.0, fill_color=CREME, fill_opacity=1, stroke_width=0).move_to([2.45, K * -0.95, 0])
@@ -140,16 +142,6 @@ class Departements(Scene):
         self.at(W("1b", "economie") - 0.45, FadeOut(inc), FadeOut(ld), FadeIn(d5, scale=0.7), rt=0.35)
         self.play(FadeIn(nd, shift=0.1 * UP), run_time=0.25)
         self.at(W("1b", "recherche") - 0.3, d5.animate(rate_func=there_and_back).scale(1.1), mc.animate(rate_func=there_and_back).shift(0.15 * UP), rt=0.4)
-
-        # ---------- 18 — Reste une question : qui reçoit quel département ?
-        self.vider(S("18a") - 0.3, rt=0.25)
-        pq = T("?", 330, AMBRE).move_to([0, K * 0.5, 0])
-        self.at(S("18a") - 0.02, FadeIn(pq, scale=0.6), rt=0.3)
-        q18 = question(["Qui reçoit", "quel département ?"], 62).move_to([0, K * 3.1, 0])
-        m18 = rang7(1.75, K * 0.65, "perplexe"); t18 = VGroup(*[tuile_dep(k, 1.3).move_to([XS[k], K * -3.0, 0]) for k in range(7)])
-        self.at(W("18a", "qui") - 0.35, pq.animate.scale(0.36).move_to([0, K * -1.25, 0]), FadeIn(q18, shift=0.15 * DOWN), rt=0.35)
-        self.play(LaggedStart(*[entre(m) for m in m18], lag_ratio=0.06), run_time=0.4)
-        self.at(W("18a", "quel") - 0.1, LaggedStart(*[FadeIn(t, shift=0.2 * UP) for t in t18], lag_ratio=0.06), rt=0.45)
 
         # ---------- 19 — Ce n'est pas le Parlement qui décide. Le Parlement élit les membres du gouvernement. Il n'élit pas un chef des finances, ni une cheffe de la justice.
         self.vider(S("19a") - 0.3, rt=0.25)
@@ -261,6 +253,18 @@ class Departements(Scene):
         nb = coche(False, 0.5).move_to(bu.get_corner(UR) + [0.05, 0.05, 0])
         self.at(W("25c", "pas") - 0.2, FadeIn(nb, scale=0.4), rt=0.3)
         self.at(W("25c", "refuser") - 0.1, ta.animate(rate_func=there_and_back).scale(1.08), rt=0.4)
+
+        # ---------- Question finale, écrite seulement (demande de l'autrice : « une question à la fin pour ne pas finir de manière si abrupte »).
+        # La voix de l'autrice ne la dit pas : aucune voix n'est ajoutée. Question proposée par l'agent, à valider par l'autrice.
+        self.vider(DV + 0.1, rt=0.25)
+        ev = T("Et vous ?", 88, AMBRE).move_to([0, K * 3.05, 0])
+        qf = question(["Quel département", "aimeriez-vous diriger ?"], 54).move_to([0, K * 1.2, 0])
+        tf = VGroup(*[tuile_dep(k, 1.3).move_to([XS[k], K * -1.25, 0]) for k in range(7)])
+        lc = puce("Dites-le en commentaire", 42).move_to([0, K * -3.3, 0])
+        self.play(FadeIn(ev, scale=1.2), FadeIn(qf, scale=0.92), run_time=0.3)
+        self.play(LaggedStart(*[FadeIn(t, shift=0.2 * UP) for t in tf], lag_ratio=0.07), run_time=0.5)
+        self.at(DV + 1.45, FadeIn(lc, shift=0.15 * UP), rt=0.3)
+        self.at(DV + 2.6, LaggedStart(*[t.animate(rate_func=there_and_back).scale(1.12) for t in tf], lag_ratio=0.07), rt=0.6)
 
         # ---------- Sortie — le logo et la marque sonore, comme à la fin des vidéos
         self.vider(D + 0.15, rt=0.25)
