@@ -50,13 +50,12 @@ Aucune erreur de droit ni de fait. Les cinq points laissés ouverts au premier a
 
 Aucune règle cantonale dans ce script.
 
-## Textes de la miniature (20 décembre 2026, version 5 et ses deux variantes de test)
+## Textes de la miniature (20 décembre 2026, version 6 et sa variante de test au titre seul)
 
 | Texte à l'image | Fondement | Point d'attention | Validé |
 | --- | --- | --- | --- |
 | « Manifester sur l'autoroute ? » | Lignes 02 et 03 du tableau (état de fait A de l'arrêt) | Une question, pas une affirmation ; la vidéo y répond | ☐ |
-| « Les 4 conditions de l'article 36 » | Ligne 12 du tableau (art. 36 al. 1 à 4 Cst., ouvert sur Fedlex le 6 décembre 2026) | — | ☐ |
-| Variante C : « 4 conditions pour restreindre un droit fondamental » | Ligne 12 du tableau ; mêmes mots que le titre 3 du kit | — | ☐ |
+| Pastille : « Restreindre un droit fondamental : les 4 conditions de l'art. 36 » | Ligne 12 du tableau (art. 36 al. 1 à 4 Cst., ouvert sur Fedlex le 6 décembre 2026) ; mêmes mots que le titre 3 du kit | Formulation voulue par l'autrice (« droit fondamental », « 4 conditions de l'art. 36 ») ; « restreindre » évite de laisser entendre que manifester sur l'autoroute serait en soi un droit fondamental | ☐ |
 | Banderole « SAUVONS LA PLANÈTE » | Aucun : slogan générique demandé par l'autrice | Ce n'est pas l'objet de la manifestation de l'arrêt (ligne 03 : la capacité des autoroutes) ; le kit le dit | ☐ |
 | Panneau « Lausanne » | Ligne 02 du tableau (N01, de la Bourdonnette à la Maladière) | Décor ; aucun panneau réel n'est reproduit | ☐ |
 | Automobiliste, bulle « #@!?! », éclair | Aucun : personnage fictif, illustration de l'intérêt opposé à celui des manifestants | Ne correspond à aucun fait de l'arrêt ; la voiture est dessinée arrêtée, à distance des manifestants | ☐ |

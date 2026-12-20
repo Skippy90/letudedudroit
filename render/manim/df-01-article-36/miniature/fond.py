@@ -116,7 +116,7 @@ class Fond(Scene):
         self.add(monts, neige, lac, reflets, terre)
         # ---- L'autoroute en perspective, des arbres sur le talus, le panneau « Lausanne »
         self.add(autoroute())
-        self.add(au_sol(arbre(1.35), -4.2, -0.85), au_sol(arbre(1.8), -6.4, -1.25), au_sol(arbre(1.0), 6.75, -0.25))
+        self.add(au_sol(arbre(1.3), -4.2, -1.1), au_sol(arbre(1.7), -6.4, -1.5), au_sol(arbre(1.0), 6.75, -0.25))       # sous la pastille de deux lignes
         pl = panneau("Lausanne", 1.0, 22, pied=False).move_to([6.05, 1.1, 0])
         pieds = VGroup(*[Rectangle(width=0.07, height=pl.get_bottom()[1] + 0.1, fill_color=GRIS, fill_opacity=1, stroke_width=0).move_to([6.05 + s * 0.5, (pl.get_bottom()[1] - 0.1) / 2, 0]) for s in (-1, 1)])
         self.add(pieds, pl)
