@@ -12,21 +12,21 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 1 | **LES FAITS** — récit, posé.  | Peut-on interdire une manifestation au nom de la sécurité routière ? Et si l'interdiction est prévue par la loi, cela suffit-il à la rendre constitutionnelle ? |
+| 1 | **LES FAITS** — récit, posé.  | Peut-on interdire une manifestation au nom de la sécurité routière ? Et si l'interdiction est prévue par la loi, cela suffit-il à la rendre constitutionnelle ? Je vous propose de faire quelque chose d'un petit peu différent aujourd'hui, en analysant l'article 36 de la Constitution au travers d'un exemple pratique, cet exemple pratique étant tiré d'un arrêt rendu par le Tribunal fédéral. Sa référence s'affiche à l'écran. Vous la retrouverez aussi dans la description. |
 | 2 | **LES FAITS** — récit, posé.  | En juillet 2023, une organisation demande l'autorisation de manifester sur un tronçon de l'autoroute, à l'entrée de Lausanne, entre la Bourdonnette et la Maladière. |
 | 3 | **LES FAITS** — récit, posé.  | Son objectif : protester contre la politique d'élargissement des autoroutes. Elle prévoit une journée de rassemblement, des cortèges et des activités ouvertes au public. |
 | 4 | **LES FAITS** — récit, posé.  | La manifestation devait avoir lieu le 20 avril 2024, de sept heures à minuit, avec des activités ouvertes au public jusqu'à vingt-deux heures. Environ mille personnes étaient attendues. Pour l'organiser, il aurait fallu fermer une partie de l'autoroute. |
-| 5 | **LES FAITS** — récit, posé.  | L'Office fédéral des routes refuse. Il invoque les intérêts publics touchés, notamment la circulation et la sécurité. Le Tribunal administratif fédéral confirme ce refus. |
+| 5 | **LES FAITS** — récit, posé.  | L'Office fédéral des routes refuse. Il invoque les intérêts publics touchés, notamment la circulation et la sécurité. Le Tribunal administratif fédéral confirme ensuite ce refus. |
 | 6 | **LES FAITS** — récit, posé.  | Mais, le 4 mars 2026, le Tribunal fédéral donne raison aux organisateurs sur un point fondamental : le refus était disproportionné. |
-| 7 | **LES FAITS** — récit, posé.  | La date prévue pour la manifestation était déjà passée. Les juges ne délivrent donc pas une autorisation rétroactive. Ils constatent que le refus violait les libertés constitutionnelles concernées. |
-| 8 | **LES FAITS** — récit, posé.  | Comment une décision destinée à protéger la circulation peut-elle violer la Constitution ? Bienvenue sur L'étude du droit. Pour répondre, il faut examiner l'article 36. |
+| 7 | **LES FAITS** — récit, posé.  | La date prévue pour la manifestation était déjà passée. Les juges ne délivrent donc pas une autorisation rétroactive. En revanche, ils constatent que le refus violait les libertés constitutionnelles concernées. |
+| 8 | **LES FAITS** — récit, posé.  | Comment une décision destinée à protéger la circulation peut-elle violer la Constitution ? Bienvenue sur L'étude du droit. Pour répondre, il faut examiner l'article 36 de cette dernière. |
 
 ## 02 — Les droits fondamentaux en jeu
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
 | 9 | **LES DROITS** — clair, pédagogique.  | La Constitution fédérale protège la liberté d'opinion et d'information à l'article 16. Elle garantit aussi la liberté de réunion, à l'article 22. |
-| 10 | **LES DROITS** — clair, pédagogique.  | Ces libertés permettent de défendre publiquement une idée et de se réunir pour l'exprimer. Elles peuvent même fonder un droit conditionnel d'utiliser le domaine public pour manifester. Mais elles ne donnent pas un droit illimité à occuper n'importe quelle route. |
+| 10 | **LES DROITS** — clair, pédagogique.  | Ces libertés permettent de défendre publiquement une idée et de se réunir pour l'exprimer. Elles peuvent même fonder un droit conditionnel d'utiliser le domaine public pour manifester. Mais elles ne donnent pas un droit illimité à occuper n'importe quelle route. Pourquoi ? Parce que vous n'êtes pas seul. En face, il y a les droits des autres. Et l'intérêt de tous : la sécurité, par exemple. L'État peut donc limiter une liberté. Toute la question, c'est : jusqu'où ? C'est à cela que sert l'article 36. Il ne dit pas quelles libertés vous avez. Il dit à quelles conditions l'État peut les restreindre. Voyez-le un peu comme un contrôle en quatre points. Si un seul manque, la restriction est contraire à la Constitution. Et ce contrôle revient sans cesse. Chaque fois qu'une autorité restreint une liberté de ce genre, on lui pose les mêmes quatre questions. |
 | 11 | **LES DROITS** — clair, pédagogique.  | Quand l'État limite l'exercice d'un droit fondamental, on doit d'abord identifier le droit protégé et l'atteinte. Puis vérifier les conditions de l'article 36. |
 | 12 | **LES DROITS** — clair, pédagogique.  | Quatre exigences : une base légale ; un intérêt public ou la protection des droits d'autrui ; la proportionnalité ; et le respect de l'essence du droit fondamental. |
 
@@ -35,7 +35,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
 | 13 | **BASE LÉGALE** — pas à pas.  | Première question : sur quel texte l'autorité s'appuie-t-elle ? Une restriction ne peut pas être imposée simplement parce qu'un responsable politique la juge opportune. |
-| 14 | **BASE LÉGALE** — pas à pas.  | L'article 36 précise même que les restrictions graves doivent être prévues par une loi, au sens formel : un texte adopté par le législateur. |
+| 14 | **BASE LÉGALE** — pas à pas.  | L'article 36 précise même que les restrictions graves doivent être prévues par une loi, au sens formel, c'est-à-dire un texte adopté par le législateur. |
 | 15 | **BASE LÉGALE** — pas à pas.  | Il réserve toutefois les situations de danger sérieux, direct et imminent. Cette exception d'urgence ne constitue pas une permission générale d'agir sans base légale. |
 | 16 | **BASE LÉGALE** — pas à pas.  | Dans notre affaire, la législation sur les routes nationales et la circulation réserve en principe l'autoroute aux véhicules autorisés et en interdit l'accès aux piétons. C'est sur ce cadre légal que les juges s'appuient. |
 | 17 | **BASE LÉGALE** — pas à pas.  | Le Tribunal fédéral admet que l'exigence d'une base légale est satisfaite. Cela ne signifie pas pour autant que toute manifestation sur une autoroute doit automatiquement être refusée. |
@@ -58,12 +58,12 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 24 | **PROPORTIONNALITÉ** — précis, sans hâte.  | L'aptitude : la mesure peut-elle atteindre son objectif ? Refuser la manifestation empêche évidemment la fermeture de l'autoroute. Sur ce point, la mesure était apte. |
 | 25 | **PROPORTIONNALITÉ** — précis, sans hâte.  | La nécessité : existe-t-il une solution moins restrictive qui protège suffisamment les mêmes intérêts ? C'est là que les difficultés commencent. |
 | 26 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Le programme prévoyait des concerts, des jeux et des activités pour enfants. Les juges reconnaissent que laisser circuler des voitures sur une voie, juste à côté des manifestants, aurait été trop dangereux. Mais fallait-il pour autant tout refuser ? |
-| 27 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Les autorités auraient pu examiner une fermeture de quelques heures. Ou maintenir ouvert le giratoire de la Maladière. Elles auraient pu supprimer certaines activités pour ne conserver qu'un cortège. Ou envisager le dimanche, lorsque le trafic est plus faible. |
+| 27 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Les autorités auraient pu examiner une fermeture de quelques heures. Ou maintenir ouvert le giratoire de la Maladière. Elles auraient aussi pu supprimer certaines activités pour ne conserver qu'un cortège. Ou envisager le dimanche, lorsque le trafic est plus faible. |
 | 28 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Le Tribunal fédéral note aussi qu'en 2022, le passage du Tour de France avait entraîné la fermeture du même secteur pendant plusieurs heures. Cela prouvait qu'une fermeture était techniquement possible, pas qu'il fallait forcément autoriser cette manifestation. Les autres solutions devaient être examinées concrètement. |
 | 29 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Au-delà des solutions possibles, vient la pesée des intérêts : quels sacrifices le refus impose-t-il aux manifestants ? Et quels intérêts de la collectivité protège-t-il ? |
 | 30 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Le lieu avait une force symbolique : protester contre l'élargissement des autoroutes, sur une autoroute. L'affaire s'inscrivait dans le débat précédant la votation fédérale du 24 novembre 2024. Les juges soulignent aussi que l'effet d'appel d'une manifestation dépend de sa résonance médiatique, pas seulement du nombre de passants qui la voient. |
 | 31 | **PROPORTIONNALITÉ** — précis, sans hâte.  | En face, le tronçon concerné accueillait environ vingt mille véhicules un samedi. Sa fermeture pouvait perturber la circulation et les déplacements d'autres usagers. Ces intérêts comptaient réellement, eux aussi. Mais les juges relèvent que ce tronçon est nettement moins fréquenté que d'autres autoroutes de la région. Et des itinéraires de report existaient. |
-| 32 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Mais la circulation automobile n'a pas automatiquement priorité sur la liberté de réunion. Une autorité doit rechercher une conciliation concrète entre les intérêts en présence. |
+| 32 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Et surtout, la circulation automobile n'a pas automatiquement priorité sur la liberté de réunion. Une autorité doit chercher une conciliation concrète entre les intérêts en présence. |
 | 33 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Le Tribunal fédéral conclut que le refus pur et simple violait la proportionnalité : des mesures moins incisives n'avaient pas été suffisamment examinées. |
 | 34 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Attention à la nuance : le Tribunal fédéral n'a pas proclamé un droit absolu de manifester sur toutes les autoroutes. Il a censuré la manière dont cette demande précise avait été refusée. |
 
@@ -87,9 +87,9 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 41 | **À RETENIR** — détaché, un point à la fois.  | Retenons la méthode. D'abord, identifier le droit fondamental touché et l'atteinte. Ensuite : base légale, motif légitime, proportionnalité, essence inviolable. |
-| 42 | **À RETENIR** — détaché, un point à la fois.  | Et dans la proportionnalité : aptitude, nécessité, pesée des intérêts. C'est souvent là que se joue la solution d'un cas pratique. |
-| 43 | **À RETENIR** — détaché, un point à la fois.  | Dans l'affaire de Lausanne, la base légale et l'intérêt public ne suffisaient pas. Le Tribunal fédéral exigeait un véritable examen des restrictions moins incisives. |
+| 41 | **À RETENIR** — détaché, un point à la fois.  | Retenons la méthode. D'abord, identifier le droit fondamental touché et l'atteinte. Ensuite, on regarde sa base légale, s'il y a un motif légitime, la proportionnalité et l'essence inviolable du droit. |
+| 42 | **À RETENIR** — détaché, un point à la fois.  | Et dans la proportionnalité : aptitude, nécessité, pesée des intérêts. C'est d'ailleurs souvent là que se joue la solution d'un cas pratique. |
+| 43 | **À RETENIR** — détaché, un point à la fois.  | Dans l'affaire de Lausanne, la base légale et l'intérêt public ne suffisaient pas. Le Tribunal fédéral exigeait encore un véritable examen des restrictions moins incisives. |
 
 ## 09 — La question pour toi
 
@@ -103,7 +103,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
 | 46 | **CONCLUSION** — chaleureux.  | Si cette vidéo vous a aidé à mieux comprendre vos droits fondamentaux, pensez à mettre un pouce bleu, à vous abonner à la chaîne et à activer la cloche pour ne pas manquer les prochaines vidéos. |
-| 47 | **CONCLUSION** — chaleureux.  | Et si vous étudiez le droit suisse, vous retrouverez également nos fiches de révision, avec les articles essentiels, les schémas et les cas pratiques corrigés. Le lien est dans la description. |
+| 47 | **CONCLUSION** — chaleureux.  | Et si vous étudiez le droit en Suisse, vous retrouverez également nos fiches de révision, avec les articles essentiels, les schémas et les cas pratiques corrigés. Le lien est dans la description. |
 | 48 | **CONCLUSION** — chaleureux.  | N'hésitez pas à partager cette vidéo avec quelqu'un qu'elle pourrait intéresser. |
 | 49 | **CONCLUSION** — chaleureux.  | À bientôt sur L'étude du droit ! |
 <!-- FIN SEQUENCES -->

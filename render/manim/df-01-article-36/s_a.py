@@ -33,31 +33,32 @@ class A(A36):
         self.at(W(1, 2, "suffit") - 0.3, FadeIn(qm, scale=0.4), rt=0.3); self.son("tic")
         self.at(W(1, 2, "constitutionnelle") - 0.55, entre(co, RIGHT), qm.animate(rate_func=there_and_back).scale(1.2), rt=0.4); self.son("ding")
         self.sursaut(E(1, 2) - 0.5, *mf.gens)
-        # 1.3 à 1.7 — phrases ajoutées par l'autrice le 20 décembre 2026 : le cas pratique vient d'un arrêt, et sa référence s'affiche
-        # 1.3 — je vous propose de faire quelque chose d'un peu différent aujourd'hui
+        # 1.3 à 1.6 — phrases ajoutées par l'autrice le 20 décembre 2026 : le cas pratique vient d'un arrêt, et sa référence s'affiche
+        # 1.3 — je vous propose de faire quelque chose d'un petit peu différent aujourd'hui, en analysant l'article 36 au travers d'un exemple pratique
         self.vider(S(1, 3) - 0.4, rt=0.3)
-        tj = puce("Aujourd'hui : un cas pratique", 38).move_to([0, 2.55, 0])
-        self.at(S(1, 3) - 0.02, FadeIn(tj, scale=0.85), rt=0.35); self.son("plop")
-        # 1.4 — on analyse l'article 36 de la Constitution au travers d'un exemple pratique
+        tj = puce("Aujourd'hui : un cas pratique", 38).scale(1.25).move_to([0.5, 0.3, 0]); lp = loupe(1.5).move_to([-5.3, 0.3, 0])   # seuls à l'écran : au centre, en grand
+        self.at(S(1, 3) - 0.02, FadeIn(tj, scale=0.85), FadeIn(lp, scale=0.5), rt=0.35); self.son("plop")
+        self.at(W(1, 3, "différent") - 0.3, lp.animate(rate_func=there_and_back).shift(0.25 * RIGHT), rt=0.5)
         a1 = page("Art. 36 Cst.", ["Restriction des", "droits fondamentaux"], taille=26).move_to([-3.5, -0.5, 0])
         ex = carte_icone(manif(3, 0.85, "decide", 1), "Un exemple pratique", 4.4, 3.0, 22).move_to([3.9, -0.5, 0])
         f14 = fleche(a1.get_right() + [0.25, 0, 0], ex.get_left() + [-0.25, 0, 0])
-        self.at(S(1, 4) - 0.02, entre(a1), rt=0.3); self.son("ding")
-        self.at(W(1, 4, "exemple") - 0.45, GrowArrow(f14), entre(ex, LEFT), rt=0.35); self.son("plop")
-        # 1.5 — cet exemple est tiré d'un arrêt rendu par le Tribunal fédéral
-        self.vider(S(1, 5) - 0.4, rt=0.3)
-        tf1 = batiment("Tribunal fédéral", 1.0, 22, icone=ic_tf(1.35)).move_to([-4.9, 1.6, 0])
-        jg = au_pied(juges(3, 1.2, "neutre"), -4.9, -2.0)
-        ref1 = page("Arrêt du Tribunal fédéral", ["1C_122/2025", "du 4 mars 2026"], taille=34).move_to([-0.1, 0.5, 0])
-        self.at(S(1, 5) - 0.02, FadeIn(tf1, shift=0.2 * DOWN), LaggedStart(*[entre(j) for j in jg], lag_ratio=0.15), rt=0.45); self.son("hop")
-        self.at(W(1, 5, "arrêt") - 0.4, FadeIn(VGroup(*ref1[:4]), scale=0.85), jg[1].animate(rate_func=there_and_back).shift(0.1 * DOWN), rt=0.35); self.son("plop")
-        # 1.6 — sa référence s'affiche à l'écran
-        self.at(W(1, 6, "référence") - 0.35, FadeIn(ref1.corps, shift=0.15 * UP), rt=0.35); self.son("ding")
-        self.sursaut(E(1, 6) - 0.3, ref1)
-        # 1.7 — vous la retrouverez aussi dans la description
-        desc = VGroup(ecran(1.25), bandeau("Description", 24)).arrange(DOWN, buff=0.3).move_to([5.0, 0.5, 0])
-        fd = fleche(ref1.get_right() + [0.2, 0, 0], desc.get_left() + [-0.2, 0, 0])
-        self.at(W(1, 7, "description") - 0.6, GrowArrow(fd), entre(desc, LEFT), rt=0.4); self.son("plop")
+        self.at(W(1, 3, "analysant") - 0.45, tj.animate.scale(0.8).move_to([0, 2.55, 0]), FadeOut(lp), entre(a1), rt=0.35); self.son("ding")
+        self.at(W(1, 3, "exemple") - 0.45, GrowArrow(f14), entre(ex, LEFT), rt=0.35); self.son("plop")
+        # 1.4 — cet exemple pratique étant tiré d'un arrêt rendu par le Tribunal fédéral
+        self.vider(S(1, 4) - 0.4, garder=(ex,), rt=0.3)
+        tf1 = batiment("Tribunal fédéral", 1.0, 22, icone=ic_tf(1.35)).move_to([-5.0, 1.6, 0])
+        jg = au_pied(juges(3, 1.2, "neutre"), -5.0, -2.0)
+        ref1 = page("Arrêt du Tribunal fédéral", ["1C_122/2025", "du 4 mars 2026"], l=4.6, taille=34).move_to([-0.3, 0.5, 0])
+        att = VGroup(*[RoundedRectangle(corner_radius=0.08, width=l_, height=0.3, fill_color=GRIS, fill_opacity=0.9, stroke_width=0) for l_ in (2.4, 3.2)]).arrange(DOWN, buff=0.32, aligned_edge=LEFT).move_to(ref1.corps).align_to(ref1.corps, LEFT)   # une feuille n'apparaît jamais vide
+        self.at(S(1, 4) - 0.02, FadeIn(tf1, shift=0.2 * DOWN), LaggedStart(*[entre(j) for j in jg], lag_ratio=0.15), ex.animate.scale(0.75).move_to([4.85, 0.5, 0]), rt=0.45); self.son("hop")
+        f15 = fleche(ref1.get_right() + [0.2, 0, 0], ex.get_left() + [-0.2, 0, 0])
+        self.at(W(1, 4, "arrêt") - 0.45, FadeIn(VGroup(*ref1[:4]), scale=0.85), FadeIn(att), GrowArrow(f15), jg[1].animate(rate_func=there_and_back).shift(0.1 * DOWN), rt=0.35); self.son("plop")
+        self.sursaut(W(1, 4, "Tribunal") - 0.2, tf1)
+        # 1.5 — sa référence s'affiche à l'écran
+        self.at(W(1, 5, "référence") - 0.35, FadeOut(att), FadeIn(ref1.corps, shift=0.15 * UP), rt=0.35); self.son("ding")
+        # 1.6 — vous la retrouverez aussi dans la description
+        desc = VGroup(ecran(1.25), bandeau("Description", 24)).arrange(DOWN, buff=0.3).move_to([4.85, 0.5, 0])
+        self.at(W(1, 6, "description") - 0.6, FadeOut(ex), FadeIn(desc, shift=0.2 * LEFT), f15.animate(rate_func=there_and_back).shift(0.12 * RIGHT), rt=0.4); self.son("plop")
         # 2.1 — juillet 2023 : une organisation demande l'autorisation de manifester sur un tronçon de l'autoroute
         self.vider(S(2, 1) - 0.4, rt=0.3)
         cal = date_fr("Juillet", "2023").scale(0.8).move_to([-5.9, 2.1, 0])

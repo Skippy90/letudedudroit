@@ -76,14 +76,14 @@ class Bb(A36):
         self.at(W(10, 9, "jusqu") - 0.3, cu.bouton.animate.set_x(x8(0.3)), FadeIn(qj, scale=0.5), rt=0.45); self.son("tic")
         # 10.10 — c'est à cela que sert l'article 36
         self.vider(S(10, 10) - 0.4, rt=0.3)
-        a10 = page("Art. 36 Cst.", ["Restriction des", "droits fondamentaux"], taille=26).scale(0.75).move_to([0, 2.0, 0])
+        a10 = page("Art. 36 Cst.", ["Restriction des", "droits fondamentaux"], taille=26).scale(1.25).move_to([0, 0.1, 0])   # seule à l'écran : au centre, en grand ; elle monte quand la suite arrive
         self.at(S(10, 10) - 0.02, FadeIn(a10, scale=1.3), rt=0.35); self.son("ding")
-        self.sursaut(E(10, 10) - 0.35, a10)
+        self.at(E(10, 10) - 0.3, a10.animate.scale(0.6).move_to([0, 2.0, 0]), rt=0.3)
         # 10.11 — il ne dit pas quelles libertés vous avez
         vn = vignette(-3.65, False, "Quelles libertés vous avez", None, 6.9, 3.5, -1.0, 23)
         ln = VGroup(carte_icone(bulle_parole(0.7), "Opinion", 2.3, 1.75, 19), carte_icone(groupe(3, 0.6, "content", 0), "Réunion", 2.3, 1.75, 19)).arrange(RIGHT, buff=0.4).move_to([-3.65, -1.6, 0])
         self.at(S(10, 11) - 0.02, FadeIn(vn.f), FadeIn(ln, shift=0.15 * UP), rt=0.3); self.son("plop")
-        self.at(W(10, 11, "pas") - 0.3, FadeIn(vn.t, shift=0.15 * DOWN), rt=0.35); self.son("tic")
+        self.at(W(10, 11, "quelles") - 0.1, FadeIn(vn.t, shift=0.15 * DOWN), rt=0.3); self.son("tic")
         # 10.12 — il dit à quelles conditions l'État peut les restreindre
         vo = vignette(3.65, True, "À quelles conditions", "l'État peut les restreindre", 6.9, 3.5, -1.0, 23)
         e12 = palais_ch(1.0); cu2 = curseur(3.4, 0.25)
@@ -96,7 +96,7 @@ class Bb(A36):
         self.vider(S(10, 13) - 0.4, rt=0.3)
         t13 = puce("Un contrôle en quatre points", 36).move_to([0, 2.6, 0])
         xs = [-4.8, -1.6, 1.6, 4.8]
-        cases = [VGroup(RoundedRectangle(corner_radius=0.2, width=2.5, height=2.5, fill_color=ROUGE_3, fill_opacity=0.9, stroke_color=CREME, stroke_width=2.5), T(str(k + 1), 64, CREME)).move_to([xs[k], 0.2, 0]) for k in range(4)]
+        cases = [VGroup(RoundedRectangle(corner_radius=0.2, width=2.5, height=2.5, fill_color=ROUGE_3, fill_opacity=0.9, stroke_color=CREME, stroke_width=2.5), T(str(k + 1), 64, CREME)).move_to([xs[k], 0.0, 0]) for k in range(4)]
         self.at(S(10, 13) - 0.02, FadeIn(t13, scale=0.85), rt=0.3)
         self.at(S(10, 13) + 0.45, LaggedStart(*[FadeIn(c, shift=0.2 * UP) for c in cases], lag_ratio=0.2), rt=0.7); self.son("plop")
         # 10.14 — si un seul manque, la restriction est contraire à la Constitution
@@ -105,7 +105,7 @@ class Bb(A36):
         self.at(S(10, 14) - 0.3, LaggedStart(*[FadeIn(o, scale=1.8) for o in oks], lag_ratio=0.2), rt=0.35); self.son("ding", 0.6)
         self.at(W(10, 14, "manque") - 0.1, FadeIn(non, scale=2), cases[2].animate(rate_func=there_and_back).shift(0.12 * DOWN), rt=0.3); self.son("thud", 0.6)
         tp14 = tampon("Contraire à la Constitution", 30)
-        self.at(W(10, 14, "contraire") - 0.4, *tamponner(self, tp14, [0, -2.05, 0]), rt=0.3); self.son("thud")
+        self.at(W(10, 14, "contraire") - 0.4, *tamponner(self, tp14, [0, -2.2, 0]), rt=0.3); self.son("thud")
         # 10.15 — et ce contrôle revient sans cesse
         self.at(S(10, 15) - 0.3, FadeOut(tp14), *[FadeOut(o) for o in (*oks, non)], rt=0.3)
         tour = Arc(radius=0.55, start_angle=0.5, angle=5.2, color=AMBRE, stroke_width=8).add_tip(tip_length=0.25).move_to([0, -2.0, 0])
@@ -119,7 +119,7 @@ class Bb(A36):
         self.at(S(10, 16) - 0.02, entre(ag), FadeIn(lag), gc.animate.scale(0.5).move_to([3.3, 1.3, 0]), rt=0.4); self.son("hop")
         self.at(W(10, 16, "restreint") - 0.4, FadeIn(dc, scale=1.5), ag.animate(rate_func=there_and_back).shift(0.1 * UP), rt=0.3); self.son("thud", 0.6)
         f16 = fleche(dc.get_right() + [0.2, 0, 0], gc.get_left() + [-0.2, 0, 0])
-        qs = [VGroup(Circle(0.28, fill_color=AMBRE, fill_opacity=1, stroke_width=0), T("?", 28, ENCRE)).move_to(c.get_corner(UR) + [-0.08, -0.08, 0]) for c in cases]
+        qs = [VGroup(Circle(0.24, fill_color=AMBRE, fill_opacity=1, stroke_width=0), T("?", 24, ENCRE)).move_to(c.get_corner(UR) + [0.04, 0.04, 0]) for c in cases]
         l16 = bandeau("Les mêmes quatre questions", 24).next_to(gc, DOWN, buff=0.45)
         self.at(W(10, 16, "pose") - 0.4, GrowArrow(f16), rt=0.3)
         self.at(W(10, 16, "quatre") - 0.4, LaggedStart(*[FadeIn(q, scale=2) for q in qs], lag_ratio=0.2), FadeIn(l16, shift=0.15 * UP), rt=0.6); self.son("ding")

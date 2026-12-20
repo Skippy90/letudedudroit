@@ -60,6 +60,37 @@ Aucune règle cantonale dans ce script.
 | Panneau « Lausanne » | Ligne 02 du tableau (N01, de la Bourdonnette à la Maladière) | Décor ; aucun panneau réel n'est reproduit | ☐ |
 | Automobiliste, bulle « #@!?! », éclair | Aucun : personnage fictif, illustration de l'intérêt opposé à celui des manifestants | Ne correspond à aucun fait de l'arrêt ; la voiture est dessinée arrêtée, à distance des manifestants | ☐ |
 
+## Enregistrement du 20 décembre 2026 : ce qui a changé dans le texte
+
+La vidéo du 6 décembre est remontée sur un nouvel enregistrement (lecture complète, n° 52, et complément de 68 secondes, n° 53). Le texte du script est celui que l'autrice a dit. **Aucun article nouveau n'est cité ; rien n'a été rouvert sur Fedlex le 20 décembre** (sources et dates : voir plus haut).
+
+**Ajouts** (remarques de l'autrice sur la vidéo du 6 décembre : « on a même pas donné l'ATF de l'arrêt », « on nous dit pas à quoi ça sert ») :
+
+| Passage | Texte | Origine | Fondement | Validé |
+| --- | --- | --- | --- | --- |
+| 1 | « Je vous propose de faire quelque chose d'un petit peu différent aujourd'hui, en analysant l'article 36 de la Constitution au travers d'un exemple pratique, cet exemple pratique étant tiré d'un arrêt rendu par le Tribunal fédéral. » | Phrase de l'autrice, ajoutée en fin de prise | Arrêt 1C_122/2025 | ☐ |
+| 1 | « Sa référence s'affiche à l'écran. Vous la retrouverez aussi dans la description. » | Proposé par l'agent, enregistré | À l'écran (0:27) : « Arrêt du Tribunal fédéral, 1C_122/2025, du 4 mars 2026 ». **À VÉRIFIER** : publication au recueil officiel ; aucun numéro d'ATF trouvé le 20 décembre 2026 | ☐ |
+| 10 | « Pourquoi ? Parce que vous n'êtes pas seul. En face, il y a les droits des autres. Et l'intérêt de tous : la sécurité, par exemple. » | Proposé par l'agent, enregistré | art. 36 al. 2 Cst. | ☐ |
+| 10 | « L'État peut donc limiter une liberté. Toute la question, c'est : jusqu'où ? C'est à cela que sert l'article 36. Il ne dit pas quelles libertés vous avez. Il dit à quelles conditions l'État peut les restreindre. » | idem | art. 36 Cst. | ☐ |
+| 10 | « Voyez-le un peu comme un contrôle en quatre points. Si un seul manque, la restriction est contraire à la Constitution. » | idem (« un peu » ajouté par l'autrice) | art. 36 al. 1 à 4 Cst. ; « si un seul manque » résume le caractère cumulatif des quatre alinéas : **formulation de l'agent, à valider** | ☐ |
+| 10 | « Et ce contrôle revient sans cesse. Chaque fois qu'une autorité restreint une liberté de ce genre, on lui pose les mêmes quatre questions. » | idem | art. 36 Cst. ; « de ce genre » réserve les garanties absolues (passage 36) | ☐ |
+
+**Mots de liaison** proposés le 20 décembre et enregistrés : 5 (« confirme ensuite ce refus »), 7 (« En revanche, ils constatent »), 32 (« Et surtout », l'autrice ayant ajouté « Et »), 43 (« exigeait encore »).
+
+**Mots changés par l'autrice à l'enregistrement** (c'est son texte ; le script suit ce qu'elle dit) :
+
+| Passage | Script du 6 décembre | Dit le 20 décembre | Portée |
+| --- | --- | --- | --- |
+| 8 | « il faut examiner l'article 36. » | « il faut examiner l'article 36 de cette dernière. » | « cette dernière » : la Constitution, nommée à la phrase d'avant |
+| 14 | « au sens formel : un texte adopté par le législateur » | « au sens formel, c'est-à-dire un texte adopté par le législateur » | aucune |
+| 27 | « Elles auraient pu supprimer » | « Elles auraient aussi pu supprimer » | aucune |
+| 32 | « doit rechercher une conciliation concrète » | « doit chercher une conciliation concrète » | aucune |
+| 41 | « Ensuite : base légale, motif légitime, proportionnalité, essence inviolable. » | « Ensuite, on regarde sa base légale, s'il y a un motif légitime, la proportionnalité et l'essence inviolable du droit. » | mêmes quatre éléments, dans le même ordre |
+| 42 | « C'est souvent là que se joue » | « C'est d'ailleurs souvent là que se joue » | aucune |
+| 47 | « le droit suisse » | « le droit en Suisse » | aucune |
+
+Le découpage du texte de voix (table `VOIX`) suit les reprises de l'autrice : passages 1, 30 et 47. La transcription a été corrigée à la main là où la machine avait mal compris ; chaque correction est notée dans `voice/droits-fondamentaux/01-article-36/transcription.json` (`corrections_a_la_main`, `ordre_de_lecture`).
+
 ## Limite de la vérification
 
 L'arrêt a été lu par extraction ciblée et non ligne à ligne ; les numéros de considérants cités ci-dessus sont ceux rendus par cette lecture et par le relevé de l'autrice. La relectrice peut les contrôler sur le texte lié dans `script.md`.

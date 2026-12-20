@@ -71,11 +71,11 @@ class K1(A36):
         etu = cit(1, 1.3, "content").move_to([-6.0, -2.1, 0]); liv = livres(0.75, "Droit suisse").next_to(etu, RIGHT, buff=0.2).align_to(etu, DOWN)
         self.at(S(47, 1) + 0.1, entre(etu), entre(liv), rt=0.3)
         self.at(W(47, 1, "fiches") - 0.5, FadeIn(tf, scale=0.85), rt=0.35); self.son("ding")
-        for k, m in enumerate(("articles", "schémas", "cas")):
-            self.ap(W(47, 1, m) - 0.4, fs[k], rt=0.3, son="plop")
-        # 47.2 — le lien est dans la description
+        for k, (ph, m) in enumerate(((2, "articles"), (2, "schémas"), (3, "cas"))):   # la fin de la phrase a été relue : elle forme la phrase 47.3 du montage
+            self.ap(W(47, ph, m) - 0.4, fs[k], rt=0.3, son="plop")
+        # 47.4 — le lien est dans la description
         ld = VGroup(bandeau("Le lien est dans la description", 28), fl([0, 0.3, 0], [0, -0.45, 0], AMBRE)).arrange(DOWN, buff=0.15).move_to([0, -2.0, 0])
-        self.at(S(47, 2) - 0.02, FadeIn(ld, shift=0.2 * DOWN), rt=0.35)
+        self.at(S(47, 4) - 0.02, FadeIn(ld, shift=0.2 * DOWN), rt=0.35)
         # 48.1 — partager la vidéo
         self.vider(S(48, 1) - 0.4, rt=0.3)
         b = tuile("Partager la vidéo", CREME, 6.4, 1.2, 30).move_to([0, 1.2, 0]); g2 = groupe(2, 1.5, "content", 1).move_to([0, -1.0, 0])
