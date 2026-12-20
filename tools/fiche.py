@@ -56,8 +56,11 @@ def main(slug: str, sortie: str | None = None) -> None:
         points = "".join(f"<li>{e(t[:1].upper() + t[1:])}</li>" for t in lignes)
         suite = [t for _, t in sections[generaliste + 1][1]] if generaliste + 1 < len(sections) else []
         fin_q = next((i for i, t in enumerate(suite) if t.startswith("Écrivez")), len(suite))
+        # « Terminons par un petit cas pratique. » : seule cette phrase d'annonce est retirée. Si le passage contient aussi les premiers
+        # faits du cas (épisode 05), ils sont gardés ; avant le 20 décembre 2026, tout le passage était écarté et le cas commençait au milieu.
+        suite = [re.sub(r"^Terminons[^.]*\.\s*", "", t) for t in suite[:fin_q]]
         question = " ".join(t[len("Question : "):][:1].upper() + t[len("Question : ") + 1:] if t.startswith("Question : ") else t
-                            for t in suite[:fin_q] if not t.startswith("Terminons")).strip()
+                            for t in suite if t).strip()
         cas, piege, retenir = [], [], []
 
     symbole = (RACINE / "docs/marque/symbole.svg").read_text(encoding="utf-8")
