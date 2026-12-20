@@ -65,3 +65,12 @@ Aucune erreur de droit. Dix passages retouchés, tous marqués dans le PDF :
 | 42 | Art. 270 al. 1 CO | Plusieurs conditions alternatives | — | ☐ |
 | 43 | Art. 270 al. 1 CO | Trente jours dès la réception, et non dès la signature | — | ☐ |
 | 46, 47 | Art. 270 al. 1 CO | Cas pratique : clés le 1er avril, découverte le 12 avril | Encore dans le délai | ☐ |
+
+## Mots de liaison (20 décembre 2026)
+
+À la demande de l'autrice (« vérifier que les scripts ont bien des connecteurs logiques entre les phrases »), le texte a été relu phrase par phrase. Ajouts proposés, marqués d'un trait ambre sur la feuille d'enregistrement, à valider ; ils rendent explicite un lien que les deux phrases portaient déjà et n'ajoutent aucune affirmation de droit :
+
+- passage 8 : « À l'inverse, l'article 269a prévoit… » ;
+- passage 12 : « Par exemple, dans une région où… » ;
+- passage 25 : « En revanche, le contrat de bail reste valable. » ;
+- passage 32 : « Mais cela ne garantit pas… ».

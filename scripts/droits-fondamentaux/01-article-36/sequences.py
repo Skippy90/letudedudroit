@@ -6,7 +6,7 @@ SOUS_TITRE = "Droits fondamentaux · Épisode 01 · 49 passages · version revue
 REF = "Article 36"
 ENTETE = "L’ÉTUDE DU DROIT / DROITS FONDAMENTAUX · SCRIPT DE VOIX OFF · VERSION REVUE"
 PARTIES = [(1, '01 — Les faits : une manifestation interdite'), (9, '02 — Les droits fondamentaux en jeu'), (13, '03 — Première condition : la base légale'), (18, "04 — Deuxième condition : l'intérêt public ou les droits d'autrui"), (22, '05 — Troisième condition : la proportionnalité'), (35, "06 — Quatrième condition : l'essence du droit fondamental"), (38, '07 — Les pièges classiques'), (41, "08 — Conclusion : ce qu'il faut retenir"), (44, '09 — La question pour toi'), (46, '10 — Conclusion de la chaîne')]
-TEXTE_MODIFIE = {2, 26, 27, 31, 44}
+TEXTE_MODIFIE = {2, 5, 7, 26, 27, 31, 32, 43, 44}
 DIRECTION_MODIFIEE = set()
 _E = {1: ('LES FAITS', 'récit, posé'), 9: ('LES DROITS', 'clair, pédagogique'), 13: ('BASE LÉGALE', 'pas à pas'), 18: ('INTÉRÊT PUBLIC', 'pas à pas'), 22: ('PROPORTIONNALITÉ', 'précis, sans hâte'), 35: ('ESSENCE', 'net'), 38: ('PIÈGES', 'vif, détaché'), 41: ('À RETENIR', 'détaché, un point à la fois'), 44: ('QUESTION', 'direct, souriant'), 46: ('CONCLUSION', 'chaleureux')}
 T = {
@@ -14,9 +14,9 @@ T = {
 2: "En juillet 2023, une organisation demande l'autorisation de manifester sur un tronçon de l'autoroute, à l'entrée de Lausanne, entre la Bourdonnette et la Maladière.",
 3: "Son‿objectif : protester contre la politique d'élargissement des‿autoroutes. Elle prévoit une journée de rassemblement, des cortèges et des‿activités ouvertes au public.",
 4: "La manifestation devait avoir lieu le 20 avril 2024, de sept heures à minuit, avec des‿activités ouvertes au public jusqu'à vingt-deux‿heures. Environ mille personnes étaient‿attendues. Pour l'organiser, il aurait fallu fermer une partie de l'autoroute.",
-5: "L'Office fédéral des routes refuse. Il invoque les‿intérêts publics touchés, notamment la circulation et la sécurité. Le Tribunal administratif fédéral confirme ce refus.",
+5: "L'Office fédéral des routes refuse. Il invoque les‿intérêts publics touchés, notamment la circulation et la sécurité. Le Tribunal administratif fédéral confirme ensuite ce refus.",
 6: "Mais, le 4 mars 2026, le Tribunal fédéral donne raison aux‿organisateurs sur un point fondamental : le refus était disproportionné.",
-7: "La date prévue pour la manifestation était déjà passée. Les juges ne délivrent donc pas‿une autorisation rétroactive. Ils constatent que le refus violait les libertés constitutionnelles concernées.",
+7: "La date prévue pour la manifestation était déjà passée. Les juges ne délivrent donc pas‿une autorisation rétroactive. En revanche, ils constatent que le refus violait les libertés constitutionnelles concernées.",
 8: "Comment une décision destinée à protéger la circulation peut-elle violer la Constitution ? Bienvenue sur L'étude du droit. Pour répondre, il faut examiner l'article 36.",
 9: "La Constitution fédérale protège la liberté d'opinion et d'information à l'article 16. Elle garantit aussi la liberté de réunion, à l'article 22.",
 10: "Ces libertés permettent de défendre publiquement une idée et de se réunir pour l'exprimer. Elles peuvent même fonder un droit conditionnel d'utiliser le domaine public pour manifester. Mais elles ne donnent pas‿un droit illimité à occuper n'importe quelle route.",
@@ -41,7 +41,7 @@ T = {
 29: "Au-delà des solutions possibles, vient la pesée des‿intérêts : quels sacrifices le refus impose-t-il aux manifestants ? Et quels‿intérêts de la collectivité protège-t-il ?",
 30: "Le lieu avait‿une force symbolique : protester contre l'élargissement des‿autoroutes, sur une autoroute. L'affaire s'inscrivait dans le débat précédant la votation fédérale du 24 novembre 2024. Les juges soulignent aussi que l'effet d'appel d'une manifestation dépend de sa résonance médiatique, pas seulement du nombre de passants qui la voient.",
 31: "En face, le tronçon concerné accueillait environ vingt mille véhicules un samedi. Sa fermeture pouvait perturber la circulation et les déplacements d'autres‿usagers. Ces‿intérêts comptaient réellement, eux‿aussi. Mais les juges relèvent que ce tronçon est nettement moins fréquenté que d'autres‿autoroutes de la région. Et des‿itinéraires de report existaient.",
-32: "Mais la circulation automobile n'a pas‿automatiquement priorité sur la liberté de réunion. Une autorité doit rechercher une conciliation concrète entre les‿intérêts en présence.",
+32: "Surtout, la circulation automobile n'a pas‿automatiquement priorité sur la liberté de réunion. Une autorité doit rechercher une conciliation concrète entre les‿intérêts en présence.",
 33: "Le Tribunal fédéral conclut que le refus pur et simple violait la proportionnalité : des mesures moins‿incisives n'avaient pas‿été suffisamment examinées.",
 34: "Attention à la nuance : le Tribunal fédéral n'a pas proclamé un droit absolu de manifester sur toutes les‿autoroutes. Il a censuré la manière dont cette demande précise avait‿été refusée.",
 35: "Quatrième exigence : l'essence des droits fondamentaux est‿inviolable. Même une mesure fondée sur une loi, poursuivant un‿intérêt public, ne peut pas supprimer le noyau intangible d'un droit.",
@@ -52,7 +52,7 @@ T = {
 40: "Et troisième piège : confondre l'aptitude et la nécessité. Une interdiction totale peut‿être efficace, sans‿être nécessaire si une mesure moins restrictive suffit.",
 41: "Retenons la méthode. D'abord, identifier le droit fondamental touché et l'atteinte. Ensuite : base légale, motif légitime, proportionnalité, essence inviolable.",
 42: "Et dans la proportionnalité : aptitude, nécessité, pesée des‿intérêts. C'est souvent là que se joue la solution d'un cas pratique.",
-43: "Dans l'affaire de Lausanne, la base légale et l'intérêt public ne suffisaient pas. Le Tribunal fédéral exigeait un véritable examen des restrictions moins‿incisives.",
+43: "Dans l'affaire de Lausanne, la base légale et l'intérêt public ne suffisaient pas. Le Tribunal fédéral exigeait encore un véritable examen des restrictions moins‿incisives.",
 44: "Une question pour finir. Une ville invoque la sécurité pour interdire toute manifestation sur une place pendant six mois. Pourtant, un‿encadrement des‿horaires et du parcours pourrait suffire. Quel élément de l'article 36 pose surtout problème ?",
 45: "Écrivez votre réponse en commentaire. Vous trouverez la correction, les liens vers l'article 36 et vers l'arrêt du Tribunal fédéral dans la description.",
 46: "Si cette vidéo vous‿a aidé à mieux comprendre vos droits fondamentaux, pensez à mettre un pouce bleu, à vous‿abonner à la chaîne et à activer la cloche pour ne pas manquer les prochaines vidéos.",

@@ -12,7 +12,7 @@ PARTIES = [(1, "01 — Introduction : un président pour un an"), (6, "02 — Qu
            (12, "03 — Pourquoi connaît-on son nom à l'avance ?"), (18, "04 — Que fait-il pendant son année ?"),
            (27, "05 — Que peut-il décider seul ?"), (34, "06 — Ce que le président n'est pas"),
            (40, "07 — Combien gagne-t-il ?"), (43, "08 — Quelques records"), (49, "09 — Les cinq choses à retenir"), (55, "10 — La question pour vous")]
-TEXTE_MODIFIE = {9, 13, 16, 27, 28, 30, 38, 39, 42, 47, 53}   # retouchés le 11 décembre 2026 après la relecture croisée transmise par l'autrice (voir audit.md)
+TEXTE_MODIFIE = {2, 9, 13, 15, 16, 19, 27, 28, 30, 37, 38, 39, 42, 47, 53}   # retouchés le 11 décembre 2026 après la relecture croisée transmise par l'autrice (voir audit.md)
 DIRECTION_MODIFIEE = set()
 _E = {1: ("ACCROCHE", "intrigant, posé"), 6: ("L'ÉLECTION", "clair, pas à pas"), 12: ("LE TOUR DE RÔLE", "récit, sans hâte"),
       18: ("LES TÂCHES", "net, une tâche à la fois"), 27: ("L'URGENCE", "précis, un peu plus grave"), 34: ("LE PIÈGE", "posé, comparatif"),
@@ -20,7 +20,7 @@ _E = {1: ("ACCROCHE", "intrigant, posé"), 6: ("L'ÉLECTION", "clair, pas à pas
       55: ("CAS PRATIQUE", "posé, puis chaleureux")}
 _T = {
 1: "Le premier janvier 2027, la Suisse change de président. Ignazio Cassis succède à Guy Parmelin.",
-2: "Vous n'avez pas voté. Ce sont les parlementaires qui l'ont élu, le 9 décembre. Et dans un an, il devra céder sa place.",
+2: "Pourtant, vous n'avez pas voté. Ce sont les parlementaires qui l'ont élu, le 9 décembre. Et dans un an, il devra céder sa place.",
 3: "Il ne choisit pas ses collègues. Il ne peut pas les renvoyer. Et la fonction lui rapporte douze mille francs de plus par an.",
 4: "Alors, à quoi sert le président de la Confédération ? Qui le choisit ? Que peut-il décider seul ? Et qui est, au juste, le chef de l'État suisse ?",
 5: "Bienvenue sur L'étude du droit.",
@@ -33,11 +33,11 @@ _T = {
 12: "En droit, le Parlement est libre. Il peut élire n'importe lequel des sept, sauf le président sortant.",
 13: "En pratique, le résultat est presque toujours prévisible. Une règle non écrite s'applique : le tour de rôle, selon l'ancienneté.",
 14: "Les membres du Conseil fédéral deviennent vice-président, puis président l'année suivante, chacun à son tour.",
-15: "Cette règle ne figure dans aucune loi. Elle s'est imposée vers 1890.",
+15: "Cette règle ne figure dans aucune loi. Elle s'est pourtant imposée vers 1890.",
 16: "La dernière exception remonte à 1918. Gustave Ador, entré au Conseil fédéral en juin 1917, est élu président pour 1919, après un an et demi seulement au gouvernement.",
 17: "Ce qui varie, c'est le score. Pour 2027, Ignazio Cassis obtient cent cinquante-cinq voix. Pour 2011, Micheline Calmy-Rey avait été élue avec cent six voix : le résultat le plus faible depuis 1979.",
 18: "Première tâche : il dirige le Conseil fédéral. Il prépare les délibérations, il établit la liste des objets à examiner, et il dirige les séances.",
-19: "Il cherche à concilier les points de vue. Et il peut charger un collègue de présenter un dossier dans un certain délai.",
+19: "Il cherche aussi à concilier les points de vue. Et il peut charger un collègue de présenter un dossier dans un certain délai.",
 20: "Lors des votes, il vote comme les autres. Mais en cas d'égalité, sa voix compte double. Sauf lorsqu'il s'agit de nominations.",
 21: "Deuxième tâche : il représente le Conseil fédéral, en Suisse et à l'étranger.",
 22: "Il représente aussi le gouvernement devant le Parlement. C'est le cas lors des débats sur le programme de la législature et sur les objectifs annuels.",
@@ -48,14 +48,14 @@ _T = {
 27: "Que peut-il décider seul ? En règle générale, les décisions appartiennent au collège. Mais la loi donne au président quelques compétences pour agir seul.",
 28: "La principale, c'est l'urgence, à l'article 26 de la loi sur l'organisation du gouvernement. Le président peut alors ordonner des mesures provisionnelles, c'est-à-dire provisoires.",
 29: "Et si le Conseil fédéral ne peut pas être réuni, le président décide à sa place.",
-30: "Il y a une contrepartie. Les décisions prises dans ces situations doivent ensuite être soumises à la ratification du Conseil fédéral.",
+30: "Mais il y a une contrepartie. Les décisions prises dans ces situations doivent ensuite être soumises à la ratification du Conseil fédéral.",
 31: "Le collège peut aussi lui confier une affaire importante qui relève d'un autre département. Mais jamais au-delà de la fin de son année.",
 32: "L'inverse existe. En situation extraordinaire, si l'affaire relève de son propre département, le collège peut confier la direction des débats au vice-président.",
 33: "Et s'il est empêché ? Le vice-président le remplace, et il assume alors toutes ses obligations.",
 34: "Voici le piège classique. Le mot président fait penser à un chef d'État. En Suisse, ce n'est pas le cas.",
 35: "Le chef de l'État, c'est le Conseil fédéral tout entier. Quand un chef d'État étranger est reçu en visite officielle, c'est le Conseil fédéral qui l'accueille.",
 36: "Le président n'est pas non plus un chef de gouvernement. Il ne nomme pas ses collègues, et il ne dirige pas leurs départements.",
-37: "On dit de lui qu'il est primus inter pares : le premier parmi ses pairs.",
+37: "C'est pourquoi on dit de lui qu'il est primus inter pares : le premier parmi ses pairs.",
 38: "Autre particularité : du point de vue suisse, le président ne part pas en visite d'État, mais en visite présidentielle. Et ces voyages officiels à l'étranger ne sont devenus la règle que depuis les années 1990.",
 39: "Bien avant cela, un déplacement est resté dans les mémoires. En 1906, le Conseil fédéral se rend en corps à Domodossola, en Italie, pour l'inauguration du tunnel du Simplon.",
 40: "Combien gagne-t-il ? Le même traitement que ses six collègues : environ 478 000 francs brut par an, en 2026.",

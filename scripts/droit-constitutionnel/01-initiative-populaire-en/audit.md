@@ -53,3 +53,7 @@ Le fond juridique n'est pas réaudité : c'est celui du script français validé
 - **Passage 62.** Faits repris de l'audit du 4 décembre 2026, non recontrôlés aujourd'hui.
 - **Passage 59.** Temps du récit : passé pour le vote du 3 mars 2024, présent pour la règle d'entrée en vigueur.
 - **Montage.** Les éléments à l'écran du montage existant sont en français (voir « Pour la réalisation » dans `script.md`).
+
+## Mots de liaison (20 décembre 2026)
+
+Relu phrase par phrase à la demande de l'autrice : les liaisons (But, Yet, Conversely, Next, Finally, So, therefore) sont en place, rien à ajouter.

@@ -53,3 +53,12 @@ Aucune règle cantonale dans ce script.
 ## Limite de la vérification
 
 L'arrêt a été lu par extraction ciblée et non ligne à ligne ; les numéros de considérants cités ci-dessus sont ceux rendus par cette lecture et par le relevé de l'autrice. La relectrice peut les contrôler sur le texte lié dans `script.md`.
+
+## Mots de liaison (20 décembre 2026)
+
+À la demande de l'autrice (« vérifier que les scripts ont bien des connecteurs logiques entre les phrases »), le texte a été relu phrase par phrase. Ajouts proposés, marqués d'un trait ambre sur la feuille d'enregistrement, à valider ; ils rendent explicite un lien que les deux phrases portaient déjà et n'ajoutent aucune affirmation de droit :
+
+- passage 5 : « confirme ensuite ce refus » (chronologie) ;
+- passage 7 : « En revanche, ils constatent… » (opposition avec la phrase précédente) ;
+- passage 32 : « Surtout, » à la place d'un second « Mais » à deux phrases d'écart ;
+- passage 43 : « exigeait encore » (addition).
