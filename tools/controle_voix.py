@@ -95,7 +95,7 @@ def coupes_dans_la_voix(dossier):
     de montage.txt doit tomber là où l'enregistrement brut est silencieux (moins de −45 dB sur ±20 ms)."""
     brut = next((p for p in dossier.glob("enregistrement.*")), None)
     if brut is None: return []
-    r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(brut), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True)
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(brut), "-ac", "1", "-ar", "16000", "-af", "highpass=f=120", "-f", "f32le", "-"], capture_output=True)   # au-dessus de 120 Hz : un grondement grave, inaudible, faisait passer des silences pour de la voix (20 décembre 2026)
     x = np.frombuffer(r.stdout, dtype=np.float32); h = 160; nb = len(x) // h
     env = 20 * np.log10(np.sqrt((x[:nb * h].reshape(nb, h).astype(float) ** 2).mean(1)) + 1e-9)
     out = []

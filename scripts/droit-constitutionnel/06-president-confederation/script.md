@@ -61,7 +61,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
 | 27 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 177 al. 1 Cst. ; art. 26 LOGA. | Que peut-il décider seul ? En règle générale, les décisions appartiennent au collège. Mais la loi donne au président quelques compétences pour agir seul. |
-| 28 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 26 al. 1 LOGA. | La principale, c'est l'urgence, à l'article 26 de la loi sur l'organisation du gouvernement. Le président peut alors ordonner des mesures provisionnelles, c'est-à-dire provisoires. |
+| 28 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 26 al. 1 LOGA. | La principale, c'est l'urgence, à l'article 26 de la loi sur l'organisation du gouvernement. Le président peut alors ordonner des mesures provisionnelles, c'est-à-dire des mesures provisoires. |
 | 29 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 26 al. 2 LOGA. | Et si le Conseil fédéral ne peut pas être réuni, le président décide à sa place. |
 | 30 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 26 al. 3 LOGA. | Mais il y a une contrepartie. Les décisions prises dans ces situations doivent ensuite être soumises à la ratification du Conseil fédéral. |
 | 31 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 10 Org CF. | Le collège peut aussi lui confier une affaire importante qui relève d'un autre département. Mais jamais au-delà de la fin de son année. |
@@ -83,7 +83,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 40 | **LE TRAITEMENT** — net, chiffres détachés. Base légale : ordonnance sur les traitements des magistrats, art. 1. | Combien gagne-t-il ? Le même traitement que ses six collègues : environ 478 000 francs brut par an, en 2026. |
+| 40 | **LE TRAITEMENT** — net, chiffres détachés. Base légale : ordonnance sur les traitements des magistrats, art. 1. | Et combien gagne-t-il ? Le même traitement que ses six collègues : environ 478 000 francs brut par an, en 2026. |
 | 41 | **LE TRAITEMENT** — net, chiffres détachés. Base légale : loi sur les traitements des magistrats, art. 1 al. 3. | S'y ajoute une indemnité présidentielle : douze mille francs pour l'année. |
 | 42 | **LE TRAITEMENT** — net, chiffres détachés. Base légale : loi sur les traitements des magistrats, art. 1 al. 3. | Cette indemnité est prévue par la loi sur les traitements des magistrats. Son montant est fixé dans le budget de la Confédération. |
 
@@ -91,7 +91,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
-| 43 | **LES RECORDS** — léger, un fait à la fois.  | Le premier président de la Confédération s'appelait Jonas Furrer. C'était en 1848. |
+| 43 | **LES RECORDS** — léger, un fait à la fois.  | Pour compléter cette vidéo sur le président de la Confédération, j'ai décidé de compiler pour vous quelques faits intéressants sur cette position. Le premier président de la Confédération s'appelait Jonas Furrer. C'était en 1848. |
 | 44 | **LES RECORDS** — léger, un fait à la fois.  | Le record appartient à Karl Schenk et à Emil Welti : six présidences chacun. |
 | 45 | **LES RECORDS** — léger, un fait à la fois.  | À l'inverse, une vingtaine de conseillers fédéraux n'ont jamais été présidents. |
 | 46 | **LES RECORDS** — léger, un fait à la fois.  | Un seul président est mort pendant son année : Wilhelm Hertenstein, en 1888. Et aucun n'a jamais démissionné en cours de mandat. |
@@ -117,9 +117,9 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 56 | **CAS PRATIQUE** — posé, puis chaleureux.  | Il prend alors, seul, une décision qui revient normalement au gouvernement tout entier. |
 | 57 | **CAS PRATIQUE** — posé, puis chaleureux.  | Le lendemain, un conseiller fédéral proteste. Selon lui, cette décision ne vaut rien : en Suisse, le gouvernement décide en collège. |
 | 58 | **CAS PRATIQUE** — posé, puis chaleureux. Base légale : art. 26 al. 2 et 3 LOGA. | Question : a-t-il raison ? Et que doit faire le président, une fois le collège réuni ? |
-| 59 | **CAS PRATIQUE** — posé, puis chaleureux.  | Écrivez votre réponse en commentaire. Vous trouverez la correction et les références juridiques dans la description de la vidéo. |
-| 60 | **CAS PRATIQUE** — posé, puis chaleureux.  | Si cette vidéo vous a aidé à mieux comprendre le rôle du président de la Confédération, pensez à mettre un pouce bleu, à vous abonner à la chaîne et à activer la cloche pour ne pas manquer les prochaines vidéos. |
-| 61 | **CAS PRATIQUE** — posé, puis chaleureux.  | Et si vous étudiez le droit suisse, vous retrouverez également nos fiches de révision, avec les articles essentiels, les schémas et les cas pratiques corrigés. Le lien se trouve dans la description. |
+| 59 | **CAS PRATIQUE** — posé, puis chaleureux.  | Écrivez votre réponse en commentaire. |
+| 60 | **CAS PRATIQUE** — posé, puis chaleureux.  | Pensez à mettre un pouce bleu, à vous abonner à la chaîne et à activer la cloche pour ne pas manquer les prochaines vidéos. |
+| 61 | **CAS PRATIQUE** — posé, puis chaleureux.  | Et si vous étudiez le droit en Suisse, vous retrouverez également nos fiches de révision, avec les articles essentiels, les schémas et les cas pratiques corrigés. Le lien est dans la description. |
 | 62 | **CAS PRATIQUE** — posé, puis chaleureux.  | N'hésitez pas à partager cette vidéo avec quelqu'un qu'elle pourrait intéresser. |
 | 63 | **CAS PRATIQUE** — posé, puis chaleureux.  | À bientôt sur L'étude du droit ! |
 <!-- FIN SEQUENCES -->

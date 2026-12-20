@@ -102,3 +102,27 @@ L'autrice a fait relire les deux scripts réunis par un autre assistant et a tra
 - passage 19 : « Il cherche aussi à concilier » ;
 - passage 30 : « Mais il y a une contrepartie. » ;
 - passage 37 : « C'est pourquoi on dit de lui… ».
+
+## Enregistrement du 20 décembre 2026 : le texte dit
+
+L'autrice a enregistré la proposition du 11 décembre (version du lot du 20 décembre, mots de liaison compris). **Aucune règle n'est ajoutée ; rien n'a été rouvert sur Fedlex le 20 décembre.** Le script suit ce qu'elle a dit :
+
+| Passage | Proposition | Dit le 20 décembre | Portée |
+| --- | --- | --- | --- |
+| 28 | « des mesures provisionnelles, c'est-à-dire provisoires » | « des mesures provisionnelles, c'est-à-dire des mesures provisoires » | aucune |
+| 40 | « Combien gagne-t-il ? » | « Et combien gagne-t-il ? » (redit en fin de prise) | aucune |
+| 43 | (rien) | « Pour compléter cette vidéo sur le président de la Confédération, j'ai décidé de compiler pour vous quelques faits intéressants sur cette position. » (ajouté en fin de prise, placé en tête de la partie des records) | transition, aucun contenu juridique |
+| 59 à 63 | formule de fin propre à la vidéo | **non enregistrée** ; reprise de l'enregistrement de l'article 36 du même soir, à la demande de l'autrice (« c'est toujours les mêmes, tu peux les recycler de la dernière vidéo ») | 59 : « Écrivez votre réponse en commentaire. » seul (le renvoi à la description est affiché) ; 60 : « Pensez à mettre un pouce bleu… », sans « Si cette vidéo vous a aidé à mieux comprendre… » ; 61 : « le droit en Suisse », « Le lien est dans la description » |
+
+Le découpage du texte de voix (table `VOIX`) suit ses reprises : passages 9, 38 et 61. Les corrections faites à la main dans la transcription sont notées dans `voice/droit-constitutionnel/06-president-confederation/transcription.json`.
+
+## Textes de la miniature (20 décembre 2026)
+
+| Texte | Source | Remarque |
+| --- | --- | --- |
+| « Président de la Confédération » | Art. 176 Cst. (titre de la fonction) | Le titre exact, pas « président de la Suisse » |
+| « À quoi sert-il ? » | Passage 4 | Question du script |
+| « Élu pour un an » | Art. 176 al. 2 Cst. | — |
+| « pas chef de l'État » | Passages 34 à 37 ; formule de la Confédération, pas d'un texte de loi (voir « Réserves ») | Même réserve que pour le script |
+| « Présidence », « 1 an » (dessin) | Art. 176 Cst. | Personnage de la série, sans ressemblance ; six collègues en retrait, sans parti |
+

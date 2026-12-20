@@ -1,14 +1,14 @@
 # Carnet de shorts — épisode 06, le président de la Confédération
 
-Passages qui tiennent seuls, à redessiner en vertical une fois la vidéo validée. Rien n'est mis en ligne par l'agent.
+Passages qui tiennent seuls, notés pendant la production (20 décembre 2026). Minutage dans la vidéo, version 1. Rien n'est monté ni mis en ligne.
 
-| Passages | Idée | Pourquoi ça tient seul | Mise en scène verticale |
+| Passages | Minutage | Pourquoi | Idée de mise en scène verticale |
 | --- | --- | --- | --- |
-| 34 à 37 | « Le président suisse n'est pas un chef d'État » | Une idée reçue, une réponse nette, une formule (premier parmi ses pairs) | Couverture : « Président ? Pas vraiment. » ; deux vignettes, le président seul barré, les sept ensemble cochés |
-| 12 à 16 | « Pourquoi on connaît le prochain président à l'avance » | Une règle qui n'est écrite nulle part, une exception datée | Couverture : « Le prochain président ? On le sait déjà. » ; les sept en file, le fauteuil passe de l'un à l'autre |
-| 40 à 42 | « 12 000 francs de plus » | Deux chiffres, une base légale | Couverture : un grand « + 12 000 » |
-| 28 à 30 | « Quand le président décide seul » | Une exception à la collégialité, avec sa contrepartie | Couverture : « Seul. Mais pas longtemps. » ; tampon « à ratifier » |
-| 43 à 47 | Records de la présidence | Cinq faits courts | Frise verticale, un fait par écran |
-| 55 à 58 | Cas pratique | Finit sur « Écrivez votre réponse en commentaire » | Carte de question |
+| 1 à 4 | 0:00 à 0:33 | L'accroche pose trois paradoxes (élu sans vote du peuple, un an, ne choisit pas ses collègues) et finit sur la question. Daté : à sortir avant ou autour du 1er janvier 2027. | Couverture « Président pour 1 an ». Le personnage à l'insigne au centre, les trois « il ne peut pas » en cartes pleine largeur. |
+| 12 à 15 | 1:21 à 1:51 | Le tour de rôle : une règle qui n'est écrite nulle part. Tient seul, sans date. | Les sept en rangée, numéros d'ancienneté dessous, l'insigne qui glisse d'un personnage au suivant. |
+| 34 à 37 | 4:39 à 5:12 | « Qui est le chef de l'État en Suisse ? » : le piège classique, réponse en trente secondes. Le meilleur candidat. | Couverture avec la question. Le président seul, puis les sept dans un cadre « Le chef de l'État ». Finir sur « le premier parmi ses pairs ». |
+| 40 à 42 | 5:37 à 6:00 | Le salaire : un chiffre, une indemnité. | Chiffre très grand (478 000), puis « + 12 000 ». Dire à l'image « brut par an, en 2026 ». |
+| 44 à 47 | 6:17 à 6:56 | Records (six présidences, première présidente en 1999). | Une carte par fait. |
+| 55 à 59 | 7:39 à 8:17 | Le cas pratique, qui s'arrête sur « Écrivez votre réponse en commentaire ». | Format « cas pratique » de la série : la nuit, les six fauteuils vides, la décision, la question. |
 
-Lien avec l'actualité : les passages 01 à 03 (présidence 2027) peuvent ouvrir le premier short autour du 1er janvier.
+Réserves : les passages 1 à 4 et 16 à 17 nomment des personnes et des scores ; les sources sont dans l'audit. La voix de fin (59) est reprise de l'enregistrement de l'article 36.

@@ -5,14 +5,14 @@ Tout est à réécrire ou à valider par elle avant l'enregistrement ; c'est sa 
 import re
 
 TITRE = "À quoi sert le président de la Confédération ? | Droit suisse"
-SOUS_TITRE = "Droit constitutionnel · Épisode 06 · 63 passages · proposition du 11 décembre 2026, version 3 (bases légales en marge, deux articles dits), à valider"
+SOUS_TITRE = "Droit constitutionnel · Épisode 06 · 63 passages · texte dit par l'autrice le 20 décembre 2026 (formule de fin reprise de l'enregistrement de l'article 36)"
 REF = "President Confederation"
-ENTETE = "L’ÉTUDE DU DROIT / DROIT CONSTITUTIONNEL · SCRIPT DE VOIX OFF · PROPOSITION À VALIDER"
+ENTETE = "L’ÉTUDE DU DROIT / DROIT CONSTITUTIONNEL · SCRIPT DE VOIX OFF · TEXTE ENREGISTRÉ"
 PARTIES = [(1, "01 — Introduction : un président pour un an"), (6, "02 — Qui le choisit, et pour combien de temps ?"),
            (12, "03 — Pourquoi connaît-on son nom à l'avance ?"), (18, "04 — Que fait-il pendant son année ?"),
            (27, "05 — Que peut-il décider seul ?"), (34, "06 — Ce que le président n'est pas"),
            (40, "07 — Combien gagne-t-il ?"), (43, "08 — Quelques records"), (49, "09 — Les cinq choses à retenir"), (55, "10 — La question pour vous")]
-TEXTE_MODIFIE = {2, 9, 13, 15, 16, 19, 27, 28, 30, 37, 38, 39, 42, 47, 53}   # retouchés le 11 décembre 2026 après la relecture croisée transmise par l'autrice (voir audit.md)
+TEXTE_MODIFIE = {28, 40, 43, 59, 60, 61}   # ce que l'autrice a dit autrement le 20 décembre 2026, et la formule de fin reprise (voir audit.md)
 DIRECTION_MODIFIEE = set()
 _E = {1: ("ACCROCHE", "intrigant, posé"), 6: ("L'ÉLECTION", "clair, pas à pas"), 12: ("LE TOUR DE RÔLE", "récit, sans hâte"),
       18: ("LES TÂCHES", "net, une tâche à la fois"), 27: ("L'URGENCE", "précis, un peu plus grave"), 34: ("LE PIÈGE", "posé, comparatif"),
@@ -46,7 +46,7 @@ _T = {
 25: "Pendant ce temps, il garde son département. Ignazio Cassis reste chef des affaires étrangères. Une année de présidence, ce sont donc deux fonctions à la fois.",
 26: "Pour l'épauler, un service présidentiel existe depuis 2015. Il est rattaché à la Chancellerie fédérale.",
 27: "Que peut-il décider seul ? En règle générale, les décisions appartiennent au collège. Mais la loi donne au président quelques compétences pour agir seul.",
-28: "La principale, c'est l'urgence, à l'article 26 de la loi sur l'organisation du gouvernement. Le président peut alors ordonner des mesures provisionnelles, c'est-à-dire provisoires.",
+28: "La principale, c'est l'urgence, à l'article 26 de la loi sur l'organisation du gouvernement. Le président peut alors ordonner des mesures provisionnelles, c'est-à-dire des mesures provisoires.",
 29: "Et si le Conseil fédéral ne peut pas être réuni, le président décide à sa place.",
 30: "Mais il y a une contrepartie. Les décisions prises dans ces situations doivent ensuite être soumises à la ratification du Conseil fédéral.",
 31: "Le collège peut aussi lui confier une affaire importante qui relève d'un autre département. Mais jamais au-delà de la fin de son année.",
@@ -58,10 +58,10 @@ _T = {
 37: "C'est pourquoi on dit de lui qu'il est primus inter pares : le premier parmi ses pairs.",
 38: "Autre particularité : du point de vue suisse, le président ne part pas en visite d'État, mais en visite présidentielle. Et ces voyages officiels à l'étranger ne sont devenus la règle que depuis les années 1990.",
 39: "Bien avant cela, un déplacement est resté dans les mémoires. En 1906, le Conseil fédéral se rend en corps à Domodossola, en Italie, pour l'inauguration du tunnel du Simplon.",
-40: "Combien gagne-t-il ? Le même traitement que ses six collègues : environ 478 000 francs brut par an, en 2026.",
+40: "Et combien gagne-t-il ? Le même traitement que ses six collègues : environ 478 000 francs brut par an, en 2026.",
 41: "S'y ajoute une indemnité présidentielle : douze mille francs pour l'année.",
 42: "Cette indemnité est prévue par la loi sur les traitements des magistrats. Son montant est fixé dans le budget de la Confédération.",
-43: "Le premier président de la Confédération s'appelait Jonas Furrer. C'était en 1848.",
+43: "Pour compléter cette vidéo sur le président de la Confédération, j'ai décidé de compiler pour vous quelques faits intéressants sur cette position. Le premier président de la Confédération s'appelait Jonas Furrer. C'était en 1848.",
 44: "Le record appartient à Karl Schenk et à Emil Welti : six présidences chacun.",
 45: "À l'inverse, une vingtaine de conseillers fédéraux n'ont jamais été présidents.",
 46: "Un seul président est mort pendant son année : Wilhelm Hertenstein, en 1888. Et aucun n'a jamais démissionné en cours de mandat.",
@@ -77,9 +77,9 @@ _T = {
 56: "Il prend alors, seul, une décision qui revient normalement au gouvernement tout entier.",
 57: "Le lendemain, un conseiller fédéral proteste. Selon lui, cette décision ne vaut rien : en Suisse, le gouvernement décide en collège.",
 58: "Question : a-t-il raison ? Et que doit faire le président, une fois le collège réuni ?",
-59: "Écrivez votre réponse en commentaire. Vous trouverez la correction et les références juridiques dans la description de la vidéo.",
-60: "Si cette vidéo vous a aidé à mieux comprendre le rôle du président de la Confédération, pensez à mettre un pouce bleu, à vous abonner à la chaîne et à activer la cloche pour ne pas manquer les prochaines vidéos.",
-61: "Et si vous étudiez le droit suisse, vous retrouverez également nos fiches de révision, avec les articles essentiels, les schémas et les cas pratiques corrigés. Le lien se trouve dans la description.",
+59: "Écrivez votre réponse en commentaire.",
+60: "Pensez à mettre un pouce bleu, à vous abonner à la chaîne et à activer la cloche pour ne pas manquer les prochaines vidéos.",
+61: "Et si vous étudiez le droit en Suisse, vous retrouverez également nos fiches de révision, avec les articles essentiels, les schémas et les cas pratiques corrigés. Le lien est dans la description.",
 62: "N'hésitez pas à partager cette vidéo avec quelqu'un qu'elle pourrait intéresser.",
 63: "À bientôt sur L'étude du droit !",
 }
@@ -102,7 +102,7 @@ _LOI = {2: "art. 176 al. 2 et 3 Cst.", 3: "art. 175 al. 2 Cst. ; loi sur les tra
         40: "ordonnance sur les traitements des magistrats, art. 1", 41: "loi sur les traitements des magistrats, art. 1 al. 3", 42: "loi sur les traitements des magistrats, art. 1 al. 3",
         50: "art. 176 al. 2 Cst.", 51: "art. 176 al. 3 Cst.", 52: "art. 25, 28 et 35 al. 2 LOGA", 53: "art. 26 LOGA", 58: "art. 26 al. 2 et 3 LOGA"}
 S = [(n, _e(n)[0], _e(n)[1], ("Base légale : " + _LOI[n].rstrip(".") + ".") if n in _LOI else "", T[n]) for n in range(1, 64)]
-VOIX = [("article 176", "article cent septante-six"), ("article 26", "article vingt-six"), ("le 9 décembre", "le neuf décembre"), ("les années 1990", "les années nonante"), ("478 000 francs", "quatre cent septante-huit mille francs"),
+VOIX = [("fiches de révision, avec", "fiches de révision. Avec"), ("les schémas et les cas pratiques corrigés", "les schémas. Et les cas pratiques corrigés"), ("Autre particularité : du point de vue suisse", "Autre particularité. Du point de vue suisse"), ("interdit de l'enchaîner : le président", "interdit de l'enchaîner. Le président"), ("article 176", "article cent septante-six"), ("article 26", "article vingt-six"), ("le 9 décembre", "le neuf décembre"), ("les années 1990", "les années nonante"), ("478 000 francs", "quatre cent septante-huit mille francs"),
         ("2027", "deux mille vingt-sept"), ("2026", "deux mille vingt-six"), ("2015", "deux mille quinze"), ("2011", "deux mille onze"), ("1917", "mille neuf cent dix-sept"),
         ("1999", "mille neuf cent nonante-neuf"), ("1979", "mille neuf cent septante-neuf"), ("1920", "mille neuf cent vingt"),
         ("1919", "mille neuf cent dix-neuf"), ("1918", "mille neuf cent dix-huit"), ("1906", "mille neuf cent six"),
