@@ -32,6 +32,8 @@ Dans ce cas, ne publier que ce qui change :
 3. copier dans `gh-pages` la page d'accueil et les seuls dossiers des nouvelles vidéos ; laisser les autres pages, les fiches existantes, `mentions/` et `confidentialite/` comme elles sont ;
 4. vérifier le site en ligne (accueil, une nouvelle page, sa fiche, une ancienne page).
 
+**20 décembre 2026, vidéo « Comment fonctionne le Conseil fédéral ? »** : son script n'est pas encore dans cette branche (pull request de la vidéo non fusionnée). Pour construire sa page, le dossier `scripts/droit-constitutionnel/05-fonctionnement-conseil-federal` a été pris sur la branche de la vidéo le temps de la construction, sans être enregistré ici ; `branche` dans `site.json` fait pointer le lien GitHub de la page vers cette branche. L'image de la page est la miniature réellement en ligne sur YouTube (vérifiée sur la chaîne), réduite à 1280 × 720. Seules la page d'accueil et le dossier de la nouvelle vidéo ont été copiés dans `gh-pages`.
+
 Les vidéos généralistes (droit constitutionnel) ont leur propre gabarit de fiche : plan, points à retenir, cas pratique corrigé, sources (`tools/fiche.py`).
 
 ## À décider avant la mise en ligne
