@@ -1,0 +1,72 @@
+{
+ "date": "20 décembre 2026",
+ "nom": "Scripts_a_enregistrer_lot_2026-12-20_v3",
+ "chapeau": "Six scripts de voix off, dans l’ordre d’enregistrement proposé : cinq en français, puis un en anglais. Version 3 : l’article 36 est sorti du lot (enregistré le 20 décembre) ; les autres textes ont été relus contre les quatre remarques faites sur lui (arrêt cité, à quoi ça sert, règle avant le cas, texte fait pour l’oral).",
+ "notes": [
+  "Mode d’emploi. Lire uniquement la colonne de droite. Les numéros repartent de 1 à chaque script : annoncer le titre en début de prise, ou enregistrer un fichier par script.",
+  "Son. Micro à une main de la bouche, toujours à la même distance ; cinq secondes de silence au début de chaque fichier. En cas d’accroc, reprendre la phrase entière.",
+  "Repères. Trait ambre : passage retouché (audit, mot de liaison, ou phrase allégée pour l’oral le 20 décembre) ; l’enregistrer, c’est accepter la retouche. Les notes juridiques ne se lisent pas. Aucune des pull requests citées n’est encore fusionnée."
+ ],
+ "scripts": [
+  {
+   "titre": "À quoi sert le président de la Confédération ?",
+   "serie": "Droit constitutionnel · épisode 06",
+   "langue": "français",
+   "passages": 63,
+   "mots": 1280,
+   "etat": "Proposé par l'agent, à valider. Relu le 20 décembre : déjà écrit pour l'oral, la question « à quoi sert-il ? » ouvre la vidéo, aucun arrêt. Rien de changé.",
+   "pdf": "/mnt/user-data/outputs/President-Confederation_script-propose_v4_a-valider.pdf",
+   "docx": "/mnt/user-data/outputs/President-Confederation_script-propose_v4_a-valider.docx"
+  },
+  {
+   "titre": "Comment fonctionne le Parlement suisse ?",
+   "serie": "Droit constitutionnel · épisode 04",
+   "langue": "français",
+   "passages": 68,
+   "mots": 2191,
+   "etat": "Ton texte. Relu le 20 décembre : 7 phrases allégées pour l'oral (12, 14, 20, 23, 24, 51). Aucun arrêt.",
+   "pdf": "/mnt/user-data/outputs/Parlement_script_enregistrement_v3.pdf",
+   "docx": "/mnt/user-data/outputs/Parlement_script_enregistrement_v3.docx"
+  },
+  {
+   "titre": "Contester son loyer initial (art. 270 CO)",
+   "serie": "Droit du bail · épisode 01",
+   "langue": "français",
+   "passages": 51,
+   "mots": 1729,
+   "etat": "Ton texte. Relu le 20 décembre : 11 phrases allégées, et le Tribunal fédéral nommé aux passages 25 et 38 (ATF à l'écran).",
+   "pdf": "/mnt/user-data/outputs/Loyer_initial_script_enregistrement_v3.pdf",
+   "docx": "/mnt/user-data/outputs/Loyer_initial_script_enregistrement_v3.docx"
+  },
+  {
+   "titre": "Comment les femmes ont conquis leurs droits en Suisse",
+   "serie": "Documentaire 01",
+   "langue": "français",
+   "passages": 64,
+   "mots": 4124,
+   "etat": "Ton texte. Relu le 20 décembre : 21 phrases très longues scindées, sens inchangé. L'arrêt d'Appenzell est déjà cité (33). Le reste garde son style écrit.",
+   "pdf": "/mnt/user-data/outputs/Droits_des_femmes_script_enregistrement_v3.pdf",
+   "docx": "/mnt/user-data/outputs/Droits_des_femmes_script_enregistrement_v3.docx"
+  },
+  {
+   "titre": "Shorts : accroches, sorties et réponses aux cas pratiques",
+   "serie": "Shorts verticaux · 17 passages courts",
+   "langue": "français",
+   "passages": 17,
+   "mots": 396,
+   "etat": "Phrases proposées par l'agent, à valider. Relu le 20 décembre : rien de changé.",
+   "pdf": "/mnt/user-data/outputs/Shorts_feuille-enregistrement_v2_a-valider.pdf",
+   "docx": "/mnt/user-data/outputs/Shorts_feuille-enregistrement_v2_a-valider.docx"
+  },
+  {
+   "titre": "The Popular Initiative in Switzerland",
+   "serie": "Droit constitutionnel · épisode 01, version anglaise",
+   "langue": "anglais",
+   "passages": 82,
+   "mots": 2004,
+   "etat": "Traduction du script validé, à valider. Liaisons en place, rien à ajouter. PR 28.",
+   "pdf": "/mnt/user-data/outputs/Popular_initiative_script_recording_EN.pdf",
+   "docx": "/mnt/user-data/outputs/Popular_initiative_script_recording_EN.docx"
+  }
+ ]
+}

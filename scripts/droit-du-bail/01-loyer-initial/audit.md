@@ -74,3 +74,29 @@ Aucune erreur de droit. Dix passages retouchés, tous marqués dans le PDF :
 - passage 12 : « Par exemple, dans une région où… » ;
 - passage 25 : « En revanche, le contrat de bail reste valable. » ;
 - passage 32 : « Mais cela ne garantit pas… ».
+
+## Retouches pour l'oral (20 décembre 2026)
+
+À la suite des remarques de l'autrice sur la vidéo de l'article 36 (« trop écrit pour de l'oral », « on a même pas donné l'ATF de l'arrêt »), les phrases les plus longues ou les plus écrites ont été scindées ou allégées. **Aucune règle n'est ajoutée ni retirée** ; chaque retouche est marquée d'un trait ambre sur la feuille d'enregistrement, et l'enregistrer, c'est l'accepter. Le reste du texte n'est pas touché.
+
+| Passage | Avant | Après |
+| --- | --- | --- |
+| 2 | Votre première réaction pourrait être de penser que vous ne pouvez plus rien faire, puisque vous avez déjà signé le contrat. Mais en droit suisse, la signature d'un bail ne signifie pas nécessairement que le montant du loyer initial ne peut plus être contesté. | Votre première réaction, c'est peut-être de vous dire : je ne peux plus rien faire, j'ai déjà signé. Pourtant, en droit suisse, signer un bail ne veut pas forcément dire que le loyer initial ne peut plus être contesté. |
+| 3 | Le Code des obligations prévoit précisément une procédure permettant, sous certaines conditions, de demander une diminution du loyer initial. Attention toutefois : cette possibilité est soumise à des conditions strictes et à un délai très court. | Le Code des obligations prévoit justement une procédure. À certaines conditions, elle permet de demander une diminution du loyer initial. Attention toutefois : ces conditions sont strictes, et le délai est très court. |
+| 4 | Aujourd'hui, nous allons comprendre comment fonctionne la contestation du loyer initial, à quelles conditions elle est possible et ce qu'il faut faire pour exercer ce droit. | Aujourd'hui, trois questions. Comment fonctionne la contestation du loyer initial ? À quelles conditions est-elle possible ? Et que faut-il faire pour exercer ce droit ? |
+| 12 | Par exemple, dans une région où les logements disponibles sont particulièrement rares, les candidats peuvent disposer d'une marge de négociation très limitée. | Par exemple, dans une région où les logements disponibles sont très rares, les candidats peuvent avoir très peu de marge pour négocier. |
+| 17 | L'article 270 prévoit que la contestation du loyer initial doit être portée devant l'autorité de conciliation dans les trente jours qui suivent la réception de la chose louée. | L'article 270 fixe trente jours. Ils courent dès la réception de la chose louée. Et c'est l'autorité de conciliation qu'il faut saisir dans ce délai. |
+| 19 | Imaginons que vous signiez votre contrat le 15 juin, mais que vous receviez les clés et preniez possession du logement le 1er juillet. Le délai légal doit être apprécié à partir de cette prise de possession, et non simplement à partir du jour de signature. | Imaginons : vous signez votre contrat le 15 juin. Mais vous recevez les clés, et vous prenez possession du logement, le 1er juillet. Le délai légal se compte à partir de cette prise de possession, et non à partir du jour de la signature. |
+| 20 | Il faut toutefois appliquer correctement les règles de computation des délais et tenir compte des circonstances exactes. | Il faut toutefois calculer le délai correctement, et tenir compte des circonstances exactes. |
+| 23 | Cette formule vise notamment à informer le nouveau locataire du montant du loyer précédent et des éléments requis par les règles applicables. | Cette formule sert notamment à informer le nouveau locataire. Elle lui indique le montant du loyer précédent, et les éléments requis par les règles applicables. |
+| 25 | Lorsque la formule officielle était obligatoire mais n'a pas été remise, la fixation du loyer est nulle. | Le Tribunal fédéral a tranché. Lorsque la formule officielle était obligatoire mais n'a pas été remise, la fixation du loyer est nulle. |
+| 29 | Le locataire peut joindre les documents utiles, comme le contrat de bail, la formule officielle lorsqu'elle existe et les éléments relatifs à la prise de possession. | Le locataire peut joindre les documents utiles : le contrat de bail, la formule officielle lorsqu'elle existe, et les éléments relatifs à la prise de possession. |
+| 38 | Cette augmentation dépasse le seuil jurisprudentiel de 10 % retenu pour apprécier le caractère sensible d'une hausse. | Or, le Tribunal fédéral retient un seuil de 10 % pour dire qu'une hausse est sensible. Ce seuil est dépassé. |
+
+**Arrêts nommés** (règle du 20 décembre : un arrêt utilisé est un arrêt cité). Deux règles du script viennent de la jurisprudence et le texte ne le disait pas :
+
+- Passage 25 : « Le Tribunal fédéral a tranché. » À l'écran et dans la description : **ATF 120 II 341** (consid. 5 et 6 ; vérifié par l'autrice et par l'agent le 6 décembre 2026).
+- Passage 38 : « le Tribunal fédéral retient un seuil de 10 % ». À l'écran et dans la description : **ATF 136 III 82** (consid. 3.4 ; lu le 6 décembre 2026 sur la copie de servat.unibe.ch).
+
+Les numéros d'ATF ne se lisent pas à voix haute. Rien n'a été rouvert le 20 décembre 2026.
+

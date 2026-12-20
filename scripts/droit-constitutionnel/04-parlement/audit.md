@@ -78,3 +78,18 @@ Titre de la partie 10 : « La question pour vous » (vouvoiement).
 - passage 42 : « doit donc faire l'objet » ;
 - passage 45 : « Autrement dit, il est abandonné. » ;
 - passage 59 : « Il vote aussi le budget ».
+
+## Retouches pour l'oral (20 décembre 2026)
+
+À la suite des remarques de l'autrice sur la vidéo de l'article 36 (« trop écrit pour de l'oral », « on a même pas donné l'ATF de l'arrêt »), les phrases les plus longues ou les plus écrites ont été scindées ou allégées. **Aucune règle n'est ajoutée ni retirée** ; chaque retouche est marquée d'un trait ambre sur la feuille d'enregistrement, et l'enregistrer, c'est l'accepter. Le reste du texte n'est pas touché.
+
+| Passage | Avant | Après |
+| --- | --- | --- |
+| 12 | Les deux cents membres du Conseil national sont élus tous les quatre ans par les citoyens disposant du droit de vote fédéral. | Les deux cents membres du Conseil national sont élus tous les quatre ans. Par qui ? Par les citoyens qui ont le droit de vote fédéral. |
+| 12 | Dans les cantons ne disposant que d'un siège, un scrutin majoritaire s'applique. | Dans les cantons qui n'ont qu'un siège, c'est un scrutin majoritaire qui s'applique. |
+| 14 | Un parti peut obtenir un grand nombre de sièges au Conseil national sans disposer d'une représentation proportionnellement équivalente au Conseil des États. | Un parti peut obtenir un grand nombre de sièges au Conseil national, sans avoir, en proportion, la même représentation au Conseil des États. |
+| 20 | Il participe donc à la détermination du cadre financier dans lequel les autorités fédérales exercent leurs tâches. | Il contribue donc à fixer le cadre financier dans lequel les autorités fédérales exercent leurs tâches. |
+| 23 | Le nombre plus élevé de conseillers nationaux leur donne alors un poids numérique supérieur dans le scrutin commun. | Les conseillers nationaux, plus nombreux, pèsent alors plus lourd dans le scrutin commun. |
+| 24 | L'Assemblée fédérale exerce la haute surveillance sur le Conseil fédéral et l'administration fédérale, ainsi que sur les tribunaux fédéraux et certains autres organes. | L'Assemblée fédérale exerce la haute surveillance sur le Conseil fédéral et sur l'administration fédérale. Elle l'exerce aussi sur les tribunaux fédéraux et sur certains autres organes. |
+| 51 | Si cinquante mille citoyens disposant du droit de vote, ou huit cantons, demandent valablement un référendum dans les cent jours, une votation populaire est organisée. | Il faut pour cela que cinquante mille citoyens ayant le droit de vote, ou huit cantons, le demandent valablement dans les cent jours. Une votation populaire est alors organisée. |
+
