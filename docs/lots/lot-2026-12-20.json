@@ -1,11 +1,11 @@
 {
  "date": "20 décembre 2026",
- "nom": "Scripts_a_enregistrer_lot_2026-12-20",
- "chapeau": "Sept scripts de voix off réunis dans un seul document, dans l’ordre d’enregistrement proposé : six en français, puis un en anglais.",
+ "nom": "Scripts_a_enregistrer_lot_2026-12-20_v2",
+ "chapeau": "Sept scripts de voix off réunis dans un seul document, dans l’ordre d’enregistrement proposé : six en français, puis un en anglais. Version 2 : mots de liaison ajoutés.",
  "notes": [
   "Mode d’emploi. Lire uniquement la colonne de droite. Les numéros repartent de 1 à chaque script : annoncer le titre en début de prise, ou enregistrer un fichier par script.",
   "Son. Micro à une main de la bouche, toujours à la même distance ; cinq secondes de silence au début de chaque fichier. En cas d’accroc, reprendre la phrase entière.",
-  "Repères. Trait ambre : passage retouché après l’audit ; l’enregistrer, c’est accepter la retouche. Les notes juridiques à la fin de chaque script ne se lisent pas. Aucune des pull requests citées n’est encore fusionnée."
+  "Repères. Trait ambre : passage retouché après l’audit, ou mot de liaison ajouté le 20 décembre ; l’enregistrer, c’est accepter la retouche. Les notes juridiques ne se lisent pas. Aucune des pull requests citées n’est encore fusionnée."
  ],
  "scripts": [
   {
@@ -13,60 +13,60 @@
    "serie": "Droits fondamentaux · épisode 01",
    "langue": "français",
    "passages": 49,
-   "mots": 1346,
-   "etat": "À refaire : son trop faible le 6 décembre. Passage 2 sans « N01 », comme dit ce jour-là. Vidéo déjà montée.",
-   "pdf": "/mnt/user-data/outputs/Article_36_script_enregistrement_v2.pdf",
-   "docx": "/mnt/user-data/outputs/Article_36_script_enregistrement_v2.docx"
+   "mots": 1350,
+   "etat": "À refaire : son trop faible le 6 décembre. 4 mots de liaison proposés (5, 7, 32, 43). PR 38.",
+   "pdf": "/mnt/user-data/outputs/Article_36_script_enregistrement_v3.pdf",
+   "docx": "/mnt/user-data/outputs/Article_36_script_enregistrement_v3.docx"
   },
   {
    "titre": "À quoi sert le président de la Confédération ?",
    "serie": "Droit constitutionnel · épisode 06",
    "langue": "français",
    "passages": 63,
-   "mots": 1274,
-   "etat": "Proposé par l'agent (version 3), à réécrire ou à valider. PR 35.",
-   "pdf": "/mnt/user-data/outputs/President-Confederation_script-propose_v3_a-valider.pdf",
-   "docx": "/mnt/user-data/outputs/President-Confederation_script-propose_v3_a-valider.docx"
+   "mots": 1280,
+   "etat": "Proposé par l'agent, à réécrire ou à valider. 5 mots de liaison ajoutés (2, 15, 19, 30, 37). PR 35 et 38.",
+   "pdf": "/mnt/user-data/outputs/President-Confederation_script-propose_v4_a-valider.pdf",
+   "docx": "/mnt/user-data/outputs/President-Confederation_script-propose_v4_a-valider.docx"
   },
   {
    "titre": "Comment fonctionne le Parlement suisse ?",
    "serie": "Droit constitutionnel · épisode 04",
    "langue": "français",
    "passages": 68,
-   "mots": 2178,
-   "etat": "Ton texte, revu : 7 passages au trait ambre, à valider. PR 27.",
-   "pdf": "/mnt/user-data/outputs/Parlement_script_enregistrement.pdf",
-   "docx": "/mnt/user-data/outputs/Parlement_script_enregistrement.docx"
+   "mots": 2184,
+   "etat": "Ton texte, revu : 7 passages retouchés, plus 4 mots de liaison (23, 42, 45, 59). PR 27 et 38.",
+   "pdf": "/mnt/user-data/outputs/Parlement_script_enregistrement_v2.pdf",
+   "docx": "/mnt/user-data/outputs/Parlement_script_enregistrement_v2.docx"
   },
   {
    "titre": "Contester son loyer initial (art. 270 CO)",
    "serie": "Droit du bail · épisode 01",
    "langue": "français",
    "passages": 51,
-   "mots": 1727,
-   "etat": "Ton texte, revu : 10 passages au trait ambre, à valider. PR 26.",
-   "pdf": "/mnt/user-data/outputs/Loyer_initial_script_enregistrement.pdf",
-   "docx": "/mnt/user-data/outputs/Loyer_initial_script_enregistrement.docx"
+   "mots": 1734,
+   "etat": "Ton texte, revu : 10 passages retouchés, plus 4 mots de liaison (8, 12, 25, 32). PR 26 et 38.",
+   "pdf": "/mnt/user-data/outputs/Loyer_initial_script_enregistrement_v2.pdf",
+   "docx": "/mnt/user-data/outputs/Loyer_initial_script_enregistrement_v2.docx"
   },
   {
    "titre": "Comment les femmes ont conquis leurs droits en Suisse",
    "serie": "Documentaire 01",
    "langue": "français",
    "passages": 64,
-   "mots": 4077,
-   "etat": "Ton texte, revu : 5 passages au trait ambre, à valider. PR 23.",
-   "pdf": "/mnt/user-data/outputs/Droits_des_femmes_script_enregistrement.pdf",
-   "docx": "/mnt/user-data/outputs/Droits_des_femmes_script_enregistrement.docx"
+   "mots": 4079,
+   "etat": "Ton texte, revu : 5 passages retouchés, plus 2 mots de liaison (6, 59). PR 23 et 38.",
+   "pdf": "/mnt/user-data/outputs/Droits_des_femmes_script_enregistrement_v2.pdf",
+   "docx": "/mnt/user-data/outputs/Droits_des_femmes_script_enregistrement_v2.docx"
   },
   {
    "titre": "Shorts : accroches, sorties et réponses aux cas pratiques",
    "serie": "Shorts verticaux · 17 passages courts",
    "langue": "français",
    "passages": 17,
-   "mots": 394,
-   "etat": "Phrases proposées par l'agent, à valider. PR 32.",
-   "pdf": "/mnt/user-data/outputs/Shorts_feuille-enregistrement_a-valider.pdf",
-   "docx": "/mnt/user-data/outputs/Shorts_feuille-enregistrement_a-valider.docx"
+   "mots": 396,
+   "etat": "Phrases proposées par l'agent, à valider. 2 mots de liaison ajoutés (14, 16). PR 32 et 38.",
+   "pdf": "/mnt/user-data/outputs/Shorts_feuille-enregistrement_v2_a-valider.pdf",
+   "docx": "/mnt/user-data/outputs/Shorts_feuille-enregistrement_v2_a-valider.docx"
   },
   {
    "titre": "The Popular Initiative in Switzerland",
@@ -74,7 +74,7 @@
    "langue": "anglais",
    "passages": 82,
    "mots": 2004,
-   "etat": "Traduction du script validé, 5 passages adaptés, à valider. PR 28.",
+   "etat": "Traduction du script validé, à valider. Liaisons en place, rien à ajouter. PR 28.",
    "pdf": "/mnt/user-data/outputs/Popular_initiative_script_recording_EN.pdf",
    "docx": "/mnt/user-data/outputs/Popular_initiative_script_recording_EN.docx"
   }
