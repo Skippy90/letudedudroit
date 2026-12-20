@@ -16,9 +16,9 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 2 | **LES FAITS** — récit, posé.  | En juillet 2023, une organisation demande l'autorisation de manifester sur un tronçon de l'autoroute, à l'entrée de Lausanne, entre la Bourdonnette et la Maladière. |
 | 3 | **LES FAITS** — récit, posé.  | Son objectif : protester contre la politique d'élargissement des autoroutes. Elle prévoit une journée de rassemblement, des cortèges et des activités ouvertes au public. |
 | 4 | **LES FAITS** — récit, posé.  | La manifestation devait avoir lieu le 20 avril 2024, de sept heures à minuit, avec des activités ouvertes au public jusqu'à vingt-deux heures. Environ mille personnes étaient attendues. Pour l'organiser, il aurait fallu fermer une partie de l'autoroute. |
-| 5 | **LES FAITS** — récit, posé.  | L'Office fédéral des routes refuse. Il invoque les intérêts publics touchés, notamment la circulation et la sécurité. Le Tribunal administratif fédéral confirme ce refus. |
+| 5 | **LES FAITS** — récit, posé.  | L'Office fédéral des routes refuse. Il invoque les intérêts publics touchés, notamment la circulation et la sécurité. Le Tribunal administratif fédéral confirme ensuite ce refus. |
 | 6 | **LES FAITS** — récit, posé.  | Mais, le 4 mars 2026, le Tribunal fédéral donne raison aux organisateurs sur un point fondamental : le refus était disproportionné. |
-| 7 | **LES FAITS** — récit, posé.  | La date prévue pour la manifestation était déjà passée. Les juges ne délivrent donc pas une autorisation rétroactive. Ils constatent que le refus violait les libertés constitutionnelles concernées. |
+| 7 | **LES FAITS** — récit, posé.  | La date prévue pour la manifestation était déjà passée. Les juges ne délivrent donc pas une autorisation rétroactive. En revanche, ils constatent que le refus violait les libertés constitutionnelles concernées. |
 | 8 | **LES FAITS** — récit, posé.  | Comment une décision destinée à protéger la circulation peut-elle violer la Constitution ? Bienvenue sur L'étude du droit. Pour répondre, il faut examiner l'article 36. |
 
 ## 02 — Les droits fondamentaux en jeu
@@ -63,7 +63,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 29 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Au-delà des solutions possibles, vient la pesée des intérêts : quels sacrifices le refus impose-t-il aux manifestants ? Et quels intérêts de la collectivité protège-t-il ? |
 | 30 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Le lieu avait une force symbolique : protester contre l'élargissement des autoroutes, sur une autoroute. L'affaire s'inscrivait dans le débat précédant la votation fédérale du 24 novembre 2024. Les juges soulignent aussi que l'effet d'appel d'une manifestation dépend de sa résonance médiatique, pas seulement du nombre de passants qui la voient. |
 | 31 | **PROPORTIONNALITÉ** — précis, sans hâte.  | En face, le tronçon concerné accueillait environ vingt mille véhicules un samedi. Sa fermeture pouvait perturber la circulation et les déplacements d'autres usagers. Ces intérêts comptaient réellement, eux aussi. Mais les juges relèvent que ce tronçon est nettement moins fréquenté que d'autres autoroutes de la région. Et des itinéraires de report existaient. |
-| 32 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Mais la circulation automobile n'a pas automatiquement priorité sur la liberté de réunion. Une autorité doit rechercher une conciliation concrète entre les intérêts en présence. |
+| 32 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Surtout, la circulation automobile n'a pas automatiquement priorité sur la liberté de réunion. Une autorité doit rechercher une conciliation concrète entre les intérêts en présence. |
 | 33 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Le Tribunal fédéral conclut que le refus pur et simple violait la proportionnalité : des mesures moins incisives n'avaient pas été suffisamment examinées. |
 | 34 | **PROPORTIONNALITÉ** — précis, sans hâte.  | Attention à la nuance : le Tribunal fédéral n'a pas proclamé un droit absolu de manifester sur toutes les autoroutes. Il a censuré la manière dont cette demande précise avait été refusée. |
 
@@ -89,7 +89,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | --- | --- | --- |
 | 41 | **À RETENIR** — détaché, un point à la fois.  | Retenons la méthode. D'abord, identifier le droit fondamental touché et l'atteinte. Ensuite : base légale, motif légitime, proportionnalité, essence inviolable. |
 | 42 | **À RETENIR** — détaché, un point à la fois.  | Et dans la proportionnalité : aptitude, nécessité, pesée des intérêts. C'est souvent là que se joue la solution d'un cas pratique. |
-| 43 | **À RETENIR** — détaché, un point à la fois.  | Dans l'affaire de Lausanne, la base légale et l'intérêt public ne suffisaient pas. Le Tribunal fédéral exigeait un véritable examen des restrictions moins incisives. |
+| 43 | **À RETENIR** — détaché, un point à la fois.  | Dans l'affaire de Lausanne, la base légale et l'intérêt public ne suffisaient pas. Le Tribunal fédéral exigeait encore un véritable examen des restrictions moins incisives. |
 
 ## 09 — La question pour toi
 

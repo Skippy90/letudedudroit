@@ -92,3 +92,13 @@ L'autrice a fait relire les deux scripts réunis par un autre assistant et a tra
 - Garder ou non le nom et le score du passage 17.
 - Accroche datée (présidence 2027) ou sans date : à trancher selon la date de sortie.
 - Si cette vidéo sort, raccourcir la partie 07 de l'épisode 05, qui dit la même chose en cinq passages.
+
+## Mots de liaison (20 décembre 2026)
+
+À la demande de l'autrice (« vérifier que les scripts ont bien des connecteurs logiques entre les phrases »), le texte a été relu phrase par phrase. Ajouts proposés, marqués d'un trait ambre sur la feuille d'enregistrement, à valider ; ils rendent explicite un lien que les deux phrases portaient déjà et n'ajoutent aucune affirmation de droit :
+
+- passage 2 : « Pourtant, vous n'avez pas voté. » ;
+- passage 15 : « Elle s'est pourtant imposée » ;
+- passage 19 : « Il cherche aussi à concilier » ;
+- passage 30 : « Mais il y a une contrepartie. » ;
+- passage 37 : « C'est pourquoi on dit de lui… ».

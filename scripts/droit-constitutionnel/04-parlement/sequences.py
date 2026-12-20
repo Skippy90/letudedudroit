@@ -6,7 +6,7 @@ SOUS_TITRE = "Droit constitutionnel · Épisode 04 · 68 passages · version rev
 REF = "Parlement"
 ENTETE = "L’ÉTUDE DU DROIT / DROIT CONSTITUTIONNEL · SCRIPT DE VOIX OFF · VERSION REVUE"
 PARTIES = [(1, '01 — Introduction : pourquoi deux chambres ?'), (5, '02 — Une assemblée, deux chambres'), (12, '03 — Qui élit les parlementaires ?'), (17, '04 — Que fait réellement le Parlement ?'), (27, '05 — Le véritable travail commence dans les commissions'), (32, '06 — Que font les parlementaires pendant les sessions ?'), (39, "07 — Que se passe-t-il lorsque les deux chambres ne sont pas d'accord ?"), (48, "08 — Le Parlement est-il l'autorité suprême ?"), (55, '09 — Les cinq choses à retenir'), (61, '10 — La question pour vous')]
-TEXTE_MODIFIE = {1, 7, 22, 35, 45, 53, 61}
+TEXTE_MODIFIE = {1, 7, 22, 23, 35, 42, 45, 53, 59, 61}
 DIRECTION_MODIFIEE = set()
 _E = {1: ('ACCROCHE', 'intrigant, posé'), 5: ('DEUX CHAMBRES', 'clair, pédagogique'), 12: ('LES ÉLECTIONS', 'pas à pas'), 17: ('LES FONCTIONS', 'net, une fonction à la fois'), 27: ('LES COMMISSIONS', 'concret, sans hâte'), 32: ('LES SESSIONS', 'précis'), 39: ('LES DIVERGENCES', 'récit, pas à pas'), 48: ('AUTORITÉ SUPRÊME', 'précis, nuancé'), 55: ('À RETENIR', 'un point à la fois'), 61: ('CAS PRATIQUE', 'posé, puis chaleureux')}
 T = {
@@ -32,7 +32,7 @@ T = {
 20: 'Deuxième fonction : les finances publiques. Le Parlement adopte le budget de la Confédération et approuve ses comptes. Il participe donc à la détermination du cadre financier dans lequel les‿autorités fédérales exercent leurs tâches.',
 21: "Troisième fonction : les‿élections. Lorsque le Conseil national et le Conseil des‿États se réunissent en‿une seule assemblée, ils forment l'Assemblée fédérale, Chambres réunies. Cette assemblée compte deux cent quarante-six parlementaires.",
 22: 'Elle élit notamment les sept membres du Conseil fédéral, le chancelier de la Confédération et les juges du Tribunal fédéral. Elle élit également, chaque année, le président de la Confédération et le vice-président du Conseil fédéral.',
-23: "Il faut donc distinguer deux situations. Lorsque les chambres adoptent une loi, elles délibèrent séparément et doivent parvenir à un‿accord. Lorsqu'elles procèdent à certaines‿élections, elles siègent ensemble. Le nombre plus élevé de conseillers nationaux leur donne alors un poids numérique supérieur dans le scrutin commun.",
+23: "Il faut donc distinguer deux situations. Lorsque les chambres adoptent une loi, elles délibèrent séparément et doivent parvenir à un‿accord. En revanche, lorsqu'elles procèdent à certaines‿élections, elles siègent ensemble. Le nombre plus élevé de conseillers nationaux leur donne alors un poids numérique supérieur dans le scrutin commun.",
 24: "Quatrième fonction : la haute surveillance. L'Assemblée fédérale exerce la haute surveillance sur le Conseil fédéral et l'administration fédérale, ainsi que sur les tribunaux fédéraux et certains‿autres organes.",
 25: "Cette surveillance permet notamment d'examiner la gestion des‿autorités et l'utilisation des ressources publiques. Mais elle ne signifie pas que les parlementaires peuvent ordonner à un juge de rendre une décision particulière. L'indépendance de la justice doit être respectée.",
 26: "Enfin, le Parlement intervient également dans les relations internationales. Il approuve notamment certains traités internationaux et participe aux décisions relevant de ses compétences. Le Parlement est donc bien davantage qu'une institution chargée de voter des lois.",
@@ -51,10 +51,10 @@ T = {
 39: 'Revenons maintenant à notre question de départ. Le Conseil national accepte un projet de réforme. Mais le Conseil des‿États souhaite modifier plusieurs dispositions. Que se passe-t-il ?',
 40: "Le projet entre dans‿une procédure appelée élimination des divergences. Chaque chambre réexamine les points sur lesquels elle n'est pas d'accord avec l'autre. Le texte circule ainsi d'un conseil à l'autre.",
 41: 'Prenons un‿exemple fictif. Le Conseil national souhaite instaurer une nouvelle obligation pour les‿entreprises à partir de cinquante employés. Le Conseil des‿États estime que cette obligation ne devrait concerner que les‿entreprises de plus de cent employés.',
-42: "Les deux chambres soutiennent donc le principe de la réforme. Mais elles ne s'accordent pas sur le seuil à retenir. Le projet doit faire l'objet de nouvelles délibérations.",
+42: "Les deux chambres soutiennent donc le principe de la réforme. Mais elles ne s'accordent pas sur le seuil à retenir. Le projet doit donc faire l'objet de nouvelles délibérations.",
 43: 'Si les divergences persistent après trois délibérations dans chaque conseil, une conférence de conciliation est réunie. Cette conférence comprend des représentants des deux chambres. Elle cherche une solution de compromis.',
 44: 'Dans notre exemple, elle pourrait proposer un seuil de soixante-quinze employés. Mais il ne suffit pas que la conférence propose une solution. Les deux conseils doivent encore accepter la proposition de conciliation selon la procédure prévue par la loi.',
-45: "Si l'un des conseils rejette la proposition de conciliation, le projet est classé. Il est‿abandonné. Le Conseil national ne peut donc pas‿imposer seul son texte au Conseil des‿États, même s'il compte beaucoup plus de membres.",
+45: "Si l'un des conseils rejette la proposition de conciliation, le projet est classé. Autrement dit, il est‿abandonné. Le Conseil national ne peut donc pas‿imposer seul son texte au Conseil des‿États, même s'il compte beaucoup plus de membres.",
 46: "Lorsque les divergences sont‿éliminées, les deux chambres procèdent aux votes finaux sur le texte définitif. Pour qu'une loi fédérale soit adoptée par le Parlement, les deux conseils doivent l'accepter.",
 47: "Ce système peut sembler compliqué. Il oblige pourtant à rechercher des compromis entre des sensibilités politiques et des‿intérêts institutionnels différents. C'est l'un des‿éléments caractéristiques du fonctionnement du Parlement suisse.",
 48: "L'article 148 de la Constitution contient une formule particulièrement importante. Il qualifie l'Assemblée fédérale d'autorité suprême de la Confédération, sous réserve des droits du peuple et des cantons. Mais que signifie cette formule ?",
@@ -68,7 +68,7 @@ T = {
 56: 'Premièrement, le Parlement suisse comprend deux chambres : le Conseil national et le Conseil des‿États.',
 57: "Deuxièmement, elles comptent respectivement deux cents et quarante-six membres. Leur composition reflète deux logiques différentes : la population et l'équilibre fédéral entre les cantons.",
 58: 'Troisièmement, les deux chambres disposent en principe des mêmes compétences législatives. Pour adopter une loi fédérale, elles doivent accepter le même texte.',
-59: 'Quatrièmement, le Parlement ne fait pas seulement les lois. Il vote le budget, élit certaines‿autorités et exerce la haute surveillance.',
+59: 'Quatrièmement, le Parlement ne fait pas seulement les lois. Il vote aussi le budget, élit certaines‿autorités et exerce la haute surveillance.',
 60: 'Cinquièmement, le Parlement est soumis à la Constitution et aux droits du peuple et des cantons.',
 61: "Terminons par un petit cas pratique. Le Conseil national accepte une modification du Code des‿obligations. Le Conseil des‿États refuse cependant le projet dans son‿ensemble. Lors d'une nouvelle délibération, le Conseil national maintient sa position. Mais le Conseil des‿États refuse une seconde fois le projet.",
 62: 'Un conseiller national affirme alors que son conseil devrait pouvoir imposer la réforme. Après tout, le Conseil national compte deux cents membres, contre seulement quarante-six au Conseil des‿États.',

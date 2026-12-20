@@ -15,7 +15,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
 | 1 | **ACCROCHE** — intrigant, posé.  | Le premier janvier 2027, la Suisse change de président. Ignazio Cassis succède à Guy Parmelin. |
-| 2 | **ACCROCHE** — intrigant, posé. Base légale : art. 176 al. 2 et 3 Cst. | Vous n'avez pas voté. Ce sont les parlementaires qui l'ont élu, le 9 décembre. Et dans un an, il devra céder sa place. |
+| 2 | **ACCROCHE** — intrigant, posé. Base légale : art. 176 al. 2 et 3 Cst. | Pourtant, vous n'avez pas voté. Ce sont les parlementaires qui l'ont élu, le 9 décembre. Et dans un an, il devra céder sa place. |
 | 3 | **ACCROCHE** — intrigant, posé. Base légale : art. 175 al. 2 Cst. ; loi sur les traitements des magistrats, art. 1 al. 3. | Il ne choisit pas ses collègues. Il ne peut pas les renvoyer. Et la fonction lui rapporte douze mille francs de plus par an. |
 | 4 | **ACCROCHE** — intrigant, posé.  | Alors, à quoi sert le président de la Confédération ? Qui le choisit ? Que peut-il décider seul ? Et qui est, au juste, le chef de l'État suisse ? |
 | 5 | **ACCROCHE** — intrigant, posé.  | Bienvenue sur L'étude du droit. |
@@ -38,7 +38,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 12 | **LE TOUR DE RÔLE** — récit, sans hâte. Base légale : art. 176 al. 2 et 3 Cst. | En droit, le Parlement est libre. Il peut élire n'importe lequel des sept, sauf le président sortant. |
 | 13 | **LE TOUR DE RÔLE** — récit, sans hâte. Base légale : aucune : règle non écrite. | En pratique, le résultat est presque toujours prévisible. Une règle non écrite s'applique : le tour de rôle, selon l'ancienneté. |
 | 14 | **LE TOUR DE RÔLE** — récit, sans hâte. Base légale : aucune : règle non écrite. | Les membres du Conseil fédéral deviennent vice-président, puis président l'année suivante, chacun à son tour. |
-| 15 | **LE TOUR DE RÔLE** — récit, sans hâte. Base légale : aucune : règle non écrite. | Cette règle ne figure dans aucune loi. Elle s'est imposée vers 1890. |
+| 15 | **LE TOUR DE RÔLE** — récit, sans hâte. Base légale : aucune : règle non écrite. | Cette règle ne figure dans aucune loi. Elle s'est pourtant imposée vers 1890. |
 | 16 | **LE TOUR DE RÔLE** — récit, sans hâte.  | La dernière exception remonte à 1918. Gustave Ador, entré au Conseil fédéral en juin 1917, est élu président pour 1919, après un an et demi seulement au gouvernement. |
 | 17 | **LE TOUR DE RÔLE** — récit, sans hâte.  | Ce qui varie, c'est le score. Pour 2027, Ignazio Cassis obtient cent cinquante-cinq voix. Pour 2011, Micheline Calmy-Rey avait été élue avec cent six voix : le résultat le plus faible depuis 1979. |
 
@@ -47,7 +47,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | N° | Direction de voix | Texte à enregistrer |
 | --- | --- | --- |
 | 18 | **LES TÂCHES** — net, une tâche à la fois. Base légale : art. 25 al. 1 et 2 et 18 al. 1 LOGA. | Première tâche : il dirige le Conseil fédéral. Il prépare les délibérations, il établit la liste des objets à examiner, et il dirige les séances. |
-| 19 | **LES TÂCHES** — net, une tâche à la fois. Base légale : art. 25 al. 2 let. b et bbis LOGA. | Il cherche à concilier les points de vue. Et il peut charger un collègue de présenter un dossier dans un certain délai. |
+| 19 | **LES TÂCHES** — net, une tâche à la fois. Base légale : art. 25 al. 2 let. b et bbis LOGA. | Il cherche aussi à concilier les points de vue. Et il peut charger un collègue de présenter un dossier dans un certain délai. |
 | 20 | **LES TÂCHES** — net, une tâche à la fois. Base légale : art. 19 al. 3 LOGA. | Lors des votes, il vote comme les autres. Mais en cas d'égalité, sa voix compte double. Sauf lorsqu'il s'agit de nominations. |
 | 21 | **LES TÂCHES** — net, une tâche à la fois. Base légale : art. 28 LOGA. | Deuxième tâche : il représente le Conseil fédéral, en Suisse et à l'étranger. |
 | 22 | **LES TÂCHES** — net, une tâche à la fois. Base légale : art. 9 Org CF. | Il représente aussi le gouvernement devant le Parlement. C'est le cas lors des débats sur le programme de la législature et sur les objectifs annuels. |
@@ -63,7 +63,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 27 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 177 al. 1 Cst. ; art. 26 LOGA. | Que peut-il décider seul ? En règle générale, les décisions appartiennent au collège. Mais la loi donne au président quelques compétences pour agir seul. |
 | 28 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 26 al. 1 LOGA. | La principale, c'est l'urgence, à l'article 26 de la loi sur l'organisation du gouvernement. Le président peut alors ordonner des mesures provisionnelles, c'est-à-dire provisoires. |
 | 29 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 26 al. 2 LOGA. | Et si le Conseil fédéral ne peut pas être réuni, le président décide à sa place. |
-| 30 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 26 al. 3 LOGA. | Il y a une contrepartie. Les décisions prises dans ces situations doivent ensuite être soumises à la ratification du Conseil fédéral. |
+| 30 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 26 al. 3 LOGA. | Mais il y a une contrepartie. Les décisions prises dans ces situations doivent ensuite être soumises à la ratification du Conseil fédéral. |
 | 31 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 10 Org CF. | Le collège peut aussi lui confier une affaire importante qui relève d'un autre département. Mais jamais au-delà de la fin de son année. |
 | 32 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 11 let. a Org CF. | L'inverse existe. En situation extraordinaire, si l'affaire relève de son propre département, le collège peut confier la direction des débats au vice-président. |
 | 33 | **L'URGENCE** — précis, un peu plus grave. Base légale : art. 27 al. 1 LOGA. | Et s'il est empêché ? Le vice-président le remplace, et il assume alors toutes ses obligations. |
@@ -75,7 +75,7 @@ La promotion des fiches de révision et l'appel à l'abonnement figurent uniquem
 | 34 | **LE PIÈGE** — posé, comparatif.  | Voici le piège classique. Le mot président fait penser à un chef d'État. En Suisse, ce n'est pas le cas. |
 | 35 | **LE PIÈGE** — posé, comparatif. Base légale : aucune : formule de la Confédération. | Le chef de l'État, c'est le Conseil fédéral tout entier. Quand un chef d'État étranger est reçu en visite officielle, c'est le Conseil fédéral qui l'accueille. |
 | 36 | **LE PIÈGE** — posé, comparatif. Base légale : art. 175 al. 2 Cst. ; art. 37 al. 1 LOGA. | Le président n'est pas non plus un chef de gouvernement. Il ne nomme pas ses collègues, et il ne dirige pas leurs départements. |
-| 37 | **LE PIÈGE** — posé, comparatif.  | On dit de lui qu'il est primus inter pares : le premier parmi ses pairs. |
+| 37 | **LE PIÈGE** — posé, comparatif.  | C'est pourquoi on dit de lui qu'il est primus inter pares : le premier parmi ses pairs. |
 | 38 | **LE PIÈGE** — posé, comparatif.  | Autre particularité : du point de vue suisse, le président ne part pas en visite d'État, mais en visite présidentielle. Et ces voyages officiels à l'étranger ne sont devenus la règle que depuis les années 1990. |
 | 39 | **LE PIÈGE** — posé, comparatif.  | Bien avant cela, un déplacement est resté dans les mémoires. En 1906, le Conseil fédéral se rend en corps à Domodossola, en Italie, pour l'inauguration du tunnel du Simplon. |
 

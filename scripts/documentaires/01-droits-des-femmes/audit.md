@@ -62,3 +62,10 @@ Aucune règle cantonale présentée comme fédérale : les droits politiques can
 - Passage 07 : le choix du domicile par le mari (source donnée par l'autrice).
 - Passages 05, 08, 50 et 55 : faits généraux, sans source rouverte.
 - Passage 52 : l'accès des couples de femmes à la procréation médicalement assistée.
+
+## Mots de liaison (20 décembre 2026)
+
+À la demande de l'autrice (« vérifier que les scripts ont bien des connecteurs logiques entre les phrases »), le texte a été relu phrase par phrase. Ajouts proposés, marqués d'un trait ambre sur la feuille d'enregistrement, à valider ; ils rendent explicite un lien que les deux phrases portaient déjà et n'ajoutent aucune affirmation de droit :
+
+- passage 6 : « Or, leur contribution à la société… » ;
+- passage 59 : « Mais son effectivité constitue… ».

@@ -69,3 +69,12 @@ Titre de la partie 10 : « La question pour vous » (vouvoiement).
 | 51, 52 | Art. 141 al. 1 Cst. | Cinquante mille citoyens ou huit cantons, cent jours | Dès la publication officielle | ☐ |
 | 53, 54 | Art. 174, 178, 168 et 169 Cst. | Trois pouvoirs, sans séparation étanche | — | ☐ |
 | 61 à 63 | Art. 95 LParl ; art. 156 al. 2 Cst. | Second refus du projet entier : définitif | Pas de conférence de conciliation dans ce cas | ☐ |
+
+## Mots de liaison (20 décembre 2026)
+
+À la demande de l'autrice (« vérifier que les scripts ont bien des connecteurs logiques entre les phrases »), le texte a été relu phrase par phrase. Ajouts proposés, marqués d'un trait ambre sur la feuille d'enregistrement, à valider ; ils rendent explicite un lien que les deux phrases portaient déjà et n'ajoutent aucune affirmation de droit :
+
+- passage 23 : « En revanche, lorsqu'elles procèdent à certaines élections… » ;
+- passage 42 : « doit donc faire l'objet » ;
+- passage 45 : « Autrement dit, il est abandonné. » ;
+- passage 59 : « Il vote aussi le budget ».

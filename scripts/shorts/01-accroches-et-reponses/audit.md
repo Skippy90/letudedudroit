@@ -32,3 +32,10 @@ Feuille d'enregistrement proposée par l'agent le 8 décembre 2026. À valider p
 ## Ce qui n'a pas été vérifié
 
 Les arrêts cités aux passages 02, 04, 06 et 07 n'ont pas été rouverts : ces accroches reprennent des scripts déjà audités. L'art. 12 Cst. n'a pas été rouvert le 8 décembre 2026.
+
+## Mots de liaison (20 décembre 2026)
+
+À la demande de l'autrice (« vérifier que les scripts ont bien des connecteurs logiques entre les phrases »), le texte a été relu phrase par phrase. Ajouts proposés, marqués d'un trait ambre sur la feuille d'enregistrement, à valider ; ils rendent explicite un lien que les deux phrases portaient déjà et n'ajoutent aucune affirmation de droit :
+
+- passage 14 : « doit aussi respecter » ;
+- passage 16 : « Or, si encadrer les horaires… ».
