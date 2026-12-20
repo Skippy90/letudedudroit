@@ -45,7 +45,7 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Fichiers
 
-Tout est réuni dans `Pack-upload-Article-36.zip` (20 décembre 2026) : la vidéo, la miniature, les sous-titres à charger dans YouTube Studio, ce kit.
+Tout est réuni dans `Pack-upload-Article-36_v3.zip` (20 décembre 2026) : la vidéo, la miniature, les sous-titres à charger dans YouTube Studio, ce kit.
 
 Lien « Script et sources » (20 décembre 2026) : il pointe sur la branche de la vidéo, parce que le dossier n'existe pas encore dans `main` ; le lien vers `main` répondait « Not Found », comme pour la vidéo sur le fonctionnement du Conseil fédéral. À remettre sur `main` une fois les pull requests fusionnées.
 
@@ -82,4 +82,4 @@ L'agent n'entend pas : ce sont les endroits que les mesures et la retranscriptio
 - **Le numéro d'ATF** : l'écran et la description donnent « arrêt 1C_122/2025 du 4 mars 2026 ». Si l'arrêt est publié au recueil officiel, le numéro d'ATF est à ajouter dans la description.
 - **Le lien des fiches de révision** et le lien du script (branche `main` seulement après fusion).
 - **L'écran de fin** annonce le script, les fiches et la licence CC BY-SA 4.0 : à confirmer si les fiches ne sont pas libres.
-- **Niveau sonore** : NIVEAU_A_MESURER ; voix à vitesse réelle, sans nettoyage ni égalisation (standards, section 10).
+- **Niveau sonore** : −16,1 LUFS, crête −0,6 dB (le limiteur retouche 0,8 % du son ; pas plus fort, pour rester sous 1 %) ; voix à vitesse réelle, sans nettoyage ni égalisation (standards, section 10).
