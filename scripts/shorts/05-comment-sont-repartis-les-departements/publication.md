@@ -24,7 +24,7 @@ La question finale est celle de l'autrice : « que pensez-vous de la répartitio
 
 ## Ordre de mise en ligne
 
-Le reel est daté (« vient d'être élu ») : il gagne à sortir vite. Il est tiré de la vidéo « Comment fonctionne le Conseil fédéral ? », qui n'est pas encore en ligne. À choisir par l'autrice : le publier après la vidéo, avec son lien ; ou avant, comme annonce, sans lien (les descriptions portent `[LIEN À AJOUTER]`).
+Le reel est daté (« vient d'être élu ») : il gagne à sortir vite. Il est tiré de la vidéo « Comment fonctionne le Conseil fédéral ? », en ligne depuis le 13 décembre 2026 : https://www.youtube.com/watch?v=OmKLaqRr8KI (lien inscrit dans les descriptions le 20 décembre). Le Short YouTube du reel est en ligne lui aussi (capture de l'autrice du 20 décembre).
 
 ## Choix d'image, à confirmer
 

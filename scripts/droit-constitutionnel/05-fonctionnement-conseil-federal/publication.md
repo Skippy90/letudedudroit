@@ -2,6 +2,20 @@
 
 À publier par l'autrice. Rien n'est mis en ligne par l'agent.
 
+## En ligne (relevé du 20 décembre 2026)
+
+- **Adresse** : https://www.youtube.com/watch?v=OmKLaqRr8KI
+- **Mise en ligne par l'autrice** : le 13 décembre 2026 (14 h 07, heure suisse), en public. Durée affichée : 10:12.
+- **Titre en ligne** : « Comment fonctionne le Conseil fédéral ? Départements et décisions | Droit suisse » (une variante du titre 1 ; le titre 2 proposé par l'agent n'a pas été retenu).
+- **Miniature en ligne** (vue sur la page de la chaîne) : la principale, « Conseil fédéral », « Comment ça marche ? », les quatre étiquettes, la croix suisse. `miniature.png` de ce dossier est maintenant cette image, pour la page du site.
+- **Description en ligne** : celle de ce kit, chapitres compris ; aucune mention « LIEN À AJOUTER » n'y reste. Le communiqué du 10 décembre y est cité sans lien.
+- **Site** : carte sur l'accueil, page et fiche de cours ajoutées le 20 décembre 2026 (pull request 37).
+
+Deux points relevés sur la page YouTube, à voir par l'autrice :
+
+1. **Sous-titres** : le lecteur indique « Sous-titres non disponibles ». Le fichier `.srt` du paquet n'a donc pas été chargé (ou pas encore publié). Le texte du bas est incrusté dans l'image ; le `.srt` sert en plus à la recherche et à la traduction automatique.
+2. **Lien « Script, audit et sources »** : la description pointe sur `tree/main/scripts/droit-constitutionnel/05-fonctionnement-conseil-federal`, qui n'existe pas tant que la pull request de la vidéo n'est pas fusionnée (GitHub répond « Not Found »). En attendant : `https://github.com/Skippy90/letudedudroit/tree/dc-05-fonctionnement-conseil-federal-video/scripts/droit-constitutionnel/05-fonctionnement-conseil-federal`.
+
 ## Titre (trois propositions)
 
 1. Comment fonctionne le Conseil fédéral ? | Droit suisse
