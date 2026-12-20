@@ -50,7 +50,7 @@ Lien « Script et sources » (20 décembre 2026) : il pointe sur la branche de l
 
 - Vidéo : `Article_36_v2.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Article_36_sous-titres.srt`.
-- Miniature : `miniature-article-36.png` (« Manifester sur l'autoroute ? »).
+- Miniature : `miniature-article-36-v2.png` (« Manifester sur l'autoroute ? »). Version 2 du 20 décembre 2026, à la demande de l'autrice (« un bonhomme dans une voiture, fâché, qui regarde ») : la voiture de la vidéo, tournée vers les manifestants, avec un conducteur aux sourcils froncés et trois arcs de klaxon. Personnage fictif ; la chaîne ne prend pas parti entre les manifestants et les automobilistes, l'image pose les deux intérêts que la vidéo met en balance. Dessin : `render/manim/df-01-article-36/miniature/voiture_fachee.py`, posé par `ajouter_voiture.py`.
 
 ## Choix d'image (annoncés, à confirmer)
 
