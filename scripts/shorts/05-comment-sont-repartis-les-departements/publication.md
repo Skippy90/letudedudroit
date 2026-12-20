@@ -48,3 +48,12 @@ Le reel est daté (« vient d'être élu ») : il gagne à sortir vite. Il est t
 - Le fait d'actualité (passage 1) : le communiqué officiel n'a été lu que par son titre et son chapeau ; lien à ajouter à la description.
 - La réserve du passage 22 (ordre d'ancienneté : fiche du Parlement et usage, pas un article de loi), reprise de l'épisode 05.
 - Dans chaque application, sur un brouillon : la légende et les boutons ne recouvrent pas les sous-titres (ils finissent vers 1 600 pixels sur 1 920).
+
+## Miniature (20 décembre 2026)
+
+Demande de l'autrice, les applications proposant maintenant de charger une miniature : « un design sans Marco mais avec tous les départements du Conseil fédéral », en utilisant aussi le bas de l'image, puisqu'une miniature n'a pas de sous-titres.
+
+`miniature.jpg` (1080 × 1920) : la marque, le drapeau suisse et « Conseil fédéral », « 7 départements », les sept pictogrammes de la vidéo en trois rangées, « Comment sont-ils répartis ? ». Aucune personne, aucun nom, aucune date : la miniature ne vieillit pas. Le reel lui-même n'est pas modifié : sa première image reste la couverture avec le nouvel élu. Scène : `render/shorts/natif/miniature_departements.py`.
+
+À savoir : une grille qui recadre au centre (3:4) coupe la question du bas et une partie de « Conseil fédéral » ; « 7 départements » et les pictogrammes restent entiers.
+

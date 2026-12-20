@@ -15,6 +15,7 @@ FICHIERS
 1-video-YouTube-Short.mp4        pour YouTube (Shorts)
 2-video-Instagram-TikTok.mp4     pour Instagram (Reel) et TikTok (même fichier)
 3-sous-titres-francais.srt       sous-titres français (facultatif : ils sont déjà incrustés dans l'image)
+5-miniature.jpg                  miniature verticale 1080 × 1920, à charger là où l'application propose une miniature ou une couverture
 
 ====================================================================
 YOUTUBE (SHORT)
@@ -43,7 +44,7 @@ Sources
 Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 RÉGLAGES
-- Miniature : choisir l'image du tout début (0:00), c'est la couverture (drapeau suisse, « Conseil fédéral », « Comment sont répartis les départements ? »).
+- Miniature : charger 5-miniature.jpg (« Conseil fédéral », « 7 départements », les sept pictogrammes, « Comment sont-ils répartis ? » ; sans nom ni date). Si l'option n'est pas proposée : choisir l'image du tout début (0:00).
 - Vidéo associée : « Comment fonctionne le Conseil fédéral ? », quand elle sera en ligne.
 - Audience : non conçue pour les enfants.
 - Contenu modifié ou synthétique : non (voix humaine, dessins animés de la chaîne).
@@ -64,7 +65,7 @@ Et vous : que pensez-vous de la répartition actuelle des départements ?
 #droitsuisse #conseilfédéral #suisse #politiquesuisse #droitconstitutionnel
 
 RÉGLAGES
-- Couverture : la première image de la vidéo.
+- Couverture : charger 5-miniature.jpg ; à défaut, la première image de la vidéo.
 - Ne rien cocher dans « contenu généré par IA » : voix humaine.
 
 ====================================================================
@@ -74,7 +75,7 @@ LÉGENDE
 Conseil fédéral : comment sont répartis les départements ? Et vous, que pensez-vous de la répartition actuelle ? #droitsuisse #conseilfédéral #suisse #politiquesuisse
 
 RÉGLAGES
-- Couverture : la première image de la vidéo.
+- Couverture : charger 5-miniature.jpg ; à défaut, la première image de la vidéo.
 - Commentaires ouverts. Pas de mention « contenu généré par IA » : voix humaine.
 
 ====================================================================
