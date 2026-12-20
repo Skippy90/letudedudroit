@@ -35,7 +35,7 @@ Sources
 - Tribunal fédéral, arrêt 1C_122/2025 du 4 mars 2026 : https://search.bger.ch/ext/eurospider/live/fr/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F04-03-2026-1C_122-2025&lang=fr&type=show_document
 Textes de loi consultés sur Fedlex le 6 décembre 2026 (Constitution : état le 3 mars 2024 ; loi sur la circulation routière : état le 1er juillet 2026).
 
-Script et sources : https://github.com/Skippy90/letudedudroit/tree/main/scripts/droits-fondamentaux/01-article-36
+Script et sources : https://github.com/Skippy90/letudedudroit/tree/df-01-article-36-video/scripts/droits-fondamentaux/01-article-36
 Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Commentaire à épingler
@@ -43,6 +43,10 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 À vous : une ville interdit toute manifestation sur une place pendant six mois, au nom de la sécurité. Pourtant, un encadrement des horaires et du parcours pourrait suffire. Quel élément de l'article 36 pose surtout problème ? La correction est dans la description.
 
 ## Fichiers
+
+Tout est réuni dans `Pack-upload-Article-36.zip` (20 décembre 2026) : la vidéo, la miniature, les sous-titres à charger dans YouTube Studio, ce kit.
+
+Lien « Script et sources » (20 décembre 2026) : il pointe sur la branche de la vidéo, parce que le dossier n'existe pas encore dans `main` ; le lien vers `main` répondait « Not Found », comme pour la vidéo sur le fonctionnement du Conseil fédéral. À remettre sur `main` une fois les pull requests fusionnées.
 
 - Vidéo : `Article_36_v2.mp4` (1920 × 1080) ; version légère 1280 × 720.
 - Sous-titres : `Article_36_sous-titres.srt`.
