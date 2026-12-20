@@ -1,4 +1,4 @@
-"""Le fond dessiné de la miniature de l'article 36 (fond.png de m.html). Version 4, 20 décembre 2026.
+"""Le fond dessiné de la miniature de l'article 36 (fond.png de m.html). Version 5, 20 décembre 2026.
 Demandes de l'autrice : « un bonhomme dans une voiture, fâché, qui regarde » ; « encore plus en mode pétage de câble, un éclair ou des trucs
 genre BD vers la tête ; le panneau avec sauver la planète ; des arbres et un lac en fond, ou une impression de Lausanne » ; puis, sur la
 version 3 : « c'est pas un peu trop chargé ? à quoi sert le "?" ? on voit pas que les manifestants manifestent et tiennent une banderole ;
@@ -8,6 +8,9 @@ qui tiennent à deux mains une grande banderole (« Sauvons la planète », slog
 visait l'élargissement des autoroutes), certains le poing levé ; derrière eux, une voiture arrêtée, vue de face, et son conducteur hors de
 lui (visage rouge, bulle d'injures de bande dessinée, éclair) ; un panneau d'autoroute « Lausanne ». Retirés : le signal d'interdiction, le
 point d'interrogation (le titre pose déjà la question), la vapeur, le klaxon. Personnages fictifs, aucun logo ; la chaîne ne prend pas parti.
+Version 5 (« on reprend, miniature faite par Harvard Law + MBA […] je trouve la voiture trop proche des manifestants ») : la voiture est
+arrêtée plus loin sur la chaussée, roues visibles, avec de l'asphalte libre entre elle et la rangée ; six manifestants plus grands au lieu
+de sept ; chaussée à deux voies ; horizon plus haut. La lumière et le repère à croix suisse sont posés par m.html.
 Le texte de la miniature est posé par m.html.
 Rendu : manim render -s -r 1920,1080 fond.py Fond   puis photographier m.html (1920 × 1080)."""
 import os, sys, types
@@ -21,9 +24,9 @@ sys.modules["temps"] = _t
 from briques import *
 from base import _bh
 
-H = 0.3                                   # la ligne d'horizon
+H = 0.6                                   # la ligne d'horizon
 BAS = -4.0
-G0, D0, G1, D1 = 2.65, 3.15, -9.5, 9.8    # la chaussée : bords gauche et droit à l'horizon, puis en bas de l'image
+G0, D0, G1, D1 = 2.85, 3.25, -9.5, 9.8    # la chaussée : bords gauche et droit à l'horizon, puis en bas de l'image
 EAU, MONT, TERRE, FEUILLE, FEUILLE_2, COLERE = "#3E86C6", "#8C1711", "#7A1610", "#2E9E5B", "#1E8A4C", "#EF5B4C"
 
 
@@ -53,7 +56,7 @@ def autoroute():
     ch = Polygon(pt(0, 0), pt(1, 0), pt(1, 1), pt(0, 1), fill_color=ASPHALTE, fill_opacity=1, stroke_width=0)
     bords = VGroup(*[Polygon(pt(u, 0), pt(u + 0.012, 0), pt(u + 0.012, 1), pt(u, 1), fill_color=CREME, fill_opacity=1, stroke_width=0) for u in (0.035, 0.953)])
     tirets = VGroup(*[Polygon(pt(u - 0.006, a), pt(u + 0.006, a), pt(u + 0.006, b), pt(u - 0.006, b), fill_color=CREME, fill_opacity=1, stroke_width=0)
-                      for u in (1 / 3, 2 / 3) for a, b in ((0.05, 0.08), (0.12, 0.17), (0.23, 0.31), (0.4, 0.52), (0.64, 0.82), (0.97, 1.0))])
+                      for u in (0.5,) for a, b in ((0.05, 0.08), (0.12, 0.17), (0.23, 0.31), (0.4, 0.52), (0.64, 0.82), (0.97, 1.0))])
     # Les glissières : une lisse qui suit chaque bord, de plus en plus haute en approchant, et ses poteaux
     gl = VGroup()
     for u, sg in ((0.0, -1), (1.0, 1)):
@@ -80,7 +83,9 @@ def voiture_de_face(l=3.5):
     retros = VGroup(*[RoundedRectangle(corner_radius=0.08, width=0.36, height=0.26, fill_color=CIEL, fill_opacity=1, stroke_color=ENCRE, stroke_width=ep * 0.6).move_to([s * (l / 2 - 0.12), 0.42, 0]) for s in (-1, 1)])
     phares = VGroup(*[Circle(0.21, fill_color=AMBRE, fill_opacity=1, stroke_color=ENCRE, stroke_width=ep * 0.5).move_to([s * (l / 2 - 0.5), -0.38, 0]) for s in (-1, 1)])
     calandre = RoundedRectangle(corner_radius=0.1, width=1.3, height=0.3, fill_color=ENCRE, fill_opacity=1, stroke_width=0).move_to([0, -0.45, 0])
-    g = VGroup(retros, cabine, vitre, cond, volant, poings, cadre, traits, capot, calandre, phares); g.toit = cabine; g.tete = cond[1]; return g
+    roues = VGroup(*[RoundedRectangle(corner_radius=0.1, width=0.55, height=0.6, fill_color="#1B1B1F", fill_opacity=1, stroke_color=ENCRE, stroke_width=ep * 0.5).move_to([s * (l / 2 - 0.55), -1.22, 0]) for s in (-1, 1)])
+    ombre = Ellipse(width=l + 0.5, height=0.42, fill_color="#000000", fill_opacity=0.28, stroke_width=0).move_to([0, -1.5, 0])
+    g = VGroup(ombre, roues, retros, cabine, vitre, cond, volant, poings, cadre, traits, capot, calandre, phares); g.toit = cabine; g.tete = cond[1]; g.roues = roues; return g
 
 
 def bulle_injures(r=1.0):
@@ -101,33 +106,33 @@ class Fond(Scene):
         self.add(Circle(6.67, fill_color="#B92015", fill_opacity=1, stroke_width=0).move_to([4.0, 0.3, 0]))
         # ---- Le fond : les montagnes de l'autre rive, le lac, la terre
         xs = [-7.3, -6.2, -5.2, -4.1, -3.0, -1.9, -0.8, 0.3, 1.3, 2.4, 3.6, 4.7, 5.6, 6.5, 7.3]
-        ys = [0.7, 1.0, 0.72, 1.08, 0.7, 0.98, 0.7, 1.05, 0.72, 1.12, 0.74, 1.2, 0.76, 1.1, 0.72]
+        ys = [1.0, 1.25, 1.02, 1.3, 1.0, 1.28, 1.02, 1.35, 1.05, 1.6, 1.1, 1.75, 1.12, 1.62, 1.05]
         monts = Polygon([-7.3, H + 0.3, 0], *[[x, y, 0] for x, y in zip(xs, ys)], [7.3, H + 0.3, 0], fill_color=MONT, fill_opacity=1, stroke_width=0)
         neige = VGroup(*[Polygon([x, y, 0], [x - 0.2, y - 0.17, 0], [x - 0.05, y - 0.11, 0], [x + 0.07, y - 0.19, 0], [x + 0.2, y - 0.17, 0], fill_color=CREME, fill_opacity=0.9, stroke_width=0)
-                         for x, y in zip(xs, ys) if y > 0.9])
+                         for x, y in zip(xs, ys) if y > 1.5])
         lac = Rectangle(width=14.6, height=0.32, fill_color=EAU, fill_opacity=1, stroke_width=0).move_to([0, H + 0.16, 0])
-        reflets = VGroup(*[Line([x, H + 0.17, 0], [x + 0.5, H + 0.17, 0], color=CREME, stroke_width=4).set_opacity(0.55) for x in (-6.4, -3.3, 0.6, 5.3)])
+        reflets = VGroup(*[Line([x, H + 0.17, 0], [x + 0.5, H + 0.17, 0], color=CREME, stroke_width=4).set_opacity(0.55) for x in (-6.4, 0.9, 5.6)])
         terre = Rectangle(width=14.6, height=H - BAS, fill_color=TERRE, fill_opacity=1, stroke_width=0).move_to([0, (H + BAS) / 2, 0])
         self.add(monts, neige, lac, reflets, terre)
         # ---- L'autoroute en perspective, des arbres sur le talus, le panneau « Lausanne »
         self.add(autoroute())
-        self.add(au_sol(arbre(0.8), 0.35, -0.22), au_sol(arbre(1.5), -4.3, -1.15), au_sol(arbre(1.9), -6.45, -1.55))
-        pl = panneau("Lausanne", 1.0, 26, pied=False).move_to([5.9, 0.74, 0])
-        pieds = VGroup(*[Rectangle(width=0.07, height=pl.get_bottom()[1] + 0.95, fill_color=GRIS, fill_opacity=1, stroke_width=0).move_to([5.9 + s * 0.55, (pl.get_bottom()[1] - 0.95) / 2, 0]) for s in (-1, 1)])
+        self.add(au_sol(arbre(1.35), -4.2, -0.85), au_sol(arbre(1.8), -6.4, -1.25), au_sol(arbre(1.0), 6.75, -0.25))
+        pl = panneau("Lausanne", 1.0, 22, pied=False).move_to([6.05, 1.1, 0])
+        pieds = VGroup(*[Rectangle(width=0.07, height=pl.get_bottom()[1] + 0.1, fill_color=GRIS, fill_opacity=1, stroke_width=0).move_to([6.05 + s * 0.5, (pl.get_bottom()[1] - 0.1) / 2, 0]) for s in (-1, 1)])
         self.add(pieds, pl)
         # ---- La voiture arrêtée, vue de face, et son conducteur hors de lui
-        v = _fige(voiture_de_face()); v.shift([2.8, -1.25, 0]); self.add(v)
-        bu = bulle_injures(1.0).move_to([2.05, 1.66, 0])
-        queue = VGroup(*[Circle(rr, fill_color=CREME, fill_opacity=1, stroke_color=ENCRE, stroke_width=5).move_to([x, y, 0]) for rr, x, y in ((0.13, 2.8, 0.86), (0.08, 3.03, 0.66))])
-        ec = eclair(1.25).rotate(-0.3).move_to([3.98, 1.18, 0]); ec.set_stroke(ENCRE, 6)
+        v = _fige(voiture_de_face()); v.scale(0.8); v.shift([3.4 - v.toit.get_center()[0], -0.85 - v.roues.get_bottom()[1], 0]); self.add(v)
+        bu = bulle_injures(1.0).move_to([2.7, 2.74, 0])
+        queue = VGroup(*[Circle(rr, fill_color=CREME, fill_opacity=1, stroke_color=ENCRE, stroke_width=5).move_to([x, y, 0]) for rr, x, y in ((0.13, 3.3, 1.97), (0.08, 3.47, 1.8))])
+        ec = eclair(1.25).rotate(-0.3).move_to([4.72, 2.22, 0]); ec.set_stroke(ENCRE, 6)
         self.add(queue, bu, ec)
         # ---- Les manifestants : une rangée en travers de la chaussée, la banderole tenue à deux mains, des poings levés
-        SOL, hb = -3.75, 2.3
-        xs7 = [-5.7 + 1.72 * i for i in range(7)]
-        ordre = [4, 1, 0, 2, 3, 5, 6]                                  # jamais de bleu devant la voiture bleue, ni d'ambre devant un phare
-        humeurs = ["content", "surpris", "content", "surpris", "content", "content", "surpris"]
-        leve = {1: 1, 4: -1, 6: 1}                                     # rang : côté du poing levé
-        haut_b, bas_b = -2.6, -3.52
+        SOL, hb = -3.85, 2.4
+        xs7 = [-5.6 + 2.0 * i for i in range(6)]
+        ordre = [4, 1, 0, 2, 3, 5]                                     # jamais de bleu devant la voiture bleue, ni d'ambre devant un phare
+        humeurs = ["content", "surpris", "content", "content", "surpris", "content"]
+        leve = {1: 1, 3: -1, 5: 1}                                      # rang : côté du poing levé
+        haut_b, bas_b = -2.68, -3.62
         gens = VGroup(); bras = VGroup(); mains = VGroup()
         for i, (x, k, hu) in enumerate(zip(xs7, ordre, humeurs)):
             p = _fige(cit(k, hb, hu)); au_sol(p, x, SOL); gens.add(p); coul = p[0].get_fill_color()
@@ -141,7 +146,7 @@ class Fond(Scene):
         cx = (xs7[0] + xs7[-1]) / 2; lb = xs7[-1] - xs7[0] + 1.25
         toile = RoundedRectangle(corner_radius=0.08, width=lb, height=haut_b - bas_b, fill_color=CREME, fill_opacity=1, stroke_color=ENCRE, stroke_width=6).move_to([cx, (haut_b + bas_b) / 2, 0])
         plis = VGroup(*[Line([cx + s * lb * 0.36, haut_b - 0.08, 0], [cx + s * lb * 0.36, bas_b + 0.08, 0], color=ENCRE, stroke_width=3).set_opacity(0.18) for s in (-1, 1)])
-        slogan = T("SAUVONS LA PLANÈTE", 58, ENCRE).move_to(toile)
+        slogan = T("SAUVONS LA PLANÈTE", 60, ENCRE).move_to(toile)
         if slogan.width > lb - 1.2 or slogan.height > toile.height - 0.14: print("TEXTE DEBORDE banderole", round(slogan.width, 2), round(lb, 2))
         self.add(bras, gens, toile, plis, slogan, mains)
         for nom, m in (("voiture", v), ("bulle", bu), ("gens", gens), ("panneau", pl), ("toile", toile), ("slogan", slogan), ("eclair", ec)):
