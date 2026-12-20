@@ -55,5 +55,5 @@ Demande de l'autrice, les applications proposant maintenant de charger une minia
 
 `miniature.jpg` (1080 × 1920) : la marque, le drapeau suisse et « Conseil fédéral », « 7 départements », les sept pictogrammes de la vidéo en trois rangées, « Comment sont-ils répartis ? ». Aucune personne, aucun nom, aucune date : la miniature ne vieillit pas. Le reel lui-même n'est pas modifié : sa première image reste la couverture avec le nouvel élu. Scène : `render/shorts/natif/miniature_departements.py`.
 
-À savoir : une grille qui recadre au centre (3:4) coupe la question du bas et une partie de « Conseil fédéral » ; « 7 départements » et les pictogrammes restent entiers.
+**Version 2, le même jour.** Capture de l'autrice : sur l'étagère des Shorts, YouTube ne montre que le centre de la miniature (environ 1080 × 1607), ce qui coupait « Conseil fédéral » en haut et la question en bas, et pose une pastille « Nouveau » sur le coin haut gauche, donc sur le drapeau. La miniature est recomposée : tout ce qui compte tient dans la bande centrale de 1080 × 1440 (valable aussi pour une grille en 3:4), rien d'important n'est en haut à gauche de cette bande, la question tient sur une ligne. Au-dessus et au-dessous, seulement la marque et la signature, visibles quand l'image est montrée entière. À recharger dans YouTube à la place de la première.
 

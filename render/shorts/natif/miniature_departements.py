@@ -3,6 +3,9 @@
 il n'y aura pas de texte ». Aucune personne, aucun nom, aucune date : la miniature ne vieillit pas. Les sept pictogrammes sont ceux de la
 vidéo et du reel (commun5._ic) ; le drapeau suisse et « Conseil fédéral » sont le repère du reel ; toute la hauteur est utilisée, puisqu'une
 miniature n'a pas de sous-titres.
+Zone sûre (capture de l'autrice du 20 décembre 2026) : l'étagère des Shorts de YouTube ne montre que le centre de l'image, environ 1080 × 1607,
+et pose une pastille « Nouveau » en haut à gauche ; une grille en 3:4 ne montre que 1080 × 1440. Tout ce qui compte tient donc dans la bande
+centrale de 1080 × 1440 (y entre -7,2 et 7,2), et rien d'important n'est en haut à gauche de cette bande. Seule la marque reste au-dessus.
 Rendu : manim render -s -r 1080,1920 miniature_departements.py Miniature"""
 import os, sys
 ICI = os.path.dirname(os.path.abspath(__file__)); DEPOT = os.path.dirname(os.path.dirname(os.path.dirname(ICI)))
@@ -48,14 +51,18 @@ class Miniature(Scene):
         # La marque, en haut, comme dans le reel
         marque = VGroup(symbole(0.3), T("L’étude du droit", 46, WHITE)).arrange(RIGHT, buff=0.3).move_to([0, 8.8, 0])
         # Le repère : drapeau suisse et « Conseil fédéral »
-        rep = VGroup(drapeau_ch(1.0), T("Conseil fédéral", 76, WHITE)).arrange(RIGHT, buff=0.35).move_to([0, 7.15, 0])
+        rep = VGroup(drapeau_ch(0.95), T("Conseil fédéral", 72, WHITE)).arrange(RIGHT, buff=0.35).move_to([0, 6.05, 0])
         # Le titre : « 7 départements »
-        n7 = T("7", 280, AMBRE); dd = T("départements", 72, WHITE)
-        titre = VGroup(n7, dd).arrange(RIGHT, buff=0.3, aligned_edge=DOWN).move_to([0, 4.6, 0]); dd.shift([0, 0.5, 0])
+        n7 = T("7", 250, AMBRE); dd = T("départements", 70, WHITE)
+        titre = VGroup(n7, dd).arrange(RIGHT, buff=0.3, aligned_edge=DOWN).move_to([0, 3.95, 0]); dd.shift([0, 0.45, 0])
         # Les sept départements, en nid d'abeilles : 2, 3, 2
-        C = 2.8; places = [(-1.55, 1.3), (1.55, 1.3), (-3.1, -1.75), (0.0, -1.75), (3.1, -1.75), (-1.55, -4.8), (1.55, -4.8)]
+        C = 2.45; places = [(-1.33, 1.1), (1.33, 1.1), (-2.66, -1.55), (0.0, -1.55), (2.66, -1.55), (-1.33, -4.2), (1.33, -4.2)]
         tuiles = VGroup(*[tuile_dep(k, C).move_to([x, y, 0]) for k, (x, y) in enumerate(places)])
-        q = question(["Comment sont-ils", "répartis ?"], 70).move_to([0, -7.95, 0])
-        self.add(_fige(VGroup(marque, rep, titre, tuiles, q)))
+        q = question(["Comment sont-ils répartis ?"], 46).move_to([0, -6.45, 0])
+        # Hors de la zone sûre, donc visible seulement quand l'image est montrée entière : la signature, en bas
+        sig = VGroup(T("Le droit suisse démocratisé,", 38, CREME, False), T("notion par notion", 38, CREME, False)).arrange(DOWN, buff=0.16).move_to([0, -8.45, 0])
+        self.add(_fige(VGroup(marque, rep, titre, tuiles, q, sig)))
+        for m in (rep, titre, tuiles, q):
+            if m.get_top()[1] > 7.1 or m.get_bottom()[1] < -7.1: print("HORS ZONE SURE", round(m.get_top()[1], 2), round(m.get_bottom()[1], 2))
         for m in (marque, rep, titre, tuiles, q):
             if m.get_right()[0] > 5.15 or m.get_left()[0] < -5.15 or m.get_top()[1] > 9.4 or m.get_bottom()[1] < -9.4: print("HORS CADRE", m.get_left()[0], m.get_right()[0], m.get_top()[1], m.get_bottom()[1])
