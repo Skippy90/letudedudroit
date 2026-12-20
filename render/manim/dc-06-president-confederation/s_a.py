@@ -13,12 +13,12 @@ class A(CF):
         self.wait(duree - 0.68 - 0.3); self.play(FadeOut(VGroup(sy, nom), shift=0.2 * UP), run_time=0.3)
 
     def construct(self):
-        self.debut()
+        self.debut(); self.lieu0("palais")
         # 1.1 — le premier janvier 2027, la Suisse change de président (la scène est là dès le premier mot)
-        co = au_pied(conseil(2.0, "content"), 0, -2.1); ins = sur(insigne("Présidence", 20), co[5])
+        co = au_pied(conseil(2.0, "content"), 0, -2.1); ins = sur(insigne("Présidence", 20), co[5]); e5 = ceindre(co[5]).echarpe; e0 = ceindre(co[0]).echarpe; e0.set_opacity(0)   # l'écharpe passe du président sortant au nouveau
         da = date_fr("1er janvier", "2027").scale(1.1).move_to([-5.3, 2.0, 0]); dr = drapeau_ch(1.2).move_to([5.5, 1.7, 0])
         self.add(co, ins); self.play(FadeIn(da, shift=0.2 * DOWN), FadeIn(dr, shift=0.2 * DOWN), run_time=0.4); self.son("souffle", 1.0)
-        self.at(W(1, 1, "change") - 0.35, ins.animate(path_arc=-0.6).move_to(co[0].get_top() + [0, 0.42, 0]), co[0].animate(rate_func=there_and_back).shift(0.16 * UP), rt=0.6); self.son("ding", 0.6)
+        self.at(W(1, 1, "change") - 0.35, ins.animate(path_arc=-0.6).move_to(co[0].get_top() + [0, 0.42, 0]), e5.animate.set_opacity(0), e0.animate.set_opacity(1), co[0].animate(rate_func=there_and_back).shift(0.16 * UP), rt=0.6); self.son("ding", 0.6)
         # 1.2 — Ignazio Cassis succède à Guy Parmelin
         n0 = nomme(co[0], "Ignazio Cassis", 24); n5 = nomme(co[5], "Guy Parmelin", 24)
         self.at(W(1, 2, "Cassis") - 0.5, FadeIn(n0, shift=0.15 * UP), rt=0.3); self.son("plop")
@@ -64,7 +64,7 @@ class A(CF):
             self.at(S(4, p) - 0.02, FadeIn(qs[k], shift=0.2 * LEFT), rt=0.28); self.son("plop", 0.7)
         self.sursaut(E(4, 4) - 0.45, p4.p)
         # le logo et la marque sonore, entre l'accroche et « Bienvenue »
-        self.vider(E(4, 4) + 0.35, rt=0.3)
+        self.vider(E(4, 4) + 0.35, rt=0.3, lieu=None)
         self.wait(0.15); self.logo()
         # 5.1 — bienvenue
         tt = puce("Le président de la Confédération", 46).move_to([0, 2.2, 0]); p5 = pres_a(president(2.6), 0, -2.6)

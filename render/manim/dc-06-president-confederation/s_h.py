@@ -5,7 +5,7 @@ class H(CF):
     L0, L1 = 49, 64
 
     def construct(self):
-        self.debut(4); self.chap(5, "À retenir")
+        self.debut(4); self.lieu0("archives"); self.chap(5, "À retenir", lieu=None)
         # 49.1 — retenons maintenant cinq éléments essentiels
         t = puce("Cinq choses à retenir", 38).move_to([0, 2.75, 0])
         self.at(S(49, 1) - 0.02, FadeIn(t, scale=0.85), rt=0.35); self.son("plop")
@@ -24,12 +24,12 @@ class H(CF):
             self.at((S(l, 2) - 0.02) if NB[l] > 1 else (P(l, 1, 0.6)), FadeIn(rows[k][1][1], shift=0.15 * LEFT), rt=0.3)
         self.sursaut(E(54, 2) - 0.4, *[r[0] for r in rows])
         # 55.1 — terminons par un petit cas pratique
-        self.vider(S(55, 1) - 0.4, rt=0.3)
+        self.vider(S(55, 1) - 0.4, rt=0.3, lieu="nuit")
         cp = puce("À vous de jouer", 44).move_to([0, 0.4, 0])
         self.at(S(55, 1) - 0.02, FadeIn(cp, scale=0.85), rt=0.35); self.son("ding", 0.6)
         # 55.2 — une nuit, une crise grave éclate
         lu = lune(1.2).move_to([5.4, 2.2, 0]); cr = VGroup(panneau_danger(1.2), bandeau("Une crise grave", 24)).arrange(DOWN, buff=0.2).move_to([-0.2, 0.6, 0])
-        self.at(S(55, 2) - 0.3, cp.animate.scale(0.6).move_to([-4.9, 2.75, 0]), FadeIn(lu, shift=0.2 * DOWN), rt=0.3)
+        self.at(S(55, 2) - 0.3, cp.animate.scale(0.6).move_to([-4.9, 2.75, 0]), rt=0.3)   # la lune est dans la fenêtre du décor
         self.at(W(55, 2, "crise") - 0.4, FadeIn(cr, scale=0.6), rt=0.3); self.son("thud", 0.6)
         # 55.3 — le président de la Confédération tente de réunir le Conseil fédéral
         p = pres_a(president(1.9, "decide"), -4.9, -2.2); sg = sieges(6, 0.75, 0.2).move_to([3.0, -1.2, 0])
@@ -42,7 +42,7 @@ class H(CF):
         dc = decision("Décision", True, "LE PRÉSIDENT, SEUL", 1.2).move_to([-2.0, -0.4, 0])
         self.at(W(56, 1, "décision") - 0.4, FadeIn(dc, scale=1.12), p.p.animate(rate_func=there_and_back).shift(0.14 * UP), rt=0.35); self.son("thud")
         # 57.1 — le lendemain, un conseiller fédéral proteste
-        self.vider(S(57, 1) - 0.4, garder=(cp,), rt=0.3)
+        self.vider(S(57, 1) - 0.4, garder=(cp,), rt=0.3, lieu="salle")
         le = puce("Le lendemain", 28).move_to([4.6, 2.75, 0]); p2 = pres_a(president(1.9, "neutre"), -4.9, -2.4); d2 = decision("Décision", True, "LE PRÉSIDENT, SEUL", 1.0).move_to([-1.9, 0.7, 0])
         cf = au_pied(membre(4, 1.9, "decide"), 3.6, -2.4)
         self.at(S(57, 1) - 0.02, FadeIn(le), FadeIn(p2), FadeIn(d2), rt=0.3)
@@ -53,7 +53,7 @@ class H(CF):
         b2 = bandeau("« Le gouvernement décide en collège. »", 22).move_to([2.0, -2.85, 0]) if False else bandeau("« En Suisse, le gouvernement décide en collège. »", 22).move_to([0.6, 1.9, 0])
         self.at(W(57, 2, "collège") - 0.9, FadeIn(b2, shift=0.15 * UP), rt=0.3)
         # 58.1 — question : a-t-il raison ?  58.2 — et que doit faire le président, une fois le collège réuni ?
-        self.vider(S(58, 1) - 0.4, garder=(cp,), rt=0.3)
+        self.vider(S(58, 1) - 0.4, garder=(cp,), rt=0.3, lieu=None)
         q1 = question(["A-t-il raison ?"], 44).move_to([0, 1.2, 0]); q2 = question(["Que doit faire le président,", "une fois le collège réuni ?"], 36).move_to([0, -1.1, 0])
         self.at(W(58, 1, "raison") - 0.5, FadeIn(q1, scale=0.85), rt=0.35); self.son("ding", 0.6)
         self.at(S(58, 2) - 0.02, FadeIn(q2, scale=0.85), rt=0.35); self.son("ding", 0.6)

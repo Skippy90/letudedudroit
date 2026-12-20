@@ -22,9 +22,9 @@ Chapitres
 3:34 Que peut-il décider seul ?
 4:39 Chef de l'État ?
 5:37 Combien gagne-t-il ?
-6:00 Quelques faits et records
-6:56 Cinq choses à retenir
-7:39 Le cas pratique
+5:59 Quelques faits et records
+6:55 Cinq choses à retenir
+7:38 Le cas pratique
 
 Correction du cas pratique
 Non, il n'a pas raison. Le Conseil fédéral décide en principe en collège, mais la loi prévoit ce cas : s'il n'est pas possible de réunir le Conseil fédéral en séance ordinaire ou extraordinaire, le président de la Confédération décide à sa place (art. 26 al. 2 LOGA). Sa décision n'est toutefois pas le dernier mot : elle doit être soumise après coup à la ratification du Conseil fédéral (art. 26 al. 3 LOGA). Une fois le collège réuni, le président doit donc lui présenter sa décision.
@@ -47,16 +47,19 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 
 ## Fichiers
 
-- Vidéo : `President-Confederation_v1.mp4` (1920 × 1080, 8 min 56) ; version légère 1280 × 720.
-- Sous-titres : `President-Confederation_v1_sous-titres.srt`.
-- Miniature : `miniature.png` (1920 × 1080) et `miniature-principale.jpg`. Une seule idée : le président de l'année, son insigne, un sablier « 1 an », ses six collègues en retrait. Titre exact (« Président de la Confédération »), question en ambre, croix suisse en haut à droite, coin bas droit libre. Source : `render/manim/dc-06-president-confederation/mini.py` et `miniature/m.html`. Variante de titre possible si l'autrice préfère les mots cherchés : « Président de la Suisse ? » (moins exact, à ne garder qu'avec le point d'interrogation).
+- Vidéo : `President-Confederation_v2.mp4` (1920 × 1080, 8 min 55) ; version légère 1280 × 720.
+- Sous-titres : `President-Confederation_v2_sous-titres.srt`.
+- Miniature : `miniature.png` (1920 × 1080) et `miniature-principale.jpg`. Une seule idée : le président de l'année, son écharpe et son insigne, un sablier « 1 an », ses six collègues en retrait. Titre exact (« Président de la Confédération »), question en ambre, croix suisse en haut à droite, coin bas droit libre. Source : `render/manim/dc-06-president-confederation/mini.py` et `miniature/m.html`. Variante de titre possible si l'autrice préfère les mots cherchés : « Président de la Suisse ? » (moins exact, à ne garder qu'avec le point d'interrogation).
 
 ## Choix d'image (annoncés, à confirmer)
 
 - **Personnes nommées par le script** (Ignazio Cassis, Guy Parmelin, Gustave Ador, Micheline Calmy-Rey, Jonas Furrer, Karl Schenk, Emil Welti, Ruth Dreifuss, Wilhelm Hertenstein) : des bonhommes de la série avec une étiquette de nom, sans ressemblance, sans photo, sans parti. Le président de l'année porte l'insigne « Présidence » ; c'est toujours le même personnage (celui des affaires étrangères).
 - **Wilhelm Hertenstein** (6:26) : son nom, « mort pendant son année de présidence » et « 1888 » ; aucun personnage, aucune image de deuil.
 - **Les scores** (2:06) : deux barres, 155 voix et 106 voix, rapportées aux 246 sièges de l'Assemblée fédérale. Les chiffres sont ceux du script.
-- **Le chef d'État étranger** (4:52) : un personnage quelconque avec une valise, sans drapeau ni pays.
+- **Les chefs d'État d'ailleurs** (4:43, demande de l'autrice : « un bonhomme type roi Charles ou un homme qui ressemble à de Gaulle ») : deux personnages types, « Un roi » (couronne, manteau bordé d'hermine) et « Un président » (costume sombre, grand collier doré). **Aucune ressemblance avec une personne réelle**, aucun emblème de pays : l'agent ne dessine pas de sosie. Le même « président d'ailleurs », avec une valise, est le chef d'État étranger reçu à 4:52.
+- **L'écharpe du président** (toute la vidéo, demande de l'autrice : « une écharpe ou quelque chose pour le symbole ») : écharpe rouge à croix blanche sur le président de l'année, sur le premier président, sur la première présidente et sur les détenteurs du record. **C'est un code de dessin de la chaîne**, comme l'écharpe des gouvernements cantonaux dans la série : aucun texte ouvert (art. 176 Cst., LOGA, Org CF) ni aucune page officielle lue ne prévoit d'insigne pour le président de la Confédération. À retirer si l'autrice craint qu'on la prenne pour un attribut réel. À 0:03, l'écharpe passe du président sortant au nouveau.
+- **Les décors** (demande de l'autrice : « un peu d'environnement », « du bâti, genre Palais fédéral ») : dessins simplifiés de la chaîne, en ton sur ton derrière les scènes, sans photo. Le Palais fédéral vu de la place (coupole verte, deux tourelles, ailes) ; la salle de l'Assemblée fédérale (trois baies, tribune) ; la salle du Conseil fédéral (boiseries, fenêtres, lustres) ; un bureau (de nuit, avec la lune à la fenêtre, pour l'urgence et le cas pratique) ; des archives (rayonnages, cadres) pour les faits d'histoire ; la montagne pour les cantons et les voyages. Ce ne sont pas des relevés des lieux réels.
+- **Les présidences comptées** (6:15 et 6:40, remarque de l'autrice : « c'est quoi ces trucs jaunes ? ») : chaque présidence est un petit personnage à écharpe (six pour Karl Schenk, six pour Emil Welti, dix pour les présidentes) ; les pastilles ambre sont retirées.
 - **Le tunnel du Simplon** (5:29) : une montagne et une entrée de tunnel dessinées par la chaîne ; « Domodossola (Italie) » en étiquette, sans drapeau.
 - **Les lois** : « Art. 176 Cst. », « Art. 25 LOGA », « Art. 19 LOGA », « Art. 26 LOGA » en blocs d'article ; la loi sur les traitements des magistrats est nommée en toutes lettres, sans sigle.
 - **Le cas pratique** (7:39) : une lune, un panneau « Une crise grave », six fauteuils vides marqués « ? » ; aucune crise réelle n'est visée.
@@ -64,6 +67,7 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 ## Contrôles faits par l'agent (20 décembre 2026)
 
 - Coupes et silences (`controle_voix.py`) : deux alertes sans coupe réelle (3.1 et 61.2, phrases dites d'un souffle ou bord de silence) ; un son faible (−45 dB) entre 12.1 et 12.2, à 1:25.
+- Mots dits deux fois de suite (`controle_doublons.py`, écrit après la remarque de l'autrice sur 5:56) : deux signalements relus, faux positifs (« vice-président, puis président » ; « Pour l'épauler, » suivi d'une pause).
 - Redites (`controle_repetitions.py`) : aucune. Faux départs (`controle_departs.py`, montage final) : deux signalements relus, faux positifs (10.1, « Le même jour, le Parlement… » ; 18.2, une énumération).
 - Journaux de rendu : aucun « HORS CADRE », aucun texte qui déborde, aucun mot introuvable ; un chevauchement d'un instant à 0:21 (la pièce passe près de l'insigne), un retard de 0,23 s à 0:55.
 - Aucune phrase ne commence sur un écran vide (`vides.py`, 127 phrases).
@@ -74,15 +78,16 @@ Contenu sous licence CC BY-SA 4.0. Narration : voix de l'autrice.
 L'agent n'entend pas : ce sont les endroits que les mesures et la retranscription ne tranchent pas. Minutage dans la vidéo.
 
 - **Le son de toute la vidéo.** Enregistrement du 20 décembre 2026, plus faible que celui du 11 décembre (écart entre la voix et le bruit des pauses : 37 dB contre 44 ; niveau restant 200 ms après un mot : −24 dB contre −33). Aucun nettoyage n'est appliqué. C'est l'oreille de l'autrice qui dit si ce son convient.
-- **8:14 à la fin : la formule de fin est reprise de l'enregistrement de l'article 36** (même soir), à la demande de l'autrice. 8:17, « Pensez à mettre un pouce bleu… » commence au milieu de la phrase d'origine, après un silence de 0,3 s : écouter l'intonation de ce départ. « Vous trouverez la correction et les références juridiques dans la description » n'est plus dit ; c'est affiché à 8:15.
+- **8:13 à la fin : la formule de fin est reprise de l'enregistrement de l'article 36** (même soir), à la demande de l'autrice. 8:16, « Pensez à mettre un pouce bleu… » commence au milieu de la phrase d'origine, après un silence de 0,3 s : écouter l'intonation de ce départ. « Vous trouverez la correction et les références juridiques dans la description » n'est plus dit ; c'est affiché à 8:14.
 - **0:23, passage 4** : « Alors, à quoi sert le président de la Confédération ? » Un premier départ (« Alors, à quoi sert… ») est coupé.
 - **1:00, passage 9** : « … interdit de l'enchaîner » vient d'une prise, « le président ne peut pas être réélu pour l'année suivante » de la relecture qui suit.
 - **5:12, passage 38** : « Autre particularité » n'est dit qu'une fois ; la suite (« Du point de vue suisse… ») vient de la relecture. La machine y entend « Haute particularité » : vérifier l'attaque du mot.
 - **5:39, passage 40** : « Et combien gagne-t-il ? » est la phrase redite en fin de prise.
+- **5:52, passage 42** : « Cette indemnité est prévue… » Un faux départ (« Cette indem… ») signalé par l'autrice sur la version 1 est coupé ; la coupe tombe dans un silence de 0,16 s. À réécouter.
 - **6:00, passage 43** : la phrase ajoutée par l'autrice (« Pour compléter cette vidéo sur le président de la Confédération, j'ai décidé de compiler pour vous quelques faits intéressants sur cette position ») ouvre la partie des records.
 - **Noms propres** : la machine écrit mal Cassis, Calmy-Rey, Hertenstein, Dreifuss, Furrer ; les sous-titres reprennent l'orthographe du script.
 - **Les liens Fedlex manquants** (loi sur le Parlement, loi sur les traitements des magistrats), les pages de la Confédération, le lien des fiches.
-- **8:14, l'écran « Votre réponse en commentaire »** ne reste qu'environ deux secondes (la phrase reprise est courte) ; « La correction » et « Les références juridiques », « Dans la description », s'y affichent une seconde et demie. Les liens sont rappelés sur l'écran de fin.
+- **8:13, l'écran « Votre réponse en commentaire »** ne reste qu'environ deux secondes (la phrase reprise est courte) ; « La correction » et « Les références juridiques », « Dans la description », s'y affichent une seconde et demie. Les liens sont rappelés sur l'écran de fin.
 - **Texte du bas** : « 12 000 francs », « 155 voix », « 106 voix » y sont en chiffres ; le script les écrit en lettres.
 - **Le texte était une proposition de l'agent** (11 décembre) : l'autrice l'a enregistré tel quel, avec trois changements (voir l'audit). Les réserves de l'audit restent valables.
-- **Niveau sonore** : −16,4 LUFS (cible −15 à −16). L'agent n'a pas monté plus fort : à +0,5 dB, le limiteur retouchait 1,15 % du son ; au réglage livré, 0,89 %. Voix à vitesse réelle, sans nettoyage ni égalisation (standards, section 10).
+- **Niveau sonore** (version 2) : −16,5 LUFS (cible −15 à −16). L'agent n'a pas monté plus fort : à +0,5 dB, le limiteur retouchait 1,15 % du son ; au réglage livré, 0,85 %. Voix à vitesse réelle, sans nettoyage ni égalisation (standards, section 10).

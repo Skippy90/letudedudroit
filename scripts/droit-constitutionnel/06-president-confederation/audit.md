@@ -126,3 +126,16 @@ Le découpage du texte de voix (table `VOIX`) suit ses reprises : passages 9, 38
 | « pas chef de l'État » | Passages 34 à 37 ; formule de la Confédération, pas d'un texte de loi (voir « Réserves ») | Même réserve que pour le script |
 | « Présidence », « 1 an » (dessin) | Art. 176 Cst. | Personnage de la série, sans ressemblance ; six collègues en retrait, sans parti |
 
+## Version 2 de la vidéo (20 décembre 2026, remarques de l'autrice sur la version 1)
+
+Aucun changement de texte. Cinq remarques traitées :
+
+| Remarque | Ce qui a été fait | Portée juridique |
+| --- | --- | --- |
+| « 2:36, une vilaine overlay sur la tête d'un collègue » | Le dossier glisse sur la table, du président au collègue ; il ne passe plus sur un personnage | aucune |
+| « 5:56, bug de reprise sur l'indemnité » | Faux départ « Cette indem… » isolé dans sa zone (transcription.json), montage refait ; nouveau contrôle `tools/controle_doublons.py`, sans autre signalement réel | aucune |
+| « 6:22, c'est quoi ces trucs jaunes ? » | Pastilles remplacées par de petits personnages à écharpe, un par présidence | Les nombres (six, six, dix) sont ceux du script |
+| « une écharpe ou quelque chose au président pour le symbole » | Écharpe rouge à croix blanche sur le personnage du président | **Code de dessin, pas un attribut réel** : ni l'art. 176 Cst., ni la LOGA, ni l'Org CF, ni la page « La fonction de la présidence de la Confédération » (admin.ch, relue le 20 décembre 2026) ne mentionnent d'insigne. Aucune source ne dit expressément qu'il n'y en a pas : À VÉRIFIER si l'autrice veut le dire |
+| « chef d'État : un bonhomme type roi Charles, ou un homme qui ressemble à de Gaulle » | Deux personnages types, « Un roi » et « Un président », sans ressemblance, sans pays | Illustrent « le mot président fait penser à un chef d'État » (passage 34) ; la vidéo ne dit rien du droit d'un autre pays |
+| « un peu d'environnement », « du bâti, genre Palais fédéral » | Décors dessinés derrière les scènes (Palais fédéral, salles, bureau, archives, montagne) | Dessins simplifiés, pas des relevés ; aucun lieu n'est affirmé par l'image au-delà de ce que dit le script (le Parlement élit, le Conseil fédéral siège) |
+

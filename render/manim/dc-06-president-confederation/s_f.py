@@ -5,33 +5,35 @@ class Ff(CF):
     L0, L1 = 34, 40
 
     def construct(self):
-        self.debut(2); self.chap(3, "Chef de l'État ?")
+        self.debut(2); self.lieu0("salle"); self.chap(3, "Chef de l'État ?", lieu=None)
         # 34.1 — voici le piège classique
         pg = VGroup(panneau_danger(0.9), puce("Le piège classique", 36)).arrange(RIGHT, buff=0.3).move_to([0, 2.5, 0])
         self.at(S(34, 1) - 0.02, FadeIn(pg, scale=0.85), rt=0.3); self.son("thud", 0.6)
         # 34.2 — le mot président fait penser à un chef d'État
-        ct = au_pied(cit(2, 2.0, "perplexe"), -4.6, -2.4); bp = bulle_pensee("Président = chef d'État ?", 28).move_to([0.2, 0.3, 0])
+        ct = au_pied(cit(2, 2.0, "perplexe"), -4.6, -2.4); bp = bulle_pensee("Président = chef d'État ?", 28).move_to([-1.9, 0.75, 0])
+        ro = au_pied(roi(2.0), 2.6, -2.05); pa = au_pied(president_ailleurs(2.0), 5.0, -2.05); nro = nomme(ro, "Un roi", 22); npa = nomme(pa, "Un président", 22); ail = bandeau("Ailleurs : une seule personne", 22).move_to([3.8, 0.35, 0])
         self.at(S(34, 2) - 0.02, entre(ct), rt=0.3)
-        self.at(W(34, 2, "penser") - 0.4, FadeIn(bp, scale=0.7), rt=0.35); self.son("plop")
+        self.at(W(34, 2, "penser") - 0.4, FadeIn(bp, scale=0.7), rt=0.3); self.son("plop")
+        self.at(W(34, 2, "chef") - 0.3, entre(ro), entre(pa), FadeIn(nro), FadeIn(npa), FadeIn(ail, shift=0.15 * DOWN), rt=0.35); self.son("hop", 0.7)
         # 34.3 — en Suisse, ce n'est pas le cas
-        dr = drapeau_ch(1.2).move_to([5.0, -0.9, 0]); xb = coche(False, 0.55).move_to(bp.get_corner(UR) + [0.1, 0.1, 0])
+        dr = drapeau_ch(1.2).move_to([-1.9, -1.3, 0]); xb = coche(False, 0.55).move_to(bp.get_corner(UR) + [0.1, 0.1, 0])
         self.at(S(34, 3) - 0.02, FadeIn(dr, shift=0.2 * DOWN), rt=0.3)
-        self.at(W(34, 3, "pas") - 0.3, FadeIn(xb, scale=2), ct.animate(rate_func=there_and_back).shift(0.1 * DOWN), rt=0.3); self.son("thud", 0.6)
+        self.at(W(34, 3, "pas") - 0.3, FadeIn(xb, scale=2), ct.animate(rate_func=there_and_back).shift(0.1 * DOWN), VGroup(ro, pa, nro, npa, ail).animate.set_opacity(0.35), rt=0.3); self.son("thud", 0.6)
         # 35.1 — le chef de l'État, c'est le Conseil fédéral tout entier
-        self.vider(S(35, 1) - 0.4, rt=0.3)
+        self.vider(S(35, 1) - 0.4, rt=0.3, lieu="palais")
         cd = RoundedRectangle(corner_radius=0.25, width=10.6, height=3.7, fill_color=ROUGE_3, fill_opacity=0.75, stroke_color=CREME, stroke_width=3).move_to([-1.2, -0.75, 0])
         co = au_pied(conseil(1.9, "content"), -1.2, -2.35); tc = ligne_coche(True, "Le chef de l'État : le Conseil fédéral tout entier", None, 28).move_to([0, 2.3, 0])
         self.at(S(35, 1) - 0.02, FadeIn(cd), LaggedStart(*[entre(b) for b in co], lag_ratio=0.05), rt=0.4); self.son("hop")
         self.at(W(35, 1, "Conseil") - 0.4, FadeIn(tc, shift=0.2 * DOWN), *[b.animate(rate_func=there_and_back).shift(0.14 * UP) for b in co], rt=0.4); self.son("ding")
         # 35.2 — quand un chef d'État étranger est reçu en visite officielle, c'est le Conseil fédéral qui l'accueille
-        vi = au_pied(cit(4, 1.9, "content"), 6.6, -2.35); va = valise(0.8)
+        vi = au_pied(president_ailleurs(1.9), 6.6, -2.35); va = valise(0.8)
         self.at(S(35, 2) - 0.02, cd.animate.set_opacity(0), tc.animate.scale(0.75).move_to([-2.4, 2.6, 0]), rt=0.3)
         self.at(W(35, 2, "étranger") - 0.6, FadeIn(vi), vi.animate.shift(1.3 * LEFT), rt=0.6); self.son("hop", 0.6)
         lvi = bandeau("Un chef d'État étranger", 20).move_to([5.0, 0.35, 0]); va.move_to(vi.get_right() + [0.35, -0.55, 0])
         self.play(FadeIn(lvi), FadeIn(va), run_time=0.25)
         self.at(W(35, 2, "accueille") - 0.5, *[b.animate(rate_func=there_and_back).shift(0.18 * UP) for b in co], rt=0.4); self.son("joie", 0.6)
         # 36.1 — le président n'est pas non plus un chef de gouvernement
-        self.vider(S(36, 1) - 0.4, rt=0.3)
+        self.vider(S(36, 1) - 0.4, rt=0.3, lieu="salle")
         p36 = pres_a(president(1.9), -5.2, -2.4); t36 = ligne_coche(False, "Un chef de gouvernement", None, 32).move_to([1.2, 2.4, 0])
         self.at(S(36, 1) - 0.02, FadeIn(p36, shift=0.3 * UP), rt=0.3)
         self.at(W(36, 1, "pas") - 0.3, FadeIn(t36, shift=0.2 * DOWN), rt=0.3); self.son("thud", 0.6)
@@ -42,13 +44,13 @@ class Ff(CF):
         self.at(W(36, 2, "dirige") - 0.4, FadeIn(v2, shift=0.15 * UP), FadeIn(g2), rt=0.35); self.son("plop", 0.7)
         # 37.1 — c'est pourquoi on dit de lui qu'il est primus inter pares : le premier parmi ses pairs
         self.vider(S(37, 1) - 0.4, rt=0.3)
-        c37 = au_pied(conseil(1.8, "content"), 0, -2.4); i37 = sur(insigne("Présidence", 18), c37[0])
+        c37 = au_pied(conseil(1.8, "content"), 0, -2.4); ceindre(c37[0]); i37 = sur(insigne("Présidence", 18), c37[0])
         self.at(S(37, 1) - 0.02, LaggedStart(*[entre(b) for b in c37], lag_ratio=0.05), FadeIn(i37), rt=0.4); self.son("hop")
         pi = puce("Primus inter pares", 46).move_to([0, 2.3, 0]); tr = bandeau("Le premier parmi ses pairs", 30).move_to([0, 1.2, 0])
         self.at(W(37, 1, "primus") - 0.4, FadeIn(pi, scale=0.85), rt=0.35); self.son("ding")
         self.at(W(37, 1, "premier") - 0.4, FadeIn(tr, shift=0.15 * UP), c37[0].animate.shift(0.35 * DOWN + 0.0 * LEFT), i37.animate.shift(0.35 * DOWN), rt=0.4); self.son("plop")
         # 38.1 — autre particularité
-        self.vider(S(38, 1) - 0.35, rt=0.3)
+        self.vider(S(38, 1) - 0.35, rt=0.3, lieu="alpes")
         t38 = puce("Autre particularité", 34).move_to([0, 2.7, 0]); p38 = pres_a(president(1.9), -5.0, -2.4); v38 = valise(1.0).move_to([-3.9, -1.9, 0])
         self.at(S(38, 1) - 0.02, FadeIn(t38, scale=0.85), FadeIn(p38, shift=0.3 * UP), FadeIn(v38), rt=0.3); self.son("plop")
         # 38.2 — du point de vue suisse, le président ne part pas en visite d'État, mais en visite présidentielle

@@ -5,13 +5,13 @@ class Ee(CF):
     L0, L1 = 27, 34
 
     def construct(self):
-        self.debut(1); self.chap(2, "Décider seul ?")
+        self.debut(1); self.lieu0("bureau"); self.chap(2, "Décider seul ?", lieu="salle")
         # 27.1 — que peut-il décider seul ?
         q = question(["Que peut-il décider seul ?"], 42).move_to([0, 2.3, 0]); p = pres_a(president(2.0, "perplexe"), 0, -2.4)
         self.at(S(27, 1) - 0.02, FadeIn(q, scale=0.85), FadeIn(p, shift=0.3 * UP), rt=0.35); self.son("ding", 0.6)
         # 27.2 — en règle générale, les décisions appartiennent au collège
         self.vider(S(27, 2) - 0.35, rt=0.3)
-        tb = table7(-3.2, 0.0, 1.0, "content", 2.8, 1.15); ip = sur(insigne("Présidence", 18), tb.m[0]); dc = decision("Décision", True, "LE COLLÈGE", 1.2).move_to(tb.t.get_center() + [0, 0.15, 0])
+        tb = table7(-3.2, -1.3, 1.0, "content", 2.8, 1.15); ceindre(tb.m[0]); ip = sur(insigne("Présidence", 18), tb.m[0]); dc = decision("Décision", True, "LE COLLÈGE", 1.2).move_to(tb.t.get_center() + [0, 0.15, 0])
         rg = ligne_coche(True, "La règle : le collège décide", None, 28).move_to([3.4, 1.6, 0])
         self.at(S(27, 2) - 0.02, FadeIn(tb.t), FadeIn(tb.m, shift=0.15 * UP), FadeIn(ip), rt=0.35); self.son("plop")
         self.at(W(27, 2, "décisions") - 0.4, FadeIn(dc, scale=1.5), FadeIn(rg, shift=0.2 * LEFT), *[m.animate(rate_func=there_and_back).shift(0.1 * UP) for m in tb.m], rt=0.4); self.son("thud", 0.5)
@@ -20,7 +20,7 @@ class Ee(CF):
         self.at(W(27, 3, "loi") - 0.4, entre(lo), rt=0.3); self.son("plop")
         self.at(W(27, 3, "seul") - 0.6, FadeIn(ex, shift=0.15 * UP), tb.m[0].animate(rate_func=there_and_back).shift(0.16 * UP), rt=0.35); self.son("ding", 0.5)
         # 28.1 — la principale, c'est l'urgence, à l'article 26 de la loi sur l'organisation du gouvernement
-        self.vider(S(28, 1) - 0.4, rt=0.3)
+        self.vider(S(28, 1) - 0.4, rt=0.3, lieu="nuit")
         pd = panneau_danger(1.5).move_to([-4.6, 1.3, 0]); tu = puce("L'urgence", 40).move_to([-1.6, 1.3, 0]); a26 = article("Art. 26 LOGA", 28).move_to([3.8, 1.3, 0])
         p28 = pres_a(president(1.9, "decide"), -4.6, -2.5)
         self.at(S(28, 1) - 0.02, FadeIn(p28, shift=0.3 * UP), rt=0.3)
@@ -49,7 +49,7 @@ class Ee(CF):
         rt_ = tampon_vert("Ratification", 24).move_to([2.6, -2.4, 0])
         self.at(W(30, 2, "ratification") - 0.5, FadeIn(rt_, scale=1.6), *[b.animate(rate_func=there_and_back).shift(0.1 * UP) for b in co], rt=0.35); self.son("thud")
         # 31.1 — le collège peut aussi lui confier une affaire importante qui relève d'un autre département
-        self.vider(S(31, 1) - 0.4, rt=0.3)
+        self.vider(S(31, 1) - 0.4, rt=0.3, lieu="salle")
         c31 = au_pied(conseil(1.3, "content", n=6), 3.3, -2.3); p31 = pres_a(president(1.9), -4.6, -2.4)
         ds = dossier(1.1).move_to([3.3, 0.2, 0]); la = bandeau("Une affaire d'un autre département", 22).move_to([3.3, 1.1, 0])
         self.at(S(31, 1) - 0.02, FadeIn(p31, shift=0.3 * UP), LaggedStart(*[entre(b) for b in c31], lag_ratio=0.06), rt=0.4); self.son("hop")

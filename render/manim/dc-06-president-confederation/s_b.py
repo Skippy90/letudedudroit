@@ -5,7 +5,7 @@ class Bb(CF):
     L0, L1 = 6, 12
 
     def construct(self):
-        self.debut(0)
+        self.debut(0); self.lieu0("hemicycle")
         # 6.1 — le président de la Confédération est élu par l'Assemblée fédérale : les deux chambres du Parlement, réunies
         hm = hemicycle(1.25); hm.move_to([-3.0, 0.5, 0]); lh = bandeau("L'Assemblée fédérale", 24).next_to(hm, UP, buff=0.3)
         pr = pres_a(president(2.0), 4.6, -2.4)
@@ -78,7 +78,7 @@ class Bb(CF):
         self.at(W(10, 3, "pas") - 0.3, GrowArrow(fs), rt=0.3)
         self.at(W(10, 3, "place") - 0.4, FadeIn(xs, scale=2), so.animate(rate_func=there_and_back).shift(0.1 * DOWN), rt=0.3); self.son("thud", 0.6)
         # 11.1 — nous avons détaillé ce scrutin dans la vidéo sur l'élection du Conseil fédéral
-        self.vider(S(11, 1) - 0.4, rt=0.3)
+        self.vider(S(11, 1) - 0.4, rt=0.3, lieu=None)
         ec = ecran(2.2).move_to([-3.4, 0.1, 0]); lv = puce("L'élection du Conseil fédéral", 30).move_to([2.2, 0.6, 0]); sv = bandeau("Le scrutin en détail : une autre vidéo", 22).move_to([2.2, -0.5, 0])
         self.at(S(11, 1) - 0.02, FadeIn(ec, scale=0.8), rt=0.3); self.son("plop")
         self.at(W(11, 1, "vidéo") - 0.4, FadeIn(lv, shift=0.2 * LEFT), FadeIn(sv, shift=0.2 * LEFT), ec.animate(rate_func=there_and_back).scale(1.06), rt=0.4); self.son("ding", 0.5)
