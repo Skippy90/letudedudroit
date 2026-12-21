@@ -33,7 +33,7 @@ class Ff(CF):
         self.play(FadeIn(lvi), FadeIn(va), run_time=0.25)
         self.at(W(35, 2, "accueille") - 0.5, *[b.animate(rate_func=there_and_back).shift(0.18 * UP) for b in co], rt=0.4); self.son("joie", 0.6)
         # 36.1 — le président n'est pas non plus un chef de gouvernement
-        self.vider(S(36, 1) - 0.4, rt=0.3, lieu="salle")
+        self.vider(S(36, 1) - 0.4, rt=0.3, lieu=None)
         p36 = pres_a(president(1.9), -5.2, -2.4); t36 = ligne_coche(False, "Un chef de gouvernement", None, 32).move_to([1.2, 2.4, 0])
         self.at(S(36, 1) - 0.02, FadeIn(p36, shift=0.3 * UP), rt=0.3)
         self.at(W(36, 1, "pas") - 0.3, FadeIn(t36, shift=0.2 * DOWN), rt=0.3); self.son("thud", 0.6)
@@ -43,7 +43,7 @@ class Ff(CF):
         self.at(W(36, 2, "nomme") - 0.4, FadeIn(v1, shift=0.15 * UP), FadeIn(g1), rt=0.35); self.son("plop")
         self.at(W(36, 2, "dirige") - 0.4, FadeIn(v2, shift=0.15 * UP), FadeIn(g2), rt=0.35); self.son("plop", 0.7)
         # 37.1 — c'est pourquoi on dit de lui qu'il est primus inter pares : le premier parmi ses pairs
-        self.vider(S(37, 1) - 0.4, rt=0.3)
+        self.vider(S(37, 1) - 0.4, rt=0.3, lieu="salle")
         c37 = au_pied(conseil(1.8, "content"), 0, -2.4); ceindre(c37[0]); i37 = sur(insigne("Présidence", 18), c37[0])
         self.at(S(37, 1) - 0.02, LaggedStart(*[entre(b) for b in c37], lag_ratio=0.05), FadeIn(i37), rt=0.4); self.son("hop")
         pi = puce("Primus inter pares", 46).move_to([0, 2.3, 0]); tr = bandeau("Le premier parmi ses pairs", 30).move_to([0, 1.2, 0])

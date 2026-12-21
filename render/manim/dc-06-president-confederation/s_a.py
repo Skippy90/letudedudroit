@@ -24,7 +24,7 @@ class A(CF):
         self.at(W(1, 2, "Cassis") - 0.5, FadeIn(n0, shift=0.15 * UP), rt=0.3); self.son("plop")
         self.at(W(1, 2, "Parmelin") - 0.45, FadeIn(n5, shift=0.15 * UP), co[5].animate(rate_func=there_and_back).shift(0.1 * DOWN), rt=0.3); self.son("plop", 0.7)
         # 2.1 — pourtant, vous n'avez pas voté
-        self.vider(S(2, 1) - 0.4, rt=0.3)
+        self.vider(S(2, 1) - 0.4, rt=0.3, lieu=None)
         vous = au_pied(groupe(4, 1.7, "content", 0), -4.4, -2.1); lv = sous(vous, "Vous", 26); ur = urne(1.35).move_to([-4.4, 1.5, 0])
         self.at(S(2, 1) - 0.02, LaggedStart(*[entre(b) for b in vous], lag_ratio=0.1), FadeIn(lv), FadeIn(ur, shift=0.2 * DOWN), rt=0.4); self.son("hop")
         pn = coche(False, 0.42).move_to(ur.get_corner(UR) + [0.1, 0.1, 0])
@@ -43,7 +43,7 @@ class A(CF):
         self.at(W(2, 3, "an") - 0.45, FadeIn(an, scale=0.7), FadeIn(sb, scale=0.6), rt=0.3); self.son("tic")
         self.at(W(2, 3, "céder") - 0.35, pr.i.animate.shift(1.7 * LEFT + 0.2 * UP).set_opacity(0.45), Rotate(sb, PI), rt=0.5)
         # 3.1 à 3.3 — il ne choisit pas ses collègues ; il ne peut pas les renvoyer ; douze mille francs de plus par an
-        self.vider(S(3, 1) - 0.4, rt=0.3)
+        self.vider(S(3, 1) - 0.4, rt=0.3, lieu="palais")
         p3 = pres_a(president(2.5), -4.6, -2.5)
         l1 = ligne_coche(False, "Choisir ses collègues", None, 36); l2 = ligne_coche(False, "Les renvoyer", None, 36)
         VGroup(l1, l2).arrange(DOWN, buff=0.55, aligned_edge=LEFT).move_to([1.9, 1.4, 0])
@@ -54,7 +54,7 @@ class A(CF):
         self.at(W(3, 3, "rapporte") - 0.3, FadeIn(pc, scale=0.5), rt=0.3); self.son("plop")
         self.at(W(3, 3, "douze") - 0.4, FadeIn(c12, scale=0.8), pc.animate(path_arc=0.4).move_to(main_de(p3.p) + [0.6, -0.1, 0]), rt=0.45); self.son("ding", 0.6)
         # 4.1 — alors, à quoi sert le président de la Confédération ?
-        self.vider(S(4, 1) - 0.4, rt=0.3)
+        self.vider(S(4, 1) - 0.4, rt=0.3, lieu=None)
         q4 = question(["À quoi sert le président", "de la Confédération ?"], 50).move_to([0.6, 1.8, 0])
         p4 = pres_a(president(2.1, "perplexe"), -5.0, -2.5)
         self.at(S(4, 1) - 0.02, FadeIn(q4, scale=0.85), FadeIn(p4, shift=0.3 * UP), rt=0.35); self.son("ding")

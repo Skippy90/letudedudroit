@@ -171,27 +171,31 @@ def decor_salle():
 
 
 def decor_bureau(nuit=False):
-    """Un bureau du Palais fédéral : une fenêtre (la nuit : ciel sombre, lune, étoiles), une bibliothèque, une lampe."""
+    """Un bureau du Palais fédéral : une bibliothèque, une plante ; la nuit, une fenêtre en haut à droite (ciel sombre, lune, étoiles).
+    De jour, pas de fenêtre : elle tombait sous les titres et les cartons (remarque de l'autrice sur la cacophonie visuelle)."""
     g = VGroup(_sol(BOIS, 0.26))
-    lambris = Rectangle(width=19, height=1.1, fill_color=ROUGE_4, fill_opacity=0.4, stroke_width=0).move_to([0, _SOL_Y + 0.55, 0])
-    ciel = "#1D2244" if nuit else "#BFE3F5"
-    fx, fy = 4.9, 1.45; fen = VGroup(Rectangle(width=3.0, height=2.9, fill_color=ciel, fill_opacity=0.85 if nuit else 0.3, stroke_color=CREME, stroke_width=4).set_stroke(opacity=0.45).move_to([fx, fy, 0]))
+    lambris = Rectangle(width=19, height=1.1, fill_color=ROUGE_4, fill_opacity=0.4, stroke_width=0).move_to([0, _SOL_Y + 0.55, 0]); g.add(lambris)
     if nuit:
-        fen.add(Circle(0.36, fill_color="#FBF3E4", fill_opacity=0.95, stroke_width=0).move_to([fx + 0.75, fy + 0.75, 0]), Circle(0.3, fill_color=ciel, fill_opacity=1, stroke_width=0).move_to([fx + 0.92, fy + 0.86, 0]),
-                *[Dot([fx + dx, fy + dy, 0], radius=0.03, color=CREME).set_opacity(0.8) for dx, dy in ((-1.1, 0.9), (-0.5, 0.3), (-0.9, -0.5), (0.2, -0.9), (1.1, -0.3), (-0.1, 1.0))])
+        ciel = "#1D2244"; fx, fy = 5.55, 1.95
+        fen = VGroup(Rectangle(width=2.3, height=2.3, fill_color=ciel, fill_opacity=0.85, stroke_color=CREME, stroke_width=4).set_stroke(opacity=0.45).move_to([fx, fy, 0]),
+                     Circle(0.3, fill_color="#FBF3E4", fill_opacity=0.95, stroke_width=0).move_to([fx + 0.55, fy + 0.55, 0]), Circle(0.25, fill_color=ciel, fill_opacity=1, stroke_width=0).move_to([fx + 0.69, fy + 0.64, 0]),
+                     *[Dot([fx + dx, fy + dy, 0], radius=0.03, color=CREME).set_opacity(0.8) for dx, dy in ((-0.85, 0.7), (-0.4, 0.2), (-0.7, -0.45), (0.15, -0.7), (0.85, -0.25), (-0.1, 0.8))],
+                     Line([fx, fy - 1.15, 0], [fx, fy + 1.15, 0], color=CREME, stroke_width=3).set_opacity(0.45), Line([fx - 1.15, fy, 0], [fx + 1.15, fy, 0], color=CREME, stroke_width=3).set_opacity(0.45))
+        g.add(fen)
     else:
-        fen.add(*[Ellipse(width=0.9, height=0.32, fill_color=WHITE, fill_opacity=0.35, stroke_width=0).move_to([fx + dx, fy + dy, 0]) for dx, dy in ((-0.6, 0.7), (0.7, 0.2))])
-    fen.add(Line([fx, fy - 1.45, 0], [fx, fy + 1.45, 0], color=CREME, stroke_width=3).set_opacity(0.45), Line([fx - 1.5, fy, 0], [fx + 1.5, fy, 0], color=CREME, stroke_width=3).set_opacity(0.45))
+        px = 6.7; pot = Polygon([px - 0.3, _SOL_Y + 0.55, 0], [px + 0.3, _SOL_Y + 0.55, 0], [px + 0.22, _SOL_Y, 0], [px - 0.22, _SOL_Y, 0], fill_color=BOIS, fill_opacity=0.5, stroke_width=0)
+        feu = VGroup(*[Ellipse(width=0.3, height=0.95, fill_color="#3F6B4F", fill_opacity=0.55, stroke_width=0).rotate(a_).move_to([px + 0.33 * np.sin(-a_), _SOL_Y + 0.95 + 0.1 * np.cos(a_), 0]) for a_ in (-0.6, -0.2, 0.2, 0.6)])
+        g.add(feu, pot)
     bx = -5.6; bib = VGroup(Rectangle(width=2.6, height=3.9, fill_color=ROUGE_4, fill_opacity=0.5, stroke_color=CREME, stroke_width=2).set_stroke(opacity=0.25).move_to([bx, _SOL_Y + 1.1 + 1.95, 0]))
     for r in range(4):
         yy = _SOL_Y + 1.3 + 0.95 * r
         bib.add(Line([bx - 1.3, yy, 0], [bx + 1.3, yy, 0], color=CREME, stroke_width=2).set_opacity(0.25))
         bib.add(*[Rectangle(width=0.16, height=0.55 + 0.08 * ((i + r) % 3), fill_color=c, fill_opacity=0.3, stroke_width=0).move_to([bx - 1.1 + 0.2 * i, yy + 0.3 + 0.04 * ((i + r) % 3), 0]) for i, c in enumerate([CREME, AMBRE, "#9FD3F2", CREME, "#BFE3C0", AMBRE, CREME, "#D9C2F0", CREME, AMBRE, "#9FD3F2", CREME][: 9 + r % 3])])
-    g.add(lambris, fen, bib); return g
+    g.add(bib); return g
 
 
 def decor_archives():
-    """Les archives : des rayonnages de registres et trois cadres. Pour les faits d'histoire."""
+    """Les archives : deux rayonnages de registres, de part et d'autre. Pour les faits d'histoire. Le centre reste libre pour les titres."""
     g = VGroup(_sol(BOIS, 0.26)); cs = [CREME, AMBRE, "#9FD3F2", CREME, "#BFE3C0", AMBRE, "#D9C2F0"]
     for bx in (-5.9, 5.9):
         g.add(Rectangle(width=2.5, height=5.6, fill_color=ROUGE_4, fill_opacity=0.5, stroke_color=CREME, stroke_width=2).set_stroke(opacity=0.25).move_to([bx, _SOL_Y + 2.8, 0]))
@@ -199,8 +203,6 @@ def decor_archives():
             yy = _SOL_Y + 0.25 + 1.08 * r
             g.add(Line([bx - 1.25, yy, 0], [bx + 1.25, yy, 0], color=CREME, stroke_width=2).set_opacity(0.25))
             g.add(*[Rectangle(width=0.17, height=0.62 + 0.08 * ((i + r) % 3), fill_color=cs[(i + r) % 7], fill_opacity=0.28, stroke_width=0).move_to([bx - 1.05 + 0.21 * i, yy + 0.34 + 0.04 * ((i + r) % 3), 0]) for i in range(11)])
-    g.add(*[VGroup(Rectangle(width=1.0, height=1.25, fill_color=ROUGE_4, fill_opacity=0.45, stroke_color=AMBRE, stroke_width=4).set_stroke(opacity=0.4), Circle(0.2, fill_color=CREME, fill_opacity=0.22, stroke_width=0).shift(0.2 * UP),
-                   AnnularSector(inner_radius=0, outer_radius=0.34, angle=PI, start_angle=0, fill_color=CREME, fill_opacity=0.22, stroke_width=0).shift(0.42 * DOWN)).move_to([x, 3.0, 0]) for x in (-2.6, 0, 2.6)])
     return g
 
 
@@ -269,5 +271,13 @@ def _chap(self, k, titre_, lieu=False, **kw):
     self.play(FadeOut(g), run_time=0.45); self.remove(g); self._t0 = self._t
 
 
+def _lieu(self, t, nom=None, rt=0.4, **k):
+    """Au milieu d'une scène : retire le décor (nom=None) quand un grand élément arrive, ou le remet ensuite (nom="palais")."""
+    if nom == getattr(self, "_lieu_nom", None): return
+    self.jusqua(t); an, apres = _changer(self, nom, **k)
+    if an: self.play(*an, run_time=rt)
+    apres()
+
+
 _vider0 = CF.vider
-CF.vider = _vider; CF.chap = _chap; CF.lieu0 = _lieu0
+CF.vider = _vider; CF.chap = _chap; CF.lieu0 = _lieu0; CF.lieu = _lieu

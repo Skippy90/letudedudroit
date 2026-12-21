@@ -46,12 +46,12 @@ class G(CF):
         # 44.1 — le record appartient à Karl Schenk et à Emil Welti : six présidences chacun
         self.vider(S(44, 1) - 0.4, rt=0.3)
         t2 = puce("Le record", 32).move_to([0, 2.7, 0])
-        ks = au_pied(ceindre(membre(6, 1.9, "content")), -3.6, -1.9); ew = au_pied(ceindre(membre(4, 1.9, "content")), 3.6, -1.9); nk = nomme(ks, "Karl Schenk", 22); ne = nomme(ew, "Emil Welti", 22)
+        ks = au_pied(ceindre(membre(6, 1.9, "content")), -3.2, -1.9); ew = au_pied(ceindre(membre(4, 1.9, "content")), 3.2, -1.9); nk = nomme(ks, "Karl Schenk", 22); ne = nomme(ew, "Emil Welti", 22)
         rk = presidences(6, 6, 0.85).move_to(ks.get_top() + [0, 0.85, 0]); re_ = presidences(6, 4, 0.85).move_to(ew.get_top() + [0, 0.85, 0])   # six petites présidences chacun, à la place des pastilles ambre
         self.at(S(44, 1) - 0.02, FadeIn(t2, scale=0.85), entre(ks), rt=0.3)
         self.at(W(44, 1, "Schenk") - 0.5, FadeIn(nk, shift=0.15 * UP), rt=0.3); self.son("plop")
         self.at(W(44, 1, "Welti") - 0.5, entre(ew), FadeIn(ne), rt=0.3); self.son("plop", 0.7)
-        six = carton(["6 présidences", "chacun"], 40).move_to([0, -1.0, 0])
+        six = carton(["6 présidences", "chacun"], 32).move_to([0, -1.0, 0])
         self.at(W(44, 1, "six") - 0.4, LaggedStart(*[FadeIn(x, shift=0.15 * UP) for x in (*rk, *re_)], lag_ratio=0.04), FadeIn(six, scale=0.8), rt=0.6); self.son("ding")
         # 45.1 — à l'inverse, une vingtaine de conseillers fédéraux n'ont jamais été présidents
         self.vider(S(45, 1) - 0.4, rt=0.3)
@@ -61,7 +61,7 @@ class G(CF):
         self.at(W(45, 1, "jamais") - 0.4, FadeIn(t3, scale=0.85), rt=0.3); self.son("thud", 0.5)
         # 46.1 — un seul président est mort pendant son année : Wilhelm Hertenstein, en 1888
         self.vider(S(46, 1) - 0.4, rt=0.3)
-        wh = carton(["Wilhelm Hertenstein", "mort pendant son année de présidence"], 36).move_to([-1.6, 0.9, 0]); d88 = carton("1888", 50).move_to([4.6, 0.9, 0])
+        wh = carton(["Wilhelm Hertenstein", "mort pendant son année de présidence"], 36).move_to([-1.6, 0.9, 0]); d88 = carton("1888", 50).move_to([2.9, 0.9, 0])
         t46 = VGroup(sablier(0.7), puce("Pendant l'année de présidence", 32)).arrange(RIGHT, buff=0.3).move_to([0, 2.7, 0])
         self.at(S(46, 1) - 0.02, FadeIn(t46, scale=0.85), rt=0.3); self.son("hop")
         self.at(W(46, 1, "Wilhelm") - 0.5, FadeIn(wh, scale=0.9), rt=0.35); self.son("plop")
@@ -77,7 +77,7 @@ class G(CF):
         self.at(W(47, 1, "Ruth") - 0.4, FadeIn(nrd, shift=0.15 * UP), rt=0.3); self.son("plop")
         self.at(W(47, 1, "mille") - 0.3, FadeIn(d99, scale=0.7), rt=0.3); self.son("tic")
         # 47.2 — au total, dix présidences ont été exercées par une femme
-        r10 = presidences(10, h=0.66, femmes=True).move_to([3.0, -0.1, 0]); dix = carton(["10 présidences", "exercées par une femme"], 34).move_to([3.4, -1.5, 0])
+        r10 = presidences(10, h=0.66, femmes=True).move_to([2.2, -0.4, 0]); dix = carton(["10 présidences", "exercées par une femme"], 32).move_to([2.2, -1.65, 0])
         self.at(W(47, 2, "dix") - 0.4, LaggedStart(*[FadeIn(x, shift=0.15 * UP) for x in r10], lag_ratio=0.05), FadeIn(dix, scale=0.8), rt=0.6); self.son("ding")
         # 48.1 — autre curiosité : jusqu'en 1920, le président dirigeait le plus souvent les affaires étrangères
         self.vider(S(48, 1) - 0.4, rt=0.3)

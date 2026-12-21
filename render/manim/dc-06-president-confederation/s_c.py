@@ -5,7 +5,7 @@ class C(CF):
     L0, L1 = 12, 18
 
     def construct(self):
-        self.debut(0); self.lieu0("hemicycle")
+        self.debut(0); self.lieu0(None)
         # 12.1 — en droit, le Parlement est libre
         hm = hemicycle(0.85); hm.move_to([0, 2.3, 0]); t1 = puce("En droit : le Parlement est libre", 30).move_to([0, 0.9, 0])
         co = au_pied(conseil(1.6, "content"), 0, -2.5)
@@ -56,7 +56,7 @@ class C(CF):
         ud = carton("Un an et demi", 34).move_to([(x0 + x1) / 2, yf + 1.5, 0])
         self.at(W(16, 2, "demi") - 0.6, FadeIn(ud, scale=0.8), ga.animate(rate_func=there_and_back).shift(0.14 * UP), rt=0.35); self.son("tic")
         # 17.1 — ce qui varie, c'est le score
-        self.vider(S(17, 1) - 0.4, rt=0.3, lieu="hemicycle")
+        self.vider(S(17, 1) - 0.4, rt=0.3, lieu=None)
         t17 = puce("Ce qui varie : le score", 34).move_to([0, 2.6, 0]); ur = urne(1.1).move_to([-5.6, 2.3, 0])
         self.at(S(17, 1) - 0.02, FadeIn(t17, scale=0.85), FadeIn(ur, shift=0.2 * DOWN), rt=0.35); self.son("plop")
         # 17.2 — pour 2027, Ignazio Cassis obtient 155 voix

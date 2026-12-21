@@ -21,7 +21,7 @@ class Ee(CF):
         self.at(W(27, 3, "seul") - 0.6, FadeIn(ex, shift=0.15 * UP), tb.m[0].animate(rate_func=there_and_back).shift(0.16 * UP), rt=0.35); self.son("ding", 0.5)
         # 28.1 — la principale, c'est l'urgence, à l'article 26 de la loi sur l'organisation du gouvernement
         self.vider(S(28, 1) - 0.4, rt=0.3, lieu="nuit")
-        pd = panneau_danger(1.5).move_to([-4.6, 1.3, 0]); tu = puce("L'urgence", 40).move_to([-1.6, 1.3, 0]); a26 = article("Art. 26 LOGA", 28).move_to([3.8, 1.3, 0])
+        pd = panneau_danger(1.5).move_to([-4.6, 1.3, 0]); tu = puce("L'urgence", 40).move_to([-1.6, 1.3, 0]); a26 = article("Art. 26 LOGA", 28).move_to([2.0, 1.3, 0])
         p28 = pres_a(president(1.9, "decide"), -4.6, -2.5)
         self.at(S(28, 1) - 0.02, FadeIn(p28, shift=0.3 * UP), rt=0.3)
         self.at(W(28, 1, "urgence") - 0.45, FadeIn(pd, scale=0.5), FadeIn(tu, scale=0.85), rt=0.3); self.son("thud", 0.6)
@@ -40,7 +40,7 @@ class Ee(CF):
         d29 = decision("Décision", True, "LE PRÉSIDENT, SEUL", 1.15).move_to([-2.1, 1.3, 0])
         self.at(W(29, 1, "décide") - 0.4, FadeIn(d29, scale=1.5), p29.p.animate(rate_func=there_and_back).shift(0.14 * UP), rt=0.35); self.son("thud")
         # 30.1 — mais il y a une contrepartie
-        cp = puce("La contrepartie", 34).move_to([2.6, 2.4, 0])
+        cp = puce("La contrepartie", 34).move_to([1.2, 2.6, 0])
         self.at(S(30, 1) - 0.02, FadeIn(cp, scale=0.85), rt=0.3); self.son("plop")
         # 30.2 — les décisions prises dans ces situations doivent ensuite être soumises à la ratification du Conseil fédéral
         co = au_pied(conseil(1.25, "neutre", n=6), 2.6, -1.25)

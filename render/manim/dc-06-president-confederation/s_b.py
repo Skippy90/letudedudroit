@@ -5,7 +5,7 @@ class Bb(CF):
     L0, L1 = 6, 12
 
     def construct(self):
-        self.debut(0); self.lieu0("hemicycle")
+        self.debut(0); self.lieu0(None)   # l'hémicycle, les cartons et les barres occupent l'écran : fond nu
         # 6.1 — le président de la Confédération est élu par l'Assemblée fédérale : les deux chambres du Parlement, réunies
         hm = hemicycle(1.25); hm.move_to([-3.0, 0.5, 0]); lh = bandeau("L'Assemblée fédérale", 24).next_to(hm, UP, buff=0.3)
         pr = pres_a(president(2.0), 4.6, -2.4)

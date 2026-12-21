@@ -5,7 +5,7 @@ class D(CF):
     L0, L1 = 18, 27
 
     def construct(self):
-        self.debut(0); self.lieu0("hemicycle"); self.chap(1, "Ses tâches", lieu="salle")
+        self.debut(0); self.lieu0(None); self.chap(1, "Ses tâches", lieu="salle")
         # 18.1 — première tâche : il dirige le Conseil fédéral
         tb = table7(-3.3, -1.3, 1.0, "content", 2.8, 1.15); ceindre(tb.m[0]); ip = sur(insigne("Présidence", 18), tb.m[0])
         tr = puce("1. Diriger le Conseil fédéral", 30).move_to([3.4, 2.5, 0]); a25 = article("Art. 25 LOGA", 22).move_to([-3.3, 1.6, 0])
@@ -44,14 +44,14 @@ class D(CF):
         sn = VGroup(coche(False, 0.3), bandeau("Sauf pour les nominations", 24)).arrange(RIGHT, buff=0.2).move_to([3.6, 1.6, 0])
         self.at(W(20, 3, "nominations") - 0.6, FadeIn(sn, shift=0.2 * LEFT), rt=0.3); self.son("thud", 0.5)
         # 21.1 — deuxième tâche : il représente le Conseil fédéral, en Suisse et à l'étranger
-        self.vider(S(21, 1) - 0.4, rt=0.3, lieu="palais")
+        self.vider(S(21, 1) - 0.4, rt=0.3, lieu=None)
         t2 = puce("2. Représenter le Conseil fédéral", 30).move_to([0, 2.7, 0]); p21 = pres_a(president(2.0), -5.0, -2.4)
         c1 = carte_icone(carte_ch(2.6), "En Suisse", 4.2, 3.2, 26).move_to([-0.7, -0.4, 0]); c2 = carte_icone(VGroup(passeport(1.0), valise(0.9)).arrange(RIGHT, buff=0.3), "À l'étranger", 4.2, 3.2, 26).move_to([4.1, -0.4, 0])
         self.at(S(21, 1) - 0.02, FadeIn(t2, scale=0.85), FadeIn(p21, shift=0.3 * UP), rt=0.35); self.son("plop")
         self.at(W(21, 1, "Suisse") - 0.5, entre(c1), rt=0.3); self.son("plop")
         self.at(W(21, 1, "étranger") - 0.5, entre(c2), rt=0.3); self.son("ding", 0.5)
         # 22.1 — il représente aussi le gouvernement devant le Parlement
-        self.vider(S(22, 1) - 0.4, garder=(t2,), rt=0.3, lieu="hemicycle")
+        self.vider(S(22, 1) - 0.4, garder=(t2,), rt=0.3, lieu=None)
         p22 = pres_a(president(1.9), -4.9, -2.4); hm = hemicycle(1.0); hm.move_to([3.2, 0.8, 0]); lh = bandeau("Le Parlement", 22).next_to(hm, DOWN, buff=0.15)
         bp = bulle_parole(1.0).move_to(p22.p.get_right() + [0.85, 0.55, 0])
         self.at(S(22, 1) - 0.02, FadeIn(p22, shift=0.3 * UP), FadeIn(hm, shift=0.2 * DOWN), FadeIn(lh), rt=0.35); self.son("hop")
@@ -61,7 +61,7 @@ class D(CF):
         self.at(W(22, 2, "programme") - 0.5, entre(f1), rt=0.3); self.son("plop")
         self.at(W(22, 2, "objectifs") - 0.5, entre(f2), rt=0.3); self.son("plop", 0.7)
         # 23.1 — il est encore chargé des relations avec les cantons, pour les questions générales d'intérêt commun
-        self.vider(S(23, 1) - 0.4, garder=(t2,), rt=0.3, lieu="alpes")
+        self.vider(S(23, 1) - 0.4, garder=(t2,), rt=0.3, lieu=None)
         p23 = pres_a(president(1.9), -4.9, -2.4); cc = carte_ch(5.6).move_to([2.4, -0.3, 0]); lc = bandeau("Les cantons", 24).move_to([2.4, -2.5, 0])
         self.at(S(23, 1) - 0.02, FadeIn(p23, shift=0.3 * UP), FadeIn(cc, scale=0.9), rt=0.4); self.son("plop")
         fc = fl(p23.p.get_right() + [0.3, 0.4, 0], cc.get_left() + [0.3, 0.2, 0], AMBRE, 8)
@@ -69,18 +69,17 @@ class D(CF):
         li = bandeau("Questions générales d'intérêt commun", 22).move_to([2.4, 2.0, 0])
         self.at(W(23, 1, "questions") - 0.4, FadeIn(li, shift=0.15 * DOWN), rt=0.3)
         # 24.1 — s'y ajoutent des traditions
-        self.vider(S(24, 1) - 0.4, rt=0.3, lieu="palais")
+        self.vider(S(24, 1) - 0.4, rt=0.3, lieu="palais", x=3.7, e=0.6)
         t3 = puce("Les traditions", 34).move_to([0, 2.7, 0]); p24 = pres_a(president(1.9), -5.2, -2.4)
         self.at(S(24, 1) - 0.02, FadeIn(t3, scale=0.85), FadeIn(p24, shift=0.3 * UP), rt=0.35); self.son("plop")
         # 24.2 — le président prononce les allocutions du Nouvel An et du premier août
-        d1 = date_fr("1er janvier", "Nouvel An").scale(0.95).move_to([-1.6, 0.9, 0]) if False else carton(["1er janvier", "Nouvel An"], 34).move_to([-1.3, 0.9, 0]); d2 = carton(["1er août", "Fête nationale"], 34).move_to([2.6, 0.9, 0])
+        d1 = date_fr("1er janvier", "Nouvel An").scale(0.95).move_to([-1.6, 0.9, 0]) if False else carton(["1er janvier", "Nouvel An"], 34).move_to([-2.3, 0.9, 0]); d2 = carton(["1er août", "Fête nationale"], 34).move_to([0.8, 0.9, 0])
         b24 = bulle_parole(0.9).move_to(p24.p.get_right() + [0.8, 0.5, 0])
         self.at(W(24, 2, "allocutions") - 0.4, FadeIn(b24, scale=0.5), rt=0.3)
         self.at(W(24, 2, "Nouvel") - 0.45, FadeIn(d1, scale=0.8), rt=0.3); self.son("tic")
         self.at(W(24, 2, "août") - 0.6, FadeIn(d2, scale=0.8), rt=0.3); self.son("tic")
         # 24.3 — et il reçoit le corps diplomatique au Palais fédéral
-        pf = palais_ch(1.5).move_to([5.3, -1.2, 0]); cdp = au_pied(groupe(3, 1.3, "content", 3), 1.6, -2.4); lcd = sous(cdp, "Le corps diplomatique", 20, 0.1) if False else bandeau("Le corps diplomatique", 20).move_to([1.6, -0.75, 0])
-        self.at(S(24, 3) - 0.02, FadeIn(pf, shift=0.2 * DOWN), rt=0.3)
+        cdp = au_pied(groupe(3, 1.3, "content", 3), 1.9, -2.4); lcd = sous(cdp, "Le corps diplomatique", 20, 0.1) if False else bandeau("Le corps diplomatique", 20).move_to([1.9, -0.75, 0])
         self.at(W(24, 3, "corps") - 0.4, LaggedStart(*[entre(b, LEFT) for b in cdp], lag_ratio=0.1), FadeIn(lcd), rt=0.4); self.son("hop")
         # 25.1 — pendant ce temps, il garde son département
         self.vider(S(25, 1) - 0.4, rt=0.3, lieu="bureau")

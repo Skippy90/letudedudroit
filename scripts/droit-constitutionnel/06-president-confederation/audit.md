@@ -139,3 +139,7 @@ Aucun changement de texte. Cinq remarques traitées :
 | « chef d'État : un bonhomme type roi Charles, ou un homme qui ressemble à de Gaulle » | Deux personnages types, « Un roi » et « Un président », sans ressemblance, sans pays | Illustrent « le mot président fait penser à un chef d'État » (passage 34) ; la vidéo ne dit rien du droit d'un autre pays |
 | « un peu d'environnement », « du bâti, genre Palais fédéral » | Décors dessinés derrière les scènes (Palais fédéral, salles, bureau, archives, montagne) | Dessins simplifiés, pas des relevés ; aucun lieu n'est affirmé par l'image au-delà de ce que dit le script (le Parlement élit, le Conseil fédéral siège) |
 
+## Version 3 de la vidéo (21 décembre 2026)
+
+Aucun changement de texte ni de voix. Remarque de l'autrice sur la version 2 : le bâti doit parfois disparaître un moment (grands éléments comme l'hémicycle, superpositions qui cachent le bâtiment), puis revenir. Fait : fond nu sur ces scènes (liste et minutages dans `publication.md`), décors allégés là où ils tombaient sous les titres (bureau sans fenêtre de jour, archives sans cadres, fenêtre de nuit plus petite), Palais fédéral en petit à droite pour les traditions, personnages du record écartés des rayonnages. Portée juridique : aucune.
+
